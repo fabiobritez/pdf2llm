@@ -31017,5 +31017,170 @@
       "pdftotext"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p9-subtitle-vcca-full-size",
+    "file": "output/txb0604/txb0604.md",
+    "page": 9,
+    "old": "over recommended operating free-air temperature range,  $V_{CCA} = 0.9V$  (unless otherwise noted)\n\n| PARAMETER",
+    "new": "over recommended operating free-air temperature range, VCCA = 0.9V (unless otherwise noted)\n\n| PARAMETER",
+    "evidence": "PDF p9 line under the 5.6 heading: 'over recommended operating free-air temperature range, VCCA = 0.9V (unless otherwise noted)' is one 9.0 pt span; VCCA is printed full-size, not subscripted.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p10-subtitle-continued-vcca-full-size",
+    "file": "output/txb0604/txb0604.md",
+    "page": 10,
+    "old": "{9}------------------------------------------------\n\nover recommended operating free-air temperature range, V<sub>CCA</sub> = 0.9V (unless",
+    "new": "{9}------------------------------------------------\n\nover recommended operating free-air temperature range, VCCA = 0.9V (unless",
+    "evidence": "PDF p10: 'over recommended operating free-air temperature range, VCCA = 0.9V (unless otherwise noted)' is one 9.0 pt span; VCCA is printed full-size, not subscripted.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p10-subtitle-5-7-vcca-full-size",
+    "file": "output/txb0604/txb0604.md",
+    "page": 10,
+    "old": "over recommended operating free-air temperature range, V<sub>CCA</sub> = 1.2V ± 0.1V (unless",
+    "new": "over recommended operating free-air temperature range, VCCA = 1.2V ± 0.1V (unless",
+    "evidence": "PDF p10: 'over recommended operating free-air temperature range, VCCA = 1.2V ± 0.1V (unless otherwise noted)' is one 9.0 pt span; VCCA is printed full-size, not subscripted.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p10-note1-list-item",
+    "file": "output/txb0604/txb0604.md",
+    "page": 10,
+    "old": "\n\n(1) C<sub>L</sub> is given as a lumped capacitance at the output.\n\n### 5.7",
+    "new": "\n\n- (1) C<sub>L</sub> is given as a lumped capacitance at the output.\n\n### 5.7",
+    "evidence": "PDF p10 table note (1) under the 5.6 table; written as a '- (1)' footnote item like the other table notes.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p12-data-rate-unit-column",
+    "file": "output/txb0604/txb0604.md",
+    "page": 12,
+    "old": "| Data Rate | Maximum data rate | A or B | B or A | -40°C to 125°C  | $C_L = 15pF$ <sup>(1)</sup>  | 101                               | 143 |     | 127            | 153 |     | 132            | 155 | Mbps |      |",
+    "new": "| Data Rate | Maximum data rate | A or B | B or A | -40°C to 125°C  | $C_L = 15pF$ <sup>(1)</sup>  | 101                               | 143 |     | 127            | 153 |     | 132            | 155 |      | Mbps |",
+    "evidence": "PDF p12 Data Rate rows (5.7 table, continued): the unit 'Mbps' is at x=707 in the UNIT column, vertically centered over both C_L rows (merged cell); the 3.3 ± 0.3V MAX cells are empty. The md had 'Mbps' under MAX (3.3 V) and UNIT empty.",
+    "sources": [
+      "pdf-word-geometry",
+      "pdf-image"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p12-subtitle-continued-vcca-full-size",
+    "file": "output/txb0604/txb0604.md",
+    "page": 12,
+    "old": "{11}------------------------------------------------\n\nover recommended operating free-air temperature range,  $V_{CCA} = 1.2V \\pm 0.1V$  (unless",
+    "new": "{11}------------------------------------------------\n\nover recommended operating free-air temperature range, VCCA = 1.2V ± 0.1V (unless",
+    "evidence": "PDF p12: 'over recommended operating free-air temperature range, VCCA = 1.2V ± 0.1V (unless otherwise noted)' is one 9.0 pt span; VCCA is printed full-size, not subscripted.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p12-subtitle-5-8-vcca-full-size",
+    "file": "output/txb0604/txb0604.md",
+    "page": 12,
+    "old": "over recommended operating free-air temperature range,  $V_{CCA} = 1.5V \\pm 0.1V$  (unless otherwise noted)\n\n| PARAMETER |                                  |",
+    "new": "over recommended operating free-air temperature range, VCCA = 1.5V ± 0.1V (unless otherwise noted)\n\n| PARAMETER |                                  |",
+    "evidence": "PDF p12: 'over recommended operating free-air temperature range, VCCA = 1.5V ± 0.1V (unless otherwise noted)' is one 9.0 pt span; VCCA is printed full-size, not subscripted.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p12-note1-list-item",
+    "file": "output/txb0604/txb0604.md",
+    "page": 12,
+    "old": "\n\n(1)  $C_L$  is given as a lumped capacitance at the output.\n\n### 5.8",
+    "new": "\n\n- (1) $C_L$ is given as a lumped capacitance at the output.\n\n### 5.8",
+    "evidence": "PDF p12 table note (1) under the 5.7 table; written as a '- (1)' footnote item like the other table notes.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p13-data-rate-unit-column",
+    "file": "output/txb0604/txb0604.md",
+    "page": 13,
+    "old": "| Data Rate                       | Maximum data rate       | A or B | B or A | -40°C to 125°C  | C<sub>L</sub> =15pF <sup>(1)</sup>  | 124                                     | 151  |      | 185        | 263  |     | 151        | 263 | Mbps |      |",
+    "new": "| Data Rate                       | Maximum data rate       | A or B | B or A | -40°C to 125°C  | C<sub>L</sub> =15pF <sup>(1)</sup>  | 124                                     | 151  |      | 185        | 263  |     | 151        | 263 |      | Mbps |",
+    "evidence": "PDF p13 Data Rate rows: the unit 'Mbps' is at x=707 in the UNIT column, vertically centered over both C_L rows (merged cell); the 3.3 ± 0.3V MAX cells are empty. The md had 'Mbps' under MAX (3.3 V) and UNIT empty.",
+    "sources": [
+      "pdf-word-geometry",
+      "pdf-image"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p13-note1-list-item",
+    "file": "output/txb0604/txb0604.md",
+    "page": 13,
+    "old": "| 103                                     | 136  |      | 124        | 143  |     | 111        | 120 |      |      |\n\n(1) C<sub>L</sub> is given",
+    "new": "| 103                                     | 136  |      | 124        | 143  |     | 111        | 120 |      |      |\n\n- (1) C<sub>L</sub> is given",
+    "evidence": "PDF p13 table note (1) under the 5.8 table; written as a '- (1)' footnote item like the other table notes.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p14-subtitle-5-9-vcca-full-size",
+    "file": "output/txb0604/txb0604.md",
+    "page": 14,
+    "old": "over recommended operating free-air temperature range,  $V_{CCA} = 1.8V \\pm 0.15V$  (unless otherwise noted)",
+    "new": "over recommended operating free-air temperature range, VCCA = 1.8V ± 0.15V (unless otherwise noted)",
+    "evidence": "PDF p14: 'over recommended operating free-air temperature range, VCCA = 1.8V ± 0.15V (unless otherwise noted)' is one 9.0 pt span; VCCA is printed full-size, not subscripted.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p15-subtitle-continued-vcca-full-size",
+    "file": "output/txb0604/txb0604.md",
+    "page": 15,
+    "old": "{14}------------------------------------------------\n\nover recommended operating free-air temperature range, V<sub>CCA</sub> = 1.8V ± 0.15V (unless",
+    "new": "{14}------------------------------------------------\n\nover recommended operating free-air temperature range, VCCA = 1.8V ± 0.15V (unless",
+    "evidence": "PDF p15: 'over recommended operating free-air temperature range, VCCA = 1.8V ± 0.15V (unless otherwise noted)' is one 9.0 pt span; VCCA is printed full-size, not subscripted.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p15-note1-list-item",
+    "file": "output/txb0604/txb0604.md",
+    "page": 15,
+    "old": "| 105                                     | 142  |      | 132        | 146  |     | 115        | 128 |     |      |\n\n(1) C<sub>L</sub> is given",
+    "new": "| 105                                     | 142  |      | 132        | 146  |     | 115        | 128 |     |      |\n\n- (1) C<sub>L</sub> is given",
+    "evidence": "PDF p15 table note (1) under the 5.9 table; written as a '- (1)' footnote item like the other table notes.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
   }
 ]
