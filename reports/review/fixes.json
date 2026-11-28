@@ -33025,5 +33025,131 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "m24c64-p35-fig24-ufdfpn8-outline-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 35,
+    "old": "![Engineering drawing: Top, side, bottom, and detail views of an even terminal component with dimensions.](img/0ee9d674085524d589646a6c3fb21ec3_img.jpg)\n\nThe engineering drawing shows four views of a component:\n\n- Top view:** A rectangular component with a central ID marking. Dimensions include D (width), E (height), and 2x (length of the bottom edge). Pin #1 is marked at the bottom left. Labels A, B, C, and C are at the top and bottom.\n- Side view:** Shows the component's profile with a seating plane. Dimensions A, A1, and C are indicated. Labels // ccc c, eee C, and C are at the top.\n- Bottom view:** Shows the terminal layout with dimensions D2, b, L1, L3, E2, K, L, and ND-1 x [e]. Pin #1 is marked. A note \"See Detail \"A\"\" is at the bottom right.\n- Detail \"A\" Even terminal:** A close-up of the terminal tips. Dimensions L, L3, e/2, and e are shown. Datum A is indicated. Labels L1 and Terminal tip are at the bottom.\n\nTop view\n\nSide view\n\nBottom view\n\nDetail \"A\"  \nEven terminal\n\nEngineering drawing: Top, side, bottom, and detail views of an even terminal component with dimensions.\n\n",
+    "new": "![UFDFPN8 outline (description written from the drawing): top view, side view, bottom view with exposed central pad and Detail A of the even terminals, with the dimension letters of Table 24.](img/0ee9d674085524d589646a6c3fb21ec3_img.jpg)\n\nUFDFPN8 outline (description written from the drawing; dimension values are in Table 24).\n\n- Top view: body width D (datums A and B) and length E; pins 1 and 2 are numbered along the bottom edge and N at the top; a circled cross at the lower-left corner is the Pin #1 ID marking; surface-profile frames 2x aaa C on two edges.\n- Side view: total height A and standoff A1 above the Seating plane (datum C), four terminals along the bottom; frames // ccc C (parallelism) and eee C (surface profile).\n- Bottom view: four terminals in the top row (pins 1 and 2 at the left) and four in the bottom row, with an exposed central pad of size D2 by E2 whose upper-left corner is chamfered (Pin #1 ID marking). e is the terminal pitch, b the terminal width, ND-1 x e the span of the terminal row, L the terminal length, L1 the terminal pull-back from the body edge, L3 the length of the terminal's straight part, and K the distance from the central pad to the terminals; the circled bottom terminals refer to Detail \"A\".\n- Detail \"A\" Even terminal: two terminals with the terminal tips marked, e/2 from Datum A (the package center line) to the first terminal center and e between terminal centers; L, L3 and L1 as in the bottom view.\n\nTop view\n\nSide view\n\nBottom view\n\nDetail \"A\"  \nEven terminal\n\nZWb\\_UFDFN8\\_ME\\_V2\n\n",
+    "evidence": "PDF p35 Figure 24 (330 dpi crop): Pin #1 ID marking is at the lower-left of the top view and the chamfered corner of the exposed pad in the bottom view; the side view has frames // ccc C and eee C (the AI text said '// ccc c' and listed a side dimension C); the bottom view has D2, E2, b, e, ND-1 x e, L, L1, L3, K. Visible rotated drawing ID 'ZWb_UFDFN8_ME_V2' added.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p36-table24-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 36,
+    "old": "- 1. Values in inches are converted from mm and rounded to four decimal digits.*\n- 2. Dimension b applies to plated terminal and is measured between 0.15 and 0.30 mm from the terminal tip.*\n- 3. Applied for exposed die paddle and terminals. Exclude embedding part of exposed die paddle from measuring.*\n\n",
+    "new": "1. *Values in inches are converted from mm and rounded to four decimal digits.*\n2. *Dimension b applies to plated terminal and is measured between 0.15 and 0.30 mm from the terminal tip.*\n3. *Applied for exposed die paddle and terminals. Exclude embedding part of exposed die paddle from measuring.*\n\n",
+    "evidence": "PDF p36 Table 24 notes 1.-3. in italics; the conversion had '- 1. ...*'. All table cells match the PyMuPDF rows.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p36-fig25-footprint-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 36,
+    "old": "![Engineering drawing: Dimensioned schematic of a square component with four vertical rectangular tabs.](img/315bdbeafb39026e19b77c26b19d9d1f_img.jpg)\n\nA technical drawing of a square component with a cross-hatch pattern. The square has a width of 1.600 and a height of 1.400. Four vertical rectangular tabs are attached to the top and bottom edges. The top tabs are spaced 0.500 apart, with a total width of 1.600. The bottom tabs are spaced 0.300 apart. The height of each tab is 0.600.\n\nDimensions:\n\n- Top width: 1.600\n- Bottom width: 1.600\n- Square height: 1.400\n- Tab height: 0.600\n- Top tab spacing: 0.500\n- Bottom tab spacing: 0.300\n\nEngineering drawing: Dimensioned schematic of a square component with four vertical rectangular tabs.\n\n",
+    "new": "![UFDFPN8 footprint example (description written from the drawing): a square hatched central pad with four rectangular pads above and four below; dimensions 1.600, 0.500, 0.300, 0.600, 1.600 and 1.400.](img/315bdbeafb39026e19b77c26b19d9d1f_img.jpg)\n\nUFDFPN8 footprint example (description written from the drawing). A square hatched central pad with a row of four rectangular pads above it and four below it. 1.600 spans the pad row (outer edges of the outer pads, equal to the central pad width); 0.500 is the pad pitch and 0.300 the pad width; 0.600 is the pad length; 1.600 on the right is the central pad height; 1.400 runs from the package center line to the center of the bottom pad row.\n\nZWb\\_UFDFN8\\_FP\\_V2\n\n",
+    "evidence": "PDF p36 Figure 25 (400 dpi crop): the pads are 0.300 wide at 0.500 pitch and 0.600 long; the central pad is square (1.600 by 1.600); 1.400 is from the center line to the bottom pad row. The AI text described '1.400 square height', '0.600 tab height' of 'tabs attached' to the square and '0.300 bottom tab spacing'. Visible drawing ID 'ZWb_UFDFN8_FP_V2' added.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p37-fig26-tssop8-outline-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 37,
+    "old": "![Engineering drawing: Package dimensions and profile of an 8-pin surface-mount electronic component.](img/b2f5606b9c7184c1c6070a290080a3e3_img.jpg)\n\nThe diagram shows a top view, side view, and cross-sectional view of an 8-pin surface-mount component.\n\n**Top View:**\n\n- Pin 1 is at the bottom left, Pin 4 at the bottom right.\n- Pin 5 is at the top right, Pin 8 at the top left.\n- Dimensions:  $D$  (width),  $E$  (height),  $E1$  (height of the package body).\n\n**Side View:**\n\n- Dimensions:  $A$  (height of the package),  $A2$  (height of the leads),  $h$  (lead height),  $e$  (lead spacing).\n\n**Cross-Section:**\n\n- Dimensions:  $A1$  (height of the package),  $L$  (length of the package),  $L1$  (length of the leads),  $k$  (lead thickness).\n\nEngineering drawing: Package dimensions and profile of an 8-pin surface-mount electronic component.\n\n",
+    "new": "![TSSOP8 outline (description written from the drawing): top view with D, E1 and E, end view with A, A2, b and e, lead detail with A1, L, L1 and k, side view with c.](img/b2f5606b9c7184c1c6070a290080a3e3_img.jpg)\n\nTSSOP8 outline (description written from the drawing; dimension values are in Table 25).\n\n- Top view: body with four leads at the top (pins 8 to 5, left to right) and four at the bottom (pins 1 to 4, left to right); pin 1 is marked by a circled 1 at the lower-left corner. D is the body length along the lead rows, E1 the body width and E the overall width across the lead tips.\n- End view (below the top view): A is the total height and A2 the body thickness; b is the lead width and e the lead pitch.\n- Lead detail (upper right): A1 is the standoff from the seating plane to the body bottom, L the length of the lead foot, L1 the lead length from the body edge, and k the foot angle.\n- Side view (lower right): c is the lead thickness.\n\n",
+    "evidence": "PDF p37 Figure 26 (330 dpi crop): pin 1 is at the lower left with 4 at the lower right and 8/5 at the top; D is the body length, E1 the body width, E the span across the leads, A2 the body thickness, b the lead width, e the pitch, A1 the standoff, L/L1 foot and lead lengths, k the foot angle, c the lead thickness. The AI text invented 'h (lead height)' and called A1 the 'height of the package', L the 'length of the package' and k the 'lead thickness'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p37-table25-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 37,
+    "old": "- 1. Values in inches are converted from mm and rounded to four decimal digits.*\n- 2. Dimension “D” does not include mold flash, protrusions or gate burrs. Mold flash, protrusions or gate burrs shall not exceed 0.15 mm per side*\n- 3. Dimension “E1” does not include interlead flash or protrusions. Interlead flash or protrusions shall not exceed 0.25 mm per side.*\n\n{37}---",
+    "new": "1. *Values in inches are converted from mm and rounded to four decimal digits.*\n2. *Dimension “D” does not include mold flash, protrusions or gate burrs. Mold flash, protrusions or gate burrs shall not exceed 0.15 mm per side*\n3. *Dimension “E1” does not include interlead flash or protrusions. Interlead flash or protrusions shall not exceed 0.25 mm per side.*\n\n{37}---",
+    "evidence": "PDF p37 Table 25 notes 1.-3. in italics; the conversion had '- 1. ...*'. All cells match the PDF, including the manufacturer's E1 Max '0.0177' in the millimeters column (kept as printed).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p38-fig27-footprint-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 38,
+    "old": "![Engineering drawing: Dimensioned layout of hatched rectangular blocks in two columns.](img/382a9c9e4816bd229191ab4591424dd8_img.jpg)\n\nThe diagram shows two columns of hatched rectangular blocks. The left column has 4 blocks, and the right column has 5 blocks. Dimensions are provided for the blocks and the overall layout.\n\nDimensions:\n\n- Height of a block: 0.40\n- Width of a block: 0.65\n- Width of the left column: 1.55\n- Height of the right column: 2.35\n- Width between the columns: 5.80\n- Total width: 7.35\n\nEngineering drawing: Dimensioned layout of hatched rectangular blocks in two columns.\n\n",
+    "new": "![TSSOP8 footprint example (description written from the drawing): two columns of four hatched rectangular pads; dimensions 0.40, 0.65, 1.55, 2.35, 5.80 and 7.35.](img/382a9c9e4816bd229191ab4591424dd8_img.jpg)\n\nTSSOP8 footprint example (description written from the drawing). Two columns of four hatched rectangular pads each. 0.40 is the pad width and 0.65 the pad pitch (left column); 1.55 is the pad length and 2.35 the span of the four pads (right column); 5.80 is the distance between the pad centers of the two columns and 7.35 the overall width from the outer pad ends.\n\n",
+    "evidence": "PDF p38 Figure 27: both columns have four pads (the AI text said the right column has 5); 0.40 is the pad width, 0.65 the pitch, 1.55 the pad length, 2.35 the four-pad span, 5.80 the column center distance (7.35 - 1.55) and 7.35 the overall width. The Note above keeps the printed 'determinated' and 'protusions'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p39-fig28-so8n-outline-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 39,
+    "old": "![Engineering drawing: Dimensional drawing of an electronic component package and lead profile.](img/4ff00a489baaa34a0c01070de1d613db_img.jpg)\n\nThe diagram shows four views of a component:\n\n- Top View:** Shows the package with dimensions A, A2, b, e, and a tab labeled 'ccc'.\n- Side View:** Shows the lead profile with dimensions h x 45°, c, and a seating plane.\n- Bottom View:** Shows the package with dimensions D, E, E1, and lead numbers 1 and 8.\n- Cross-Section View:** Shows the lead profile with dimensions A1, L, L1, C, and a seating plane. It also indicates a 0.25 mm tolerance between the seating plane and the gauge plane.\n\nDimensions include: A, A2, b, e, c, h x 45°, D, E, E1, A1, L, L1, C, and 0.25 mm.\n\nLabels include: 8, 1, ccc, SEATING PLANE, GAUGE PLANE, k.\n\nEngineering drawing: Dimensional drawing of an electronic component package and lead profile.\n\n07\\_SO8\\_ME\\_V2",
+    "new": "![SO8N outline (description written from the drawing): end view with A, A2, b, e and ccc, side view with h x 45° and c, top view with D, E1, E, and a lead detail with A1, L, L1, k, seating plane C and the 0.25 mm gauge plane.](img/4ff00a489baaa34a0c01070de1d613db_img.jpg)\n\nSO8N outline (description written from the drawing; dimension values are in Table 26).\n\n- End view (upper left): A is the total height and A2 the body thickness; b is the lead width and e the lead pitch; coplanarity frame ccc.\n- Side view (upper right): h x 45° is the corner chamfer of the body; c is the lead thickness.\n- Top view (lower left): four leads on the top and bottom edges, pin 8 at the upper left and pin 1 at the lower left; D is the body length, E1 the body width and E the overall width across the leads.\n- Lead detail (lower right): A1 is the standoff above the SEATING PLANE (datum C); L is the foot length measured at the GAUGE PLANE, which lies 0.25 mm above the seating plane; L1 is the lead length and k the foot angle.\n\nO7\\_SO8\\_ME\\_V2",
+    "evidence": "PDF p39 Figure 28: the upper-left view (A, A2, b, e, ccc) is an end view, the lower-left view with D, E1, E and pins 8/1 is the top view, and the lead detail shows A1, L, L1, k, seating plane C and '0.25 mm GAUGE PLANE'. The AI text called these 'Top View' and 'Bottom View' and listed a dimension 'C'. The drawing ID is printed 'O7_SO8_ME_V2' (letter O; PyMuPDF word), not '07'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p39-table26-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 39,
+    "old": "- 1. Values in inches are converted from mm and rounded to four decimal digits.*\n- 2. Dimension “D” does not include mold flash, protrusions or gate burrs. Mold flash, protrusions or gate burrs shall not exceed 0.15 mm per side*\n- 3. Dimension “E1” does not include interlead flash or protrusions. Interlead flash or protrusions shall not exceed 0.25 mm per side.*\n\n",
+    "new": "1. *Values in inches are converted from mm and rounded to four decimal digits.*\n2. *Dimension “D” does not include mold flash, protrusions or gate burrs. Mold flash, protrusions or gate burrs shall not exceed 0.15 mm per side*\n3. *Dimension “E1” does not include interlead flash or protrusions. Interlead flash or protrusions shall not exceed 0.25 mm per side.*\n\n",
+    "evidence": "PDF p39 Table 26 notes 1.-3. in italics; conversion had '- 1. ...*'. Table cells match the PDF (including c inches Min '0.0030' as printed).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p40-fig29-footprint-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 40,
+    "old": "![Engineering drawing: Dimensioned layout of eight rectangular elements arranged in two rows.](img/f5deee2f3301ee351c4008283ffafbb3_img.jpg)\n\nThe diagram shows eight hatched rectangular elements arranged in two rows of four. The top row has a width of 0.6 (x8). The bottom row has a width of 1.27. Vertical dimensions indicate a height of 3.9 and a total height of 6.7.\n\n0.6 (x8)\n\n3.9\n\n6.7\n\n1.27\n\nEngineering drawing: Dimensioned layout of eight rectangular elements arranged in two rows.\n\n07\\_SO8N\\_FP\\_V2",
+    "new": "![SO8N footprint example (description written from the drawing): two rows of four hatched rectangular pads; dimensions 0.6 (x8), 1.27, 3.9 and 6.7.](img/f5deee2f3301ee351c4008283ffafbb3_img.jpg)\n\nSO8N footprint example (description written from the drawing). Two rows of four hatched rectangular pads, symmetric about a horizontal center line. 0.6 (x8) is the pad width and 1.27 the pad pitch; 3.9 is the distance between the inner pad ends of the two rows and 6.7 the distance between their outer pad ends.\n\n0.6 (x8)\n\n3.9\n\n6.7\n\n1.27\n\nO7\\_SO8N\\_FP\\_V2",
+    "evidence": "PDF p40 Figure 29: 0.6 (x8) is the width of each pad and 1.27 the pitch, both rows identical; 3.9 and 6.7 are the inner and outer pad-end distances. The AI text said 'the top row has a width of 0.6' and 'the bottom row has a width of 1.27'. Drawing ID printed 'O7_SO8N_FP_V2' (letter O).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
