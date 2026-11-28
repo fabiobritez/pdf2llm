@@ -1,22 +1,24 @@
 #!/bin/bash
-# Add a new datasheet end to end with agent CLIs (no Datalab).
+# Add a new datasheet end to end. Default first pass is Datalab; then Opus review and Codex cross.
 # usage: tools/review/add_datasheet.sh <name> [<pdf-path-or-url>] [stage ...]
 #   stages (default: datalab review cross):
 #   datalab : first pass with Datalab (paid API, 1 job). Key from ~/.config/pdf2llm/datalab.env
 #             (mode 600, NEVER in the repo or on a command line: `DATALAB_API_KEY=...`). Keeps only
 #             .md + .metadata.json + img/, commits that as the base and records it in
 #             reports/review/bases.json.
-#   convert : alternative first pass without Datalab: claude opus transcribes page by page.
-#             Use instead of `datalab` (sx1509b was done this way, then cross-checked against Datalab).
-#   convert : claude opus transcribes the PDF page by page (convert_prompt.tmpl), commits + pushes
+#   convert : alternative first pass without Datalab: claude opus transcribes page by page
+#             (convert_prompt.tmpl). Use instead of `datalab` (sx1509b was done this way, then
+#             cross-checked against a separate Datalab conversion kept outside the repo).
 #   review  : claude opus exhaustive page-by-page review (claude_review_prompt.tmpl), fixes in fixes.json,
 #             regenerates <name>.llm.md, REVIEW_LOG entry
 #   cross   : codex (gpt-6.1-sol) independent second review pass, same rules
 # Each stage is resumable: finished stages leave $LOG/<name>.<stage>.done. A stage that stops
 # (session limit, etc.) is re-run by running this script again; notes for the agent go in
 # $LOG/resume_<name>_<stage>.md and are appended to its prompt.
-# Rules for agents: never force-push, no Datalab, no credentials in files, nice for heavy work.
+# Rules for agents: never force-push, no credentials in files, nice for heavy work.
+# GIT_TERMINAL_PROMPT=0 so a missing GitHub token cannot hang a push indefinitely.
 export PATH=$HOME/.local/bin:$PATH
+export GIT_TERMINAL_PROMPT=0
 set -u
 NAME=$1; shift
 SRC=""; case "${1:-}" in datalab|convert|review|cross) ;; "") ;; *) SRC=$1; shift;; esac
