@@ -32311,5 +32311,187 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "m24c64-p1-title-part-numbers",
+    "file": "output/m24c64/m24c64.md",
+    "page": 1,
+    "old": "{0}------------------------------------------------\n\n# 64-Kbit serial I<sup>2</sup>C bus EEPROMs\n",
+    "new": "{0}------------------------------------------------\n\n# M24C64-W M24C64-R M24C64-F M24C64-DF\n\nDatasheet\n\n# 64-Kbit serial I<sup>2</sup>C bus EEPROMs\n",
+    "evidence": "PDF p1: the title block prints 'M24C64-W M24C64-R' / 'M24C64-F M24C64-DF' and 'Datasheet' above the subtitle '64-Kbit serial I²C bus EEPROMs'; the conversion dropped the part numbers.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p1-ufdfpn8-icon-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 1,
+    "old": "![A black and white graphic of a film strip with a black rectangular frame.](img/8740e63f5546e4004e600f24d883acba_img.jpg)\n\nA black and white graphic of a film strip with a black rectangular frame.\n",
+    "new": "![UFDFPN8 package icon (description written from the drawing): two overlapping views of the package, an outline view with four terminal pads on its top and bottom edges and, in front of it, a solid black body with a pin-1 dot in the lower-left corner.](img/8740e63f5546e4004e600f24d883acba_img.jpg)\n\nUFDFPN8 package icon (description written from the drawing): two overlapping views of the package, an outline view with four terminal pads on its top and bottom edges and, in front of it, a solid black body with a pin-1 dot in the lower-left corner.\n",
+    "evidence": "PDF p1 (400 dpi crop): the image above 'UFDFPN8 (MC) DFN8 - 2 x 3 mm' is the package icon (pads on the short edges, pin-1 dot), not a film strip.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p2-fig1-logic-diagram-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 2,
+    "old": "![Schematic: Block diagram of an M24xxx microcontroller pinout.](img/0a12cc47f3c5ca76c39d5943ba8661bd_img.jpg)\n\nA block diagram of an M24xxx microcontroller. The block is labeled \"M24xxx\". It has the following connections:\n\n- V<sub>cc</sub> connected to the top pin.\n- V<sub>ss</sub> connected to the bottom pin.\n- SCL connected to the left pin.\n- $\\overline{WC}$  connected to the left pin.\n- E0-E2 connected to the left pin, with a note \"3\" and a slash through the line.\n- SDA connected to the right pin.\n\n```\ngraph TD; Vcc[Vcc] --- TopPin[Top Pin]; Vss[Vss] --- BottomPin[Bottom Pin]; SCL[SCL] --- LeftPin[Left Pin]; WC[\"WC̄\"] --- LeftPin; E0E2[E0-E2] --- LeftPin; SDA[SDA] --- RightPin; M24xxx[M24xxx]\n```\n\nSchematic: Block diagram of an M24xxx microcontroller pinout.\n\n",
+    "new": "![Logic diagram (description written from the drawing): a block labeled M24xxx with VCC at the top, VSS at the bottom, E0-E2 (a 3-line bus input), SCL and WC (with an inversion bubble) on the left, and SDA on the right.](img/0a12cc47f3c5ca76c39d5943ba8661bd_img.jpg)\n\nLogic diagram (description written from the drawing). A rectangular block labeled M24xxx. V<sub>CC</sub> enters at the top and V<sub>SS</sub> at the bottom. On the left: E0-E2, drawn as a bus input with a slash marked 3 and an arrow into the block; SCL; and $\\overline{WC}$, whose line ends in an inversion bubble at the block. On the right: SDA.\n\n",
+    "evidence": "PDF p2 Figure 1: block M24xxx with VCC top, VSS bottom, E0-E2 (bus of 3) / SCL / WC (bubble) left, SDA right. The AI text called it a 'microcontroller', put SCL/WC/E0-E2 on one 'left pin' and added an invented mermaid graph.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p2-fig2-8pin-pinout-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 2,
+    "old": "![Schematic: Pinout diagram of an 8-pin I2C or SPI interface.](img/df2831c8008b5d236f97e4133f08a22a_img.jpg)\n\nA pinout diagram showing 8 pins in a rectangular package. The pins are labeled: E0 (1), E1 (2), E2 (3), VSS (4), 8 (5), 7 (6), VCC (7), and  $\\overline{WC}$  (8).\n\n| Pin | Pin Number | Pin Name        |\n|-----|------------|-----------------|\n| E0  | 1          |                 |\n| E1  | 2          |                 |\n| E2  | 3          |                 |\n| VSS | 4          |                 |\n|     | 5          |                 |\n|     | 6          | SCL             |\n|     | 7          | VCC             |\n|     | 8          | $\\overline{WC}$ |\n\nSchematic: Pinout diagram of an 8-pin I2C or SPI interface.\n\n",
+    "new": "![8-pin package connections, top view (description written from the drawing): pins 1 E0, 2 E1, 3 E2, 4 VSS on the left; pins 8 VCC, 7 WC, 6 SCL, 5 SDA on the right.](img/df2831c8008b5d236f97e4133f08a22a_img.jpg)\n\n8-pin package connections, top view (description written from the drawing). Left side, top to bottom: pin 1 E0, pin 2 E1, pin 3 E2, pin 4 V<sub>SS</sub>. Right side, top to bottom: pin 8 V<sub>CC</sub>, pin 7 $\\overline{WC}$, pin 6 SCL, pin 5 SDA.\n\n",
+    "evidence": "PDF p2 Figure 2 (and pdftotext): E0 1, E1 2, E2 3, VSS 4 / VCC 8, WC 7, SCL 6, SDA 5. The conversion gave VCC as pin 7, WC as pin 8 and a pin table with SCL on 6, VCC on 7, WC on 8 and SDA missing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "high"
+  },
+  {
+    "id": "m24c64-p3-fig3-ufdfpn5-pinout-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 3,
+    "old": "**Figure 3. UFDFPN5 (DFN5) package connections**![Schematic: Top view and bottom view of a 5-pin IC package.](img/163688ca8da9787f5d48edd68d8cc75b_img.jpg)\n\nThe diagram shows two views of a 5-pin IC package. The top view, labeled \"Top view (marking side)\", shows a central rectangle with the labels \"ABCD\" and \"XYZW\" in the top and bottom halves, and pins 1, 2, 3, 4, and 5 on the sides. Pin 5 is labeled \"WC\". The bottom view, labeled \"Bottom view (pads side)\", shows the same 5-pin layout with the pins numbered 1, 2, 3, 4, and 5.\n\n| Pin | Label |\n|-----|-------|\n| 1   | Vcc   |\n| 2   | Vss   |\n| 3   | SDA   |\n| 4   | SCL   |\n| 5   | WC    |\n\nTop view (marking side)\n\nBottom view (pads side)\n\nSchematic: Top view and bottom view of a 5-pin IC package.\n\n",
+    "new": "**Figure 3. UFDFPN5 (DFN5) package connections**\n\n![UFDFPN5 (DFN5) package connections (description written from the drawing): top view (marking side) with pins 1 VCC, 2 VSS, 3 SDA on the left and 5 WC, 2 VSS, 4 SCL on the right; bottom view (pads side) with the pads mirrored.](img/163688ca8da9787f5d48edd68d8cc75b_img.jpg)\n\nUFDFPN5 (DFN5) package connections (description written from the drawing). Top view (marking side): a package body marked ABCD / XYZW; left side, top to bottom, pin 1 V<sub>CC</sub>, pin 2 V<sub>SS</sub>, pin 3 SDA; right side, top to bottom, pin 5 $\\overline{WC}$, pin 2 V<sub>SS</sub>, pin 4 SCL. Bottom view (pads side): pad numbers 5, 2, 4 on the left and 1, 2, 3 on the right; the top row has pad 5 (left) and pad 1 (right, with a chamfered corner), the middle row is a single wide pad 2 across the package, and the bottom row has pad 4 (left) and pad 3 (right).\n\nTop view (marking side)\n\nBottom view (pads side)\n\n",
+    "evidence": "PDF p3 Figure 3 (400 dpi crop): top view pins VCC 1, VSS 2, SDA 3 / WC 5, VSS 2, SCL 4; bottom view pads 5/1, wide 2, 4/3. The conversion's caption was glued to the image, its pin table listed pin 2 once and its text said pins '1, 2, 3, 4, and 5 on the sides'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p3-fig4-wlcsp4-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 3,
+    "old": "**Figure 4. WLCSP 4-bump ultra thin package connections**![Technical illustration: Top view and bottom view of a marking side and bump side.](img/7a1dee155822446f7828dcb055c465c3_img.jpg)\n\nThe diagram shows two views of a square device. The left view is labeled \"Marking side (top view)\" and the right view is labeled \"Bump side (bottom view)\". Both views have a grid of four circles labeled Vcc, Vss, SCL, and SDA. In the top view, a solid black dot is in the top-left corner. In the bottom view, a solid black triangle is in the middle-right area. The grid is labeled with numbers 1 and 2 at the top and letters A and B on the left.\n\n",
+    "new": "**Figure 4. WLCSP 4-bump ultra thin package connections**\n\n![WLCSP 4-bump package connections (description written from the drawing): marking side (top view) and bump side (bottom view), bumps A1 VCC, A2 VSS, B1 SCL, B2 SDA.](img/7a1dee155822446f7828dcb055c465c3_img.jpg)\n\nWLCSP 4-bump package connections (description written from the drawing). Marking side (top view): columns 1, 2 left to right, rows A, B top to bottom; a black dot marks the A1 corner; bumps (dashed circles) A1 V<sub>CC</sub>, A2 V<sub>SS</sub>, B1 SCL, B2 SDA. Bump side (bottom view): mirrored, columns 2, 1 left to right; bumps (solid circles) A2 V<sub>SS</sub>, A1 V<sub>CC</sub>, B2 SDA, B1 SCL; a black triangle points at the A1 (V<sub>CC</sub>) bump.\n\n",
+    "evidence": "PDF p3 Figure 4: the bottom-view triangle points at bump A1 VCC (not 'middle-right'); caption was glued to the image. Bump tables kept (they match the drawing).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p3-fig5-wlcsp5-pinout-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 3,
+    "old": "**Figure 5. WLCSP 5-bump connections**![Technical illustration: Top view and bottom view of a marking side and bump side.](img/8239bdc2ad69faed67c2741625a1ca79_img.jpg)\n\nThe diagram shows two views of a device: the 'Marking side (top view)' and the 'Bump side (bottom view)'.\n\n**Marking side (top view):**\n\n- A grid with columns 1, 2, 3 and rows A, B, C.\n- A solid black dot is in the top-left corner (row A, col 1).\n- Dashed circles contain the labels: Vcc (row A, col 2), Vss (row A, col 3), SDA (row B, col 2), WC (row C, col 1), and SCL (row C, col 3).\n\n**Bump side (bottom view):**\n\n- A grid with columns 3, 2, 1 and rows A, B, C.\n- Solid circles contain the labels: Vss (row A, col 3), Vcc (row A, col 2), SDA (row B, col 2), SCL (row C, col 3), and WC (row C, col 2).\n- A solid black triangle is in the row B, col 2 position.\n\nThe labels Vcc, Vss, SDA, WC, and SCL are enclosed in dashed circles in the top view, while Vss, Vcc, SDA, SCL, and WC are enclosed in solid circles in the bottom view.\n\nTechnical illustration: Top view and bottom view of a marking side and bump side.\n\n",
+    "new": "**Figure 5. WLCSP 5-bump connections**\n\n![WLCSP 5-bump connections (description written from the drawing): marking side (top view) with A1 VCC, A3 VSS, B2 SDA, C1 WC, C3 SCL; bump side (bottom view) mirrored.](img/8239bdc2ad69faed67c2741625a1ca79_img.jpg)\n\nWLCSP 5-bump connections (description written from the drawing). Marking side (top view): columns 1, 2, 3 left to right, rows A, B, C top to bottom; a black dot marks the A1 corner; bumps (dashed circles) A1 V<sub>CC</sub>, A3 V<sub>SS</sub>, B2 SDA, C1 $\\overline{WC}$, C3 SCL. Bump side (bottom view): mirrored, columns 3, 2, 1 left to right; bumps (solid circles) A3 V<sub>SS</sub>, A1 V<sub>CC</sub>, B2 SDA, C3 SCL, C1 $\\overline{WC}$; a black triangle below the A1 (V<sub>CC</sub>) bump points at it.\n\n",
+    "evidence": "PDF p3 Figure 5: top view VCC at column 1 and VSS at column 3 (row A), SDA B2, WC C1, SCL C3; bottom view mirrored with WC under column 1. The conversion put VCC at A2 and WC at C2 in the bottom view, and the triangle at B2.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "high"
+  },
+  {
+    "id": "m24c64-p4-fig6-wlcsp8-pinout-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 4,
+    "old": "**Figure 6. WLCSP 8-bump connections**![Technical illustration: Top and bottom views of a marking side and bump side.](img/0c9723d1620cf51bc2b7a380ce7e23c0_img.jpg)\n\nThe diagram shows two views of a device: the 'Marking side (top view)' and the 'Bump side (bottom view)'.\n\n**Marking side (top view):**\n\n|   | 1   | 2   | 3  | 4 | 5 |\n|---|-----|-----|----|---|---|\n| A | WC  | VCC | E1 |   |   |\n| B |     | SDA | E0 |   |   |\n| C | SCL | VSS | E2 |   |   |\n\n**Bump side (bottom view):**\n\n|   | 5  | 4   | 3   | 2 | 1 |\n|---|----|-----|-----|---|---|\n| A | E1 | VCC | WC  |   |   |\n| B |    | E0  | SDA |   |   |\n| C | E2 | VSS | SCL |   |   |\n\nIn the top view, a solid black dot is at the center. In the bottom view, a solid black triangle is at the center.\n\nTechnical illustration: Top and bottom views of a marking side and bump side.\n\n",
+    "new": "**Figure 6. WLCSP 8-bump connections**\n\n![WLCSP 8-bump connections (description written from the drawing): marking side (top view) with A1 WC, A3 VCC, A5 E1, B2 SDA, B4 E0, C1 SCL, C3 VSS, C5 E2; bump side (bottom view) mirrored.](img/0c9723d1620cf51bc2b7a380ce7e23c0_img.jpg)\n\nWLCSP 8-bump connections (description written from the drawing). Marking side (top view): columns 1 to 5 left to right, rows A, B, C top to bottom, bumps in dashed circles in a staggered pattern: row A: A1 $\\overline{WC}$, A3 VCC, A5 E1; row B: B2 SDA, B4 E0; row C: C1 SCL, C3 VSS, C5 E2. A black dot is drawn below the A3 (VCC) bump. Bump side (bottom view): mirrored, columns 5 to 1 left to right, bumps in solid circles: row A: E1, VCC, $\\overline{WC}$; row B: E0, SDA; row C: E2, VSS, SCL; a black triangle below the VCC bump points at it.\n\n",
+    "evidence": "PDF p4 Figure 6 and Table 4: top-view bumps are staggered over columns 1-5 (WC A1, VCC A3, E1 A5, SDA B2, E0 B4, SCL C1, VSS C3, E2 C5). The conversion's grid tables put them in columns 1-3 (and 5-3 for the bottom view), the dot/triangle 'at the center', and the caption was glued to the image.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "high"
+  },
+  {
+    "id": "m24c64-p5-sec2-3-spacing-as-printed",
+    "file": "output/m24c64/m24c64.md",
+    "page": 5,
+    "old": "(E2, E1, E0) input signals are used to set",
+    "new": "(E2, E1,E0) input signals are used to set",
+    "evidence": "PDF p5 section 2.3 first line prints '(E2, E1,E0) input signals' (no space after the second comma); pdftotext agrees.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p5-sec2-3-wlcsp-paragraphs-as-printed",
+    "file": "output/m24c64/m24c64.md",
+    "page": 5,
+    "old": "For the 4-balls WLCSP package (see Figure 4), the (E2, E1, E0) inputs are internally connected to (0, 0, 0). For the 5-balls WLCSP package (see Figure 5), the (E2, E1, E0) inputs are internally connected to (0, 0, 1).",
+    "new": "For the 4-balls WLCSP package (see Figure 4), the (E2,E1,E0) inputs are internally connected to (0, 0, 0).\n\nFor the 5-balls WLCSP package (see Figure 5), the (E2,E1,E0) inputs are internally connected to (0,0,1).",
+    "evidence": "PDF p5 section 2.3: the 4-balls and 5-balls sentences are separate paragraphs and print '(E2,E1,E0)' without spaces and '(0,0,1)'; '(0, 0, 0)' is printed with spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p5-fig7-chip-enable-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 5,
+    "old": "![Circuit: Two circuit schematics of an M24xxx microcontroller with VCC, VSS, and Ei connections.](img/01141eb99b707de5aead56f84afe3b1f_img.jpg)\n\nThe diagram shows two circuit schematics for an M24xxx microcontroller. Both have a VCC pin connected to the top, a VSS pin connected to ground at the bottom, and an Ei pin. In the left schematic, the Ei pin is connected to the VCC pin. In the right schematic, the Ei pin is connected to the VSS pin.\n\nCircuit: Two circuit schematics of an M24xxx microcontroller with VCC, VSS, and Ei connections.\n\n",
+    "new": "![Chip enable inputs connection (description written from the drawing): two M24xxx blocks, the left one with its Ei input tied to VCC, the right one with Ei tied to VSS.](img/01141eb99b707de5aead56f84afe3b1f_img.jpg)\n\nChip enable inputs connection (description written from the drawing). Two M24xxx blocks, each with VCC at the top, VSS (ground symbol) at the bottom and an Ei input on the left side. Left: the Ei input is wired up to the VCC line. Right: the Ei input is wired down to the VSS line.\n\n",
+    "evidence": "PDF p5 Figure 7: two M24xxx (EEPROM) blocks with Ei tied to VCC (left) and VSS (right); the AI text called them a 'microcontroller'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p7-fig8-block-diagram-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 7,
+    "old": "![Schematic: Block diagram of a memory array system with I/O, control logic, and decoders.](img/d793cf7c174b89eb024d132f00679787_img.jpg)\n\nThe diagram illustrates a memory system architecture. On the left, an I/O block receives signals SCL, SDA,  $\\overline{WC}$ , and Ei. It is connected to a DATA REGISTER + ECC block and a START & STOP DETECT block. The DATA REGISTER + ECC is also connected to a SENSE AMPLIFIERS block. A CONTROL LOGIC block is connected to the DATA REGISTER + ECC, START & STOP DETECT, and the HV GENERATOR + SEQUENCER block. The HV GENERATOR + SEQUENCER is connected to a PAGE LATCHES block, which in turn connects to SENSE AMPLIFIERS. The PAGE LATCHES block is also connected to an X DECODER and a Y DECODER. The Y DECODER is connected to the ARRAY block. The ARRAY block includes an IDENTIFICATION PAGE. An ADDRESS REGISTER is connected to the Y DECODER and the PAGE LATCHES block.\n\n**Components and Connections:**\n\n- I/O:** Receives SCL, SDA,  $\\overline{WC}$ , and Ei.\n- DATA REGISTER + ECC:** Connected to I/O, CONTROL LOGIC, and SENSE AMPLIFIERS.\n- START & STOP DETECT:** Connected to I/O, CONTROL LOGIC, and HV GENERATOR + SEQUENCER.\n- CONTROL LOGIC:** Connected to DATA REGISTER + ECC, START & STOP DETECT, and HV GENERATOR + SEQUENCER.\n- HV GENERATOR + SEQUENCER:** Connected to CONTROL LOGIC, PAGE LATCHES, and Y DECODER.\n- PAGE LATCHES:** Connected to SENSE AMPLIFIERS, CONTROL LOGIC, and X DECODER.\n- ARRAY:** Includes IDENTIFICATION PAGE. Connected to PAGE LATCHES, Y DECODER, and ADDRESS REGISTER.\n- X DECODER:** Connected to PAGE LATCHES.\n- Y DECODER:** Connected to Y DECODER and ADDRESS REGISTER.\n- ADDRESS REGISTER:** Connected to Y DECODER and PAGE LATCHES.\n\nSchematic: Block diagram of a memory array system with I/O, control logic, and decoders.\n\n",
+    "new": "![Block diagram (description written from the drawing): I/O, data register + ECC, start & stop detect, control logic, sense amplifiers, page latches, array with identification page, X and Y decoders, HV generator + sequencer and address register.](img/d793cf7c174b89eb024d132f00679787_img.jpg)\n\nBlock diagram (description written from the drawing). SCL, $\\overline{WC}$ and Ei are inputs and SDA is bidirectional on the left side of a tall I/O block. The I/O block has bidirectional links to DATA REGISTER + ECC and to CONTROL LOGIC, and an output to START & STOP DETECT, which has a bidirectional link to CONTROL LOGIC. DATA REGISTER + ECC has a bidirectional link to CONTROL LOGIC, receives data from SENSE AMPLIFIERS and sends data to PAGE LATCHES. CONTROL LOGIC has outputs to SENSE AMPLIFIERS, PAGE LATCHES, HV GENERATOR + SEQUENCER, Y DECODER, ADDRESS REGISTER and X DECODER. On the right, PAGE LATCHES (which feeds SENSE AMPLIFIERS above it) sits on top of the ARRAY, whose bottom strip is the IDENTIFICATION PAGE; HV GENERATOR + SEQUENCER below the array drives PAGE LATCHES and the Y DECODER. The X DECODER drives PAGE LATCHES; the vertical Y DECODER on the right of the array drives the ARRAY. ADDRESS REGISTER (bottom right) drives the X DECODER and the Y DECODER.\n\n",
+    "evidence": "PDF p7 Figure 8 (260 dpi crop): arrows checked one by one. The AI text had PAGE LATCHES connected to the Y decoder, 'Y DECODER: Connected to Y DECODER', START & STOP DETECT connected to the HV generator, and broken '**' bullet markup.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p8-fig9-i2c-protocol-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 8,
+    "old": "![Technical illustration: I2C bus timing diagram showing start, stop, and data transfer conditions.](img/c0e88e4bd3a209b66ee7cb67e1cec2be_img.jpg)\n\nThe diagram illustrates the timing of the SCL and SDA signals in three stages:\n\n- Top Stage:** Shows the general timing for SCL and SDA. It highlights the **START Condition** (when SCL goes low), **SDA Input** (when SDA goes high), **SDA Change** (when SDA goes low), and the **STOP Condition** (when SCL goes high).\n- Middle Stage:** Shows the data transfer phase. The SCL signal shows clock cycles 1, 2, 3, 7, 8, and 9. The SDA signal shows the **MSB** followed by several empty clock cycles and ending with an **ACK**. The **START Condition** is marked at the beginning.\n- Bottom Stage:** Shows the final data transfer phase. The SCL signal shows clock cycles 1, 2, 3, 7, 8, and 9. The SDA signal shows the **MSB**, several empty clock cycles, and ending with an **ACK**. The **STOP Condition** is marked at the end.\n\nLabels in the diagram include: SCL, SDA, START Condition, SDA Input, SDA Change, STOP Condition, 1, 2, 3, 7, 8, 9, MSB, and ACK.\n\nTechnical illustration: I2C bus timing diagram showing start, stop, and data transfer conditions.\n\n",
+    "new": "![I2C bus protocol (description written from the drawing): three SCL/SDA timing diagrams showing the START and STOP conditions, the SDA Input and SDA Change intervals, and two byte transfers with clock pulses 1 to 9, MSB first and ACK on the ninth pulse.](img/c0e88e4bd3a209b66ee7cb67e1cec2be_img.jpg)\n\nI2C bus protocol (description written from the drawing). Top: SCL and SDA. The START Condition is marked where SDA falls while SCL is high; SDA Input is marked over an interval while SCL is high (SDA stable) and SDA Change over the following interval while SCL is low (SDA transitions); the STOP Condition is marked where SDA rises while SCL is high. Middle: after a START Condition, SCL clock pulses 1, 2, 3, ..., 7, 8, 9; SDA carries the MSB during pulse 1, further bits, and ACK during pulse 9. Bottom: a further byte with SCL pulses 1, 2, 3, ..., 7, 8, 9, SDA MSB first and ACK on pulse 9, followed by the STOP Condition (SDA rises while SCL is high).\n\n",
+    "evidence": "PDF p8 Figure 9: START is SDA falling while SCL is high and STOP is SDA rising while SCL is high; SDA Input spans SCL high and SDA Change spans SCL low. The AI text said START is 'when SCL goes low', STOP 'when SCL goes high', 'SDA Input (when SDA goes high)'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
