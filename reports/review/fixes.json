@@ -35391,5 +35391,19 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ads7953-p71-second-pass-tube-residual-generated-paragraph",
+    "file": "output/ads7953/ads7953.md",
+    "page": 71,
+    "old": "**T - Tube height**, **W - Tube width**, and **B - Alignment groove width**. To the right, a side view of the T-tube is shown with a label for **L - Tube length**. A dashed line indicates the centerline of the tube.\n\n",
+    "new": "",
+    "evidence": "PDF p71 shows a shipping tube end view and a side view with a dash-dot centerline. Remove a residual generated paragraph calling it a T-tube and calling its centerline dashed; the adjacent rewritten description already describes both views and all printed labels accurately.",
+    "sources": [
+      "pdf-image",
+      "pdftotext-layout",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
