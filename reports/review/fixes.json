@@ -33151,5 +33151,75 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "m24c64-p41-fig30-wlcsp8-outline-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 41,
+    "old": "![Engineering drawing: Wafer back side, side view, and detail A rotated 90 degrees with dimensions and callouts.](img/34b047489058d6400b412cd0ae2334ba_img.jpg)\n\nThe diagram illustrates the wafer back side, side view, and a 90-degree rotated detail A.\n\n**Wafer back side:** A square wafer with a central reference dot. Dimensions  $D$  (width),  $E$  (height),  $X$ ,  $Y$ , and  $(4X)$  are indicated.\n\n**Side view:** A side view of the wafer showing a central feature. Dimensions  $A$ ,  $A2$ , and  $Z$  are indicated. Detail A is circled.\n\n**reference:** A top-down view of the wafer showing a 3x3 array of circular features. Dimensions  $e1$ ,  $e2$ ,  $e$ ,  $F$ , and  $G$  are indicated.\n\n**Detail A Rotated 90°:** A close-up of the central feature, showing a bump and a recess. Dimensions  $A1$ ,  $b$ ,  $Z$ ,  $X$ ,  $Y$ ,  $Z$ ,  $\\phi$ ,  $a$ ,  $ccc$ ,  $ddd$ ,  $Z$ , and  $Z$  are indicated.\n\nEngineering drawing: Wafer back side, side view, and detail A rotated 90 degrees with dimensions and callouts.\n\n",
+    "new": "![WLCSP8 outline (description written from the drawing): wafer back side, side view, bump view and Detail A rotated 90°, with the dimension letters of Table 27 and the tolerance frames aaa, bbb, ccc, ddd, eee.](img/34b047489058d6400b412cd0ae2334ba_img.jpg)\n\nWLCSP8 outline (description written from the drawing; dimension values are in Table 27).\n\n- Wafer back side: body width D (datum X) and length E (datum Y); a black dot near the top center is marked Reference; surface-profile frame aaa (4X).\n- Side view: body with three bumps on the right; parallelism frame // bbb Z; A is the total height and A2 the body thickness; the bumps are circled as Detail A.\n- Bump view (no title, the arrow label below it reads 'reference'): eight bumps in three rows, three in the top row, two in the middle row (staggered) and three in the bottom row. e1 spans the outer columns of the top row, e is the distance between the top and bottom row centers, e2 is the diagonal pitch between staggered neighbouring bumps, F is the distance from the bottom row centers to the bottom body edge and G from the right column centers to the right body edge; the 'reference' arrow points at the area between the top-center bump and the middle row.\n- Detail A Rotated 90°: a Bump on the body, bump height A1 above the seating plane (datum Z), bump diameter b; position tolerance frames øccc (M) Z X Y and øddd (M) Z; surface-profile frame eee Z.\n\n",
+    "evidence": "PDF p41 Figure 30 (400 dpi crop): the bump view has 8 bumps in a 3-2-3 staggered arrangement (the AI text said '3x3 array'), e2 is a diagonal pitch, F/G are edge distances; the AI text had a '**reference:**' heading, a 'recess' and a garbled list of frames ('phi', 'a').",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p42-table27-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 42,
+    "old": "- 1. Values in inches are converted from mm and rounded to 4 decimal digits.*\n- 2. Dimension is measured at the maximum bump diameter parallel to primary datum Z.*\n\n#### 9.7.1",
+    "new": "1. *Values in inches are converted from mm and rounded to 4 decimal digits.*\n2. *Dimension is measured at the maximum bump diameter parallel to primary datum Z.*\n\n#### 9.7.1",
+    "evidence": "PDF p42 Table 27 notes 1. and 2. (single numbering here) in italics; conversion had '- 1. ...*'. All cells match the PyMuPDF rows.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p42-fig31-footprint-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 42,
+    "old": "![Engineering drawing: Bump pattern layout with dimensions and orientation reference.](img/43979979715bb3304389a0cb18f34444_img.jpg)\n\nThe diagram shows a 3x3 grid of circular bumps. The center bump is marked with a solid black dot and labeled \"8 bumps x Ø 0.160\". Dimensions are provided: 0.400 for the width of the top row, 0.800 for the width of the entire grid, and 0.693 for the height of the grid. A vertical dashed line through the center bump is labeled \"Orientation reference\".\n\n0.400\n\n0.800\n\n0.693\n\n0.400\n\n8 bumps x Ø 0.160\n\nOrientation reference\n\nEngineering drawing: Bump pattern layout with dimensions and orientation reference.\n\n",
+    "new": "![WLCSP8 footprint example (description written from the drawing): eight circular pads in a staggered 3-2-3 pattern with a black dot as orientation reference; dimensions 0.400, 0.800, 0.693, 0.400 and 8 bumps x Ø 0.160.](img/43979979715bb3304389a0cb18f34444_img.jpg)\n\nWLCSP8 footprint example (description written from the drawing). Eight circular pads: three in the top row, two in the middle row (staggered between the columns) and three in the bottom row. 0.400 is the horizontal distance between the top-center and top-right pad centers and 0.800 between the top-left and top-right pad centers; 0.693 is the vertical distance between the top and bottom row centers; 0.400 at the lower left is the diagonal pitch between staggered neighbouring pads; '8 bumps x Ø 0.160' gives the pad diameter. A black dot between the top-center pad and the middle row is labeled 'Orientation reference'.\n\n0.400\n\n0.800\n\n0.693\n\n0.400\n\n8 bumps x Ø 0.160\n\nOrientation reference\n\n(Vd\\_WLCSP8\\_FP\\_V1\n\n",
+    "evidence": "PDF p42 Figure 31: eight pads in a staggered 3-2-3 pattern (not a 3x3 grid with a 'center bump'); the black dot is the orientation reference; 0.400/0.800 are top-row center distances, 0.693 the row distance and the lower-left 0.400 a diagonal pitch. Visible drawing ID '(Vd_WLCSP8_FP_V1' added as printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p43-table28-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 43,
+    "old": "- 1. All packages are ECOPACK2 (RoHS-compliant and free of brominated, chlorinated and antimony-oxide flame retardants).*\n- 2. These process letters appear on the device package (marking) and on the shipment box. Contact your nearest ST Sales Office for further information.*\n\n",
+    "new": "1. *All packages are ECOPACK2 (RoHS-compliant and free of brominated, chlorinated and antimony-oxide flame retardants).*\n2. *These process letters appear on the device package (marking) and on the shipment box. Contact your nearest ST Sales Office for further information.*\n\n",
+    "evidence": "PDF p43 Table 28 notes 1. and 2. in italics; conversion had '- 1. ...*'. Table rows checked against the PyMuPDF words: all codes and descriptions match.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p45-rev38-fig11-wc-overbar",
+    "file": "output/m24c64/m24c64.md",
+    "page": 45,
+    "old": "Figure 11. Write mode sequences with <math>WC = 1</math> (data write inhibited)",
+    "new": "Figure 11. Write mode sequences with <math>\\overline{WC} = 1</math> (data write inhibited)",
+    "evidence": "PDF p45 Table 30, revision 38: 'Figure 11. Write mode sequences with WC = 1' is printed with an overbar on WC (as for Figure 10 in the same cell).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
