@@ -253,6 +253,90 @@
       "status": "reviewed",
       "evidence": "PW land pattern, all 14 pads, pitch, mask details, drawing revision and notes 6/7 match.",
       "fixes": []
+    },
+    {
+      "page": 41,
+      "status": "reviewed",
+      "evidence": "PW stencil, fourteen apertures, all dimensions, 0.125 mm thickness, scale and notes 8/9 match.",
+      "fixes": []
+    },
+    {
+      "page": 42,
+      "status": "reviewed",
+      "evidence": "RGY generic package view, 3.5 x 3.5 / 0.5 mm pitch, disclaimer, top/bottom rendering and drawing number match.",
+      "fixes": []
+    },
+    {
+      "page": 43,
+      "status": "reviewed",
+      "evidence": "DYY outline, top/end/side views and Detail A checked; dimensions, tolerances, angles and all five notes match.",
+      "fixes": []
+    },
+    {
+      "page": 44,
+      "status": "reviewed",
+      "evidence": "DYY land pattern, fourteen pads, dimensions, mask details and notes 6/7 match.",
+      "fixes": []
+    },
+    {
+      "page": 45,
+      "status": "reviewed",
+      "evidence": "DYY stencil, fourteen apertures, dimensions, thickness, scale and notes 8/9 match.",
+      "fixes": []
+    },
+    {
+      "page": 46,
+      "status": "reviewed",
+      "evidence": "Entire notice and disclaimer, copyright and Last updated 10/2025 match.",
+      "fixes": []
     }
-  ]
+  ],
+  "switching_numeric_audit": {
+    "method": "Additional independent row-sequence comparison of numeric data cells on pages 9-15. PDF words assigned to MIN/TYP/MAX by x-center using the midpoint boundaries of the nine printed headers. Values and column index compared against Markdown cells in visual row order; supply-heading rows excluded. No fuzzy row matching or numeric-value fallback.",
+    "results": [
+      {
+        "page": 9,
+        "rows": 25,
+        "numeric_cells": 123,
+        "column_placement": "exact match"
+      },
+      {
+        "page": 10,
+        "rows": 16,
+        "numeric_cells": 78,
+        "column_placement": "exact match"
+      },
+      {
+        "page": 11,
+        "rows": 23,
+        "numeric_cells": 93,
+        "column_placement": "exact match"
+      },
+      {
+        "page": 12,
+        "rows": 19,
+        "numeric_cells": 111,
+        "column_placement": "exact match"
+      },
+      {
+        "page": 13,
+        "rows": 16,
+        "numeric_cells": 54,
+        "column_placement": "exact match"
+      },
+      {
+        "page": 14,
+        "rows": 25,
+        "numeric_cells": 123,
+        "column_placement": "exact match"
+      },
+      {
+        "page": 15,
+        "rows": 8,
+        "numeric_cells": 30,
+        "column_placement": "exact match"
+      }
+    ]
+  },
+  "summary_review": "All 13 summary bullets cross-checked independently against the full Markdown: features/ranges/packages p1/p5; t_DCW and Z_OS p9-p15; architecture p21/p22; driver, resistors and open-drain restrictions p23/p24; OE and sequencing p1/p27; QSPI example p24 and termination p23/p26. No unsupported claim or changed summary needed."
 }
