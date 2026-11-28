@@ -668,3 +668,31 @@ Not changed / open:
 - Table 6 address bits printed bold in the PDF (e.g. 0x2**0**) are written without intra-number bold (see adbcac5); the Table 6 ADDR cells and the 'XXXXXX0X' example bits keep their bold.
 - Running headers ('ADVANCED COMMUNICATIONS & SENSING', title block, 'Rev 4 – 26th April 2011', page numbers, www.semtech.com) omitted as in the other datasheets; captions written bold although the PDF prints them italic (repo convention); merged cells repeated per row in the EC tables, written once in the register description tables (repo convention).
 - Figure descriptions remain written text; read values from the image/PDF.
+
+#### second pass (2026-11-28, Codex)
+
+Independent review from the original PDF, after the first complete Claude review: **all 37 pages reviewed again**, in page order, without skipping pages. Every page was rendered and visually inspected at 108 dpi; Figures 7/9 and package drawings/tables were additionally inspected in 180–216 dpi crops. `pdftotext -layout` and PyMuPDF word positions were extracted for every page. Text, signs, units, sub/superscripts, overbars, pinouts, table columns, register addresses/defaults/bit fields, notes, captions and image references were compared with the corresponding `{N-1}` section. The 512 Lin/Log cells (p19–20) and all four cells of each of the 156 register-overview rows (p22, p26–27) also match the PDF words grouped by their coordinates exactly.
+
+**No new confirmed error in the repo md; no correction applied.** `fixes.json` therefore stays unchanged. Manufacturer errata and the conventions listed in the first-pass section above were verified and retained. The full md and compact md are unchanged. Page-by-page decisions, input SHA-256 hashes, diff classifications and summary claim evidence are in [sx1509b-second-pass.json](sx1509b-second-pass.json).
+
+The independent, unreviewed Datalab conversion at `/home/agents/work/datalab-sx1509b/output/sx1509b/sx1509b.md` was used only as a second opinion, not as the base or authority; neither it nor its images were copied into this repo. A per-page normalized-token diff produced **569 difference blocks**: **0 blocks were confirmed errors on the repo side**, **173 contained Datalab errors or nonliteral curve estimates**, and **396 were presentation/merged-cell differences, repeated boilerplate or equivalent figure descriptions**. These are diff blocks, not a count of distinct underlying defects; a block can contain several defects. All differences were resolved against the PDF render and text/word positions. Examples:
+
+- p1: PDF says GPO, not GPIO; diagram says OSCIO, not OSC1C.
+- p4–5: independent output loses `(*1)` digits, misidentifies a pinout as another part, and invents pin 0; repo pin assignments agree with the PDF.
+- p10, p16, p20: independent output invents tables read off curves, changes a printed graph title, miscounts plots and reverses the logarithmic-curve slope description; no estimates were imported.
+- p12–19: independent reset/LED descriptions reverse polarity or misdescribe timing, frame braces or signal traces; repo descriptions agree with the drawings.
+- p23, p29: PDF really prints `occured`; silent spelling corrections in the independent output were rejected. Register names, clock exponent grouping, all register default values and pin/bit mappings were checked.
+- p32–36: independent output misconnects application pins, adds a wrong package size/pitch, miscounts land-pattern pads, confuses reflow intervals and uppercases printed lowercase lot-code placeholders; repo agrees with the PDF.
+
+The summary received its independent second-model cross-check: **all 15 feature/operation bullets verified against the full md and PDF; no change required**. Evidence is recorded by claim in the JSON audit, and `reports/llm/summaries/CROSSCHECK.md` now records this check. The existing `sx1509b.llm.md` equals `tools/llm_compact.compact(md, source_path, summary)` byte for byte; regeneration was unnecessary because the source did not change.
+
+Verification:
+
+- `replay_fixes.py`: all 16 full md files reproduced exactly, 0 differences (2390 existing fixes).
+- `validate.py --all`: completed without execution errors. sx1509b remains REVIEW, word/number coverage 100.0/98.1%, geometry 63 OK / 0 mismatched / 31 unverifiable / 496 out of scope. Its seven expression/column warnings and three low-number-coverage pages were rechecked against the PDF: unchanged heuristic false positives, as documented above.
+- `check_llm_fidelity.py`: all 16 datasheets pass; sx1509b 7 specification tables, 136 rows, 831 nonempty cells, 0 failures, numeric source subset True.
+- `relocate_images.py --check sx1509b`: 40 images and 40 references, OK.
+- `check_struct_tables.py`: unchanged 9 tables / 126 rows, 106 OK / 16 loose / 4 unpaired, 0 missing. The four unpaired rows were checked visually; register identifiers/defaults occupy vertically merged cells.
+- `unittest discover -s tools -p 'test_*.py'`: 64 tests, OK. `git diff --check`: clean.
+
+No new unresolved content question. Work was committed in small page batches. `git push origin main` was attempted after each commit but failed because HTTPS authentication was unavailable (`could not read Username for 'https://github.com'`); no merge conflict was reported and no rebase or force-push was performed. Commits remain local pending authenticated push.

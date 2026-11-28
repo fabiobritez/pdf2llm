@@ -569,5 +569,25 @@
       "POR/NRESET/software reset 0x12 then 0x34, 200ns minimum, counters-only reset/synchronization: p8,12,20,24,29.",
       "LED/resistor from VBAT, open drain, pull-up and input buffer disabled: p32."
     ]
+  },
+  "verification": {
+    "validate_all": "exit 0; sx1509b unchanged REVIEW, 7 heuristic expression warnings, geometry 63/0/31/496",
+    "unittest": "64 tests, OK",
+    "replay": "16 files, 0 differ, 2390 existing fixes",
+    "fidelity": "16 datasheets pass; sx1509b 7 tables / 136 rows / 831 cells, 0 failures, numeric subset true",
+    "images": "40 images / 40 references, OK",
+    "struct": "9 tables / 126 rows: 106 OK, 16 loose, 4 unpaired merged-cell rows, 0 missing",
+    "push": "Attempted after each commit; HTTPS authentication unavailable. No conflict; no rebase or force push."
+  },
+  "diff_reproduction": {
+    "inputs": "SHA-256 above refers to original review inputs; neither full nor compact md changed.",
+    "page_split": "^\\{\\d+\\}-{6,}\\s*$ (re.M), discard prefix before first marker",
+    "steps": [
+      "Remove image-only lines matching ^!\\[.*?\\]\\(.*?\\)\\s*$ (re.M).",
+      "Remove standalone lines matching ^\\s*(?:Rev 4.*|www.semtech.com|©.*|ADVANCED COMMUNICATIONS & SENSING|SX1508B/SX1509B)\\s*$ (re.M).",
+      "Replace Markdown links with link label using \\[([^\\]]+)\\]\\([^)]*\\).",
+      "Apply tools.validate.normalize, then remove literal *, | and #, and split on whitespace.",
+      "For each page, use difflib.SequenceMatcher(None, repo_tokens, independent_tokens, autojunk=False). Each non-equal opcode is one block; IDs increment from 01 in page order."
+    ]
   }
 }
