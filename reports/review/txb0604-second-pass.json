@@ -1,0 +1,54 @@
+{
+  "method": "Independent Codex second pass, sequential visual review of every page at 120 dpi, higher-resolution crops as needed, paired with per-page pdftotext -layout output and PyMuPDF word coordinates. The local pdftotext is a pdfminer wrapper that accepts but ignores -layout; geometry is checked from PyMuPDF. Original PDF is the authority; no Datalab calls. Running furniture and formatting follow existing repository conventions.",
+  "base": "7ae722b",
+  "pages": [
+    {
+      "page": 1,
+      "status": "reviewed",
+      "evidence": "Features, description, five package rows and application diagram match; printed \"an 4-bit\" retained.",
+      "fixes": []
+    },
+    {
+      "page": 2,
+      "status": "reviewed",
+      "evidence": "All TOC headings and page references match.",
+      "fixes": []
+    },
+    {
+      "page": 3,
+      "status": "reviewed",
+      "evidence": "Four top-view pinouts checked pin by pin, including RWB supply pins 1/2 and RUT OE 12; descriptions match.",
+      "fixes": []
+    },
+    {
+      "page": 4,
+      "status": "reviewed",
+      "evidence": "All pin-function rows, package columns, I/O types and descriptions match; RGY thermal-pad number cell is printed blank.",
+      "fixes": []
+    },
+    {
+      "page": 5,
+      "status": "reviewed",
+      "evidence": "Absolute maximum, ESD and recommended conditions checked cell by cell, including signed currents, shared units and all six footnotes.",
+      "fixes": []
+    },
+    {
+      "page": 6,
+      "status": "reviewed",
+      "evidence": "All 30 thermal values and symbols match; printed RWB 14 PINS and Y_JT/Y_JB retained.",
+      "fixes": []
+    },
+    {
+      "page": 7,
+      "status": "reviewed",
+      "evidence": "Threshold, hysteresis and output-voltage rows match both temperature ranges and MIN/MAX placement.",
+      "fixes": []
+    },
+    {
+      "page": 8,
+      "status": "reviewed",
+      "evidence": "All leakage, supply-current and capacitance limits match the MAX columns for both temperature ranges.",
+      "fixes": []
+    }
+  ]
+}
