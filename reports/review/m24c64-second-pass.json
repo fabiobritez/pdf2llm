@@ -214,6 +214,36 @@
       "render_viewed": true,
       "text_and_words_extracted": true,
       "result": "UFDFPN8 views, central pad, datum frames, terminal-tip detail and VSS/floating note checked; match."
+    },
+    {
+      "page": 36,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 24 all six numeric columns and notes checked. Footprint endpoints confirmed at 350 dpi: 1.600 spans outer edges; 1.400 is centerline to bottom pad-row center. Kept printed dimensions despite pitch/overall arithmetic inconsistency."
+    },
+    {
+      "page": 37,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "TSSOP8 views and Table 25 checked cell by cell; E1 mm MAX 0.0177 is printed manufacturer error, retained."
+    },
+    {
+      "page": 38,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Printed determinated/protusions/interleads note and TSSOP8 footprint checked; 5.80 center-to-center and 7.35 overall match."
+    },
+    {
+      "page": 39,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "SO8N views, gauge plane and Table 26 checked; c inches MIN 0.0030 matches printed error, retained."
+    },
+    {
+      "page": 40,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "SO8N footprint all four dimension labels and inner/outer spans checked; match."
     }
   ]
 }
