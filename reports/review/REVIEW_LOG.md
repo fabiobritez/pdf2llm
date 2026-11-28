@@ -759,3 +759,38 @@ Final checks:
 - `unittest discover -s tools -p 'test_*.py'`: 64 tests, OK. `git diff --check`: clean.
 
 No new unresolved content question. No Datalab call or port opening. `git push origin main` was attempted during closure but failed because HTTPS authentication is unavailable (`could not read Username for 'https://github.com': No such device or address`). This is not a merge conflict; no rebase or force-push was performed. Commits remain local pending authenticated push.
+
+### m24c64 full page-by-page review (2026-11-28)
+
+Scope: all 50 PDF pages of `m24c64.pdf` (ST DS6638 Rev 38, February 2023), one page at a time in one session. The base is the Datalab first-pass conversion committed in a729b03 (`reports/review/bases.json`); its md already had `img/` paths, so the `old`/`new` texts keep `img/` (as for sx1509b and txb0604). Each page was checked as a rendered image (110 dpi page, 260-400 dpi crops of the pinouts, block diagram, timing diagrams, graphs, circuits, package outlines and footprints, overbars), PyMuPDF words grouped into rows by y coordinate (every table cell against the Min/Typ/Max/Unit x positions), PyMuPDF spans (subscript vs full-size symbols) and a word-level diff of the PDF text against the `{N-1}` section of `output/m24c64/m24c64.md`.
+65 new fixes (`m24c64-p*` ids; 3 high, 24 medium, 38 low). `replay_fixes.py` reproduces all 18 md files exactly.
+
+| Page(s) | Finding | Fix ids (after `m24c64-`) | Severity |
+|---|---|---|---|
+| 2, 3, 4 | Pinouts wrong in the AI text: Figure 2 (8-pin: VCC on pin 7, WC on pin 8, SDA missing; printed 8 VCC, 7 WC, 6 SCL, 5 SDA), Figure 5 (WLCSP5: VCC at A2, WC at C2) and Figure 6 (WLCSP8 bumps compressed into columns 1-3 instead of the staggered 1-5 layout of Table 4) | `p2-fig2-8pin-pinout-description`, `p3-fig5-wlcsp5-pinout-description`, `p4-fig6-wlcsp8-pinout-description` | high |
+| 1 | Title block 'M24C64-W M24C64-R M24C64-F M24C64-DF / Datasheet' missing; UFDFPN8 icon described as 'a film strip' | `p1-title-part-numbers`, `p1-ufdfpn8-icon-description` | medium |
+| 2, 3, 5, 7 | Figure 1 logic diagram ('microcontroller', invented mermaid graph), Figure 3 UFDFPN5 pinout (pin 2 listed once), Figure 4 triangle position, Figure 7, Figure 8 block diagram (arrows rechecked one by one) rewritten; glued 'caption![image]' lines split | `p2-fig1-*`, `p3-fig3-*`, `p3-fig4-*`, `p5-fig7-*`, `p7-fig8-*` | medium, low |
+| 8, 12, 13, 16, 21, 28 | Timing figures: Figure 9 START/STOP defined as SCL edges, Figure 10/11 WC called 'write cycle' and 'a pulse' (it is held low/high), Figure 11 text repeated six times, Figure 13 invented a fifth read mode, Figure 14 'two waveforms', Figure 17 invented symbols (t_H1XH2, t_HDHL, t_DHHW) | `p8-fig9-*`, `p12-fig10-*`, `p13-fig11-*`, `p16-fig13-*`, `p21-fig14-*`, `p28-fig17-*` | medium, low |
+| 27 | Figures 15/16: tables of resistor values estimated from the R_bus x C_bus lines removed (`*-figure-curve-table-removed` pattern); the circuit (R_bus and C_bus both on SDA) and the printed 30 pF / 4 kΩ point described | `p27-fig15-figure-curve-table-removed`, `p27-fig16-figure-curve-table-removed` | medium |
+| 29-42 | All package outline and footprint descriptions rewritten from the drawings (WLCSP4/5/8, UFDFPN5/8, TSSOP8, SO8N): e.g. D/E called 'Diameter'/'Height', '3x3 grid' for the 3-2-3 WLCSP8 bumps, TSSOP8 footprint with '5 blocks', SO8N footprint '0.6 top row width', UFDFPN5/8 footprint dimensions misassigned | `p29-*` ... `p42-*` | medium, low |
+| 10, 11, 13, 16, 17, 45 | Overbars: R/W bit printed with the bar over W only (Table 5, 5.1, 5.2.1); WC overbars restored in 5.1.2, 5.2 and the rev 38 history row; Table 6/7 spurious separator rows removed | `p10-*`, `p11-*`, `p13-page-write-wc-overbars`, `p16-read-ops-wc-overbar`, `p17-*`, `p45-*` | low |
+| 5, 21-26, 30, 33-34, 39-41 | As printed: '(E2, E1,E0)', '(E2,E1,E0)', '(0,0,1)' (two paragraphs), 'E0,WC', 'WC,Ei', 'fc= 400 kHz', 'Vcc'/'TA' full size in Table 17 note 1, 'Rbus × Cbus' unsubscripted in Table 20 note 5, 'tSU:WC'/'tHD:WC' full size in Table 19 Alt., V_CC(min) with full-size (min); drawing IDs 'A0Z7_PTc_…', 'A0UK_UFDFN5_ME_V3', 'O7_SO8_ME_V2', 'O7_SO8N_FP_V2' (letter O) and the visible IDs missing from the md added | `p5-*`, `p21-*` ... `p26-*`, `p29-*`, `p30-*`, `p32-*` ... `p42-*` | low |
+| 19-43 | Table notes: the conversion's '- 1. …*' items with unmatched asterisks and italics split around `<sub>` repaired as numbered italic notes; the doubled numbering printed in Tables 21/22 ('1. 1. Values…') kept | `*-notes-markup`, `p30-table21-notes-as-printed`, `p32-table22-notes-as-printed` | low |
+
+All table values (Tables 1-30) matched the PDF words cell by cell; the only table defects were markup, symbol typography and the notes. No content error on p6, p9, p14, p15 (flowchart and its mermaid graph match the drawing), p18, p20 (Tables 9-12), p44, p46-p50.
+
+`m24c64.llm.md` was generated for the first time with `tools/llm_compact.py m24c64`. The summary `reports/llm/summaries/m24c64.md` (9 feature and 8 operation bullets) was written in this session from the corrected md and checked claim by claim against it (p1, p2, p5, p6, p10-p26, p43, p44); all its numbers are in the datasheet (`check_llm_fidelity.py`). It has not been cross-checked by a second model (no CROSSCHECK.md entry yet).
+
+Checks:
+- `replay_fixes.py`: 18 md files, 2575 fixes, 0 differences.
+- `validate.py --all`: m24c64 BAD, unchanged from the a729b03 base (same 6 table issues, 11 low-number-coverage pages; word/number coverage 98.1/90.1% vs 98.1/90.2% at the base). All are heuristic false positives: '-' placeholders in the mechanical-data tables and '- 50' text read as negative numbers (p20, p25, p30-p42), TOC dot leaders (p46, p47), 'see note (1)' merged across Min/Max (p19), the two Min sub-columns of Table 11 (p20, printed 1.6(1) / 1.7 under one 'Min.' header) and the 0°/8° angle rows (p37, p39). Geometry 84 OK / 3 mismatched (the Table 11 rows) / 8 unverifiable / 240 out of scope. Other datasheets unchanged.
+- `check_llm_fidelity.py`: all 18 datasheets pass; m24c64 20 spec tables / 227 rows / 1387 cells, 0 failures, numeric subset True.
+- `relocate_images.py --check m24c64`: 42 images / 42 references, OK. `check_struct_tables.py`: m24c64 has no register/pin tables in its scope (0 tables).
+- `unittest discover -s tools -p "test_*.py"`: 64 tests, OK.
+
+Not changed / open:
+- Manufacturer errata kept as printed: Table 25 TSSOP8 E1 Max '0.0177' in the millimeters column (inches value; 4.500 expected); Table 26 SO8N c inches Min '0.0030' (0.100 mm = 0.0039); Tables 22 and 27 print aaa-eee in the Typ column; 'determinated', 'protusions', 'interleads flash'; 'There is no min. or max. values'; 'Table 3:WLCSP 5-bumpsignals vs.bump position' and 'connections(M24C64- DFCT6TP/K)' in the revision history; 'an read identification page instruction'; 'Figure 15 and Figure 16 indicates'.
+- Conventions kept from the conversion: '-40' with hyphen where the PDF prints '–40' (Tables 9, 10), straight quotes, Datalab heading levels (e.g. '### 9.5', '#### 2.6.1'), links shown as `[text](#)`, and the part-number links in section 1.
+- '1Cd_WLCSP5_ME_V3' on p31 is white (invisible) text and was not added; running headers/footers omitted as in the other datasheets.
+- Figure descriptions are written text (all drawings on p1-p5, p7, p8, p12, p13, p16, p21, p27-p42 rewritten or checked against the drawings); read values from the image/PDF.
+- `tools/review/add_datasheet.sh` showed an uncommitted `GIT_TERMINAL_PROMPT=0` line during this session that was not made by this review; it was left uncommitted.
