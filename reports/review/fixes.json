@@ -34537,5 +34537,131 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ads7953-p47-common-buffer-link-markup",
+    "file": "output/ads7953/ads7953.md",
+    "page": 47,
+    "old": "Refer to [\\*Typical Characteristics \\(All ADS79xx Family Devices\\)\\*](#) for the effect",
+    "new": "Refer to [*Typical Characteristics (All ADS79xx Family Devices)*](#) for the effect",
+    "evidence": "PDF p47 prints the italic link 'Typical Characteristics (All ADS79xx Family Devices)'; the conversion escaped the asterisks and parentheses, which rendered as literal characters.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p47-fig61-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 47,
+    "old": "![Schematic: Block diagram of an analog-to-digital converter connected to a PGA and reference.](img/683f755e8456c884716de4fce48c7e63_img.jpg)\n\n",
+    "new": "![Typical application diagram (description written from the drawing): the device inputs Ch0, Ch1, Ch2 ... Chn* (bracket on the left, 'See note A.') are switched by the multiplexer (dashed box) onto the MXO pin. MXO drives an external 'High input impedance PGA (or non inverting buffer such as THS4031)' whose output returns to the AINP pin, which feeds the ADC input. GPIO1, GPIO2 and GPIO3 drive the PGA Gain Control lines. On the right, grouped as 'To Host': GPIO0 (high-alarm / low-alarm) and SDO are outputs; SDI, SCLK and CS (overbar) are inputs. The REF pin, which feeds the ADC reference, is driven by the o/p of an external REF5025 and decoupled by a 10 µF capacitor to ground.](img/683f755e8456c884716de4fce48c7e63_img.jpg)\n\nTypical application diagram (description written from the drawing): the device inputs Ch0, Ch1, Ch2 ... Chn* (bracket on the left, 'See note A.') are switched by the multiplexer (dashed box) onto the MXO pin. MXO drives an external 'High input impedance PGA (or non inverting buffer such as THS4031)' whose output returns to the AINP pin, which feeds the ADC input. GPIO1, GPIO2 and GPIO3 drive the PGA Gain Control lines. On the right, grouped as 'To Host': GPIO0 (high-alarm / low-alarm) and SDO are outputs; SDI, SCLK and $\\overline{CS}$ are inputs. The REF pin, which feeds the ADC reference, is driven by the o/p of an external REF5025 and decoupled by a 10 µF capacitor to ground.\n\n",
+    "evidence": "PDF p47 Figure 61: description written from the drawing (MXO -> external PGA/THS4031 -> AINP, GPIO1-3 drive the PGA gain control, GPIO0/SDO outputs, SDI/SCLK/CS inputs, REF5025 + 10 µF on REF).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p47-fig61-ai-description-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 47,
+    "old": "The schematic shows a central ADC block. It has three inputs: MXO (connected to Ch0, Ch1, Ch2), AINP (connected to a High input impedance PGA buffer), and Chn\\* (connected to the PGA). The PGA has a PGA Gain Control line and three GPIO lines (GPIO1, GPIO2, GPIO3) that connect to the ADC's GPIO0 pin. The ADC has three outputs: SDO (connected to 'To Host'), SDI, SCLK, and  $\\overline{\\text{CS}}$ . A reference voltage (REF) is provided by a REF5025 component, which is connected to the ADC's REF pin and a 10  $\\mu\\text{F}$  capacitor to ground.\n\nSchematic: Block diagram of an analog-to-digital converter connected to a PGA and reference.\n\n",
+    "new": "",
+    "evidence": "PDF p47 Figure 61: the AI paragraph said the ADC has 'three inputs: MXO, AINP and Chn*', that GPIO1-3 connect to GPIO0 and that SDI, SCLK, CS are outputs; contradicted by the drawing, removed together with the AI caption (replaced by the description above the label list).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p48-fig62-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 48,
+    "old": "![Circuit: Analog input circuit schematic with two channels and a switch.](img/73b28b0f5e3be628bb5a3d6bd1d79d21_img.jpg)\n\nThe diagram shows a circuit schematic for two channels, Ch0 and Chn. Channel Ch0 has a 3 pF capacitor to ground and a 200 Ω resistor to a common node. Channel Chn has a 3 pF capacitor to ground and a 20 MΩ resistor to the same common node. The common node is connected to the MXO pin of a switch. The switch is open, and the AINP pin is connected to an 80 Ω resistor, which is then connected to a 7 pF capacitor to ground.\n\n",
+    "new": "![ADC and MUX equivalent circuit (description written from the drawing). Input Ch0 has 3 pF to ground and connects through 200 Ω (on-switch) to the MXO node; input Chn has 3 pF to ground and connects through 20 MΩ (off-switch) to the same node. The MXO node has 5 pF to ground and is linked to AINP, which continues through 80 Ω to 7 pF to ground. Notes printed: 'Ch0 assumed to be on', 'Chn assumed to be off'.](img/73b28b0f5e3be628bb5a3d6bd1d79d21_img.jpg)\n\nADC and MUX equivalent circuit (description written from the drawing). Input Ch0 has 3 pF to ground and connects through 200 Ω (on-switch) to the MXO node; input Chn has 3 pF to ground and connects through 20 MΩ (off-switch) to the same node. The MXO node has 5 pF to ground and is linked to AINP, which continues through 80 Ω to 7 pF to ground. Notes printed: 'Ch0 assumed to be on', 'Chn assumed to be off'.\n\n",
+    "evidence": "PDF p48 Figure 62: the AI text omitted the 5 pF capacitor at the MXO node, called the MXO-AINP link 'a switch' that is open, and said both channel resistors go to 'a common node' without the on/off context; rewritten from the drawing (200 Ω on, 20 MΩ off, 5 pF at MXO, 80 Ω and 7 pF after AINP). AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p48-fig63-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 48,
+    "old": "![Circuit: Circuit schematic of an ADC connected to multiple analog input channels and digital I/O.](img/f943b07ab747bfd85e302e5a31c20ba8_img.jpg)\n\nThe diagram shows a circuit schematic for an ADC (labeled ADC) with the following connections:\n\n- Analog Inputs:**\n  - Ch0:** Connected to  $R_{SOURCE}$  (150 pF) and  $R_{SOURCE}$  (150 pF).\n  - Ch1:** Connected to  $R_{SOURCE}$  (150 pF).\n  - Chn:** Connected to  $R_{SOURCE}$  (150 pF).\n- Digital I/O:**\n  - GPIO 0, GPIO 1, GPIO 2, GPIO 3:** Connected to the ADC's AINP pin.\n  - SDO, SDI, SCLK, CS:** Connected to the ADC's output.\n- Reference:** A REF5025 reference is connected to the ADC's o/p pin with a 10  $\\mu$ F capacitor to ground.\n\nLabels include:  $R_{SOURCE}$ , 150 pF, Ch0, Ch1, Chn, MXO, AINP, GPIO 0, GPIO 1, GPIO 2, GPIO 3, SDO, SDI, SCLK, CS, To Host, ADC, REF5025, REF, o/p, 10  $\\mu$ F.\n\nNote: \"See Note A\" is indicated on the left side of the diagram.\n\nCircuit: Circuit schematic of an ADC connected to multiple analog input channels and digital I/O.\n\n",
+    "new": "![Application diagram for an unbuffered MXO (description written from the drawing). Each input Ch0, Ch1 ... Chn is driven through a series RSOURCE and has a 150 pF capacitor to ground at the pin (bracket 'See Note A'). The multiplexer (dashed box) connects the selected channel to MXO, which is wired externally to AINP, the ADC input. On the right, grouped as 'To Host': GPIO 0 and GPIO 1 are outputs, GPIO 2 and GPIO 3 inputs, SDO an output, SDI, SCLK and CS (overbar) inputs. REF is driven by the o/p of a REF5025 and decoupled by 10 µF to ground.](img/f943b07ab747bfd85e302e5a31c20ba8_img.jpg)\n\nApplication diagram for an unbuffered MXO (description written from the drawing). Each input Ch0, Ch1 ... Chn is driven through a series R<sub>SOURCE</sub> and has a 150 pF capacitor to ground at the pin (bracket 'See Note A'). The multiplexer (dashed box) connects the selected channel to MXO, which is wired externally to AINP, the ADC input. On the right, grouped as 'To Host': GPIO 0 and GPIO 1 are outputs, GPIO 2 and GPIO 3 inputs, SDO an output, SDI, SCLK and $\\overline{CS}$ inputs. REF is driven by the o/p of a REF5025 and decoupled by 10 µF to ground.\n\n",
+    "evidence": "PDF p48 Figure 63 (230 dpi crop): the AI text connected GPIO 0-3 to AINP, gave each channel 'RSOURCE (150 pF)' twice and called SDO/SDI/SCLK/CS outputs; the drawing shows RSOURCE in series and 150 pF to ground per channel, MXO wired to AINP, GPIO 0/1 outputs, GPIO 2/3 inputs, SDI/SCLK/CS inputs. Rewritten from the drawing; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p49-fig64-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 49,
+    "old": "![Line chart: MAX Throughput versus R_source for 12-bit, 10-bit, and 8-bit resolutions.](img/1b1f1c6f7ba93ebe3c4f9b812d7476f9_img.jpg)\n\nFigure 64. 2xV<sub>REF</sub> Input Range Settling Without an MXO Buffer\n\nThe graph plots MAX Throughput (KSPS) on a linear scale (0 to 1000) against R\\_source ( $\\Omega$ ) on a logarithmic scale (100 to 10000). Three lines represent different bit depths: 12-bit (black), 10-bit (red), and 8-bit (grey). All lines show a decreasing trend as R\\_source increases. The 12-bit line starts at 1000 KSPS at R\\_source = 100  $\\Omega$  and ends at approximately 110 KSPS at 10000  $\\Omega$ . The 10-bit line starts at 1000 KSPS at R\\_source = 500  $\\Omega$  and ends at approximately 170 KSPS at 10000  $\\Omega$ . The 8-bit line starts at 1000 KSPS at R\\_source = 1000  $\\Omega$  and ends at approximately 250 KSPS at 10000  $\\Omega$ .\n\n| R_source ($\\Omega$) | 12-bit (KSPS) | 10-bit (KSPS) | 8-bit (KSPS) |\n|---------------------|---------------|---------------|--------------|\n| 100                 | 1000          |               |              |\n| 500                 | ~800          | 1000          |              |\n| 1000                | ~670          | ~800          | 1000         |\n| 2000                | ~330          | ~500          | ~700         |\n| 5000                | ~180          | ~250          | ~350         |\n| 10000               | 110           | 170           | 250          |\n\nD100\n\nLine chart: MAX Throughput versus R\\_source for 12-bit, 10-bit, and 8-bit resolutions.\n\n",
+    "new": "![Maximum throughput vs source resistance, 2xVREF range, unbuffered MXO, 12-, 10- and 8-bit (description written from the graph)](img/1b1f1c6f7ba93ebe3c4f9b812d7476f9_img.jpg)\n\nLine graph: x-axis 'R<sub>source</sub> (Ω)' (logarithmic, 100 to 10000), y-axis 'MAX Throughput (KSPS)' (0 to 1000). Three curves, 12-bit (black), 10-bit (red) and 8-bit (grey): each stays at the 1000 KSPS top of the scale up to a break point and then falls with increasing R<sub>source</sub>; the 12-bit curve breaks first and is lowest, the 8-bit curve breaks last and is highest. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nD100\n\n**Figure 64. 2xV<sub>REF</sub> Input Range Settling Without an MXO Buffer**\n\n",
+    "evidence": "PDF p49 Figure 64: the AI description carried a table and endpoint values estimated from the curves (not printed); removed and replaced by a shape/order description. Caption moved after the graph and bolded like the other captions; drawing ID D100 kept; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p49-fig65-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 49,
+    "old": "![Line chart: MAX Throughput versus R_source for 12-bit, 10-bit, and 8-bit resolutions.](img/aec18482b8a80bbd708de4fd182dae90_img.jpg)\n\nFigure 65. 1xV<sub>REF</sub> Input Range Settling Without an MXO Buffer\n\nThe line chart shows MAX Throughput (KSPS) on the y-axis (ranging from 0 to 1000) versus R\\_source ( $\\Omega$ ) on the x-axis (log scale from 100 to 10000). Three lines represent 12-bit (black), 10-bit (red), and 8-bit (grey) resolutions. All three lines show a decreasing trend as R\\_source increases. The 12-bit line starts at 1000 KSPS and ends at approximately 100 KSPS. The 10-bit line starts at 1000 KSPS and ends at approximately 150 KSPS. The 8-bit line starts at 1000 KSPS and ends at approximately 210 KSPS.\n\n| R_source ($\\Omega$) | 12-bit (KSPS) | 10-bit (KSPS) | 8-bit (KSPS) |\n|---------------------|---------------|---------------|--------------|\n| 100                 | 1000          | 1000          | 1000         |\n| 1000                | 550           | 700           | 880          |\n| 10000               | 100           | 150           | 210          |\n\nD101\n\nLine chart: MAX Throughput versus R\\_source for 12-bit, 10-bit, and 8-bit resolutions.\n\n",
+    "new": "![Maximum throughput vs source resistance, 1xVREF range, unbuffered MXO, 12-, 10- and 8-bit (description written from the graph)](img/aec18482b8a80bbd708de4fd182dae90_img.jpg)\n\nLine graph: x-axis 'R<sub>source</sub> (Ω)' (logarithmic, 100 to 10000), y-axis 'MAX Throughput (KSPS)' (0 to 1000). Three curves, 12-bit (black), 10-bit (red) and 8-bit (grey), falling with increasing R<sub>source</sub>; the 12-bit curve starts falling at the lowest resistance and stays lowest, the 8-bit curve stays highest. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nD101\n\n**Figure 65. 1xV<sub>REF</sub> Input Range Settling Without an MXO Buffer**\n\n",
+    "evidence": "PDF p49 Figure 65: the AI description carried a table and endpoint values estimated from the curves (not printed); removed and replaced by a shape/order description. Caption moved after the graph and bolded; drawing ID D101 kept; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p50-fig66-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 50,
+    "old": "![Circuit: Circuit schematic of an analog-to-digital converter with OPA192 amplifier and reference.](img/fd76efce549d3713543bb5ed9b023c2e_img.jpg)\n\nThe diagram shows a circuit schematic for an analog-to-digital converter (ADC). The ADC has a central block with a dashed box labeled 'MXO' containing channels Ch0, Ch1, and Chn. Each channel has a source resistor  $R_{SOURCE}$  and a 150 pF capacitor to ground. The ADC's AINP pin is connected to a 100  $\\Omega$  resistor and a 150 pF capacitor to ground. An OPA192 operational amplifier is connected to the AINP pin, with its non-inverting input (+) tied to 5V and its inverting input (-) tied to ground. The ADC's output is connected to an ADC block, which has inputs for SDO, SDI, SCLK, and CS, and outputs for GPIO 0, GPIO 1, GPIO 2, and GPIO 3. The ADC is powered by a REF5025 reference, with a 10  $\\mu$ F capacitor to ground. A note 'See Note A' is on the left.\n\n",
+    "new": "![Application diagram for an OPA192 buffered MXO (description written from the drawing). Each input Ch0, Ch1 ... Chn is driven through a series RSOURCE and has 150 pF to ground at the pin (bracket 'See Note A'); the multiplexer (dashed box) connects the selected channel to MXO. MXO drives the + input of an OPA192 (5V supply, ground return) wired as a unity-gain buffer (- input tied to its output); the buffer output goes through 100Ω to the AINP pin, which has 150pF to ground and feeds the ADC. On the right, 'To Host': GPIO 0 and GPIO 1 outputs, GPIO 2 and GPIO 3 inputs, SDO output, SDI, SCLK and CS (overbar) inputs. REF is driven by the o/p of a REF5025 and decoupled by 10 µF to ground.](img/fd76efce549d3713543bb5ed9b023c2e_img.jpg)\n\nApplication diagram for an OPA192 buffered MXO (description written from the drawing). Each input Ch0, Ch1 ... Chn is driven through a series R<sub>SOURCE</sub> and has 150 pF to ground at the pin (bracket 'See Note A'); the multiplexer (dashed box) connects the selected channel to MXO. MXO drives the + input of an OPA192 (5V supply, ground return) wired as a unity-gain buffer (- input tied to its output); the buffer output goes through 100Ω to the AINP pin, which has 150pF to ground and feeds the ADC. On the right, 'To Host': GPIO 0 and GPIO 1 outputs, GPIO 2 and GPIO 3 inputs, SDO output, SDI, SCLK and $\\overline{CS}$ inputs. REF is driven by the o/p of a REF5025 and decoupled by 10 µF to ground.\n\n",
+    "evidence": "PDF p50 Figure 66 (300 dpi crop): the AI text put the OPA192 + input at 5V and the - input at ground, connected the OPA192 'to the AINP pin' directly and called SDO/SDI/SCLK/CS inputs and GPIO0-3 outputs; the drawing shows MXO -> OPA192 + input, - input tied to the output (unity gain), 5V supply, output -> 100Ω -> AINP with 150pF to ground, GPIO 2/3 and SDI/SCLK/CS as inputs. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p50-fig66-ai-caption-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 50,
+    "old": "See  \nNote A\n\nCircuit: Circuit schematic of an analog-to-digital converter with OPA192 amplifier and reference.\n\n",
+    "new": "See  \nNote A\n\n",
+    "evidence": "PDF p50: 'Circuit: Circuit schematic of an analog-to-digital converter with OPA192 ...' is AI caption text, not printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
