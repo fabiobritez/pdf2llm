@@ -727,3 +727,35 @@ Not changed / open:
 - Hyphen/minus signs: the Abs Max/ROC/EC cells keep the conversion's '−' (the PDF prints '–'), as in the other datasheets. 'C_L =15pF' spacing varies between the LaTeX and HTML forms of the conversion; not changed.
 - Running headers/footers, 'PACKAGE OPTION ADDENDUM'/'PACKAGE MATERIALS INFORMATION' page headers, dates and the p1 IMPORTANT NOTICE footer omitted as in the other datasheets; curly apostrophes kept straight; Datalab heading levels kept for the package title blocks.
 - Figure descriptions are written text (all drawings on p1, p3, p19-p27, p31-p45 rewritten or checked against the drawings); read values from the image/PDF.
+
+#### second pass (2026-11-28, Codex)
+
+Independent second pass after the complete Claude review: **all 46 pages reviewed in page order**. The resumed session found completed page-by-page evidence through p46 in `txb0604-second-pass.json` and commits `1120025`, `f036f4b`, `37e79c7`, `f3da5cf`, `e9e98ef`, `500e115`, `b9d9032`; it completed the pending checks and this log without repeating those pages. HEAD at resumption equals `b9d9032` in content: the subsequent discard/revert pair has no net changes. The base remains the Datalab conversion at `7ae722b`, as recorded in `bases.json`.
+
+Each page was rendered and visually inspected at 120 dpi, with higher-resolution crops as needed, alongside per-page `pdftotext -layout` output and PyMuPDF word coordinates. The installed pdftotext is a pdfminer wrapper that accepts but ignores `-layout`; geometry was therefore checked using PyMuPDF. Full per-page decisions and the additional numeric column audit are in [txb0604-second-pass.json](txb0604-second-pass.json).
+
+**Six confirmed corrections**, already committed in small page batches and recorded as exact replacements in `fixes.json`:
+
+| Page | Correction | Fix id (after `txb0604-`) |
+|---|---|---|
+| 23 | Figure 7-2 is an input current-versus-voltage characteristic, previously described as a triangular pulse/waveform. Printed symbolic levels retained; no estimated numerical data added. | `p23-second-pass-current-voltage-description` |
+| 33 | Optional-terminal (0.15) reference spans terminal width at the package edge, not a terminal-to-body gap. | `p33-second-pass-optional-terminal-reference-width` |
+| 36 | End-view 0.05/0.00 and (0.13) TYP dimensions are horizontal terminal extents, not standoff/thickness. | `p36-second-pass-end-view-horizontal-dimensions` |
+| 37 | (1.3) spans side-pad vertical centerlines, not pad 12/9 centers. | `p37-second-pass-land-pattern-dimension-reference` |
+| 38 | (1.3) spans side-aperture vertical centerlines, not aperture 12/9 centers. | `p38-second-pass-stencil-dimension-reference` |
+| 39 | Removed a spurious em dash before SEE DETAIL A; the leader is part of the drawing. | `p39-second-pass-detail-a-label` |
+
+All other pages required no new confirmed correction. Manufacturer errata and existing transcription conventions listed above were retained; figure descriptions contain no estimated curve-value tables. The independent numeric row-order audit on p9–15 verified **132 rows / 612 numeric cells** against the printed MIN/TYP/MAX x-coordinate columns, all exact matches, without fuzzy row selection or numeric-value fallback.
+
+The summary's **11 feature/operation bullets** were independently checked against the full md (page evidence in the JSON audit); no change required. The audit previously said 13 bullets: this bookkeeping count was corrected to 11. The cross-check is now recorded in `reports/llm/summaries/CROSSCHECK.md`. `tools/llm_compact.py txb0604` was rerun after resumption; it reproduces the current compact file byte for byte, including the six corrections already incorporated in the page-batch commits.
+
+Final checks:
+
+- `replay_fixes.py`: all 17 md files reproduced exactly, 2510 fixes, 0 differences.
+- `validate.py --all`: txb0604 OK, 46 PDF/Markdown pages, word/number coverage 97.1/95.7%, 0 low-coverage text pages, 0 table issues; geometry 55 OK / 0 mismatched / 0 unverifiable / 347 out of scope.
+- `check_llm_fidelity.py`: all 17 datasheets pass; txb0604 20 specification tables / 322 rows / 2230 cells, 0 failures, numeric source subset True.
+- `check_struct_tables.py`: txb0604 3 tables / 40 rows, 33 OK / 7 loose, 0 missing / 0 unpaired.
+- `relocate_images.py --check txb0604`: 47 images / 47 references, OK.
+- `unittest discover -s tools -p 'test_*.py'`: 64 tests, OK. `git diff --check`: clean.
+
+No new unresolved content question. No Datalab call or port opening. `git push origin main` was attempted during closure but failed because HTTPS authentication is unavailable (`could not read Username for 'https://github.com': No such device or address`). This is not a merge conflict; no rebase or force-push was performed. Commits remain local pending authenticated push.

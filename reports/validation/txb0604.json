@@ -1395,14 +1395,15 @@
       "alt_only_number_count": 0,
       "alt_only_numbers": [],
       "classification": "text",
-      "extra_number_count": 2,
+      "extra_number_count": 1,
       "extra_numbers": [
-        "0",
         "1"
       ],
-      "figure_alt_number_coverage": 1.0,
+      "figure_alt_number_coverage": 0.0,
       "figure_alt_word_coverage": 1.0,
-      "figure_missing_numbers": [],
+      "figure_missing_numbers": [
+        "1"
+      ],
       "figure_missing_words": [],
       "figure_number_tokens": 1,
       "figure_reasons": [],

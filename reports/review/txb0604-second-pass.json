@@ -338,5 +338,5 @@
       }
     ]
   },
-  "summary_review": "All 13 summary bullets cross-checked independently against the full Markdown: features/ranges/packages p1/p5; t_DCW and Z_OS p9-p15; architecture p21/p22; driver, resistors and open-drain restrictions p23/p24; OE and sequencing p1/p27; QSPI example p24 and termination p23/p26. No unsupported claim or changed summary needed."
+  "summary_review": "All 11 summary bullets cross-checked independently against the full Markdown: features/ranges/packages p1/p5; t_DCW and Z_OS p9-p15; architecture p21/p22; driver, resistors and open-drain restrictions p23/p24; OE and sequencing p1/p27; QSPI example p24 and termination p23/p26. No unsupported claim or changed summary needed."
 }

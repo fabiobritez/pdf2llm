@@ -156,8 +156,8 @@ Before figure deduplication (diagnostic only): source numeric tokens 2714, compa
 
 Spec tables: 20; rows: 322; nonempty cells checked: 2230; failures: 0.
 
-Whole document after permitted figure deduplication: source numeric tokens 3403, compact 3404; equal: False; source subset: True.
+Whole document after permitted figure deduplication: source numeric tokens 3401, compact 3402; equal: False; source subset: True.
 
 - Extra numeric tokens: {'271': 1}.
 
-Before figure deduplication (diagnostic only): source numeric tokens 3403, compact 3404; equal: False; source subset: True.
+Before figure deduplication (diagnostic only): source numeric tokens 3401, compact 3402; equal: False; source subset: True.

@@ -114,3 +114,7 @@ Drafted by agy from the compact datasheet text; checked claim by claim by codex 
 ## sx1509b
 
 Drafted during the first page-by-page review (2026-11-28) from the corrected md. Independently checked by Codex during the second pass: all 15 feature/operation bullets verified against the full md and PDF, 0 issues. Claim evidence is recorded in `reports/review/sx1509b-second-pass.json`. Numbers verified automatically by tools/check_llm_fidelity.py.
+
+## txb0604
+
+Drafted during the first page-by-page review (2026-11-28) from the corrected md. Independently checked by Codex during the second pass: all 11 feature/operation bullets verified against the full md, 0 issues. Page evidence is recorded in `reports/review/txb0604-second-pass.json` (`summary_review`). Numbers verified automatically by tools/check_llm_fidelity.py; regenerated compact output matches the committed file byte for byte.
