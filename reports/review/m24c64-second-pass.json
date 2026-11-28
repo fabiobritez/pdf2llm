@@ -94,6 +94,36 @@
       "render_viewed": true,
       "text_and_words_extracted": true,
       "result": "Polling flowchart branches match; corrected description annotation target: YES path after ACK, not Start condition box."
+    },
+    {
+      "page": 16,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Four read-mode frames, ACK/NO ACK, repeated starts and note checked; match."
+    },
+    {
+      "page": 17,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Read address counter, ID boundary 10d/22 bytes and lock-status command checked; match, printed an read retained."
+    },
+    {
+      "page": 18,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Initial FFh delivery and unsawn-wafer exception 1FFFh = 22h match full md; summary needs this exception."
+    },
+    {
+      "page": 19,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 8 limits, units, merged solder-temperature note and ESD process-K footnote checked; match."
+    },
+    {
+      "page": 20,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Tables 9-12 checked cell by cell; Table 11 has two printed Min subcolumns (1.6/1.7), READ -40/-40, WRITE 0/-40, not shifted values."
     }
   ]
 }
