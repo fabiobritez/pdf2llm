@@ -1,0 +1,13 @@
+Sos el revisor exhaustivo del repo pdf2llm (este directorio). Objetivo: que output/__NAME__/__NAME__.md sea una transcripción literal y fiel del PDF original del datasheet __NAME__ (el PDF está en la raíz del repo), y que output/__NAME__/__NAME__.llm.md (versión compacta con resumen al inicio) sea fiel al .md.
+
+Leé primero README.md, reports/review/REVIEW_LOG.md y las herramientas en tools/ (validate.py, replay_fixes.py, apply_md_fixes.py, check_struct_tables.py, generador del .llm.md) para seguir las convenciones existentes. Entorno Python: ~/.venvs/pdf2llm (PyMuPDF), pdftotext en ~/.local/bin.
+
+Trabajo para __NAME__, PÁGINA POR PÁGINA, sin saltear ninguna, con paciencia:
+1. Renderizá la página del PDF a imagen y miralá; extraé su texto (pdftotext -layout y posiciones de palabras).
+2. Compará contra la sección correspondiente del .md: texto, números, unidades, signos, sub/superíndices, overbars, tablas (cada celda en su columna MIN/TYP/MAX/UNIT), pinouts, registros y bits, notas al pie, epígrafes, referencias a imágenes (img/...).
+3. Corregí solo errores confirmados contra el PDF. Copiá erratas del fabricante tal cual están impresas. No inventes datos; las descripciones de figuras no deben contener tablas de valores leídos de curvas.
+4. Registrá cada corrección en reports/review/fixes.json siguiendo el formato existente, de modo que tools/replay_fixes.py siga reproduciendo los .md exactos.
+5. Al terminar el datasheet: regenerá __NAME__.llm.md con la herramienta existente y verificá su resumen contra el .md; corré validate y los tests; agregá una sección a REVIEW_LOG.md (páginas revisadas, correcciones, dudas).
+6. Hacé commits chicos (por cada pocas páginas) y `git push origin main` (nunca force-push). Si el push falla por conflicto, hacé `git pull --rebase` y reintentá.
+
+Reglas: no llames a Datalab, no abras puertos, no imprimas ni commitees credenciales, usá nice para trabajos pesados. Al final respondé con un resumen breve.
