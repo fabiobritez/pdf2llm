@@ -127,6 +127,166 @@
       "repo_error_hunks": [],
       "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
       "evidence": "All I2C timing MIN/TYP/MAX/UNIT cells, oscillator rows and eight notes agree, including OSCIN, RPULL IO[0-7], 1250 ns and Hs-mode."
+    },
+    {
+      "page": 10,
+      "status": "reviewed",
+      "differences": 45,
+      "datalab_error_hunks": [
+        "p10-01",
+        "p10-03",
+        "p10-05",
+        "p10-06",
+        "p10-08",
+        "p10-10",
+        "p10-11",
+        "p10-12",
+        "p10-16",
+        "p10-19",
+        "p10-27",
+        "p10-30",
+        "p10-31",
+        "p10-32",
+        "p10-33",
+        "p10-36",
+        "p10-38",
+        "p10-43",
+        "p10-44",
+        "p10-45"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All eight graph images, printed titles, axes, conditions and curve shapes checked. Both top titles literally say SX1509B. Datalab adds read-off tables, misidentifies markers and changes first title; none is literal source data."
+    },
+    {
+      "page": 11,
+      "status": "reviewed",
+      "differences": 4,
+      "datalab_error_hunks": [
+        "p11-01",
+        "p11-03"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Both block diagrams and captions checked: Reset does not feed Clock Mgmt, ADDR pins go directly to Bus Control; SX1509B Bank B has eight pins, not sixteen. Repo matches."
+    },
+    {
+      "page": 12,
+      "status": "reviewed",
+      "differences": 30,
+      "datalab_error_hunks": [
+        "p12-08",
+        "p12-09",
+        "p12-10",
+        "p12-11",
+        "p12-12",
+        "p12-16",
+        "p12-17",
+        "p12-18",
+        "p12-19"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Figure 6 reset polarity, thresholds, numbered events and all six notes agree with repo. Reset is LOW during tRESET, unlike independent description. All eight hex/binary addresses checked."
+    },
+    {
+      "page": 13,
+      "status": "reviewed",
+      "differences": 27,
+      "datalab_error_hunks": [
+        "p13-08",
+        "p13-12",
+        "p13-15",
+        "p13-16",
+        "p13-17",
+        "p13-18",
+        "p13-19",
+        "p13-21",
+        "p13-22",
+        "p13-23",
+        "p13-27"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Figures 7/8 inspected at 216 dpi: frame order, optional braces, shading, register byte 00001000, slave bits 0100000 and R/W overbar agree. Datalab calls bit 0 an acknowledge, changes braces and invents signal traces. All prose agrees."
+    },
+    {
+      "page": 14,
+      "status": "reviewed",
+      "differences": 28,
+      "datalab_error_hunks": [
+        "p14-22",
+        "p14-23",
+        "p14-24"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Figure 9 read frame/shading checked at 216 dpi. Figure 10 is a keypad and an eight-bit register with two nibbles, not a display or sixteen-bit register. Debounce range and all procedure register values/scan codes agree."
+    },
+    {
+      "page": 15,
+      "status": "reviewed",
+      "differences": 7,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Keypad continuation, level-shifting explanation, Figure 11 connections and Input+Core+Output delay equation agree."
+    },
+    {
+      "page": 16,
+      "status": "reviewed",
+      "differences": 26,
+      "datalab_error_hunks": [
+        "p16-01",
+        "p16-03",
+        "p16-04",
+        "p16-05",
+        "p16-07",
+        "p16-08",
+        "p16-09",
+        "p16-11",
+        "p16-12",
+        "p16-13",
+        "p16-16",
+        "p16-17",
+        "p16-18",
+        "p16-20",
+        "p16-22",
+        "p16-24",
+        "p16-25"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Five (not four) delay plots inspected: both core-delay axes VDDM; independent prose/table estimates are not printed data. Polarity/interrupt prose and example agree."
+    },
+    {
+      "page": 17,
+      "status": "reviewed",
+      "differences": 10,
+      "datalab_error_hunks": [
+        "p17-04",
+        "p17-05",
+        "p17-09"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "RegInterruptMask/RegSenseLow example bits, clock diagram, RegMisc[6:4], driver enabling and all three mode descriptions agree. fOSC is the oscillator selector output before Div, not Div output."
+    },
+    {
+      "page": 18,
+      "status": "reviewed",
+      "differences": 16,
+      "datalab_error_hunks": [
+        "p18-03",
+        "p18-09",
+        "p18-12",
+        "p18-13",
+        "p18-14",
+        "p18-16"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Both timing figures, all five registers and static/single-shot conditions agree. Figure 14 IOffX is above zero; independent Figure 15 polarity is reversed and several register names misread."
     }
   ]
 }
