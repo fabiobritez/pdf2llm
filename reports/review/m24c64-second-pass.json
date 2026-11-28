@@ -1,0 +1,69 @@
+{
+  "datasheet": "m24c64",
+  "date": "2026-11-28",
+  "reviewer": "Codex",
+  "base": "a729b03",
+  "method": "Independent page-order review: 110 dpi PDF render viewed for every page; pdftotext -layout extraction and PyMuPDF word coordinates saved under /tmp/m24c64-second-pass; higher resolution crops when needed. Compared against full Markdown page markers.",
+  "pages": [
+    {
+      "page": 1,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Features, package labels, title and icons match; no new correction."
+    },
+    {
+      "page": 2,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Description, logic diagram, Table 1 and all eight pin numbers checked; match."
+    },
+    {
+      "page": 3,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "UFDFPN5 shared pad 2 and mirrored WLCSP4/5 pinouts, Table 2 and notes checked; match."
+    },
+    {
+      "page": 4,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Staggered WLCSP8 1-5 bump map and Tables 3/4 checked; match."
+    },
+    {
+      "page": 5,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Signal descriptions, Ei ties and WC polarity checked; printed missing parenthesis after Table 5 retained."
+    },
+    {
+      "page": 6,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Supply sequencing, POR and decoupling prose checked; match."
+    },
+    {
+      "page": 7,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Block-diagram signal names and interconnections checked against arrows; match."
+    },
+    {
+      "page": 8,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "SDA/SCL start, stop, sampling and ACK diagram checked; match."
+    },
+    {
+      "page": 9,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Start, stop, data input and ninth-clock ACK prose checked; match."
+    },
+    {
+      "page": 10,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 5 all bit cells and W-only overbars checked; match."
+    }
+  ]
+}
