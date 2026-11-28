@@ -794,3 +794,30 @@ Not changed / open:
 - '1Cd_WLCSP5_ME_V3' on p31 is white (invisible) text and was not added; running headers/footers omitted as in the other datasheets.
 - Figure descriptions are written text (all drawings on p1-p5, p7, p8, p12, p13, p16, p21, p27-p42 rewritten or checked against the drawings); read values from the image/PDF.
 - `tools/review/add_datasheet.sh` showed an uncommitted `GIT_TERMINAL_PROMPT=0` line during this session that was not made by this review; it was left uncommitted.
+
+#### second pass (2026-11-28, Codex)
+
+Independent second pass after the complete Claude review: **all 50 pages reviewed in page order**, from the PDF and the current full Markdown, using base `a729b03` from `bases.json`. Each page was rendered at 110 dpi and visually inspected; `pdftotext -layout` text and PyMuPDF word coordinates were extracted for every page. The installed `pdftotext` is a pdfminer wrapper that accepts but ignores `-layout`, so column placement was checked with the PDF images and PyMuPDF x positions. Higher-resolution crops confirmed the Figure 17 timing endpoint (240 dpi) and Figure 25 footprint dimension endpoints (350 dpi). Per-page decisions and the summary claim references are in [m24c64-second-pass.json](m24c64-second-pass.json).
+
+Four confirmed corrections to generated figure descriptions, recorded as exact replacements in `fixes.json`:
+
+| Page | Correction | Fix id (after `m24c64-`) |
+|---|---|---|
+| 15 | Figure 12 annotation points to the YES path after ACK returned, before the next-operation decision; it does not point at the Start condition box. | `p15-second-pass-polling-annotation-target` |
+| 28 | Figure 17 middle waveform: the printed tW dimension ends at the SCL rising edge before Start; the separate tCHDL dimension runs from that edge to Start. | `p28-second-pass-write-cycle-dimension-endpoint` |
+| 29 | Figure 18 generated alt text referred to DC Table 16; the mechanical dimensions are in Table 21. | `p29-second-pass-outline-table-reference` |
+| 32 | Figure 21 generated alt text placed the middle pad to the right; it is centered between the outer columns. The following description was already correct. | `p32-second-pass-footprint-center-pad` |
+
+No new confirmed error in the printed prose, bits or Tables 1–30. Pinouts, mirrored views, timing sequences, circuit junctions, mechanical drawing dimensions, footnotes, captions and page references were checked. No estimated curve-value tables remain in the figure descriptions. Manufacturer errata and the transcription conventions listed above were retained. Figure 25 also prints an overall 1.600 span alongside 0.500 pitch and 0.300 pad width; these labels are copied as drawn, without reconciling their arithmetic.
+
+All **17 summary bullets (9 features, 8 operation)** were independently checked against the full md and PDF. Two summary corrections: qualified the R/F 1 µA standby limit by its actual supply conditions and the Table 16 override conditions; added the unsawn-wafer delivery exception (last byte 1FFFh contains 22h). These changes are recorded in the JSON audit and `reports/llm/summaries/CROSSCHECK.md`. `m24c64.llm.md` was regenerated using `tools/llm_compact.py m24c64`.
+
+Checks:
+
+- `replay_fixes.py`: all 18 full md files reproduced exactly, 2579 fixes, 0 differences.
+- `validate.py --all`: m24c64 remains BAD with 50 PDF/Markdown pages, 98.1/90.1% word/number coverage, 11 low-number-coverage pages and 6 table issues. Geometry: 84 OK / 3 mismatched / 8 unverifiable / 240 out of scope. The six issues were independently checked: p19 soldering-temperature note spans Min/Max; p20 Table 11 has two Min subcolumns (three rows); p37/p39 angle limits are 0°/8°. Coverage losses are the previously documented placeholder-minus parsing and TOC dot leaders. These are heuristic false positives, not newly confirmed transcription errors.
+- `check_llm_fidelity.py`: all 18 datasheets pass; m24c64 20 specification tables / 227 rows / 1387 nonempty cells, 0 failures, numeric source subset True.
+- `relocate_images.py --check m24c64`: 42 images / 42 references, OK. `check_struct_tables.py`: m24c64 has 0 tables in its scope; it does not verify the manually inspected pinouts.
+- `unittest discover -s tools -p 'test_*.py'`: 64 tests, OK. `git diff --check`: clean.
+
+No new unresolved content question. No Datalab call or port opening. Small page-batch commits were made and `git push origin main` attempted after each; every attempt failed because HTTPS authentication is unavailable (`could not read Username for 'https://github.com': terminal prompts disabled`). No merge conflict occurred, so no rebase or force-push was performed. Commits remain local pending authenticated push. The pre-existing modification to `tools/review/add_datasheet.sh` was left untouched and uncommitted.

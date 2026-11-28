@@ -118,3 +118,7 @@ Drafted during the first page-by-page review (2026-11-28) from the corrected md.
 ## txb0604
 
 Drafted during the first page-by-page review (2026-11-28) from the corrected md. Independently checked by Codex during the second pass: all 11 feature/operation bullets verified against the full md, 0 issues. Page evidence is recorded in `reports/review/txb0604-second-pass.json` (`summary_review`). Numbers verified automatically by tools/check_llm_fidelity.py; regenerated compact output matches the committed file byte for byte.
+
+## m24c64
+
+Drafted during the first page-by-page review (2026-11-28). Independently checked by Codex during the second pass: all 17 feature/operation bullets checked against the full md and PDF. Two corrections: qualified the R/F 1 µA standby limit by its supply conditions and the Table 16 override at 2.5–5.5 V; added the unsawn-wafer delivery exception (1FFFh = 22h). Claim page references are in `reports/review/m24c64-second-pass.json`. Compact output regenerated with `tools/llm_compact.py`.

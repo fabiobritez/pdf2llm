@@ -274,6 +274,170 @@
       "render_viewed": true,
       "text_and_words_extracted": true,
       "result": "Revision history dates, revisions, all changed-section references and WC overbars checked; printed joined words retained."
+    },
+    {
+      "page": 46,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Contents entries, numbering and page references checked; match."
+    },
+    {
+      "page": 47,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Remaining contents package entries and page references checked; match."
+    },
+    {
+      "page": 48,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "All 30 table captions and page references checked; match."
+    },
+    {
+      "page": 49,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "All 31 figure captions, units, WC bars and page references checked; match."
+    },
+    {
+      "page": 50,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Important notice and copyright checked in full; match."
     }
-  ]
+  ],
+  "summary_review": {
+    "bullets": 17,
+    "result": "All 9 feature and 8 operation bullets independently checked against full md and PDF. Two qualified claims corrected: low-voltage standby-current conditions and unsawn-wafer delivery exception.",
+    "claims": [
+      {
+        "claim": 1,
+        "pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "claim": 2,
+        "pages": [
+          2,
+          20
+        ]
+      },
+      {
+        "claim": 3,
+        "pages": [
+          20,
+          26
+        ]
+      },
+      {
+        "claim": 4,
+        "pages": [
+          1,
+          25,
+          26
+        ]
+      },
+      {
+        "claim": 5,
+        "pages": [
+          1,
+          2,
+          14
+        ]
+      },
+      {
+        "claim": 6,
+        "pages": [
+          21
+        ]
+      },
+      {
+        "claim": 7,
+        "pages": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "claim": 8,
+        "pages": [
+          19
+        ]
+      },
+      {
+        "claim": 9,
+        "pages": [
+          1,
+          43,
+          44
+        ]
+      },
+      {
+        "claim": 10,
+        "pages": [
+          10,
+          14
+        ]
+      },
+      {
+        "claim": 11,
+        "pages": [
+          5
+        ]
+      },
+      {
+        "claim": 12,
+        "pages": [
+          11,
+          13
+        ]
+      },
+      {
+        "claim": 13,
+        "pages": [
+          15
+        ]
+      },
+      {
+        "claim": 14,
+        "pages": [
+          5,
+          13,
+          16
+        ]
+      },
+      {
+        "claim": 15,
+        "pages": [
+          17
+        ]
+      },
+      {
+        "claim": 16,
+        "pages": [
+          14,
+          21
+        ]
+      },
+      {
+        "claim": 17,
+        "pages": [
+          6,
+          18
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "replay": "18 files, 2579 fixes, 0 differences",
+    "tests": "64 passed",
+    "fidelity": "18 datasheets pass; m24c64 20 tables, 227 rows, 1387 cells, 0 failures; numeric subset True",
+    "images": "42 images, 42 references, OK",
+    "structural": "0 applicable tables",
+    "validation": "BAD (existing heuristic false positives): 6 table issues, 11 low-number-coverage pages; geometry 84 OK, 3 mismatched, 8 unverifiable, 240 out of scope",
+    "push": "Each batch attempted; unavailable HTTPS authentication, no conflict"
+  }
 }
