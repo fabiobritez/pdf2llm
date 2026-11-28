@@ -35013,5 +35013,187 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ads7953-p81-dbt30-outline-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 81,
+    "old": "![Engineering drawing: Top, side, and detail views of a component with dimensions and tolerances.](img/b87818c8505328b198d035761bbc3f2d_img.jpg)\n\nThe engineering drawing shows three views of a component:\n\n- Top View:** A rectangular component with a pin 1 index area. Dimensions include 6.55 TYP (6.25), 7.85 (7.75 NOTE 3), 15, 30, 28X 0.5, 16, 4.5 (4.3 NOTE 4), and 2X 7. Tolerances include 0.1 C and 0.1 M.\n- Side View:** Shows the component's profile with a seating plane and a 0.1 C tolerance. The width is 1.2 MAX.\n- Detail A:** Shows a cross-section of the component's end with a 0.15 TYP tolerance and a 0°-8° angle. A gage plane is indicated with a 0.25 tolerance.\n\n**Dimensions and Tolerances:**\n\n- 6.55 TYP (6.25)\n- 7.85 (7.75 NOTE 3)\n- 15\n- 30\n- 28X 0.5\n- 16\n- 4.5 (4.3 NOTE 4)\n- 2X 7\n- 0.1 C\n- 0.1 M\n- 1.2 MAX\n- 0.25 (GAGE PLANE)\n- 0.15 TYP\n- 0°-8°\n- 0.75 (0.50)\n- 0.15 (0.05)\n\n**Notes:**\n\n- NOTE 3\n- NOTE 4\n\n**Detail A:** TYPICAL\n\n4220214/B 09/2021\n\nEngineering drawing: Top, side, and detail views of a component with dimensions and tolerances.\n\n",
+    "new": "![DBT0030A package outline (description written from the drawing, which is a raster image in the PDF; dimensions in mm as printed). Top view: 30-lead TSSOP, pins 1-15 down the left side and 16-30 up the right side (pin 30 top right), hatched 'PIN 1 INDEX AREA' at the upper-left corner; lead span '6.55/6.25 TYP', body length '7.85/7.75 NOTE 3', body width '4.5/4.3 NOTE 4', pitch '28X 0.5', span between end leads '2X 7', lead width '30X 0.23/0.17' with positional tolerance '0.1 Ⓜ C A B'; datums A and B. End view: '1.2 MAX' height, 'SEATING PLANE' datum C, coplanarity '0.1 C'. Side view: lead thickness '(0.15) TYP', 'SEE DETAIL A'. Detail A (TYPICAL): lead angle '0°-8°', 'GAGE PLANE' at 0.25, foot length '0.75/0.50', standoff '0.15/0.05'.](img/b87818c8505328b198d035761bbc3f2d_img.jpg)\n\nDBT0030A package outline (description written from the drawing, which is a raster image in the PDF; dimensions in mm as printed). Top view: 30-lead TSSOP, pins 1-15 down the left side and 16-30 up the right side (pin 30 top right), hatched 'PIN 1 INDEX AREA' at the upper-left corner; lead span '6.55/6.25 TYP', body length '7.85/7.75 NOTE 3', body width '4.5/4.3 NOTE 4', pitch '28X 0.5', span between end leads '2X 7', lead width '30X 0.23/0.17' with positional tolerance '0.1 Ⓜ C A B'; datums A and B. End view: '1.2 MAX' height, 'SEATING PLANE' datum C, coplanarity '0.1 C'. Side view: lead thickness '(0.15) TYP', 'SEE DETAIL A'. Detail A (TYPICAL): lead angle '0°-8°', 'GAGE PLANE' at 0.25, foot length '0.75/0.50', standoff '0.15/0.05'.\n\n4220214/B 09/2021\n\n",
+    "evidence": "PDF p81 (raster page, 120 dpi render): the AI dimension list read '6.55 TYP (6.25)', '7.85 (7.75 NOTE 3)', '0.1 M', '0.75 (0.50)', '0.15 (0.05)' as reference values, '15, 30, 16' as dimensions, and omitted the 30X 0.23/0.17 lead width; rewritten from the drawing with the max/min pairs as printed. Drawing number kept; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p81-dbt30-outline-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 81,
+    "old": "{80}------------------------------------------------\n\n",
+    "new": "{80}------------------------------------------------\n\n### PACKAGE OUTLINE\n\n**DBT0030A**\n\n**TSSOP - 1.2 mm max height**\n\nSMALL OUTLINE PACKAGE\n\n",
+    "evidence": "PDF p81 (raster) prints the page title 'PACKAGE OUTLINE / DBT0030A / TSSOP - 1.2 mm max height / SMALL OUTLINE PACKAGE'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p82-dbt30-land-pattern-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 82,
+    "old": "![Engineering drawing: Symmetrical component layout with dimensions and part numbers.](img/e5ded42f8e352da02ee86cb55550c45d_img.jpg)\n\nThe diagram shows a symmetrical arrangement of two vertical columns of rectangular components. The left column has 15 components and the right column has 16 components. The columns are separated by a horizontal distance of (5.8). The vertical spacing between components is 30X (0.3), 30X (0.5), and 1. The width of the components is 30X (1.5). Symmetry lines are indicated with 'SYMM' and a centerline symbol. The rightmost component is labeled '(R0.05) TYP' and '30'.\n\nDimensions and labels:\n\n- Vertical spacing: 30X (0.3)\n- Vertical spacing: 30X (0.5)\n- Vertical spacing: 1\n- Component width: 30X (1.5)\n- Horizontal distance between columns: (5.8)\n- Symmetry line: SYMM\n- Rightmost component: (R0.05) TYP, 30\n- Leftmost component: 15\n- Rightmost component: 16\n\nEngineering drawing: Symmetrical component layout with dimensions and part numbers.\n\nLAND PATTERN EXAMPLE  \nEXPOSED METAL SHOWN  \nSCALE: 10X\n\n![Engineering drawing: Solder mask details comparing non-solder mask defined and solder mask defined.](img/4537891530c9f6f139a2e1ebf544edc4_img.jpg)\n\nThe diagram illustrates two solder mask definitions for a rectangular metal pad.\n\n- Non-Solder Mask Defined (Preferred):** A green solder mask opening surrounds a blue metal pad. The metal is exposed at the bottom, and the solder mask opening is 0.05 MAX ALL AROUND.\n- Solder Mask Defined:** A blue solder mask opening surrounds a green metal pad. The metal is exposed at the bottom, and the solder mask opening is 0.05 MIN ALL AROUND.\n\n**SOLDER MASK DETAILS**\n\nEngineering drawing: Solder mask details comparing non-solder mask defined and solder mask defined.\n\n",
+    "new": "![DBT0030A example board land pattern, exposed metal shown, scale 10X (description written from the drawing, a raster image in the PDF; dimensions in mm, in parentheses = reference). Two columns of 15 pads each (1-15 left, top to bottom; 16-30 right, bottom to top), pad size '30X (1.5)' by '30X (0.3)', pitch '30X (0.5)', corner radius '(R0.05) TYP', column pitch '(5.8)' between pad centers, 'SYMM' center lines.](img/e5ded42f8e352da02ee86cb55550c45d_img.jpg)\n\nDBT0030A example board land pattern, exposed metal shown, scale 10X (description written from the drawing, a raster image in the PDF; dimensions in mm, in parentheses = reference). Two columns of 15 pads each (1-15 left, top to bottom; 16-30 right, bottom to top), pad size '30X (1.5)' by '30X (0.3)', pitch '30X (0.5)', corner radius '(R0.05) TYP', column pitch '(5.8)' between pad centers, 'SYMM' center lines.\n\nLAND PATTERN EXAMPLE  \nEXPOSED METAL SHOWN  \nSCALE: 10X\n\n![Solder mask details (description written from the drawing): 'NON-SOLDER MASK DEFINED (PREFERRED)': solder mask opening 0.05 MAX ALL AROUND the metal pad (labels SOLDER MASK OPENING, METAL, EXPOSED METAL); 'SOLDER MASK DEFINED': solder mask opening 0.05 MIN ALL AROUND inside the metal (labels METAL UNDER SOLDER MASK, SOLDER MASK OPENING, EXPOSED METAL).](img/4537891530c9f6f139a2e1ebf544edc4_img.jpg)\n\nSolder mask details (description written from the drawing): 'NON-SOLDER MASK DEFINED (PREFERRED)': solder mask opening 0.05 MAX ALL AROUND the metal pad (labels SOLDER MASK OPENING, METAL, EXPOSED METAL); 'SOLDER MASK DEFINED': solder mask opening 0.05 MIN ALL AROUND inside the metal (labels METAL UNDER SOLDER MASK, SOLDER MASK OPENING, EXPOSED METAL).\n\n",
+    "evidence": "PDF p82 (raster page): the AI text gave the right column 16 pads (15 per column are drawn), listed '30X (0.3), 30X (0.5)' both as vertical spacing and '1' as a spacing (it is the pin-1 label), and said the metal is 'exposed at the bottom'; rewritten from the drawing. Duplicate bold 'SOLDER MASK DETAILS' and AI captions removed (the title is printed once, kept below).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p82-dbt30-board-layout-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 82,
+    "old": "{81}------------------------------------------------\n\n",
+    "new": "{81}------------------------------------------------\n\n### EXAMPLE BOARD LAYOUT\n\n**DBT0030A**\n\n**TSSOP - 1.2 mm max height**\n\nSMALL OUTLINE PACKAGE\n\n",
+    "evidence": "PDF p82 (raster) prints the page title 'EXAMPLE BOARD LAYOUT / DBT0030A / TSSOP - 1.2 mm max height / SMALL OUTLINE PACKAGE'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p83-dbt30-stencil-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 83,
+    "old": "![Engineering drawing: Symmetrical component layout with dimensions and part numbers.](img/0a3ab80d35c138cc4038b5758f6ff34d_img.jpg)\n\nThe diagram shows a symmetrical arrangement of two vertical columns of rectangular components. The left column has 15 components and the right column has 16 components. The components are labeled with their part numbers: 30, 15, 16, and 30. Dimensions are provided for the spacing between components: 30X (1.5), 1, 30X (0.3), and 30X (0.5). Symmetry lines are indicated with 'SYMM' and a centerline. The width between the two columns is 5.8. The right column has a radius of (R0.05) TYP.\n\nDimensions and labels:\n\n- 30X (1.5)\n- 1\n- 30X (0.3)\n- 30X (0.5)\n- SYMM (vertical)\n- SYMM (horizontal)\n- (5.8)\n- (R0.05) TYP\n- 30\n- 15\n- 16\n\nEngineering drawing: Symmetrical component layout with dimensions and part numbers.\n\n",
+    "new": "![DBT0030A example stencil design, scale 10X, based on 0.125 mm thick stencil (description written from the drawing, a raster image in the PDF; dimensions in mm, in parentheses = reference). Two columns of 15 apertures each (1-15 left, 16-30 right), aperture size '30X (1.5)' by '30X (0.3)', pitch '30X (0.5)', corner radius '(R0.05) TYP', column pitch '(5.8)', 'SYMM' center lines.](img/0a3ab80d35c138cc4038b5758f6ff34d_img.jpg)\n\nDBT0030A example stencil design, scale 10X, based on 0.125 mm thick stencil (description written from the drawing, a raster image in the PDF; dimensions in mm, in parentheses = reference). Two columns of 15 apertures each (1-15 left, 16-30 right), aperture size '30X (1.5)' by '30X (0.3)', pitch '30X (0.5)', corner radius '(R0.05) TYP', column pitch '(5.8)', 'SYMM' center lines.\n\n",
+    "evidence": "PDF p83 (raster page): the AI text gave the right column 16 apertures and called the pin labels 'part numbers'; 15 apertures per column are drawn. Rewritten from the drawing; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p83-dbt30-stencil-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 83,
+    "old": "{82}------------------------------------------------\n\n",
+    "new": "{82}------------------------------------------------\n\n### EXAMPLE STENCIL DESIGN\n\n**DBT0030A**\n\n**TSSOP - 1.2 mm max height**\n\nSMALL OUTLINE PACKAGE\n\n",
+    "evidence": "PDF p83 (raster) prints the page title 'EXAMPLE STENCIL DESIGN / DBT0030A / TSSOP - 1.2 mm max height / SMALL OUTLINE PACKAGE'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p84-dbt38-outline-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 84,
+    "old": "![Engineering drawing: Dimensioned mechanical drawing of a component with top, side, and detail views.](img/64cda8ce20067bc360ce2f3a5c9352b7_img.jpg)\n\nThe engineering drawing shows a component with a top view, a side view, and a detail view. The top view shows a rectangular body with 19 pins on the left and 20 pins on the right. The pin 1 index area is highlighted. Dimensions include 6.55 TYP (6.25), 38, 2X 9, 19, 4.45, and 4.35. The side view shows the component's height and the seating plane. Detail A shows a cross-section of the component's end with dimensions 0.25, 0.15, 0.05, 0.75, 0.50, and 0°-8°.\n\n",
+    "new": "![DBT0038A package outline (description written from the drawing; dimensions in mm as printed; SCALE 2.000). Top view: 38-lead TSSOP, pins 1-19 down the left side and 20-38 up the right side (pin 38 top right), hatched 'PIN 1 INDEX AREA' at the upper-left corner; lead span '6.55/6.25 TYP', body length '9.75/9.65 NOTE 3', body width '4.45/4.35 NOTE 4', pitch '38 X 0.5', span between end leads '2X 9', lead width '38 X 0.23/0.17' with positional tolerance '0.1 Ⓜ C A B'; datums A and B. End view: '1.2 MAX' height, 'SEATING PLANE' datum C, coplanarity '0.1 C'. Side view: lead thickness '(0.15) TYP', 'SEE DETAIL A'. Detail A (TYPICAL): lead angle '0°-8°', 'GAGE PLANE' at 0.25, foot length '0.75/0.50', standoff '0.15/0.05'.](img/64cda8ce20067bc360ce2f3a5c9352b7_img.jpg)\n\nDBT0038A package outline (description written from the drawing; dimensions in mm as printed; SCALE 2.000). Top view: 38-lead TSSOP, pins 1-19 down the left side and 20-38 up the right side (pin 38 top right), hatched 'PIN 1 INDEX AREA' at the upper-left corner; lead span '6.55/6.25 TYP', body length '9.75/9.65 NOTE 3', body width '4.45/4.35 NOTE 4', pitch '38 X 0.5', span between end leads '2X 9', lead width '38 X 0.23/0.17' with positional tolerance '0.1 Ⓜ C A B'; datums A and B. End view: '1.2 MAX' height, 'SEATING PLANE' datum C, coplanarity '0.1 C'. Side view: lead thickness '(0.15) TYP', 'SEE DETAIL A'. Detail A (TYPICAL): lead angle '0°-8°', 'GAGE PLANE' at 0.25, foot length '0.75/0.50', standoff '0.15/0.05'.\n\n",
+    "evidence": "PDF p84 DBT0038A package outline (110 dpi render, PyMuPDF words): the AI text gave '19 pins on the left and 20 pins on the right' (19 per side are drawn) and '6.55 TYP (6.25)'; rewritten from the drawing. The printed label list below it is kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p84-dbt38-ai-caption-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 84,
+    "old": "4220221/A 05/2020\n\nEngineering drawing: Dimensioned mechanical drawing of a component with top, side, and detail views.\n\n",
+    "new": "4220221/A 05/2020\n\n",
+    "evidence": "PDF p84: the 'Engineering drawing: Dimensioned mechanical drawing ...' line is AI caption text, not printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p84-dbt38-outline-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 84,
+    "old": "{83}------------------------------------------------\n\n",
+    "new": "{83}------------------------------------------------\n\n### PACKAGE OUTLINE\n\n**DBT0038A**\n\n**TSSOP - 1.2 mm max height**\n\nSMALL OUTLINE PACKAGE\n\n",
+    "evidence": "PDF p84 prints the page title 'PACKAGE OUTLINE / DBT0038A / TSSOP - 1.2 mm max height / SMALL OUTLINE PACKAGE'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p85-dbt38-land-pattern-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 85,
+    "old": "![Engineering drawing: Symmetrical component layout with dimensions and centerlines.](img/18d7d8de298d79e7bc87af5217f11203_img.jpg)\n\nThe diagram shows a symmetrical arrangement of two vertical columns of rectangular components. The left column has 19 components and the right column has 20 components. The centerline is labeled 'SYMM' with a centerline symbol. Dimensions include a width of 38 X (1.5), a height of 38 X (0.3), a height of 38 X (0.5), a total height of 1, and a horizontal distance of (5.8). A tolerance of (R0.05) TYP is indicated.\n\nDimensions and labels:\n\n- Width: 38 X (1.5)\n- Height: 38 X (0.3)\n- Height: 38 X (0.5)\n- Total Height: 1\n- Horizontal Distance: (5.8)\n- Symmetry: SYMM\n- Tolerance: (R0.05) TYP\n- Component Counts: 19 (left), 20 (right)\n\nEngineering drawing: Symmetrical component layout with dimensions and centerlines.\n\nLAND PATTERN EXAMPLE  \nEXPOSED METAL SHOWN  \nSCALE: 10X\n\n![Technical illustration: Solder mask details for non-solder mask defined and solder mask defined packages.](img/86bd357c573c9696393f5bde4d4cce4f_img.jpg)\n\nThe diagram illustrates two solder mask details:\n\n- Non-Solder Mask Defined (Preferred):** Shows a metal pad with an exposed metal center. The solder mask opening is defined by a non-solder mask, with a 0.05 MAX ALL AROUND clearance.\n- Solder Mask Defined:** Shows a metal pad with an exposed metal center. The solder mask opening is defined by a solder mask, with a 0.05 MIN ALL AROUND clearance.\n\nLabels include: SOLDER MASK OPENING, METAL, EXPOSED METAL, METAL UNDER SOLDER MASK, 0.05 MAX ALL AROUND, 0.05 MIN ALL AROUND, NON-SOLDER MASK DEFINED (PREFERRED), and SOLDER MASK DEFINED.\n\n**SOLDER MASK DETAILS**\n\nTechnical illustration: Solder mask details for non-solder mask defined and solder mask defined packages.\n\n",
+    "new": "![DBT0038A example board land pattern, exposed metal shown, scale 10X (description written from the drawing; dimensions in mm, in parentheses = reference). Two columns of 19 pads each (1-19 left, top to bottom; 20-38 right, bottom to top), pad size '38 X (1.5)' by '38 X (0.3)', pitch '38 X (0.5)', corner radius '(R0.05) TYP', column pitch '(5.8)' between pad centers, 'SYMM' center lines.](img/18d7d8de298d79e7bc87af5217f11203_img.jpg)\n\nDBT0038A example board land pattern, exposed metal shown, scale 10X (description written from the drawing; dimensions in mm, in parentheses = reference). Two columns of 19 pads each (1-19 left, top to bottom; 20-38 right, bottom to top), pad size '38 X (1.5)' by '38 X (0.3)', pitch '38 X (0.5)', corner radius '(R0.05) TYP', column pitch '(5.8)' between pad centers, 'SYMM' center lines.\n\nLAND PATTERN EXAMPLE  \nEXPOSED METAL SHOWN  \nSCALE: 10X\n\n![Solder mask details (description written from the drawing): 'NON-SOLDER MASK DEFINED (PREFERRED)': solder mask opening 0.05 MAX ALL AROUND the metal pad (labels SOLDER MASK OPENING, METAL, EXPOSED METAL); 'SOLDER MASK DEFINED': solder mask opening 0.05 MIN ALL AROUND inside the metal (labels METAL UNDER SOLDER MASK, SOLDER MASK OPENING, EXPOSED METAL).](img/86bd357c573c9696393f5bde4d4cce4f_img.jpg)\n\nSolder mask details (description written from the drawing): 'NON-SOLDER MASK DEFINED (PREFERRED)': solder mask opening 0.05 MAX ALL AROUND the metal pad (labels SOLDER MASK OPENING, METAL, EXPOSED METAL); 'SOLDER MASK DEFINED': solder mask opening 0.05 MIN ALL AROUND inside the metal (labels METAL UNDER SOLDER MASK, SOLDER MASK OPENING, EXPOSED METAL).\n\n",
+    "evidence": "PDF p85 DBT0038A example board layout: the AI text counted 19 pads on the left and 20 on the right (19 per column are drawn) and called the pin-1 label 'Total Height: 1'; rewritten from the drawing. Duplicate bold 'SOLDER MASK DETAILS' and AI captions removed (title printed once, kept).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p85-dbt38-board-layout-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 85,
+    "old": "{84}------------------------------------------------\n\n",
+    "new": "{84}------------------------------------------------\n\n### EXAMPLE BOARD LAYOUT\n\n**DBT0038A**\n\n**TSSOP - 1.2 mm max height**\n\nSMALL OUTLINE PACKAGE\n\n",
+    "evidence": "PDF p85 prints the page title 'EXAMPLE BOARD LAYOUT / DBT0038A / TSSOP - 1.2 mm max height / SMALL OUTLINE PACKAGE'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p86-dbt38-stencil-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 86,
+    "old": "![Engineering drawing: Dimensioned mechanical drawing of two symmetrical column arrays with rectangular elements.](img/1c79f31a718d63814feb28ab46f64f19_img.jpg)\n\nThe diagram shows two vertical columns of rectangular elements, each 38 units wide. The left column has 19 elements and the right column has 20 elements. Dimensions include 38 X (1.5) for the top element, 38 X (0.3) for the second, and 38 X (0.5) for the third. Symmetry lines are indicated with 'SYMM' and a centerline. The overall width between the columns is (5.8).\n\nDimensions and labels:\n\n- 38 X (1.5)\n- 1\n- 38 X (0.3)\n- 38 X (0.5)\n- SYMM (vertical)\n- 38\n- SYMM (horizontal)\n- 19\n- 20\n- (5.8)\n- (R0.05) TYP\n\nEngineering drawing: Dimensioned mechanical drawing of two symmetrical column arrays with rectangular elements.\n\n",
+    "new": "![DBT0038A example stencil design, scale 10X, based on 0.125 mm thick stencil (description written from the drawing; dimensions in mm, in parentheses = reference). Two columns of 19 apertures each (1-19 left, 20-38 right), aperture size '38 X (1.5)' by '38 X (0.3)', pitch '38 X (0.5)', corner radius '(R0.05) TYP', column pitch '(5.8)', 'SYMM' center lines.](img/1c79f31a718d63814feb28ab46f64f19_img.jpg)\n\nDBT0038A example stencil design, scale 10X, based on 0.125 mm thick stencil (description written from the drawing; dimensions in mm, in parentheses = reference). Two columns of 19 apertures each (1-19 left, 20-38 right), aperture size '38 X (1.5)' by '38 X (0.3)', pitch '38 X (0.5)', corner radius '(R0.05) TYP', column pitch '(5.8)', 'SYMM' center lines.\n\n",
+    "evidence": "PDF p86 DBT0038A example stencil design: the AI text said each column is '38 units wide', counted 20 elements in the right column (19 per column are drawn) and attached the dimensions to 'the top/second/third element'; rewritten from the drawing. AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p86-dbt38-stencil-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 86,
+    "old": "{85}------------------------------------------------\n\n",
+    "new": "{85}------------------------------------------------\n\n### EXAMPLE STENCIL DESIGN\n\n**DBT0038A**\n\n**TSSOP - 1.2 mm max height**\n\nSMALL OUTLINE PACKAGE\n\n",
+    "evidence": "PDF p86 prints the page title 'EXAMPLE STENCIL DESIGN / DBT0038A / TSSOP - 1.2 mm max height / SMALL OUTLINE PACKAGE'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
