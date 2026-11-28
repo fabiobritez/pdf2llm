@@ -1,0 +1,36 @@
+{
+ "tables": 9,
+ "rows": 126,
+ "ok": 106,
+ "loose": 16,
+ "issues": [
+  {
+   "line": 940,
+   "page": 24,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "0x12|RegDebounceConfig|0x00|7:3|Unused"
+  },
+  {
+   "line": 1160,
+   "page": 29,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "0x1F|RegMisc|0x00|7|LED Driver mode for Bank B ‘s fading capable IOs (IO15-12) 0: Linear 1: Logarithmic"
+  },
+  {
+   "line": 1173,
+   "page": 30,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "0x22|RegDebounceConfig|0x00|7:3|Unused"
+  },
+  {
+   "line": 1177,
+   "page": 30,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "0x25|RegKeyConfig1|0x00|7|Reserved"
+  }
+ ]
+}
