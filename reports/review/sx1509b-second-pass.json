@@ -287,6 +287,112 @@
       "repo_error_hunks": [],
       "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
       "evidence": "Both timing figures, all five registers and static/single-shot conditions agree. Figure 14 IOffX is above zero; independent Figure 15 polarity is reversed and several register names misread."
+    },
+    {
+      "page": 19,
+      "status": "reviewed",
+      "differences": 28,
+      "datalab_error_hunks": [
+        "p19-01",
+        "p19-03",
+        "p19-05",
+        "p19-15",
+        "p19-24"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Both LED timing figures agree with repo, including printed RegData(x) minimum-duration label. Independent descriptions reverse active-low behavior. All 208 Lin/Log cells equal PDF numeric words grouped by y and ordered by x."
+    },
+    {
+      "page": 20,
+      "status": "reviewed",
+      "differences": 11,
+      "datalab_error_hunks": [
+        "p20-07",
+        "p20-10"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All 304 continuation Lin/Log cells equal PDF words by geometry. Plot log curve rises steeply at high end; independent description reverses this and adds read-off values. Synchronization/tutorial prose matches."
+    },
+    {
+      "page": 21,
+      "status": "reviewed",
+      "differences": 1,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All seven tutorial continuation steps and register names agree."
+    },
+    {
+      "page": 22,
+      "status": "reviewed",
+      "differences": 2,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All 47 register rows checked: addresses, exact names/descriptions, all defaults and output-default footnote agree."
+    },
+    {
+      "page": 23,
+      "status": "reviewed",
+      "differences": 23,
+      "datalab_error_hunks": [
+        "p23-14",
+        "p23-15",
+        "p23-16",
+        "p23-17",
+        "p23-23"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All registers, bit subfields, edge encodings and level-shifter pairs agree. Printed occured preserved; fOSCOUT denominator exponent includes (RegClock[3:0]-1). Datalab silently corrects errata and loses exponent grouping."
+    },
+    {
+      "page": 24,
+      "status": "reviewed",
+      "differences": 3,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All RegMisc bits, debounce/scan encodings, RegKeyData example and TOn/Off/TRise formula cases agree; literal This bit is can only be reset retained."
+    },
+    {
+      "page": 25,
+      "status": "reviewed",
+      "differences": 5,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "TFall cases, RegHighInput limits 3.6/1.2 and 5.5/1.65 V, reset write sequence and always-reads-zero all agree."
+    },
+    {
+      "page": 26,
+      "status": "reviewed",
+      "differences": 2,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All 57 register overview rows checked against image and word coordinates: addresses 0x00-0x38, descriptions/bank ranges and defaults agree."
+    },
+    {
+      "page": 27,
+      "status": "reviewed",
+      "differences": 10,
+      "datalab_error_hunks": [
+        "p27-01",
+        "p27-03",
+        "p27-04",
+        "p27-05",
+        "p27-06",
+        "p27-07",
+        "p27-08",
+        "p27-09",
+        "p27-10"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All 53 continuation register rows agree through 0x7F. Independent output corrupts header names, displaces category headings and moves final RegTest2 cells into footer text."
     }
   ]
 }
