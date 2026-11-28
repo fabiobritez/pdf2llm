@@ -33235,5 +33235,33 @@
       "pdf-word-geometry"
     ],
     "severity": "low"
+  },
+  {
+    "id": "m24c64-p28-second-pass-write-cycle-dimension-endpoint",
+    "file": "output/m24c64/m24c64.md",
+    "page": 28,
+    "old": "then t<sub>W</sub> (Write cycle) from the Stop condition to the next Start condition, during which SCL is shown dotted; the Start condition follows t<sub>CHDL</sub> after SCL is high.",
+    "new": "then t<sub>W</sub> (Write cycle) from the Stop condition to the SCL rising edge preceding the next Start condition, with a dotted continuation in SCL during this interval; t<sub>CHDL</sub> runs from that SCL rising edge to the Start condition.",
+    "evidence": "PDF p28 Figure 17 middle waveform, checked at 240 dpi: right endpoint of tW is the solid vertical line at the SCL rising edge, before the dashed Start condition line. The separate tCHDL dimension spans from this edge to Start.",
+    "sources": [
+      "codex-second-pass",
+      "pdf-render-visual",
+      "pdf-word-geometry"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p29-second-pass-outline-table-reference",
+    "file": "output/m24c64/m24c64.md",
+    "page": 29,
+    "old": "dimension letters of Table 16 and the tolerance frames",
+    "new": "dimension letters of Table 21 and the tolerance frames",
+    "evidence": "PDF p29 Figure 18 is the WLCSP4 outline; its mechanical data are Table 21 on p30, while Table 16 is the unrelated DC characteristics table. Corrected the generated alt text reference.",
+    "sources": [
+      "codex-second-pass",
+      "pdf-render-visual",
+      "pdf-word-geometry"
+    ],
+    "severity": "low"
   }
 ]

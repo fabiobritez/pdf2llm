@@ -154,6 +154,36 @@
       "render_viewed": true,
       "text_and_words_extracted": true,
       "result": "Table 19 all timing limits, alternate symbols, WC bars (setup barred, hold unbarred as printed), shared microsecond unit and seven notes checked; match."
+    },
+    {
+      "page": 26,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 20 timing MIN/MAX, symbols, notes and shared units checked; match."
+    },
+    {
+      "page": 27,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Both resistor plots and SDA pull-up/capacitor circuits checked; marked 30 pF/4 kohm point is explicit, no estimated-value tables remain."
+    },
+    {
+      "page": 28,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "All AC waveform labels checked; corrected tW endpoint in description to SCL rising edge preceding Start (240 dpi crop confirms)."
+    },
+    {
+      "page": 29,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Outline dimensions and datum frames checked; corrected generated alt reference Table 16 to Table 21."
+    },
+    {
+      "page": 30,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 21 all mm/inch cells and doubled note numbering checked; footprint 0.400 pitch and diameter 0.160 match."
     }
   ]
 }
