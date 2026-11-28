@@ -31678,5 +31678,142 @@
       "pdf-image"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p36-rwb-outline-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 36,
+    "old": "The engineering drawing shows the Pin 1 Index Area and the component layout with dimensions and tolerances.\n\n**Pin 1 Index Area:**\n\n- A square area with a hatched top-left corner.\n- Dimensions: 1.65, 1.55, 1.65, 1.55.\n- Reference callouts: B, A.\n\n**Component Layout (Top View):**\n\n- Dimensions: 2X 1.2, 6X 0.4, 2X 0.4, 4X 0.6, 12X 0.25, 8X 0.4, 12.\n- Symmetry: SYMM.\n- Reference callouts: C, 0.05 C.\n\n**Component Layout (Side View):**\n\n- Dimensions: 0.05, 0.00, (0.13) TYP.\n\n**Tolerance Table:**\n\n|          |         |   |   |   |\n|----------|---------|---|---|---|\n| $\\oplus$ | 0.07(M) | C | B | A |\n|          | 0.05(M) | C |   |   |",
+    "new": "The drawing shows the RWB0012A X2QFN package outline (description written from the drawing; dimensions in mm).\n\n- Top view: square body 1.65 / 1.55 by 1.65 / 1.55 (datums B and A), with the dotted PIN 1 INDEX AREA in the upper-left corner.\n- Side view: height 0.4 MAX, profile tolerance 0.05 C to the SEATING PLANE (datum C).\n- Bottom view: terminals 3-6 along the top edge (3 at the left), 2 and 1 on the left side (1 lower, with a chamfered corner), 7 and 8 on the right side (7 upper) and 12-9 along the bottom edge (12 at the left); SYMM centerlines in both directions. 2X 1.2 (boxed) between the terminal 3 and terminal 6 centerlines, pitch 6X 0.4 (boxed), 2X 0.4 (boxed) between the terminal 2 and terminal 1 centerlines. Terminal length 8X 0.4 / 0.2 (top and bottom rows) and 4X 0.6 / 0.4 (side terminals 1, 2, 7, 8), terminal width 12X 0.25 / 0.15, position tolerance 0.07 Ⓜ C B A and 0.05 Ⓜ C.\n- End view: standoff 0.05 / 0.00, (0.13) TYP terminal thickness.",
+    "evidence": "PDF p36 RWB0012A outline: the AI text only listed dimension numbers without meaning ('Dimensions: 1.65, 1.55, 1.65, 1.55', '2X 1.2, 6X 0.4, ... 12'), omitted the 0.4 MAX height and the terminal numbering, and put the 0.05 C profile under the top view. Rewritten from the drawing and the PDF text layer.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p36-rwb-outline-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 36,
+    "old": "![Engineering drawing: Pin 1 index area and component layout with dimensions and tolerances.](img/",
+    "new": "![Engineering drawing: RWB0012A X2QFN package outline, top, side, bottom and end views.](img/",
+    "evidence": "PDF p36: alt text aligned with the description rewritten from the drawing.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p36-rwb-outline-alt-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 36,
+    "old": "\n\nEngineering drawing: Pin 1 index area and component layout with dimensions and tolerances.\n\n",
+    "new": "\n\nEngineering drawing: RWB0012A X2QFN package outline, top, side, bottom and end views.\n\n",
+    "evidence": "PDF p36: repeated alt line aligned with the corrected alt text.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p37-rwb-example-board-layout-title-block",
+    "file": "output/txb0604/txb0604.md",
+    "page": 37,
+    "old": "{36}------------------------------------------------\n\n",
+    "new": "{36}------------------------------------------------\n\n#### EXAMPLE BOARD LAYOUT\n\nRWB0012A\n\nX2QFN - 0.4 mm max height\n\nPLASTIC QUAD FLATPACK - NO LEAD\n\n",
+    "evidence": "PDF p37: the page title block 'EXAMPLE BOARD LAYOUT / RWB0012A / X2QFN - 0.4 mm max height / PLASTIC QUAD FLATPACK - NO LEAD' was missing from the md (as on the other package pages, added like the earlier title-block fixes).",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p37-rwb-land-pattern-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 37,
+    "old": "The diagram shows a top-down layout of rectangular components, each with a rounded top and bottom. The components are arranged in a grid-like pattern. Dimensions are provided for the spacing between components and the overall size. Symmetry markers (SYMM) are indicated for the horizontal and vertical axes.\n\nDimensions and labels:\n\n- Top width: (1.3)\n- Top row spacing: 6X (0.4)\n- Top row components: 12, 9\n- Left row spacing: 4X (0.7)\n- Left row components: 1, 2\n- Right row components: 8, 7\n- Right row spacing: 2X (0.4)\n- Bottom row spacing: 8X (0.5)\n- Bottom row components: 3, 6\n- Bottom width: 12X (0.2)\n- Overall height: (1.5)\n- Symmetry markers: SYMM (horizontal and vertical axes)\n- Radius: (R0.05) TYP\n\nThe components are numbered 1 through 12. The top row has 12 and 9, the left row has 1 and 2, the right row has 8 and 7, and the bottom row has 3 and 6.",
+    "new": "LAND PATTERN EXAMPLE, EXPOSED METAL SHOWN, SCALE:30X (description written from the drawing; dimensions in mm). Twelve pads with rounded corners ((R0.05) TYP): pads 12-9 in the top row (12 at the left), 1 (upper) and 2 (lower) on the left side, 8 (upper) and 7 (lower) on the right side, and 3-6 in the bottom row (3 at the left); SYMM centerlines in both directions. (1.3) between the pad 12 and pad 9 centerlines, pitch 6X (0.4), side-pad length 4X (0.7), 2X (0.4) between the pad 1 and pad 2 centerlines, top/bottom-row pad length 8X (0.5), pad width 12X (0.2), (1.5) between the top-row and bottom-row pad centerlines.",
+    "evidence": "PDF p37 RWB0012A land pattern: the AI list placed the pads wrongly ('top row components: 12, 9', 'bottom row components: 3, 6' as if only two per row), called 12X (0.2) the 'bottom width', (1.5) the 'overall height' and 8X (0.5) a 'bottom row spacing'. The drawing has four pads per top/bottom row and two per side, 8X (0.5) top/bottom pad length, 4X (0.7) side pad length, 12X (0.2) pad width, 6X (0.4) and 2X (0.4) spacings, (1.3) and (1.5) center distances. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p37-rwb-land-pattern-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 37,
+    "old": "![Engineering drawing: Component layout with dimensions and symmetry markers.](img/",
+    "new": "![Engineering drawing: RWB0012A land pattern example, twelve pads with dimensions and symmetry lines.](img/",
+    "evidence": "PDF p37: alt text aligned with the description rewritten from the drawing.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p37-rwb-land-pattern-alt-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 37,
+    "old": "\n\nEngineering drawing: Component layout with dimensions and symmetry markers.\n\n",
+    "new": "\n\nEngineering drawing: RWB0012A land pattern example, twelve pads with dimensions and symmetry lines.\n\n",
+    "evidence": "PDF p37: repeated alt line aligned with the corrected alt text.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p37-solder-mask-details-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 37,
+    "old": "The diagram illustrates two methods for defining metal openings in a solder mask:\n\n- NON SOLDER MASK DEFINED (PREFERRED):** Shows a green solder mask opening with a blue metal opening inside it. The metal opening is labeled \"EXPOSED METAL\". A tolerance of \"0.05 MAX ALL AROUND\" is specified for the metal opening.\n- SOLDER MASK DEFINED:** Shows a green solder mask opening with a blue metal opening that extends slightly beyond the mask's edges. The metal opening is labeled \"EXPOSED METAL\". A tolerance of \"0.05 MIN ALL AROUND\" is specified for the metal opening.\n\nLabels include: METAL, EXPOSED METAL, SOLDER MASK OPENING, SOLDER MASK OPENING, METAL UNDER SOLDER MASK, and tolerance dimensions.",
+    "new": "SOLDER MASK DETAILS (description written from the drawing). NON SOLDER MASK DEFINED (PREFERRED), left: the METAL pad (blue outline, EXPOSED METAL) lies inside a larger SOLDER MASK OPENING (green outline), with a gap of 0.05 MAX ALL AROUND. SOLDER MASK DEFINED, right: the SOLDER MASK OPENING (green outline, EXPOSED METAL inside) lies within the larger metal pad, drawn dashed as METAL UNDER SOLDER MASK, with an overlap of 0.05 MIN ALL AROUND.",
+    "evidence": "PDF p37 SOLDER MASK DETAILS: the AI text said the SMD metal opening 'extends slightly beyond the mask's edges' and gave 0.05 MIN as a metal-opening tolerance, with broken '**' markup. In the drawing the green outline is the solder mask opening and the blue outline the metal (dashed where under the mask). Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p38-rwb-stencil-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 38,
+    "old": "The diagram shows a symmetrical arrangement of 12 rounded rectangular elements, numbered 1 through 12, arranged in a 3x4 grid. The elements are outlined in red with a blue inner border. Dimensional annotations include:\n\n- (1.3) is the width of the top row.\n- 6X (0.4) is the spacing between the top row elements.\n- 4X (0.67) is the spacing between the top and middle rows.\n- 2X (0.4) is the spacing between the middle and bottom rows.\n- 8X (0.5) is the height of the middle and bottom row elements.\n- 12X (0.2) is the width of the bottom row elements.\n- (1.5) is the total height of the layout.\n- SYMM  $\\frac{\\text{C}}{\\text{C}}$  indicates symmetry across the vertical centerline.\n- SYMM  $\\frac{\\text{C}}{\\text{C}}$  indicates symmetry across the horizontal centerline.\n- (R0.05) TYP indicates a typical corner radius.\n\nMETAL is indicated for the bottom row elements.",
+    "new": "SOLDER PASTE EXAMPLE, BASED ON 0.1 mm THICK STENCIL, SCALE:50X (description written from the drawing; dimensions in mm). Twelve stencil apertures (red outlines, rounded corners (R0.05) TYP) in the land-pattern arrangement: 12-9 in the top row (12 at the left), 1 (upper) and 2 (lower) on the left side, 8 (upper) and 7 (lower) on the right side, 3-6 in the bottom row (3 at the left); SYMM centerlines in both directions. The side apertures 1, 2, 7 and 8 are slightly smaller than their pads, whose metal outline (blue, 8X METAL) shows at the ends (PADS 1,2,7 & 8: 96% PRINTED SOLDER COVERAGE BY AREA). (1.3) between the aperture 12 and aperture 9 centerlines, pitch 6X (0.4), side-aperture length 4X (0.67), 2X (0.4) between the aperture 1 and aperture 2 centerlines, top/bottom-row aperture length 8X (0.5), width 12X (0.2), (1.5) between the top-row and bottom-row centerlines.",
+    "evidence": "PDF p38 RWB0012A stencil: the AI list called 4X (0.67) 'the spacing between the top and middle rows' (it is the side-aperture length), 2X (0.4) a row spacing, 12X (0.2) 'the width of the bottom row elements' only, wrote the centerline symbol as a LaTeX fraction 'C over C' and said METAL is 'indicated for the bottom row' (the 8X METAL callout is on the side pads 1, 2, 7, 8). Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p38-rwb-stencil-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 38,
+    "old": "![Engineering drawing: Symmetrical layout of rectangular elements with dimensional annotations.](img/",
+    "new": "![Engineering drawing: RWB0012A solder paste stencil example, twelve apertures with dimensions and symmetry lines.](img/",
+    "evidence": "PDF p38: alt text aligned with the description rewritten from the drawing.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p38-rwb-stencil-alt-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 38,
+    "old": "\n\nEngineering drawing: Symmetrical layout of rectangular elements with dimensional annotations.\n\n",
+    "new": "\n\nEngineering drawing: RWB0012A solder paste stencil example, twelve apertures with dimensions and symmetry lines.\n\n",
+    "evidence": "PDF p38: repeated alt line aligned with the corrected alt text.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
   }
 ]
