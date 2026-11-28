@@ -30599,5 +30599,96 @@
       "pdftotext"
     ],
     "severity": "low"
+  },
+  {
+    "id": "sx1509b-p10-fig3-fosc-temp-description",
+    "file": "output/sx1509b/sx1509b.md",
+    "page": 10,
+    "old": "![Graph titled 'Fosc vs.Temperature (VDDM = 3.6V)'. Y-axis Fosc (MHz) from 1.3 to 2.5, x-axis Temp (°C) from -50 to 90. One nearly straight curve decreases slowly with temperature, from just above 2.1 at the cold end to just above 1.9 at the hot end. Read values from the image/PDF.](img/2492e4d9d79ec57c9a2ebc0b5276e4ca_img.png)\n\nGraph titled 'Fosc vs.Temperature (VDDM = 3.6V)'. Y-axis Fosc (MHz) from 1.3 to 2.5, x-axis Temp (°C) from -50 to 90. One nearly straight curve decreases slowly with temperature, from just above 2.1 at the cold end to just above 1.9 at the hot end. Read values from the image/PDF.\n",
+    "new": "![Graph titled 'Fosc vs.Temperature (VDDM = 3.6V)'. Y-axis Fosc (MHz) from 1.3 to 2.5, x-axis Temp (°C) from -50 to 90. One nearly straight curve without markers decreases slowly as temperature rises. Read values from the image/PDF.](img/2492e4d9d79ec57c9a2ebc0b5276e4ca_img.png)\n\nGraph titled 'Fosc vs.Temperature (VDDM = 3.6V)'. Y-axis Fosc (MHz) from 1.3 to 2.5, x-axis Temp (°C) from -50 to 90. One nearly straight curve without markers decreases slowly as temperature rises. Read values from the image/PDF.\n",
+    "evidence": "PDF p10 Figure 3: the description quoted curve values read off the plot (e.g. Fosc 'just above 2.1'/'just above 1.9', VOL 'about 0.1', VOH 'between 3.4 and 3.45'); no values are printed on the curves. Rewritten with shape and markers only, as in the other reviews.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "sx1509b-p10-fig3-fosc-vddm-description",
+    "file": "output/sx1509b/sx1509b.md",
+    "page": 10,
+    "old": "![Graph titled 'Fosc vs. VDDM'. Y-axis Fosc (MHz) from 1.3 to 2.5, x-axis VDDM (V) from 1.3 to 3.5. One curve with diamond markers is almost flat just above 2.0, rising very slightly with VDDM. Read values from the image/PDF.](img/51c10b70bf517ac9cbf68a8f83119284_img.png)\n\nGraph titled 'Fosc vs. VDDM'. Y-axis Fosc (MHz) from 1.3 to 2.5, x-axis VDDM (V) from 1.3 to 3.5. One curve with diamond markers is almost flat just above 2.0, rising very slightly with VDDM. Read values from the image/PDF.\n",
+    "new": "![Graph titled 'Fosc vs. VDDM'. Y-axis Fosc (MHz) from 1.3 to 2.5, x-axis VDDM (V) from 1.3 to 3.5. One curve with diamond markers is almost flat, rising very slightly with VDDM. Read values from the image/PDF.](img/51c10b70bf517ac9cbf68a8f83119284_img.png)\n\nGraph titled 'Fosc vs. VDDM'. Y-axis Fosc (MHz) from 1.3 to 2.5, x-axis VDDM (V) from 1.3 to 3.5. One curve with diamond markers is almost flat, rising very slightly with VDDM. Read values from the image/PDF.\n",
+    "evidence": "PDF p10 Figure 3: the description quoted curve values read off the plot (e.g. Fosc 'just above 2.1'/'just above 1.9', VOL 'about 0.1', VOH 'between 3.4 and 3.45'); no values are printed on the curves. Rewritten with shape and markers only, as in the other reviews.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "sx1509b-p10-fig3-vol-iol-description",
+    "file": "output/sx1509b/sx1509b.md",
+    "page": 10,
+    "old": "![Graph titled 'VOL vs. IOL (VCCx = 3.6V, Temp 25C)'. Y-axis VOL (V) from 0 to 0.3, x-axis IOL (mA) from 0 to 14. One curve with diamond markers rises almost linearly from near 0 at the lowest current to about 0.1 at the right edge. Read values from the image/PDF.](img/f1440e906deb1d3014b2b75bf85d2bda_img.png)\n\nGraph titled 'VOL vs. IOL (VCCx = 3.6V, Temp 25C)'. Y-axis VOL (V) from 0 to 0.3, x-axis IOL (mA) from 0 to 14. One curve with diamond markers rises almost linearly from near 0 at the lowest current to about 0.1 at the right edge. Read values from the image/PDF.\n",
+    "new": "![Graph titled 'VOL vs. IOL (VCCx = 3.6V, Temp 25C)'. Y-axis VOL (V) from 0 to 0.3, x-axis IOL (mA) from 0 to 14. One curve with diamond markers rises almost linearly from near 0 at the lowest current to the right edge. Read values from the image/PDF.](img/f1440e906deb1d3014b2b75bf85d2bda_img.png)\n\nGraph titled 'VOL vs. IOL (VCCx = 3.6V, Temp 25C)'. Y-axis VOL (V) from 0 to 0.3, x-axis IOL (mA) from 0 to 14. One curve with diamond markers rises almost linearly from near 0 at the lowest current to the right edge. Read values from the image/PDF.\n",
+    "evidence": "PDF p10 Figure 3: the description quoted curve values read off the plot (e.g. Fosc 'just above 2.1'/'just above 1.9', VOL 'about 0.1', VOH 'between 3.4 and 3.45'); no values are printed on the curves. Rewritten with shape and markers only, as in the other reviews.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "sx1509b-p10-fig3-vol-temp-description",
+    "file": "output/sx1509b/sx1509b.md",
+    "page": 10,
+    "old": "![Graph titled 'VOL vs.Temperature (VCCx = 3.6V, IOL = 15mA)'. Y-axis VOL (V) from 0 to 0.3, x-axis Temp (°C) from -50 to 90. One curve stays close to 0.1, rising slightly with temperature. Read values from the image/PDF.](img/5af741621c0aee646954459c9bd7a207_img.png)\n\nGraph titled 'VOL vs.Temperature (VCCx = 3.6V, IOL = 15mA)'. Y-axis VOL (V) from 0 to 0.3, x-axis Temp (°C) from -50 to 90. One curve stays close to 0.1, rising slightly with temperature. Read values from the image/PDF.\n",
+    "new": "![Graph titled 'VOL vs.Temperature (VCCx = 3.6V, IOL = 15mA)'. Y-axis VOL (V) from 0 to 0.3, x-axis Temp (°C) from -50 to 90. One curve without markers, in the lower part of the plot, rises slightly with temperature. Read values from the image/PDF.](img/5af741621c0aee646954459c9bd7a207_img.png)\n\nGraph titled 'VOL vs.Temperature (VCCx = 3.6V, IOL = 15mA)'. Y-axis VOL (V) from 0 to 0.3, x-axis Temp (°C) from -50 to 90. One curve without markers, in the lower part of the plot, rises slightly with temperature. Read values from the image/PDF.\n",
+    "evidence": "PDF p10 Figure 3: the description quoted curve values read off the plot (e.g. Fosc 'just above 2.1'/'just above 1.9', VOL 'about 0.1', VOH 'between 3.4 and 3.45'); no values are printed on the curves. Rewritten with shape and markers only, as in the other reviews.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "sx1509b-p10-fig3-voh-temp-description",
+    "file": "output/sx1509b/sx1509b.md",
+    "page": 10,
+    "old": "![Graph titled 'VOH vs. Temperature (VCCx = 3.6V, IOH = 8mA)'. Y-axis VOH (V) from 3.2 to 3.6, x-axis Temp (°C) from -50 to 90. One curve is nearly flat between 3.4 and 3.45, decreasing very slightly with temperature. Read values from the image/PDF.](img/908960202adcf40884b7b683cc43696c_img.png)\n\nGraph titled 'VOH vs. Temperature (VCCx = 3.6V, IOH = 8mA)'. Y-axis VOH (V) from 3.2 to 3.6, x-axis Temp (°C) from -50 to 90. One curve is nearly flat between 3.4 and 3.45, decreasing very slightly with temperature. Read values from the image/PDF.\n",
+    "new": "![Graph titled 'VOH vs. Temperature (VCCx = 3.6V, IOH = 8mA)'. Y-axis VOH (V) from 3.2 to 3.6, x-axis Temp (°C) from -50 to 90. One nearly flat curve without markers decreases very slightly with temperature. Read values from the image/PDF.](img/908960202adcf40884b7b683cc43696c_img.png)\n\nGraph titled 'VOH vs. Temperature (VCCx = 3.6V, IOH = 8mA)'. Y-axis VOH (V) from 3.2 to 3.6, x-axis Temp (°C) from -50 to 90. One nearly flat curve without markers decreases very slightly with temperature. Read values from the image/PDF.\n",
+    "evidence": "PDF p10 Figure 3: the description quoted curve values read off the plot (e.g. Fosc 'just above 2.1'/'just above 1.9', VOL 'about 0.1', VOH 'between 3.4 and 3.45'); no values are printed on the curves. Rewritten with shape and markers only, as in the other reviews.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "sx1509b-p13-fig8-description-overbar-same-as-alt",
+    "file": "output/sx1509b/sx1509b.md",
+    "page": 13,
+    "old": "the R/<span style=\"text-decoration: overline;\">W</span> bit 0, ACK From Slave A; then the register byte",
+    "new": "the R/W bit (W with an overbar) 0, ACK From Slave A; then the register byte",
+    "evidence": "PDF p13 Figure 8: the label is R/W with an overbar on W. The paragraph after the image repeated the alt text except for an HTML overline span; made identical to the alt text ('R/W bit (W with an overbar)'), as the description pattern requires.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "sx1509b-p18-fig15-fade-out-timing",
+    "file": "output/sx1509b/sx1509b.md",
+    "page": 18,
+    "old": "![LED driver static mode diagram (description written from the PDF drawing). RegData(X) is high, goes low, and later returns high. IOLED(X) level starts at the Off intensity(min) determined by register RegIOffX, rises in steps after RegData(X) goes low to the On intensity(max) determined by register RegIOnX (Fade in rate determined by register RegTRiseX), stays there, and after RegData(X) returns high falls in steps back to the off level (Fade out rate determined by register RegTFallX).](img/444e27c7be7550051609c6b5b709fe3d_img.png)\n\nLED driver static mode diagram (description written from the PDF drawing). RegData(X) is high, goes low, and later returns high. IOLED(X) level starts at the Off intensity(min) determined by register RegIOffX, rises in steps after RegData(X) goes low to the On intensity(max) determined by register RegIOnX (Fade in rate determined by register RegTRiseX), stays there, and after RegData(X) returns high falls in steps back to the off level (Fade out rate determined by register RegTFallX).\n",
+    "new": "![LED driver static mode diagram (description written from the PDF drawing). RegData(X) is high, goes low, and later returns high. IOLED(X) level starts at the Off intensity(min) determined by register RegIOffX, rises in steps after RegData(X) goes low to the On intensity(max) determined by register RegIOnX (Fade in rate determined by register RegTRiseX), stays there, and falls in steps back to the off level, the last step ending where RegData(X) returns high (Fade out rate determined by register RegTFallX).](img/444e27c7be7550051609c6b5b709fe3d_img.png)\n\nLED driver static mode diagram (description written from the PDF drawing). RegData(X) is high, goes low, and later returns high. IOLED(X) level starts at the Off intensity(min) determined by register RegIOffX, rises in steps after RegData(X) goes low to the On intensity(max) determined by register RegIOnX (Fade in rate determined by register RegTRiseX), stays there, and falls in steps back to the off level, the last step ending where RegData(X) returns high (Fade out rate determined by register RegTFallX).\n",
+    "evidence": "PDF p18 Figure 15: the IOLED(X) fade-out staircase starts before RegData(X) returns high and its last step ends at that edge; the description said the level falls 'after RegData(X) returns high'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
   }
 ]
