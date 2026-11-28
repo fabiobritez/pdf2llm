@@ -33515,5 +33515,691 @@
       "pymupdf-word-positions"
     ],
     "severity": "high"
+  },
+  {
+    "id": "ads7953-p18-fig1-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 18,
+    "old": "![Timing diagram: Timing diagram of analog I/P settling and acquisition phases across frames.](img/9b9d2abd741ed4bafe7f78f89961c663_img.jpg)\n\nThe diagram illustrates the timing of signals ( $\\overline{CS}$ , SCLK, SDO, SDI, MUX, Acquisition, Conversion, GPO, and GPI) during Frame n and Frame n + 1.\n\n**Frame n:**\n\n- $\\overline{CS}$ : High during the start of the frame.\n- SCLK: Clock cycles 1 through 16.\n- SDO: Top 4 Bit, 12-Bit Conversion Result.\n- SDI: 16-Bit I/P Word.\n- MUX: Mux Chan Change, Analog I/P Settling After Chan Change.\n- Acquisition: Starts at clock 1, ends at clock 16.\n- Conversion: Starts at clock 1, ends at clock 16.\n- GPO: Data Written (through SDI) in Frame n - 1.\n- GPI: Latched in on  $\\overline{CS}$  falling edge.\n\n**Frame n + 1:**\n\n- $\\overline{CS}$ : High during the start of the frame.\n- SCLK: Clock cycles 1 through 16.\n- SDO: Top 4 Bit, 12-Bit Conversion Result.\n- SDI: 16-Bit I/P Word.\n- MUX: Mux Chan Change, Analog I/P Settling After Chan Change.\n- Acquisition: Sampling Instance.\n- Conversion: Conversion Phase  $t_{\\text{conv}}$ .\n- GPO: Data Written (through SDI) in Frame n.\n- GPI: Latched in on  $\\overline{CS}$  falling edge.\n\nKey parameters shown:\n\n- Acquisition Phase  $t_{\\text{acq}}$\n- Conversion Phase  $t_{\\text{conv}}$\n\nNote: GPI status is latched in on  $\\overline{CS}$  falling edge and transferred to SDO frame n.\n\nTiming diagram: Timing diagram of analog I/P settling and acquisition phases across frames.\n",
+    "new": "![Device operation timing diagram (description written from the drawing) over two frames, Frame n and Frame n + 1, each starting at a falling edge of CS. CS is high before each frame, goes low at the start of the frame and stays low past the 16th SCLK. SCLK shows cycles 1 to 16 in each frame (dashed clock outside the frame). SDO carries 'Top 4 Bit' followed by '12-Bit Conversion Result'; SDI carries the '16-Bit I/P Word', both ending after SCLK 16. MUX: a 'Mux Chan Change' arrow early in the frame, followed by 'Analog I/P Settling After Chan Change' that extends into the next frame. Acquisition goes low at the CS falling edge and high again after about SCLK 13; the interval from there to the next CS falling edge ('Sampling Instance') is the 'Acquisition Phase tacq'. Conversion goes high at the CS falling edge and low at the 16th SCLK falling edge ('Conversion Phase' in Frame n, 'Conversion Phase tcnv' in Frame n + 1). GPO shows 'Data Written (through SDI) in Frame n – 1' during Frame n and 'Data Written (through SDI) in Frame n' during Frame n + 1. GPI: a note says 'GPI status is latched in on CS falling edge and transferred to SDO frame n'.](img/9b9d2abd741ed4bafe7f78f89961c663_img.jpg)\n\nDevice operation timing diagram (description written from the drawing) over two frames, Frame n and Frame n + 1, each starting at a falling edge of CS. CS is high before each frame, goes low at the start of the frame and stays low past the 16th SCLK. SCLK shows cycles 1 to 16 in each frame (dashed clock outside the frame). SDO carries 'Top 4 Bit' followed by '12-Bit Conversion Result'; SDI carries the '16-Bit I/P Word', both ending after SCLK 16. MUX: a 'Mux Chan Change' arrow early in the frame, followed by 'Analog I/P Settling After Chan Change' that extends into the next frame. Acquisition goes low at the CS falling edge and high again after about SCLK 13; the interval from there to the next CS falling edge ('Sampling Instance') is the 'Acquisition Phase tacq'. Conversion goes high at the CS falling edge and low at the 16th SCLK falling edge ('Conversion Phase' in Frame n, 'Conversion Phase tcnv' in Frame n + 1). GPO shows 'Data Written (through SDI) in Frame n – 1' during Frame n and 'Data Written (through SDI) in Frame n' during Frame n + 1. GPI: a note says 'GPI status is latched in on $\\overline{CS}$ falling edge and transferred to SDO frame n'.\n",
+    "evidence": "PDF p18 Figure 1 (130 dpi render): the AI text said CS is high at the start of the frame, acquisition and conversion both run from clock 1 to 16 and labeled the conversion phase t_conv; the drawing shows CS low for the frame, acquisition high from about SCLK 13 to the next CS falling edge (tacq), conversion high from CS falling to the 16th SCLK falling edge, printed 'tcnv'. Description rewritten from the drawing; AI caption line removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p18-fig2-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 18,
+    "old": "![Timing diagram for SPI communication showing CS, SCLK, SDO, and SDI signals.](img/8592a32c2fdf17c1e562f0ba6b7e8e1a_img.jpg)\n\nThe diagram illustrates the timing diagram for SPI communication, showing four signals:  $\\overline{CS}$ , SCLK, SDO, and SDI. The  $\\overline{CS}$  signal is high during the first frame and low during the second frame. The SCLK signal is a clock pulse with 16 cycles per frame, labeled 1 through 16. The SDO signal transmits data bits from DO-15 to DO-0 (MSB to LSB). The SDI signal receives data bits from DI-15 to DI-0. Key timing parameters are indicated:  $t_{su1}$ ,  $t_{w1}$ ,  $t_{d1}$ ,  $t_{h1}$ ,  $t_{d2}$ ,  $t_{d3}$ ,  $t_{su2}$ ,  $t_q$ , and  $t_{h2}$ . The throughput of a single frame is  $1/t$ .",
+    "new": "![Serial interface timing diagram (description written from the drawing) for one frame. The frame starts at the falling edge of CS (marked 'a'); '1/t Throughput (Single Frame)' spans from this edge to the next CS falling edge. tsu1 runs from the CS falling edge to the first SCLK rising edge, and td1 from the CS falling edge to DO-15 valid on SDO. SCLK shows cycles 1 to 16 (dashed don't-care clocks before and after the frame). SDO shifts out DO-15, DO-14, DO-13, DO-12, DO-11 (MSB), DO-10 (MSB-1) ... DO-2 (LSB+2), DO-1 (LSB+1), DO-0 (LSB), each bit changing after an SCLK falling edge: th1 is the hold time from the SCLK falling edge and td2 the delay to the next bit. td3 runs from the 16th SCLK falling edge to SDO 3-state, and tq from SDO 3-state to the next CS falling edge. SDI carries DI-15 ... DI-0, with setup time tsu2 before and hold time th2 after the SCLK rising edge. CS returns high after the 16th clock; tw1 is the CS high time.](img/8592a32c2fdf17c1e562f0ba6b7e8e1a_img.jpg)\n\nSerial interface timing diagram (description written from the drawing) for one frame. The frame starts at the falling edge of CS (marked 'a'); '1/t Throughput (Single Frame)' spans from this edge to the next CS falling edge. tsu1 runs from the CS falling edge to the first SCLK rising edge, and td1 from the CS falling edge to DO-15 valid on SDO. SCLK shows cycles 1 to 16 (dashed don't-care clocks before and after the frame). SDO shifts out DO-15, DO-14, DO-13, DO-12, DO-11 (MSB), DO-10 (MSB-1) ... DO-2 (LSB+2), DO-1 (LSB+1), DO-0 (LSB), each bit changing after an SCLK falling edge: th1 is the hold time from the SCLK falling edge and td2 the delay to the next bit. td3 runs from the 16th SCLK falling edge to SDO 3-state, and tq from SDO 3-state to the next CS falling edge. SDI carries DI-15 ... DI-0, with setup time tsu2 before and hold time th2 after the SCLK rising edge. CS returns high after the 16th clock; tw1 is the CS high time.",
+    "evidence": "PDF p18 Figure 2: the AI text said CS is 'high during the first frame and low during the second frame'; the drawing shows one frame with CS low for 16 SCLK cycles and the timing parameters tsu1, td1, th1, td2, td3, tsu2, th2, tq, tw1 at the edges described. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p18-fig2-ai-caption-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 18,
+    "old": "$t_{h2}$\n\nTiming diagram for SPI communication showing CS, SCLK, SDO, and SDI signals.\n\n**Figure 2.",
+    "new": "$t_{h2}$\n\n**Figure 2.",
+    "evidence": "PDF p18: 'Timing diagram for SPI communication showing CS, SCLK, SDO, and SDI signals.' is AI caption text, not printed; the printed caption is Figure 2.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p19-fig3-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 19,
+    "old": "![Timing diagram for SPI communication showing CS, SCLK, SDO, and SDI signals.](img/10781f43062bf3e9601a1e086710556c_img.jpg)\n\nThe diagram illustrates the timing diagram for SPI communication, showing four signals:  $\\overline{CS}$ ,  $SCLK$ ,  $SDO$ , and  $SDI$ . The  $\\overline{CS}$  signal is high during the first frame and low during the second frame. The  $SCLK$  signal is a clock pulse with 16 cycles per frame, labeled 1 through 16. The  $SDO$  signal is a data bus with 16 bits per frame, labeled  $DO_{15}$  through  $DO_0$ . The  $SDI$  signal is a data bus with 16 bits per frame, labeled  $DI_{15}$  through  $DI_0$ . Key timing parameters are indicated:  $t_{su1}$ ,  $t_{w1}$ ,  $t_{d1}$ ,  $t_{h1}$ ,  $t_{d2}$ ,  $t_{d3}$ ,  $t_{su2}$ ,  $t_q$ , and  $t_{h2}$ . The throughput of a single frame is denoted as  $1/t$ .",
+    "new": "![Serial interface timing diagram (description written from the drawing) for one frame, drawn like Figure 2. The frame starts at the falling edge of CS (marked 'a'); '1/t Throughput (Single Frame)' spans from this edge to the next CS falling edge. tsu1 runs from the CS falling edge to the first SCLK rising edge and td1 from the CS falling edge to DO-15 valid; th1 and td2 are the hold and delay times from SCLK falling edges; tsu2 and th2 are the SDI setup and hold times around the SCLK rising edge; td3 runs from the 16th SCLK falling edge to SDO 3-state, tq from SDO 3-state to the next CS falling edge, and tw1 is the CS high time. SCLK cycles 1-6, 14, 15, 16 are drawn. SDO: DO-15, DO-14, DO-13, DO-12, DO-11 (MSB), DO-10 (MSB-1) ... DO-2 (LSB), DO-1, DO-0. SDI: DI-15 ... DI-10 ... DI-2, DI-1, DI-0.](img/10781f43062bf3e9601a1e086710556c_img.jpg)\n\nSerial interface timing diagram (description written from the drawing) for one frame, drawn like Figure 2. The frame starts at the falling edge of CS (marked 'a'); '1/t Throughput (Single Frame)' spans from this edge to the next CS falling edge. tsu1 runs from the CS falling edge to the first SCLK rising edge and td1 from the CS falling edge to DO-15 valid; th1 and td2 are the hold and delay times from SCLK falling edges; tsu2 and th2 are the SDI setup and hold times around the SCLK rising edge; td3 runs from the 16th SCLK falling edge to SDO 3-state, tq from SDO 3-state to the next CS falling edge, and tw1 is the CS high time. SCLK cycles 1-6, 14, 15, 16 are drawn. SDO: DO-15, DO-14, DO-13, DO-12, DO-11 (MSB), DO-10 (MSB-1) ... DO-2 (LSB), DO-1, DO-0. SDI: DI-15 ... DI-10 ... DI-2, DI-1, DI-0.",
+    "evidence": "PDF p19 Figure 3 (120 dpi render): the AI text said CS is 'high during the first frame and low during the second frame'; the drawing shows one frame with CS low for 16 SCLK cycles, the same timing parameters as Figure 2 and DO-2 labeled LSB. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p19-fig4-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 19,
+    "old": "Timing parameters:  $t_{su1}$ ,  $t_{w1}$ ,  $t_{d1}$ ,  $t_{h1}$ ,  $t_{d2}$ ,  $t_{d3}$ ,  $t_{su2}$ ,  $t_q$ ,  $t_{h2}$\n\nTiming diagram for SPI communication showing CS, SCLK, SDO, and SDI signals.\n\n**Figure 3. Serial Interface Timing Diagram for 10-Bit Devices (ADS7954/55/56/57)**\n\n![Timing diagram for SPI communication showing CS, SCLK, SDO, and SDI signals.](img/a734898ce18e972938949637c32a34f4_img.jpg)\n\nThe diagram illustrates the timing for SPI communication, showing four signals:  $\\overline{CS}$ , SCLK, SDO, and SDI. The  $\\overline{CS}$  signal is active high. The SCLK signal is a clock with 16 cycles, numbered 1 to 16. The SDO signal is the data output, and the SDI signal is the data input. The diagram includes the following timing parameters:\n\n- $t_{su1}$ : Setup time for SCLK.\n- $t_{w1}$ : Width of the  $\\overline{CS}$  signal.\n- $t_{d1}$ : Setup time for SDO.\n- $t_{h1}$ : Hold time for SDO.\n- $t_{d2}$ : Setup time for SDI.\n- $t_{d3}$ : Setup time for SCLK.\n- $t_{su2}$ : Setup time for SDI.\n- $t_{q}$ : Data hold time for SDO.\n- $t_{h2}$ : Hold time for SDI.\n\nThe SDO signal contains data bits from DO-15 to DO-0, and the SDI signal contains data bits from DI-15 to DI-0. The SCLK signal is divided into two groups of 8 bits each, with the first group containing bits 1 to 8 and the second group containing bits 12 to 16.\n\nTiming diagram for SPI communication showing CS, SCLK, SDO, and SDI signals.\n\n",
+    "new": "Timing parameters:  $t_{su1}$ ,  $t_{w1}$ ,  $t_{d1}$ ,  $t_{h1}$ ,  $t_{d2}$ ,  $t_{d3}$ ,  $t_{su2}$ ,  $t_q$ ,  $t_{h2}$\n\n**Figure 3. Serial Interface Timing Diagram for 10-Bit Devices (ADS7954/55/56/57)**\n\n![Serial interface timing diagram (description written from the drawing) for one frame, drawn like Figure 2. The frame starts at the falling edge of CS (marked 'a'); '1/t Throughput (Single Frame)' spans from this edge to the next CS falling edge. tsu1 runs from the CS falling edge to the first SCLK rising edge and td1 from the CS falling edge to DO-15 valid; th1 and td2 are the hold and delay times from SCLK falling edges; tsu2 and th2 are the SDI setup and hold times around the SCLK rising edge; td3 runs from the 16th SCLK falling edge to SDO 3-state, tq from SDO 3-state to the next CS falling edge, and tw1 is the CS high time. SCLK cycles 1-6, 12, 13 and 16 are drawn. SDO: DO-15, DO-14, DO-13, DO-12, DO-11 (MSB), DO-10 (MSB-1) ... DO-4 (LSB), DO-3 ... DO-0. SDI: DI-15 ... DI-10 ... DI-4, DI-3 ... DI-0.](img/a734898ce18e972938949637c32a34f4_img.jpg)\n\nSerial interface timing diagram (description written from the drawing) for one frame, drawn like Figure 2. The frame starts at the falling edge of CS (marked 'a'); '1/t Throughput (Single Frame)' spans from this edge to the next CS falling edge. tsu1 runs from the CS falling edge to the first SCLK rising edge and td1 from the CS falling edge to DO-15 valid; th1 and td2 are the hold and delay times from SCLK falling edges; tsu2 and th2 are the SDI setup and hold times around the SCLK rising edge; td3 runs from the 16th SCLK falling edge to SDO 3-state, tq from SDO 3-state to the next CS falling edge, and tw1 is the CS high time. SCLK cycles 1-6, 12, 13 and 16 are drawn. SDO: DO-15, DO-14, DO-13, DO-12, DO-11 (MSB), DO-10 (MSB-1) ... DO-4 (LSB), DO-3 ... DO-0. SDI: DI-15 ... DI-10 ... DI-4, DI-3 ... DI-0.\n\n",
+    "evidence": "PDF p19 Figure 4: the AI text called CS 'active high', gave wrong meanings for the timing parameters (td1 'setup time for SDO', tq 'data hold time for SDO') and invented 'two groups of 8 bits'; the drawing shows SCLK 1-6, 12, 13, 16, DO-4 labeled LSB, DI-4/DI-3. Rewritten from the drawing; the AI caption lines after Figures 3 and 4 removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p20-fig5-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 20,
+    "old": "![Line chart: Supply current versus supply voltage for fS = 1 MSPS and TA = 25°C.](img/c531b0e7e06671c980f2ed0d753d2fbc_img.jpg)\n\n$f_S = 1\\text{ MSPS,}$   \n $T_A = 25^\\circ\\text{C}$\n\n+VA - Supply Current - mA\n\n+VA - Supply Voltage - V\n\nThe graph shows a linear increase in supply current as supply voltage increases from 2.7 V to 5.5 V.\n\n| +VA - Supply Voltage - V | +VA - Supply Current - mA |\n|--------------------------|---------------------------|\n| 2.7                      | 1.5                       |\n| 3.4                      | 1.7                       |\n| 4.1                      | 1.9                       |\n| 4.8                      | 2.1                       |\n| 5.5                      | 2.3                       |\n\nLine chart: Supply current versus supply voltage for fS = 1 MSPS and TA = 25°C.\n\n",
+    "new": "![Supply current vs supply voltage, fS = 1 MSPS, TA = 25°C (description written from the graph)](img/c531b0e7e06671c980f2ed0d753d2fbc_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.4, 4.1, 4.8, 5.5), y-axis '+VA - Supply Current - mA' (1 to 3.5). Conditions printed: f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C. One curve rising almost linearly across the whole voltage range. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p20 Figure 5: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p20-fig6-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 20,
+    "old": "![Line chart: Supply current versus supply voltage at 25 degrees Celsius.](img/d6ef69cf73d5a878b050b2d7599e1816_img.jpg)\n\nLine chart showing +VA - Supply Current (mA) versus +VA - Supply Voltage (V) at  $T_A = 25^{\\circ}\\text{C}$ . The current increases from 1.0 mA at 2.7 V to 1.1 mA at 5.5 V.\n\n| +VA - Supply Voltage - V | +VA - Supply Current - mA |\n|--------------------------|---------------------------|\n| 2.7                      | 1.0                       |\n| 3.4                      | 1.01                      |\n| 4.1                      | 1.03                      |\n| 4.8                      | 1.05                      |\n| 5.5                      | 1.09                      |\n\nLine chart: Supply current versus supply voltage at 25 degrees Celsius.\n\n",
+    "new": "![Static supply current vs supply voltage, TA = 25°C (description written from the graph)](img/d6ef69cf73d5a878b050b2d7599e1816_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7 to 5.5), y-axis '+VA - Supply Current - mA' (0.9 to 1.5). Condition printed: T<sub>A</sub> = 25°C. One curve rising slowly across the range, slightly steeper at the high-voltage end. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p20 Figure 6: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p20-fig7-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 20,
+    "old": "![Line chart: Supply current versus free-air temperature for fS = 1 MSPS and VDD = 5.5 V.](img/9e424b8261c786a419e456b01fae29ff_img.jpg)\n\nLine chart showing +VA - Supply Current (mA) as a function of T<sub>A</sub> - Free-Air Temperature (°C). The current increases slightly with temperature from approximately 2.3 mA at -40°C to 2.35 mA at 125°C.\n\nf<sub>S</sub> = 1 MSPS,  \nV<sub>DD</sub> = 5.5 V\n\n| T<sub>A</sub> - Free-Air Temperature - °C | +VA - Supply Current - mA |\n|-------------------------------------------|---------------------------|\n| -40                                       | 2.30                      |\n| 15                                        | 2.32                      |\n| 70                                        | 2.34                      |\n| 125                                       | 2.36                      |\n\nLine chart: Supply current versus free-air temperature for fS = 1 MSPS and VDD = 5.5 V.\n\n",
+    "new": "![Supply current vs free-air temperature, fS = 1 MSPS, VDD = 5.5 V (description written from the graph)](img/9e424b8261c786a419e456b01fae29ff_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis '+VA - Supply Current - mA' (2 to 3.4). Conditions printed: f<sub>S</sub> = 1 MSPS, V<sub>DD</sub> = 5.5 V. One nearly flat curve rising very slightly with temperature. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p20 Figure 7: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p20-fig8-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 20,
+    "old": "![Line chart: +VA - Supply Current versus Free-Air Temperature at VDD = 5.5 V.](img/13a4a158a9595280857f51d81e23e776_img.jpg)\n\nLine chart showing the relationship between +VA - Supply Current (mA) and Free-Air Temperature (°C) for  $V_{DD} = 5.5\\text{ V}$ . The current increases monotonically with temperature, starting at approximately 1.077 mA at -40 °C and reaching approximately 1.111 mA at 125 °C.\n\n| Free-Air Temperature - °C | +VA - Supply Current - mA |\n|---------------------------|---------------------------|\n| -40                       | 1.077                     |\n| 15                        | 1.090                     |\n| 70                        | 1.101                     |\n| 125                       | 1.111                     |\n\nLine chart: +VA - Supply Current versus Free-Air Temperature at VDD = 5.5 V.\n\n",
+    "new": "![Static supply current vs free-air temperature, VDD = 5.5 V (description written from the graph)](img/13a4a158a9595280857f51d81e23e776_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis '+VA - Supply Current - mA' (1.07 to 1.115). Condition printed: V<sub>DD</sub> = 5.5 V. One curve rising monotonically across the range, steeper at low temperature and almost linear at higher temperature. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p20 Figure 8: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p20-fig9-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 20,
+    "old": "![Line chart: Supply current versus sample rate for +VA without powerdown.](img/39508ce039bf1bbfaa219081c60e1d7e_img.jpg)\n\nNo Powerdown,  \n $T_A = 25^{\\circ}\\text{C}$\n\n5 V\n\n2.7 V\n\n+VA - Supply Current - mA\n\n$f_s$  - Sample Rate - KSPS\n\nThe graph shows supply current in mA versus sample rate in KSPS. Two lines are plotted for 5 V and 2.7 V. Both lines show a positive linear relationship. The 5 V line starts at approximately 1.1 mA at 0 KSPS and reaches about 2.3 mA at 1000 KSPS. The 2.7 V line starts at approximately 1.05 mA at 0 KSPS and reaches about 1.55 mA at 1000 KSPS.\n\n| $f_s$ (KSPS) | 5 V (mA) | 2.7 V (mA) |\n|--------------|----------|------------|\n| 0            | 1.1      | 1.05       |\n| 200          | 1.3      | 1.15       |\n| 400          | 1.55     | 1.25       |\n| 600          | 1.8      | 1.35       |\n| 800          | 2.05     | 1.45       |\n| 1000         | 2.3      | 1.55       |\n\nLine chart: Supply current versus sample rate for +VA without powerdown.\n\n",
+    "new": "![Supply current vs sample rate, no powerdown, 5 V and 2.7 V (description written from the graph)](img/39508ce039bf1bbfaa219081c60e1d7e_img.jpg)\n\nLine graph: x-axis 'f<sub>S</sub> - Sample Rate - KSPS' (0 to 1000), y-axis '+VA - Supply Current - mA' (0 to 2.5). Conditions printed: No Powerdown, T<sub>A</sub> = 25°C. Two straight rising lines with a nonzero current at 0 KSPS: the 5 V line is the upper and steeper one, the 2.7 V line the lower one. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p20 Figure 9: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p20-fig10-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 20,
+    "old": "![Line chart: +VA - Supply Current versus fS - Sample Rate for 5 V and 2.7 V.](img/4f68ae4ccf77eb47a6d132e51c2c94cb_img.jpg)\n\nWith Powerdown,  \n $T_A = 25^\\circ\\text{C}$\n\n5 V\n\n2.7 V\n\n+VA - Supply Current - mA\n\n$f_S$  - Sample Rate - KSPS\n\nThe graph shows two linear relationships starting from the origin (0, 0). The 5 V line has a steeper slope than the 2.7 V line.\n\n| $f_S$ - Sample Rate - KSPS | 5 V (mA) | 2.7 V (mA) |\n|----------------------------|----------|------------|\n| 0                          | 0        | 0          |\n| 100                        | ~0.4     | ~0.25      |\n| 200                        | ~0.8     | ~0.5       |\n| 300                        | ~1.2     | ~0.75      |\n| 400                        | ~1.6     | ~1.0       |\n| 500                        | ~2.3     | ~1.4       |\n\nLine chart: +VA - Supply Current versus fS - Sample Rate for 5 V and 2.7 V.\n\n",
+    "new": "![Supply current vs sample rate, with powerdown, 5 V and 2.7 V (description written from the graph)](img/4f68ae4ccf77eb47a6d132e51c2c94cb_img.jpg)\n\nLine graph: x-axis 'f<sub>S</sub> - Sample Rate - KSPS' (0 to 500), y-axis '+VA - Supply Current - mA' (0 to 2.5). Conditions printed: With Powerdown, T<sub>A</sub> = 25°C. Two straight lines rising from the origin: 5 V is the steeper (upper) line, 2.7 V the lower one. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p20 Figure 10: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p21-fig11-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 21,
+    "old": "![Line chart: DNL - Differential Nonlinearity versus Supply Voltage.](img/bd4617f25d15430eb78c2d6d75a99dde_img.jpg)\n\nf<sub>S</sub> = 1 MSPS,  \nT<sub>A</sub> = 25°C\n\nDNL max\n\nDNL min\n\nDNL - Differential Nonlinearity - LSBs\n\n+VA - Supply Voltage - V\n\n1  \n0.8  \n0.6  \n0.4  \n0.2  \n0  \n-0.2  \n-0.4  \n-0.6  \n-0.8  \n-1\n\n2.7 3.2 3.7 4.2 4.7 5.2 5.5\n\nThe line chart shows the Differential Nonlinearity (DNL) in LSBs as a function of the supply voltage (+VA) in volts. The DNL is relatively constant across the supply voltage range, with a maximum value of approximately 0.45 LSBs and a minimum value of approximately -0.40 LSBs.\n\n| +VA - Supply Voltage - V | DNL max (LSBs) | DNL min (LSBs) |\n|--------------------------|----------------|----------------|\n| 2.7                      | 0.45           | -0.40          |\n| 3.2                      | 0.45           | -0.40          |\n| 3.7                      | 0.45           | -0.40          |\n| 4.2                      | 0.45           | -0.40          |\n| 4.7                      | 0.45           | -0.40          |\n| 5.2                      | 0.45           | -0.40          |\n| 5.5                      | 0.45           | -0.40          |\n\nLine chart: DNL - Differential Nonlinearity versus Supply Voltage.\n\n",
+    "new": "![Differential nonlinearity vs supply voltage, DNL max and DNL min (description written from the graph)](img/bd4617f25d15430eb78c2d6d75a99dde_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.2, 3.7, 4.2, 4.7, 5.2, 5.5), y-axis 'DNL - Differential Nonlinearity - LSBs' (-1 to 1). Conditions printed: f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C. Two nearly flat curves: 'DNL max' in the upper half, 'DNL min' in the lower half, roughly symmetric about 0. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p21 Figure 11: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p21-fig12-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 21,
+    "old": "![Line chart: Integral Nonlinearity versus Supply Voltage.](img/47e75dc9e83054b2dac3df8bf3e57019_img.jpg)\n\nf<sub>S</sub> = 1 MSPS,  \nT<sub>A</sub> = 25°C\n\nINL max\n\nINL min\n\nINL - Integral Nonlinearity - LSBs\n\n+VA - Supply Voltage - V\n\nThe line chart shows Integral Nonlinearity (INL) in LSBs on the y-axis (ranging from -1 to 1) versus Supply Voltage (+VA) in V on the x-axis (ranging from 2.7 to 5.2). Two curves are plotted: 'INL max' (upper curve, ranging from approximately 0.4 to 0.5 LSBs) and 'INL min' (lower curve, ranging from approximately -0.4 to -0.45 LSBs). Both curves are relatively flat, indicating stable performance across the supply voltage range.\n\n| +VA - Supply Voltage - V | INL max (LSBs) | INL min (LSBs) |\n|--------------------------|----------------|----------------|\n| 2.7                      | 0.43           | -0.41          |\n| 3.2                      | 0.44           | -0.41          |\n| 3.7                      | 0.45           | -0.41          |\n| 4.2                      | 0.46           | -0.40          |\n| 4.7                      | 0.47           | -0.40          |\n| 5.2                      | 0.46           | -0.41          |\n\nLine chart: Integral Nonlinearity versus Supply Voltage.\n\n",
+    "new": "![Integral nonlinearity vs supply voltage, INL max and INL min (description written from the graph)](img/47e75dc9e83054b2dac3df8bf3e57019_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.2, 3.7, 4.2, 4.7, 5.2), y-axis 'INL - Integral Nonlinearity - LSBs' (-1 to 1). Conditions printed: f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C. Two nearly flat curves: 'INL max' in the upper half, 'INL min' in the lower half. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p21 Figure 12: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p21-fig13-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 21,
+    "old": "![Line chart: Differential Nonlinearity - LSBs versus Free-Air Temperature.](img/ec42effecdc5bce7bb2bf7a96c954845_img.jpg)\n\n+VA = 5 V,  \n+VBD = 5 V,  \nf<sub>S</sub> = 1 MSPS\n\nDNL max\n\nDNL min\n\nThe graph shows Differential Nonlinearity (DNL) in LSBs on the y-axis (ranging from -1 to 1) versus Free-Air Temperature (T<sub>A</sub>) in °C on the x-axis (ranging from -40 to 125). The DNL max curve starts at approximately 0.55 LSBs at -40 °C, decreases to about 0.45 LSBs at 15 °C, and then slightly increases to about 0.48 LSBs at 125 °C. The DNL min curve starts at approximately -0.55 LSBs at -40 °C, increases to about -0.45 LSBs at 15 °C, and then slightly decreases to about -0.48 LSBs at 125 °C. Both curves are relatively flat across the temperature range.\n\n| T<sub>A</sub> (°C) | DNL max (LSBs) | DNL min (LSBs) |\n|--------------------|----------------|----------------|\n| -40                | 0.55           | -0.55          |\n| 15                 | 0.45           | -0.45          |\n| 70                 | 0.48           | -0.48          |\n| 125                | 0.48           | -0.48          |\n\nLine chart: Differential Nonlinearity - LSBs versus Free-Air Temperature.\n\n",
+    "new": "![Differential nonlinearity vs free-air temperature, DNL max and DNL min (description written from the graph)](img/ec42effecdc5bce7bb2bf7a96c954845_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis 'DNL - Differential Nonlinearity - LSBs' (-1 to 1). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. 'DNL max' (upper curve) decreases slightly from -40°C and is then flat; 'DNL min' (lower curve) rises slightly from -40°C and is then flat; the two are roughly mirror images about 0. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p21 Figure 13: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p21-fig14-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 21,
+    "old": "![Line chart: Integral Nonlinearity versus Free-Air Temperature.](img/d7963aa42787a89916410bcc1a36900f_img.jpg)\n\n+VA = 5 V,  \n+VBD = 5 V,  \nf<sub>S</sub> = 1 MSPS\n\nINL max\n\nINL min\n\nINL - Integral Nonlinearity - LSBs\n\nT<sub>A</sub> - Free-Air Temperature - °C\n\nThe line chart shows Integral Nonlinearity (INL) in LSBs as a function of Free-Air Temperature (T<sub>A</sub>) in °C. The plot displays two curves: 'INL max' and 'INL min'. Both curves start at approximately -0.35 LSBs at -40 °C, decrease slightly to about -0.45 LSBs at 15 °C, and then remain relatively flat up to 125 °C. The 'INL max' curve is slightly higher than the 'INL min' curve throughout the temperature range.\n\n| T<sub>A</sub> (°C) | INL max (LSBs) | INL min (LSBs) |\n|--------------------|----------------|----------------|\n| -40                | -0.35          | -0.35          |\n| 15                 | -0.45          | -0.45          |\n| 70                 | -0.45          | -0.45          |\n| 125                | -0.45          | -0.45          |\n\nLine chart: Integral Nonlinearity versus Free-Air Temperature.\n\n",
+    "new": "![Integral nonlinearity vs free-air temperature, INL max and INL min (description written from the graph)](img/d7963aa42787a89916410bcc1a36900f_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis 'INL - Integral Nonlinearity - LSBs' (-1 to 1). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. 'INL max' is the upper curve (positive), decreasing slightly from -40°C and then flat; 'INL min' is the lower curve (negative), almost flat. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p21 Figure 14: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p21-fig15-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 21,
+    "old": "![Line chart: Offset error versus supply voltage.](img/063d21286736f82cb6e96a0d098304cf_img.jpg)\n\n+VBD = 1.8 V,  \nf<sub>S</sub> = 1 MSPS,  \nT<sub>A</sub> = 25°C\n\nOffset Error - LSBs\n\n+VA - Supply Voltage - V\n\nThe line chart shows the offset error in LSBs as a function of the supply voltage (+VA). The error starts at approximately 0.75 LSBs at 2.7 V and increases to about 1.05 LSBs at 5.5 V. The curve is relatively flat between 3.4 V and 4.1 V, then rises more steeply.\n\n| +VA - Supply Voltage - V | Offset Error - LSBs |\n|--------------------------|---------------------|\n| 2.7                      | 0.75                |\n| 3.4                      | 0.78                |\n| 4.1                      | 0.85                |\n| 4.8                      | 0.95                |\n| 5.5                      | 1.05                |\n\nLine chart: Offset error versus supply voltage.\n\n",
+    "new": "![Offset error vs supply voltage (description written from the graph)](img/063d21286736f82cb6e96a0d098304cf_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.4, 4.1, 4.8, 5.5), y-axis 'Offset Error - LSBs' (0 to 2). Conditions printed: +VBD = 1.8 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C. One curve, almost flat at low voltage and rising progressively faster toward 5.5 V. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p21 Figure 15: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p21-fig16-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 21,
+    "old": "![Line chart: Offset Error versus +VBD - Interace Supply - V.](img/3357cc5e045f3b4ab0b815fb44be68db_img.jpg)\n\n+VA = 5.5 V,  \nf<sub>S</sub> = 1 MSPS,  \nT<sub>A</sub> = 25°C\n\nOffset Error - LSBs\n\n+VBD - Interace Supply - V\n\nThe line chart shows the Offset Error in LSBs as a function of the +VBD - Interace Supply - V. The error remains relatively stable, fluctuating slightly between 1.0 and 1.2 LSBs across the supply voltage range from 1.8 V to 5.5 V.\n\n| +VBD - Interace Supply - V | Offset Error - LSBs |\n|----------------------------|---------------------|\n| 1.8                        | 1.05                |\n| 2.3                        | 1.08                |\n| 2.8                        | 1.10                |\n| 3.3                        | 1.12                |\n| 3.8                        | 1.13                |\n| 4.3                        | 1.08                |\n| 4.8                        | 1.05                |\n| 5.3                        | 1.10                |\n| 5.5                        | 1.18                |\n\nLine chart: Offset Error versus +VBD - Interace Supply - V.\n\n",
+    "new": "![Offset error vs interface supply voltage (description written from the graph)](img/3357cc5e045f3b4ab0b815fb44be68db_img.jpg)\n\nLine graph: x-axis '+VBD - Interace Supply - V' (as printed; 1.8, 2.3, 2.8, 3.3, 3.8, 4.3, 4.8, 5.3, 5.5), y-axis 'Offset Error - LSBs' (0 to 2). Conditions printed: +VA = 5.5 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C. One nearly flat curve with a shallow rise to about 3.3 V, a shallow dip around 4.3-4.8 V and a rise toward 5.5 V. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p21 Figure 16: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p22-fig17-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 22,
+    "old": "![Line chart: Gain Error versus +VA Supply Voltage.](img/f630450865788387c4821c6d5760c850_img.jpg)\n\n+VBD = 1.8 V,  \nf<sub>S</sub> = 1 MSPS,  \nT<sub>A</sub> = 25°C\n\nGain Error - LSBs\n\n+VA - Supply Voltage - V\n\nA line chart showing Gain Error in LSBs as a function of +VA Supply Voltage in V. The error increases from approximately -0.25 LSBs at 2.7 V to about 0.12 LSBs at 5.5 V.\n\n| +VA - Supply Voltage - V | Gain Error - LSBs |\n|--------------------------|-------------------|\n| 2.7                      | -0.25             |\n| 3.4                      | -0.18             |\n| 4.1                      | -0.10             |\n| 4.8                      | 0.00              |\n| 5.5                      | 0.12              |\n\nLine chart: Gain Error versus +VA Supply Voltage.\n\n",
+    "new": "![Gain error vs supply voltage (description written from the graph)](img/f630450865788387c4821c6d5760c850_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.4, 4.1, 4.8, 5.5), y-axis 'Gain Error - LSBs' (-1 to 1). Conditions printed: +VBD = 1.8 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C. One curve rising steadily from slightly negative at 2.7 V to slightly positive at 5.5 V, crossing 0 in the upper part of the range. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p22 Figure 17: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p22-fig18-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 22,
+    "old": "![Line chart: Gain Error versus +VBD - Interace Supply - V.](img/c7c1a2a04d07232ca372d3ea08fb19fc_img.jpg)\n\n+VA = 5.5 V,  \n $f_S$  = 1 MSPS,  \n $T_A$  = 25°C\n\nGain Error - LSBs\n\n+VBD - Interace Supply - V\n\nA line chart showing Gain Error in LSBs as a function of +VBD - Interace Supply - V. The error remains relatively stable, hovering around 0.1 to 0.2 LSBs across the supply voltage range from 1.8 V to 5.5 V.\n\n| +VBD - Interace Supply - V | Gain Error - LSBs |\n|----------------------------|-------------------|\n| 1.8                        | 0.1               |\n| 2.3                        | 0.12              |\n| 2.8                        | 0.15              |\n| 3.3                        | 0.18              |\n| 3.8                        | 0.19              |\n| 4.3                        | 0.17              |\n| 4.8                        | 0.15              |\n| 5.3                        | 0.14              |\n| 5.5                        | 0.13              |\n\nLine chart: Gain Error versus +VBD - Interace Supply - V.\n\n",
+    "new": "![Gain error vs interface supply voltage (description written from the graph)](img/c7c1a2a04d07232ca372d3ea08fb19fc_img.jpg)\n\nLine graph: x-axis '+VBD - Interace Supply - V' (as printed; 1.8, 2.3, 2.8, 3.3, 3.8, 4.3, 4.8, 5.3, 5.5), y-axis 'Gain Error - LSBs' (-1 to 1). Conditions printed: +VA = 5.5 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C. One nearly flat, slightly positive curve with a broad shallow maximum around 3.3-3.8 V. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p22 Figure 18: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p22-fig19-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 22,
+    "old": "![Line chart: Offset Error versus Free-Air Temperature.](img/85ad73d1c8ff59cd647b95f084937bc0_img.jpg)\n\n+VA = 5.5 V,  \n+VBD = 1.8 V,  \nf<sub>S</sub> = 1 MSPS\n\nOffset Error - LSBs\n\nT<sub>A</sub> - Free-Air Temperature - °C\n\nThe line chart shows Offset Error in LSBs on the y-axis (ranging from 0 to 2) versus Free-Air Temperature in °C on the x-axis (ranging from -40 to 125). The error starts at approximately 1.0 LSBs at -40 °C, peaks at about 1.05 LSBs at 15 °C, and then decreases to about 0.95 LSBs at 125 °C.\n\n| T<sub>A</sub> - Free-Air Temperature - °C | Offset Error - LSBs |\n|-------------------------------------------|---------------------|\n| -40                                       | 1.0                 |\n| 15                                        | 1.05                |\n| 70                                        | 1.0                 |\n| 125                                       | 0.95                |\n\nLine chart: Offset Error versus Free-Air Temperature.\n\n",
+    "new": "![Offset error vs free-air temperature (description written from the graph)](img/85ad73d1c8ff59cd647b95f084937bc0_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis 'Offset Error - LSBs' (0 to 2). Conditions printed: +VA = 5.5 V, +VBD = 1.8 V, f<sub>S</sub> = 1 MSPS. One curve rising slightly to a broad maximum near 15-30°C and then falling slowly toward 125°C. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p22 Figure 19: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p22-fig20-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 22,
+    "old": "![Line chart: Gain Error - LSBs versus Free-Air Temperature.](img/dfa5996d26746d4f6d19a24f4272c3fb_img.jpg)\n\n+VA = 5.5 V,  \n+VBD = 1.8 V,  \n $f_S = 1$  MSPS\n\nThe line chart shows Gain Error - LSBs on the y-axis (ranging from 0 to 1) versus Free-Air Temperature - °C on the x-axis (ranging from -40 to 125). The error starts at 0.4 LSBs at -40 °C, decreases to a minimum of approximately 0.1 LSBs at 15 °C, and then increases to 0.3 LSBs at 125 °C.\n\n| Free-Air Temperature - °C | Gain Error - LSBs |\n|---------------------------|-------------------|\n| -40                       | 0.4               |\n| 15                        | 0.1               |\n| 70                        | 0.15              |\n| 125                       | 0.3               |\n\nLine chart: Gain Error - LSBs versus Free-Air Temperature.\n\n",
+    "new": "![Gain error vs free-air temperature (description written from the graph)](img/dfa5996d26746d4f6d19a24f4272c3fb_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis 'Gain Error - LSBs' (0 to 1). Conditions printed: +VA = 5.5 V, +VBD = 1.8 V, f<sub>S</sub> = 1 MSPS. One U-shaped curve: falling from -40°C to a minimum a little above 15°C, then rising steadily toward 125°C. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p22 Figure 20: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p22-fig21-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 22,
+    "old": "![Line chart: SNR versus +VA supply voltage.](img/ddb844682aae27128b6dab421b23b81a_img.jpg)\n\nA line chart showing the Signal-to-Noise Ratio (SNR) in dB as a function of the +VA supply voltage in V. The chart shows a very flat line, indicating that the SNR is stable across the supply voltage range.\n\n**Parameters shown in the chart:**\n\n- +VBD = 3 V,\n- $i_S = 1$  MSPS,\n- $f_{IN} = 100$  kHz\n- $T_A = 25^\\circ C$\n\n| +VA - Supply Voltage - V | SNR - Signal-to-Noise Ratio - dB |\n|--------------------------|----------------------------------|\n| 2.7                      | 71.7                             |\n| 3.4                      | 71.7                             |\n| 4.1                      | 71.7                             |\n| 4.8                      | 71.7                             |\n| 5.5                      | 71.7                             |\n\nLine chart: SNR versus +VA supply voltage.\n\n",
+    "new": "![Signal-to-noise ratio vs supply voltage (description written from the graph)](img/ddb844682aae27128b6dab421b23b81a_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.4, 4.1, 4.8, 5.5), y-axis 'SNR - Signal-to-Noise Ratio - dB' (69 to 72). Conditions printed: +VBD = 3 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz, T<sub>A</sub> = 25°C. One flat curve near the top of the scale across the whole range. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p22 Figure 21: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p22-fig22-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 22,
+    "old": "![Line chart: SINAD versus +VA supply voltage.](img/8d9ec00f2607087695d2b26ff2231362_img.jpg)\n\nA line chart showing the Signal-to-Noise and Distortion (SINAD) in dB as a function of the +VA supply voltage in V. The chart shows a very flat line, indicating that the SINAD is stable across the supply voltage range.\n\n**Parameters shown in the chart:**\n\n- +VBD = 3 V,\n- $f_S$  = 1 MSPS,\n- $f_{IN}$  = 100 kHz\n- $T_A$  = 25°C\n\n| +VA - Supply Voltage - V | SINAD - Signal-to-Noise and Distortion - dB |\n|--------------------------|---------------------------------------------|\n| 2.7                      | 70.8                                        |\n| 3.4                      | 70.8                                        |\n| 4.1                      | 70.8                                        |\n| 4.8                      | 70.8                                        |\n| 5.5                      | 70.8                                        |\n\nLine chart: SINAD versus +VA supply voltage.\n\n",
+    "new": "![Signal-to-noise + distortion vs supply voltage (description written from the graph)](img/8d9ec00f2607087695d2b26ff2231362_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.4, 4.1, 4.8, 5.5), y-axis 'SINAD - Signal-to-Noise and Distortion - dB' (69 to 72). Conditions printed: +VBD = 3 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz, T<sub>A</sub> = 25°C. One flat curve across the whole range, slightly below the SNR curve of Figure 21. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p22 Figure 22: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p23-fig23-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 23,
+    "old": "![Line chart: THD - Total Harmonic Distortion versus +VA - Supply Voltage.](img/65a9654ccb3d0d452378b0f4c0c392f7_img.jpg)\n\n+VBD = 3 V,  \n $f_S = 1$  MSPS,  \n $f_{IN} = 100$  kHz  \n $T_A = 25^\\circ C$\n\nTHD - Total Harmonic Distortion -\n\n+VA - Supply Voltage - V\n\nThe line chart shows Total Harmonic Distortion (THD) on the y-axis (ranging from -90 to -80) versus Supply Voltage (+VA) on the x-axis (ranging from 2.7 to 5.5 V). The THD value increases slightly as the supply voltage increases, from approximately -83.3 at 2.7 V to -82.4 at 5.5 V.\n\n| +VA - Supply Voltage - V | THD - Total Harmonic Distortion - |\n|--------------------------|-----------------------------------|\n| 2.7                      | -83.3                             |\n| 3.4                      | -83.1                             |\n| 4.1                      | -82.9                             |\n| 4.8                      | -82.7                             |\n| 5.5                      | -82.4                             |\n\nLine chart: THD - Total Harmonic Distortion versus +VA - Supply Voltage.\n\n",
+    "new": "![Total harmonic distortion vs supply voltage (description written from the graph)](img/65a9654ccb3d0d452378b0f4c0c392f7_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.4, 4.1, 4.8, 5.5), y-axis 'THD - Total Harmonic Distortion -' (unit not printed in the label; -90 to -80). Conditions printed: +VBD = 3 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz, T<sub>A</sub> = 25°C. One curve near the top of the scale rising slowly and almost linearly (less negative) with supply voltage. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p23 Figure 23: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p23-fig24-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 23,
+    "old": "![Line chart: Spurious Free Dynamic Range versus +VA supply voltage.](img/ebb257e664fc85a1eb4d6534842794bb_img.jpg)\n\n+VBD = 3 V,  \n $f_s$  = 1 MSPS,  \n $f_{IN}$  = 100 kHz  \n $T_A$  = 25°C\n\nThe line chart shows the Spurious Free Dynamic Range (SFDR) in dB as a function of the +VA supply voltage in V. The SFDR remains relatively constant at approximately 84.5 dB across the supply voltage range from 2.7 V to 5.5 V.\n\n| +VA - Supply Voltage - V | SFDR - Spurious Free Dynamic Range - dB |\n|--------------------------|-----------------------------------------|\n| 2.7                      | 84.5                                    |\n| 3.4                      | 84.5                                    |\n| 4.1                      | 84.6                                    |\n| 4.8                      | 84.6                                    |\n| 5.5                      | 84.3                                    |\n\nLine chart: Spurious Free Dynamic Range versus +VA supply voltage.\n\n",
+    "new": "![Spurious free dynamic range vs supply voltage (description written from the graph)](img/ebb257e664fc85a1eb4d6534842794bb_img.jpg)\n\nLine graph: x-axis '+VA - Supply Voltage - V' (2.7, 3.4, 4.1, 4.8, 5.5), y-axis 'SFDR - Spurious Free Dynamic Range - dB' (80 to 90). Conditions printed: +VBD = 3 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz, T<sub>A</sub> = 25°C. One almost flat curve across the range, dipping slightly at 5.5 V. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p23 Figure 24: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p23-fig25-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 23,
+    "old": "![Line chart: SNR versus free-air temperature for specified power and frequency parameters.](img/4a0acd64a680ef89f832de06989e2544_img.jpg)\n\nLine chart showing SNR (Signal-to-Noise Ratio) in dB as a function of free-air temperature ( $T_A$ ) in °C. The curve starts at approximately 71.6 dB at -40 °C, peaks at about 71.8 dB at 15 °C, and then decreases to about 71.2 dB at 125 °C.\n\nParameters specified in the chart:\n\n- +VA = 5 V\n- +VBD = 3 V\n- $f_S$  = 1 MSPS\n- $f_{IN}$  = 100 kHz\n\n| $T_A$ (°C) | SNR (dB) |\n|------------|----------|\n| -40        | 71.6     |\n| 15         | 71.8     |\n| 70         | 71.5     |\n| 125        | 71.2     |\n\nLine chart: SNR versus free-air temperature for specified power and frequency parameters.\n\n",
+    "new": "![Signal-to-noise ratio vs free-air temperature (description written from the graph)](img/4a0acd64a680ef89f832de06989e2544_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis 'SNR - Signal-to-Noise Ratio - dB' (69 to 72). Conditions printed: +VA = 5 V, +VBD = 3 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz. One curve rising slightly from -40°C to a broad maximum near 15°C and then falling steadily toward 125°C. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p23 Figure 25: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p23-fig26-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 23,
+    "old": "![Line chart: SINAD versus free-air temperature.](img/7978d5099076a93ea7969446444502f8_img.jpg)\n\n+VA = 5 V  \n+VBD = 3 V,  \n $f_S = 1$  MSPS,  \n $f_{IN} = 100$  kHz\n\nSINAD - Signal-to-Noise and Distortion - dB\n\nT<sub>A</sub> - Free-Air Temperature - °C\n\nThe line chart shows SINAD (Signal-to-Noise and Distortion in dB) on the y-axis (ranging from 69 to 72) versus Free-Air Temperature (T<sub>A</sub> in °C) on the x-axis (ranging from -40 to 125). The curve starts at approximately 70.8 dB at -40 °C, peaks at approximately 71.0 dB at 15 °C, and then decreases to approximately 70.4 dB at 125 °C.\n\n| T<sub>A</sub> (°C) | SINAD (dB) |\n|--------------------|------------|\n| -40                | 70.8       |\n| 15                 | 71.0       |\n| 70                 | 70.7       |\n| 125                | 70.4       |\n\nLine chart: SINAD versus free-air temperature.\n\n",
+    "new": "![Signal-to-noise + distortion vs free-air temperature (description written from the graph)](img/7978d5099076a93ea7969446444502f8_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis 'SINAD - Signal-to-Noise and Distortion - dB' (69 to 72). Conditions printed: +VA = 5 V, +VBD = 3 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz. One curve with the same shape as Figure 25, slightly lower: a broad maximum near 15°C and a steady fall toward 125°C. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p23 Figure 26: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p23-fig27-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 23,
+    "old": "![Line chart: Total harmonic distortion versus free-air temperature.](img/d2dc2b36f329aa2f40404059f0d62bc5_img.jpg)\n\n+VA = 5 V  \n+VBD = 3 V,  \n $f_s$  = 1 MSPS,  \n $f_{IN}$  = 100 kHz\n\nThe graph shows Total Harmonic Distortion (THD) in dB on the y-axis (ranging from -90 to -80) versus Free-Air Temperature ( $T_A$ ) in °C on the x-axis (ranging from -40 to 125). A single line plot shows that THD remains relatively constant, slightly increasing from approximately -83 dB at -40 °C to about -82.5 dB at 125 °C.\n\n| $T_A$ (°C) | THD (dB) |\n|------------|----------|\n| -40        | -83.0    |\n| 15         | -82.8    |\n| 70         | -82.5    |\n| 125        | -82.3    |\n\nLine chart: Total harmonic distortion versus free-air temperature.\n\n",
+    "new": "![Total harmonic distortion vs free-air temperature (description written from the graph)](img/d2dc2b36f329aa2f40404059f0d62bc5_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis 'THD - Total Harmonic Distortion - dB' (-90 to -80). Conditions printed: +VA = 5 V, +VBD = 3 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz. One curve near the top of the scale rising slowly and almost linearly (less negative) with temperature. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p23 Figure 27: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p23-fig28-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 23,
+    "old": "![Line chart: SFDR versus free-air temperature for a 1 MSPS ADC.](img/1eb90b008f94e16c717b8f98b8f95e0e_img.jpg)\n\n+VA = 5 V  \n+VBD = 3 V,  \n $f_S = 1$  MSPS,  \n $f_{IN} = 100$  kHz\n\nThe graph shows the Spurious Free Dynamic Range (SFDR) in dB as a function of Free-Air Temperature ( $T_A$ ) in °C. The curve starts at approximately 33.5 dB at -40 °C, rises to a peak of about 44.5 dB at 15 °C, and then decreases to about 33.5 dB at 125 °C.\n\n| $T_A$ (°C) | SFDR (dB) |\n|------------|-----------|\n| -40        | 33.5      |\n| 15         | 44.5      |\n| 70         | 41.5      |\n| 125        | 33.5      |\n\nLine chart: SFDR versus free-air temperature for a 1 MSPS ADC.\n\n",
+    "new": "![Spurious free dynamic range vs free-air temperature (description written from the graph)](img/1eb90b008f94e16c717b8f98b8f95e0e_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40, 15, 70, 125), y-axis 'SFDR - Spurious Free Dynamic Range - dB' (80 to 90). Conditions printed: +VA = 5 V, +VBD = 3 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz. One curve rising from -40°C to a broad maximum around 15-30°C and then falling slowly toward 125°C. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p23 Figure 28: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p24-fig29-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 24,
+    "old": "![Line chart: SNR versus input frequency for MFO shorted to AINP.](img/a1a474be12b8992842992294b1d18592_img.jpg)\n\nA line graph showing the Signal-to-Noise Ratio (SNR) in dB as a function of the Input Frequency in KHz. The graph shows a slight decrease in SNR as the frequency increases from 10 to 150 KHz.\n\n+VA = 5 V  \n+VBD = 3 V,  \n $f_S = 1$  MSPS,  \n $T_A = 25^\\circ\\text{C}$ ,  \nMXO Shorted to AINP\n\n| Input Frequency (KHz) | SNR (dB) |\n|-----------------------|----------|\n| 10                    | 72.2     |\n| 30                    | 71.9     |\n| 50                    | 71.8     |\n| 70                    | 71.7     |\n| 90                    | 71.5     |\n| 110                   | 71.4     |\n| 130                   | 71.3     |\n| 150                   | 71.2     |\n\nLine chart: SNR versus input frequency for MFO shorted to AINP.\n\n",
+    "new": "![Signal-to-noise ratio vs input frequency, MXO shorted to AINP (description written from the graph)](img/a1a474be12b8992842992294b1d18592_img.jpg)\n\nLine graph: x-axis 'f<sub>IN</sub> - Input Frequency - KHz' (10, 30, 50, 70, 90, 110, 130, 150), y-axis 'SNR - Signal-to-Noise Ratio - dB' (69 to 73). Conditions printed: +VA = 5 V, +VBD = 3 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C, MXO Shorted to AINP. One curve falling steeply over the first few kHz and then decreasing slowly and steadily toward 150 kHz. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p24 Figure 29: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p24-fig30-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 24,
+    "old": "![Line chart: SINAD versus input frequency for MXO shorted to AINP.](img/ab6316c825b60543e705763f0ba8edf7_img.jpg)\n\n+VA = 5 V  \n+VBD = 3 V,  \n $f_S = 1$  MSPS,  \n $T_A = 25^\\circ\\text{C}$ ,  \nMXO Shorted to AINP\n\nSINAD - Signal-to-Noise and Distortion - dB\n\n$f_{IN}$  - Input Frequency - KHz\n\n73  \n72.5  \n72  \n71.5  \n71  \n70.5  \n70  \n69.5  \n69\n\n10 30 50 70 90 110 130 150\n\nA line graph showing SINAD (Signal-to-Noise and Distortion) in dB as a function of input frequency  $f_{IN}$  in KHz. The curve starts at approximately 72.1 dB at 10 KHz and decreases steadily to 70.5 dB at 150 KHz.\n\n| $f_{IN}$ (KHz) | SINAD (dB) |\n|----------------|------------|\n| 10             | 72.1       |\n| 30             | 71.8       |\n| 50             | 71.7       |\n| 70             | 71.6       |\n| 90             | 71.3       |\n| 110            | 71.0       |\n| 130            | 70.8       |\n| 150            | 70.5       |\n\nLine chart: SINAD versus input frequency for MXO shorted to AINP.\n\n",
+    "new": "![Signal-to-noise + distortion vs input frequency, MXO shorted to AINP (description written from the graph)](img/ab6316c825b60543e705763f0ba8edf7_img.jpg)\n\nLine graph: x-axis 'f<sub>IN</sub> - Input Frequency - KHz' (10, 30, 50, 70, 90, 110, 130, 150), y-axis 'SINAD - Signal-to-Noise and Distortion - dB' (69 to 73). Conditions printed: +VA = 5 V, +VBD = 3 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C, MXO Shorted to AINP. One curve falling steeply at the start, then slowly, and then more steeply again above about 70 kHz, so it ends lower than the SNR curve of Figure 29. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p24 Figure 30: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p24-fig31-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 24,
+    "old": "![Line chart: THD - Total Harmonic Distortion versus input frequency.](img/87dfa94e14e0a4089d677c36b602c793_img.jpg)\n\n+VA = 5 V  \n+VBD = 3 V,  \n $f_S = 1$  MSPS,  \n $T_A = 25^\\circ\\text{C}$ ,  \nMXO Shorted to AINP\n\nThe line chart shows Total Harmonic Distortion (THD) in dB on the y-axis (ranging from -70 to -90) versus Input Frequency in KHz on the x-axis (ranging from 10 to 150). The THD starts at approximately -77 dB at 10 KHz, dips slightly to a minimum of about -76 dB around 50 KHz, and then rises steadily to about -77.5 dB at 150 KHz.\n\n| Input Frequency (KHz) | THD - Total Harmonic Distortion (dB) |\n|-----------------------|--------------------------------------|\n| 10                    | -77.5                                |\n| 30                    | -76.0                                |\n| 50                    | -76.2                                |\n| 70                    | -75.5                                |\n| 90                    | -73.5                                |\n| 110                   | -72.5                                |\n| 130                   | -71.5                                |\n| 150                   | -70.5                                |\n\nLine chart: THD - Total Harmonic Distortion versus input frequency.\n\n",
+    "new": "![Total harmonic distortion vs input frequency, MXO shorted to AINP (description written from the graph)](img/87dfa94e14e0a4089d677c36b602c793_img.jpg)\n\nLine graph: x-axis 'f<sub>IN</sub> - Input Frequency - KHz' (10, 30, 50, 70, 90, 110, 130, 150), y-axis 'THD - Total Harmonic Distortion - dB' (-90 to -70). Conditions printed: +VA = 5 V, +VBD = 3 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C, MXO Shorted to AINP. One curve rising (THD worsening) from 10 kHz to a small plateau with a shallow dip around 30-60 kHz, then rising steadily toward 150 kHz. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p24 Figure 31: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p24-fig32-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 24,
+    "old": "![Line chart: SFDR versus input frequency for MXO shorted to AINP.](img/d5640a7cb211b32c79c762be27247adf_img.jpg)\n\n+VA = 5 V  \n+VBD = 3 V,  \n $f_s$  = 1 MSPS,  \n $T_A$  = 25°C,  \nMXO Shorted to AINP\n\nThe line chart shows the Spurious Free Dynamic Range (SFDR) in dB as a function of the input frequency in kHz. The SFDR starts at approximately 90.5 dB at 10 kHz, remains relatively constant until about 35 kHz, and then decreases steadily to about 79 dB at 150 kHz.\n\n| $f_{IN}$ - Input Frequency - KHz | SFDR - Spurious Free Dynamic Range - dB |\n|----------------------------------|-----------------------------------------|\n| 10                               | 90.5                                    |\n| 30                               | 90.5                                    |\n| 50                               | 90.0                                    |\n| 70                               | 86.0                                    |\n| 90                               | 83.0                                    |\n| 110                              | 81.5                                    |\n| 130                              | 80.5                                    |\n| 150                              | 79.0                                    |\n\nLine chart: SFDR versus input frequency for MXO shorted to AINP.\n\n",
+    "new": "![Spurious free dynamic range vs input frequency, MXO shorted to AINP (description written from the graph)](img/d5640a7cb211b32c79c762be27247adf_img.jpg)\n\nLine graph: x-axis 'f<sub>IN</sub> - Input Frequency - KHz' (10, 30, 50, 70, 90, 110, 130, 150), y-axis 'SFDR - Spurious Free Dynamic Range - dB' (70 to 100). Conditions printed: +VA = 5 V, +VBD = 3 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C, MXO Shorted to AINP. One curve nearly flat up to about 40 kHz and then falling steadily toward 150 kHz. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p24 Figure 32: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p24-fig33-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 24,
+    "old": "![Line chart: SINAD versus input frequency for different buffer resistances.](img/faff597c28a922cfcd18d2bce4f91d3e_img.jpg)\n\nSINAD - Signal-to-Noise and Distortion - dB\n\nf<sub>IN</sub> - Input Frequency - KHz\n\n+VA = 5 V  \n+VBD = 5 V,  \nf<sub>S</sub> = 1 MSPS,  \nT<sub>A</sub> = 25°C,  \nBuffer Between MXO and AINP\n\n500 Ω  \n1000 Ω  \n10 Ω  \n100 Ω\n\n72  \n71.5  \n71  \n70.5  \n70  \n69.5  \n69  \n20  \n40  \n60  \n80  \n100\n\nThe graph shows SINAD (dB) as a function of input frequency (kHz) for four different buffer resistances (10 Ω, 100 Ω, 500 Ω, and 1000 Ω). All curves show a slight decrease in SINAD as frequency increases. The 10 Ω curve starts at approximately 71.0 dB and ends at 70.9 dB. The 100 Ω curve starts at 71.1 dB and ends at 70.95 dB. The 500 Ω curve starts at 71.5 dB and ends at 71.0 dB. The 1000 Ω curve starts at 71.5 dB and ends at 71.0 dB.\n\n| f<sub>IN</sub> (kHz) | 10 Ω  | 100 Ω | 500 Ω | 1000 Ω |\n|----------------------|-------|-------|-------|--------|\n| 20                   | 71.0  | 71.1  | 71.5  | 71.5   |\n| 40                   | 70.95 | 71.05 | 71.4  | 71.4   |\n| 60                   | 70.9  | 70.95 | 71.3  | 71.3   |\n| 80                   | 70.85 | 70.9  | 71.15 | 71.15  |\n| 100                  | 70.8  | 70.85 | 71.0  | 71.0   |\n\nLine chart: SINAD versus input frequency for different buffer resistances.\n\n",
+    "new": "![Signal-to-noise + distortion vs input frequency for source resistances 10, 100, 500 and 1000 ohm (description written from the graph)](img/faff597c28a922cfcd18d2bce4f91d3e_img.jpg)\n\nLine graph: x-axis 'f<sub>IN</sub> - Input Frequency - KHz' (20, 40, 60, 80, 100), y-axis 'SINAD - Signal-to-Noise and Distortion - dB' (69 to 72). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C, Buffer Between MXO and AINP. Four curves labeled 10 Ω, 100 Ω, 500 Ω and 1000 Ω, all within a narrow band in the upper part of the scale and decreasing slightly with frequency; the 10 Ω curve is the lowest and flattest at low frequency, and the other three start higher and cross each other at higher frequency. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p24 Figure 33: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p24-fig34-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 24,
+    "old": "![Line chart: THD versus input frequency for different buffer resistances.](img/2dbabaab967765b69580c4ef8a284b4c_img.jpg)\n\n+VA = 5 V  \n+VBD = 5 V,  \n $f_S = 1$  MSPS,  \n $T_A = 25^\\circ\\text{C}$ ,  \nBuffer Between MXO and AINP\n\n1000  $\\Omega$   \n500  $\\Omega$   \n10  $\\Omega$   \n100  $\\Omega$\n\nTHD - Total Harmonic Distortion - dB\n\n$f_{IN}$  - Input Frequency - KHz\n\nThe graph shows Total Harmonic Distortion (THD) in dB on the y-axis (ranging from -70 to -90) versus Input Frequency in KHz on the x-axis (ranging from 20 to 100). Four curves represent different buffer resistances: 1000  $\\Omega$ , 500  $\\Omega$ , 100  $\\Omega$ , and 10  $\\Omega$ . All curves show a slight increase in THD as input frequency increases.\n\n| Input Frequency (KHz) | 1000 $\\Omega$ (dB) | 500 $\\Omega$ (dB) | 100 $\\Omega$ (dB) | 10 $\\Omega$ (dB) |\n|-----------------------|--------------------|-------------------|-------------------|------------------|\n| 20                    | -79.5              | -80.5             | -81.5             | -82.5            |\n| 40                    | -80.0              | -81.0             | -82.0             | -83.0            |\n| 60                    | -80.5              | -81.5             | -82.5             | -83.5            |\n| 80                    | -81.0              | -82.0             | -83.0             | -84.0            |\n| 100                   | -81.5              | -82.5             | -83.5             | -84.5            |\n\nLine chart: THD versus input frequency for different buffer resistances.\n\n",
+    "new": "![Total harmonic distortion vs input frequency for source resistances 10, 100, 500 and 1000 ohm (description written from the graph)](img/2dbabaab967765b69580c4ef8a284b4c_img.jpg)\n\nLine graph: x-axis 'f<sub>IN</sub> - Input Frequency - KHz' (20, 40, 60, 80, 100), y-axis 'THD - Total Harmonic Distortion - dB' (-90 to -70). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C, Buffer Between MXO and AINP. Four nearly parallel, slightly falling curves close together; the labels 1000 Ω and 500 Ω point to the upper curves and 10 Ω and 100 Ω to the lower ones. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p24 Figure 34: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p25-fig35-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 25,
+    "old": "![Line chart: Spurious free dynamic range versus input frequency for various load resistances.](img/0245dc88c1db93181871e732bc0655dd_img.jpg)\n\nLine chart showing Spurious Free Dynamic Range (dB) versus Input Frequency (KHz) for different load resistances (10 Ω, 100 Ω, 500 Ω, 1000 Ω). The plot includes a data table for the 1000 Ω load.\n\n+VA = 5 V  \n+VBD = 5 V,  \n $f_S = 1$  MSPS,  \n $T_A = 25^\\circ\\text{C}$ ,  \nBuffer Between MXO and AINP\n\n| $f_{IN}$ (KHz) | 1000 Ω (dB) | 500 Ω (dB) | 1000 Ω (dB) | 100 Ω (dB) | 10 Ω (dB) |\n|----------------|-------------|------------|-------------|------------|-----------|\n| 20             | 81.8        | 82.0       | 83.8        | 83.8       | 83.8      |\n| 40             | 82.0        | 82.2       | 84.0        | 84.0       | 84.0      |\n| 60             | 82.2        | 82.4       | 84.2        | 84.2       | 84.2      |\n| 80             | 82.4        | 82.6       | 84.4        | 84.4       | 84.4      |\n| 100            | 82.6        | 82.8       | 84.6        | 84.6       | 84.6      |\n\nThe chart shows that spurious free dynamic range remains relatively constant across input frequencies from 20 to 100 KHz for all tested resistances.\n\nLine chart: Spurious free dynamic range versus input frequency for various load resistances.\n\n",
+    "new": "![Spurious free dynamic range vs input frequency for source resistances 10, 100, 500 and 1000 ohm (description written from the graph)](img/0245dc88c1db93181871e732bc0655dd_img.jpg)\n\nLine graph: x-axis 'f<sub>IN</sub> - Input Frequency - KHz' (20, 40, 60, 80, 100), y-axis 'SFDR - Spurious Free Dynamic Range - dB' (70 to 90). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C, Buffer Between MXO and AINP. Four nearly flat curves close together in the upper part of the scale: the 10 Ω and 100 Ω labels point to the upper curves, the 1000 Ω and 500 Ω labels to lower curves that start lower and rise slightly with frequency. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p25 Figure 35: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p25-fig36-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 25,
+    "old": "![Line chart: Differential Nonlinearity versus Channel Number.](img/a52ceaa1a0038c4e12cf866ad1ddd6bb_img.jpg)\n\n+VA = 5 V,  \n+VBD = 5 V,  \n $f_s = 1$  MSPS\n\nDNL max\n\nDNL min\n\nDNL - Differential Nonlinearity - LSBs\n\nChannel Number\n\nThe line chart shows Differential Nonlinearity (DNL) in LSBs as a function of Channel Number. The DNL is relatively flat, oscillating between approximately -0.45 and 0.55 LSBs. The DNL max is around 0.55 LSBs and the DNL min is around -0.45 LSBs.\n\n| Channel Number | DNL (LSBs) |\n|----------------|------------|\n| 0              | ~0.55      |\n| 5              | ~0.55      |\n| 10             | ~0.55      |\n| 15             | ~0.55      |\n\nLine chart: Differential Nonlinearity versus Channel Number.\n\n",
+    "new": "![Differential nonlinearity variation across channels, DNL max and DNL min (description written from the graph)](img/a52ceaa1a0038c4e12cf866ad1ddd6bb_img.jpg)\n\nLine graph: x-axis 'Channel Number' (0, 5, 10, 15), y-axis 'DNL - Differential Nonlinearity - LSBs' (-1 to 1). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. Two nearly flat curves with small ripples: 'DNL max' in the upper half and 'DNL min' in the lower half. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p25 Figure 36: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p25-fig37-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 25,
+    "old": "![Line chart: Integral Nonlinearity versus Channel Number for INL max and INL min.](img/d97c06830424d73d03f3095df958ac52_img.jpg)\n\nINL max\n\nINL min\n\n+VA = 5 V,  \n+VBD = 5 V,  \n $f_s$  = 1 MSPS\n\nINL - Integral Nonlinearity - LSBs\n\nChannel Number\n\nThe line chart shows the Integral Nonlinearity (INL) in LSBs as a function of Channel Number (from 0 to 15). The y-axis ranges from -1 to 1. Two curves are plotted: 'INL max' (upper curve) and 'INL min' (lower curve). Both curves are relatively flat, with 'INL max' hovering around 0.6 LSBs and 'INL min' around -0.4 LSBs. The conditions for the plot are +VA = 5 V, +VBD = 5 V, and  $f_s$  = 1 MSPS.\n\n| Channel Number | INL max (LSBs) | INL min (LSBs) |\n|----------------|----------------|----------------|\n| 0              | 0.6            | -0.4           |\n| 5              | 0.6            | -0.4           |\n| 10             | 0.6            | -0.4           |\n| 15             | 0.6            | -0.4           |\n\nLine chart: Integral Nonlinearity versus Channel Number for INL max and INL min.\n\n",
+    "new": "![Integral nonlinearity variation across channels, INL max and INL min (description written from the graph)](img/d97c06830424d73d03f3095df958ac52_img.jpg)\n\nLine graph: x-axis 'Channel Number' (0, 5, 10, 15), y-axis 'INL - Integral Nonlinearity - LSBs' (-1 to 1). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. Two nearly flat curves with small ripples: 'INL max' in the upper half and 'INL min' in the lower half. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p25 Figure 37: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p25-fig38-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 25,
+    "old": "![Line chart: Offset error versus channel number for a 1 MSPS signal.](img/0aa5383876047f133dcd076ede236f6d_img.jpg)\n\n+VA = 5 V,  \n+VBD = 5 V,  \n $f_s = 1$  MSPS\n\nThe line chart shows the offset error ( $E_0$  - Offset Error - LSBs) on the y-axis (ranging from 0 to 1.6) versus Channel Number on the x-axis (ranging from 0 to 20). The error starts at approximately 1.0 for Channel 0, peaks at about 1.15 for Channel 2, decreases to about 0.95 for Channel 8, then rises to about 1.25 for Channel 10, and finally increases to about 1.4 for Channel 15.\n\n| Channel Number | $E_0$ - Offset Error - LSBs |\n|----------------|-----------------------------|\n| 0              | 1.0                         |\n| 2              | 1.15                        |\n| 5              | 1.1                         |\n| 8              | 0.95                        |\n| 10             | 1.25                        |\n| 12             | 1.2                         |\n| 15             | 1.4                         |\n\nLine chart: Offset error versus channel number for a 1 MSPS signal.\n\n",
+    "new": "![Offset error variation across channels (description written from the graph)](img/0aa5383876047f133dcd076ede236f6d_img.jpg)\n\nLine graph: x-axis 'Channel Number' (0, 5, 10, 15, 20; data for channels 0 to 15), y-axis 'E<sub>O</sub> - Offset Error - LSBs' (0 to 1.6). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. One irregular curve: a rise after channel 0, a plateau, a dip to a minimum around channel 7-8, a jump around channel 9 and a rise to its highest value at channel 15. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p25 Figure 38: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p25-fig39-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 25,
+    "old": "![Line chart: Gain error versus channel number for +VA = 5 V, +VBD = 5 V, and fS = 1 MSPS.](img/83263653e3d47accb69769332ca97817_img.jpg)\n\n+VA = 5 V,  \n+VBD = 5 V,  \n $f_S$  = 1 MSPS\n\nThe line chart shows the Gain Error ( $E_G$ ) in LSBs on the y-axis (ranging from 0 to 0.25) versus Channel Number on the x-axis (ranging from 0 to 20). The error starts at approximately 0.14 LSBs for Channel 0, peaks at about 0.19 LSBs for Channel 4, and then drops to a minimum of about 0.09 LSBs for Channel 8. It then rises to about 0.11 LSBs for Channel 10 and remains relatively stable until Channel 14, where it drops to about 0.09 LSBs for Channel 15.\n\n| Channel Number | $E_G$ (LSBs) |\n|----------------|--------------|\n| 0              | 0.14         |\n| 1              | 0.16         |\n| 2              | 0.15         |\n| 3              | 0.17         |\n| 4              | 0.19         |\n| 5              | 0.16         |\n| 6              | 0.18         |\n| 7              | 0.12         |\n| 8              | 0.09         |\n| 9              | 0.10         |\n| 10             | 0.11         |\n| 11             | 0.11         |\n| 12             | 0.11         |\n| 13             | 0.11         |\n| 14             | 0.12         |\n| 15             | 0.09         |\n\nLine chart: Gain error versus channel number for +VA = 5 V, +VBD = 5 V, and fS = 1 MSPS.\n\n",
+    "new": "![Gain error variation across channels (description written from the graph)](img/83263653e3d47accb69769332ca97817_img.jpg)\n\nLine graph: x-axis 'Channel Number' (0, 5, 10, 15, 20; data for channels 0 to 15), y-axis 'E<sub>G</sub> - Gain Error - LSBs' (0 to 0.25). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. One irregular curve with several peaks between channels 0 and 7 (the highest around channel 4), a drop to a minimum around channel 8-9 and a lower, flatter section up to channel 15. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p25 Figure 39: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p25-fig40-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 25,
+    "old": "![Line chart: SNR - Signal-to-Noise Ratio versus Channel Number.](img/297ca900b4f4d46393c64e0a6c0c61b6_img.jpg)\n\n+VA = 5 V,  \n+VBD = 5 V,  \n $f_S = 1$  MSPS\n\nA line chart showing the Signal-to-Noise Ratio (SNR) in dB across 16 channels. The SNR remains relatively stable, fluctuating slightly between 72.3 dB and 72.7 dB. The chart includes a grid with major ticks every 0.5 dB and minor ticks every 0.1 dB. The x-axis is labeled 'Channel Number' and ranges from 1 to 16. The y-axis is labeled 'SNR - Signal-to-Noise Ratio - dB' and ranges from 70 to 73.\n\n| Channel Number | SNR (dB) |\n|----------------|----------|\n| 1              | 72.6     |\n| 2              | 72.65    |\n| 3              | 72.6     |\n| 4              | 72.6     |\n| 5              | 72.65    |\n| 6              | 72.6     |\n| 7              | 72.65    |\n| 8              | 72.65    |\n| 9              | 72.6     |\n| 10             | 72.55    |\n| 11             | 72.6     |\n| 12             | 72.65    |\n| 13             | 72.65    |\n| 14             | 72.6     |\n| 15             | 72.6     |\n| 16             | 72.6     |\n\nLine chart: SNR - Signal-to-Noise Ratio versus Channel Number.\n\n",
+    "new": "![Signal-to-noise ratio variation across channels (description written from the graph)](img/297ca900b4f4d46393c64e0a6c0c61b6_img.jpg)\n\nLine graph: x-axis 'Channel Number' (1 to 16), y-axis 'SNR - Signal-to-Noise Ratio - dB' (70 to 73). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. One nearly flat curve with small ripples near the top of the scale for all 16 channels. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p25 Figure 40: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p26-fig41-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 26,
+    "old": "![Line chart: SINAD versus channel number for +VA = 5 V, +VBD = 5 V, and fS = 1 MSPS.](img/62a4c9055642dbb00663e633332f04d3_img.jpg)\n\n+VA = 5 V,  \n+VBD = 5 V,  \n $f_S = 1$  MSPS\n\nSINAD - Signal-to-Noise and Distortion - dB\n\nChannel Number\n\nThe line chart shows SINAD (Signal-to-Noise and Distortion) in dB on the y-axis (ranging from 70 to 73) versus Channel Number on the x-axis (ranging from 1 to 16). The signal-to-noise ratio remains relatively stable around 71.3 dB across all 16 channels, with a slight dip at channel 6 and a small peak at channel 13.\n\n| Channel Number | SINAD (dB) |\n|----------------|------------|\n| 1              | 71.3       |\n| 2              | 71.3       |\n| 3              | 71.3       |\n| 4              | 71.3       |\n| 5              | 71.3       |\n| 6              | 71.2       |\n| 7              | 71.3       |\n| 8              | 71.3       |\n| 9              | 71.3       |\n| 10             | 71.2       |\n| 11             | 71.3       |\n| 12             | 71.3       |\n| 13             | 71.4       |\n| 14             | 71.3       |\n| 15             | 71.2       |\n| 16             | 71.3       |\n\nLine chart: SINAD versus channel number for +VA = 5 V, +VBD = 5 V, and fS = 1 MSPS.\n\n",
+    "new": "![Signal-to-noise + distortion variation across channels (description written from the graph)](img/62a4c9055642dbb00663e633332f04d3_img.jpg)\n\nLine graph: x-axis 'Channel Number' (1 to 16), y-axis 'SINAD - Signal-to-Noise and Distortion - dB' (70 to 73). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. One nearly flat curve with small ripples in the middle of the scale for all 16 channels. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p26 Figure 41: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p26-fig42-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 26,
+    "old": "![Line chart: Crosstalk versus input frequency for isolation and memory.](img/cdba53bb2fb4d459f37515ee7fab3418_img.jpg)\n\nIsolation  \nMemory\n\n+VA = 5 V,  \n+VBD = 5 V,  \n $f_S$  = 1 MSPS,  \nCH0, CH1\n\nCrosstalk - dB\n\n$f_{IN}$  - Input Frequency - KHz\n\n120  \n100  \n80  \n60  \n40  \n20  \n0  \n0 50 100 150 200 250\n\nA line graph showing Crosstalk in dB as a function of Input Frequency in KHz. The y-axis ranges from 0 to 120 dB, and the x-axis ranges from 0 to 250 KHz. Two curves are plotted: 'Isolation' (upper curve) and 'Memory' (lower curve). Both curves show a slight increase in crosstalk as frequency increases.\n\n| Input Frequency (KHz) | Isolation (dB) | Memory (dB) |\n|-----------------------|----------------|-------------|\n| 0                     | 100            | 82          |\n| 50                    | 98             | 85          |\n| 100                   | 97             | 87          |\n| 150                   | 95             | 89          |\n| 200                   | 92             | 91          |\n| 250                   | 90             | 92          |\n\nLine chart: Crosstalk versus input frequency for isolation and memory.\n\n",
+    "new": "![Crosstalk vs input frequency, isolation and memory (description written from the graph)](img/cdba53bb2fb4d459f37515ee7fab3418_img.jpg)\n\nLine graph: x-axis 'f<sub>IN</sub> - Input Frequency - KHz' (0 to 250), y-axis 'Crosstalk - dB' (0 to 120). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS, CH0, CH1. Two curves in the upper part of the scale: 'Isolation' starts higher and decreases slowly with frequency; 'Memory' starts lower and increases slowly; the two cross near the right end of the frequency range. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p26 Figure 42: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p26-fig43-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 26,
+    "old": "![Line chart: AIMP - Leakage Current versus Free-Air Temperature for different V_I values.](img/50f9e8e08c3974ce16b4916a0dc34418_img.jpg)\n\n+VA = 5 V,  \n+VBD = 5 V\n\nV\\_I = 0 V  \nV\\_I = 1.25 V  \nV\\_I = 2.5 V\n\nThe graph plots AIMP - Leakage Current in nA (Y-axis, 0 to 100) against Free-Air Temperature in °C (X-axis, -40 to 125). Three curves are shown for V\\_I = 0 V, 1.25 V, and 2.5 V. All curves show an increase in leakage current as temperature increases, with higher V\\_I resulting in higher leakage current.\n\n| Free-Air Temperature (°C) | V_I = 0 V (nA) | V_I = 1.25 V (nA) | V_I = 2.5 V (nA) |\n|---------------------------|----------------|-------------------|------------------|\n| -40                       | ~1             | ~1                | ~1               |\n| -25                       | ~2             | ~2                | ~2               |\n| -10                       | ~3             | ~3                | ~3               |\n| 5                         | ~4             | ~4                | ~4               |\n| 20                        | ~5             | ~5                | ~5               |\n| 35                        | ~7             | ~6                | ~6               |\n| 50                        | ~11            | ~9                | ~8               |\n| 65                        | ~18            | ~14               | ~11              |\n| 80                        | ~27            | ~21               | ~16              |\n| 95                        | ~36            | ~28               | ~21              |\n| 110                       | ~44            | ~35               | ~26              |\n\nLine chart: AIMP - Leakage Current versus Free-Air Temperature for different V\\_I values.\n\n",
+    "new": "![Input leakage current vs free-air temperature for VI = 0 V, 1.25 V and 2.5 V (description written from the graph)](img/50f9e8e08c3974ce16b4916a0dc34418_img.jpg)\n\nLine graph: x-axis 'T<sub>A</sub> - Free-Air Temperature - °C' (-40 to 125 in 15°C steps; curves end at 110°C), y-axis 'AINP - Leakage Current - nA' (0 to 100). Conditions printed: +VA = 5 V, +VBD = 5 V. Three curves near zero at low temperature that rise exponentially above room temperature; the label arrows assign V<sub>I</sub> = 2.5 V to the upper curve, V<sub>I</sub> = 1.25 V to the middle curve and V<sub>I</sub> = 0 V to the lower curve. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p26 Figure 43: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p26-fig44-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 26,
+    "old": "![Bar chart: Number of devices by TUE Max - LSB.](img/6e63447db1c11224a74c7add39be1b4e_img.jpg)\n\nA bar chart showing the distribution of devices across different TUE Max - LSB values. The x-axis ranges from 0.25 to 2, and the y-axis shows the number of devices from 0 to 25.\n\n| TUE Max - LSB | Number of Devices |\n|---------------|-------------------|\n| 0.5           | 7                 |\n| 0.75          | 12                |\n| 1             | 16                |\n| 1.25          | 14                |\n| 1.5           | 21                |\n| 1.75          | 6                 |\n| 2             | 2                 |\n\nThe chart displays the number of devices for each TUE Max - LSB value. The distribution peaks at a TUE Max - LSB of 1.5, with 21 devices.\n\nBar chart: Number of devices by TUE Max - LSB.\n\n",
+    "new": "![Histogram of total unadjusted error maximum (TUE Max) over devices (description written from the histogram)](img/6e63447db1c11224a74c7add39be1b4e_img.jpg)\n\nHistogram: x-axis 'TUE Max - LSB' (bins 0.25 to 2 in 0.25 steps), y-axis 'Number of Devices' (0 to 25). Bars from 0.5 to 2 LSB (none at 0.25); the tallest bar is at 1.5, with smaller bars at 1.75 and 2. (Description written from the histogram; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p26 Figure 44: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p26-fig45-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 26,
+    "old": "![Bar chart: Histogram of TUE Min- LSB values for number of devices.](img/8d111277c231ade5bf1a5e65696c20c4_img.jpg)\n\nA bar chart showing the distribution of TUE Min- LSB values for a given number of devices. The x-axis represents TUE Min- LSB from -1.75 to 1, and the y-axis represents the number of devices from 0 to 25.\n\n| TUE Min- LSB | Number of Devices |\n|--------------|-------------------|\n| -1.5         | 1                 |\n| -1           | 1                 |\n| -0.75        | 3                 |\n| -0.5         | 5                 |\n| -0.25        | 13                |\n| 0            | 20                |\n| 0.25         | 17                |\n| 0.5          | 13                |\n| 0.75         | 5                 |\n\nThe distribution is roughly symmetric and centered around 0, with a peak of 20 devices at 0.\n\nBar chart: Histogram of TUE Min- LSB values for number of devices.\n\n",
+    "new": "![Histogram of total unadjusted error minimum (TUE Min) over devices (description written from the histogram)](img/8d111277c231ade5bf1a5e65696c20c4_img.jpg)\n\nHistogram: x-axis 'TUE Min- LSB' (as printed; bins -1.75 to 1 in 0.25 steps), y-axis 'Number of Devices' (0 to 25). A single-peaked distribution with the tallest bar at 0, small isolated bars at -1.5 and -1, and no bar at -1.75, -1.25 or 1. (Description written from the histogram; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p26 Figure 45: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p27-fig46-figure-curve-table-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 27,
+    "old": "![Line chart: DNL plot showing DNL - LSBs versus Code.](img/d6a5f8423065d7cef55e11a0007014d9_img.jpg)\n\nDNL\n\n+VA = 5 V  \n+VBD = 5 V,  \n $f_S = 1$  MSPS,  \n $T_A = 25^\\circ\\text{C}$\n\nDNL - LSBs\n\nCode\n\nThe plot shows the Differential Non-Linearity (DNL) in LSBs as a function of the code. The signal is a noisy line fluctuating around zero, with values ranging from approximately -0.2 to 0.2 LSBs. The x-axis represents the code, ranging from 0 to 4096. The y-axis represents DNL - LSBs, ranging from -1 to 1.\n\n| Code | DNL - LSBs |\n|------|------------|\n| 0    | ~0.0       |\n| 1024 | ~0.0       |\n| 2048 | ~0.0       |\n| 3072 | ~0.0       |\n| 4096 | ~0.0       |\n\nLine chart: DNL plot showing DNL - LSBs versus Code.\n\n",
+    "new": "![Typical DNL for all codes (description written from the plot)](img/d6a5f8423065d7cef55e11a0007014d9_img.jpg)\n\nPlot titled 'DNL': x-axis 'Code' (0, 1024, 2048, 3072, 4096), y-axis 'DNL - LSBs' (-1 to 1). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS, T<sub>A</sub> = 25°C. A dense noise-like band centered on 0 across all codes, with a few isolated spikes above and below the band. (Description written from the plot; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p27 Figure 46: the AI description carried a table of values estimated from the curves (not printed in the PDF); removed. Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p27-fig47-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 27,
+    "old": "![Line chart: INL versus Code for +VA = 5 V, +VBD = 5 V, and fS = 1 MSPS.](img/27b3968bf5ede712f8defd1a7ed30a7a_img.jpg)\n\nINL\n\n+VA = 5 V  \n+VBD = 5 V,  \n $f_S = 1$  MSPS\n\nINL - LSBs\n\nCode\n\n1\n\n0.8\n\n0.6\n\n0.4\n\n0.2\n\n0\n\n-0.2\n\n-0.4\n\n-0.6\n\n-0.8\n\n-1\n\n0\n\n1024\n\n2048\n\n3072\n\n4096\n\nA line plot of INL (INL - LSBs) versus Code. The plot shows a periodic pattern of noise-like fluctuations centered around 0 LSBs. The x-axis is labeled 'Code' and ranges from 0 to 4096 with major ticks at 0, 1024, 2048, 3072, and 4096. The y-axis is labeled 'INL - LSBs' and ranges from -1 to 1 with major ticks every 0.2 units. The plot title 'INL' is centered at the top.\n\nLine chart: INL versus Code for +VA = 5 V, +VBD = 5 V, and fS = 1 MSPS.\n\n",
+    "new": "![Typical INL for all codes (description written from the plot)](img/27b3968bf5ede712f8defd1a7ed30a7a_img.jpg)\n\nPlot titled 'INL': x-axis 'Code' (0, 1024, 2048, 3072, 4096), y-axis 'INL - LSBs' (-1 to 1). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS. A noisy trace made of short rising segments in a repeating sawtooth-like pattern around 0, with larger excursions near mid-scale (just below code 2048 positive, just above it negative) and near code 3800. (Description written from the plot; read values from the image/PDF.)\n\n",
+    "evidence": "PDF p27 Figure 47: Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p27-fig48-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 27,
+    "old": "![Spectrum: FFT amplitude spectrum showing noise floor and discrete peaks.](img/155bd5ec49c26532be9f04b06904002e_img.jpg)\n\nFFT\n\n+VA = 5 V  \n+VBD = 5 V,  \n $f_S = 1$  MSPS,  \n $f_{IN} = 100$  kHz  \nNpoints = 16384\n\nAmplitude - dB\n\nf - Frequency - Hz\n\n0 to 500000\n\n-160 to 0\n\nThe spectrum shows a flat noise floor around -110 dB with several distinct peaks at 100000, 200000, 300000, and 475000 Hz.\n\nSpectrum: FFT amplitude spectrum showing noise floor and discrete peaks.\n\n",
+    "new": "![Typical FFT plot (description written from the plot)](img/155bd5ec49c26532be9f04b06904002e_img.jpg)\n\nPlot titled 'FFT': x-axis 'f - Frequency - Hz' (0 to 500000), y-axis 'Amplitude - dB' (-160 to 0). Conditions printed: +VA = 5 V, +VBD = 5 V, f<sub>S</sub> = 1 MSPS, f<sub>IN</sub> = 100 kHz, Npoints = 16384. A noise floor band across the whole span with one dominant peak at the 100 kHz input frequency and a few much smaller spurs (for example near 300000 Hz). (Description written from the plot; read values from the image/PDF.)\n\n",
+    "evidence": "PDF p27 Figure 48: Description rewritten from the graph: axis titles, tick labels, conditions and curve labels as printed, curve shape/order only.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
