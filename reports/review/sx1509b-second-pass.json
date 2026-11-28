@@ -331,7 +331,7 @@
       "datalab_error_hunks": [],
       "repo_error_hunks": [],
       "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
-      "evidence": "All 47 register rows checked: addresses, exact names/descriptions, all defaults and output-default footnote agree."
+      "evidence": "All 46 register rows checked: addresses, exact names/descriptions, all defaults and output-default footnote agree."
     },
     {
       "page": 23,
@@ -393,6 +393,181 @@
       "repo_error_hunks": [],
       "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
       "evidence": "All 53 continuation register rows agree through 0x7F. Independent output corrupts header names, displaces category headings and moves final RegTest2 cells into footer text."
+    },
+    {
+      "page": 28,
+      "status": "reviewed",
+      "differences": 20,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All bank A/B registers, defaults, direction/data/mask semantics and RegSense bit-to-pin mappings agree. Shared edge encodings moved into first row remain equivalent across page break."
+    },
+    {
+      "page": 29,
+      "status": "reviewed",
+      "differences": 21,
+      "datalab_error_hunks": [
+        "p29-04",
+        "p29-05",
+        "p29-06",
+        "p29-07",
+        "p29-08",
+        "p29-09",
+        "p29-10",
+        "p29-11"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Continuation bit ranges, interrupt/event clear behavior, all eight level-shifter pairs, clock formulas and RegMisc bits agree. Eight occurrences of printed occured retained; independent output changes spelling."
+    },
+    {
+      "page": 30,
+      "status": "reviewed",
+      "differences": 3,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Debounce, auto sleep (OFF,128/256/512 ms,1/2/4/8 sec), scan time, row/column encodings, both key examples and TOn formula cases agree."
+    },
+    {
+      "page": 31,
+      "status": "reviewed",
+      "differences": 7,
+      "datalab_error_hunks": [
+        "p31-04",
+        "p31-05",
+        "p31-06",
+        "p31-07"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Off/rise/fall formula cases, high-input voltage limits and reset sequence agree. Independent output confuses capital I with lowercase l in RegIOnX."
+    },
+    {
+      "page": 32,
+      "status": "reviewed",
+      "differences": 27,
+      "datalab_error_hunks": [
+        "p32-07",
+        "p32-08",
+        "p32-10",
+        "p32-22",
+        "p32-24"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Both schematic connections checked. Independent description incorrectly ties IO0/1 to 5V, IO2/3 to ground, addresses to host I/O, VCC1 to ground, and reverses LED/resistor order. Literal RegInputBufferDisable retained in source prose."
+    },
+    {
+      "page": 33,
+      "status": "reviewed",
+      "differences": 20,
+      "datalab_error_hunks": [
+        "p33-04",
+        "p33-05",
+        "p33-06",
+        "p33-18"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Both drawings, all dimension-table cells and all notes inspected at 180 dpi. Independent description confuses pitch with pin-1 marker, datums with pinout, and draws only three pads per side/incorrect dimensions. Repo values agree, including DAP 1.90x1.90mm note."
+    },
+    {
+      "page": 34,
+      "status": "reviewed",
+      "differences": 22,
+      "datalab_error_hunks": [
+        "p34-02",
+        "p34-03",
+        "p34-04",
+        "p34-05",
+        "p34-16",
+        "p34-18",
+        "p34-19",
+        "p34-20"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Both drawings, all dimension-table cells and notes checked at 180 dpi. Independent output adds wrong 1x1mm/0.1mm pitch, calls bottom a front view, counts eight instead of 28 pads and mislabels dimensions. A1 MAX .001in/0.02mm retained literally."
+    },
+    {
+      "page": 35,
+      "status": "reviewed",
+      "differences": 12,
+      "datalab_error_hunks": [
+        "p35-02",
+        "p35-06",
+        "p35-07",
+        "p35-10"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All reflow table cells and footnote match PDF, including table 4.1/4.2 references. Independent output drops literal link and confuses ts, tL and time-to-peak in diagram. Repo diagram correctly describes one shaded band."
+    },
+    {
+      "page": 36,
+      "status": "reviewed",
+      "differences": 12,
+      "datalab_error_hunks": [
+        "p36-01",
+        "p36-05",
+        "p36-06",
+        "p36-07",
+        "p36-11",
+        "p36-12"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Both package markings and captions checked: printed lot placeholders use lowercase x, four on SX1508B and two lines of five on SX1509B. Independent descriptions use uppercase X."
+    },
+    {
+      "page": 37,
+      "status": "reviewed",
+      "differences": 1,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Full copyright, disclaimer, notice and contact/address/phone/fax text checked against image and layout; agrees."
     }
-  ]
+  ],
+  "inputs_sha256": {
+    "sx1509b.pdf": "a37cd7e8005acf038ac3819b808b0521b2c9687e8d201bbf9a905dd192fe6e19",
+    "output/sx1509b/sx1509b.md": "36a8e6500093e991498a679a1d99110ae2fd043178d9035dadd1f1d563f09a1a",
+    "output/sx1509b/sx1509b.llm.md": "fcd2806e31c8ee5724a08d7cf037fb85c7cf04c411ad699d1e7a2e5903eff9f5",
+    "/home/agents/work/datalab-sx1509b/output/sx1509b/sx1509b.md": "ffffb90c5ac2d807a37e24f177f49c65665add4404eb33543aafe76cc2c6d32f"
+  },
+  "result": {
+    "pages_reviewed": 37,
+    "difference_hunks": 569,
+    "datalab_error_or_nonliteral_curve_data_hunks": 173,
+    "repo_error_hunks": 0,
+    "other_hunks": 396,
+    "confirmed_new_fixes": 0,
+    "md_changed": false,
+    "compact_equals_generator": true,
+    "register_overview_geometry": "156 rows, all four cells per row match PDF word positions (46 p22, 57 p26, 53 p27)",
+    "lin_log_geometry": "512 cells match exactly (208 p19, 304 p20)"
+  },
+  "summary_second_model_crosscheck": {
+    "reviewer": "Codex, independent of first-pass Claude review",
+    "result": "All 15 feature/operation bullets checked against the full md and relevant PDF pages; no correction required. Compact output equals llm_compact.compact(full_md, source_path, summary) byte for byte.",
+    "claims": [
+      "8/16 I/Os, QFN-UT-20/28, 3x3/4x4 mm and 0.4 mm pitch: p1,33,34.",
+      "VDDM 1.425-3.6 V, independent VCC1/VCC2 1.2-3.6 V: p1,7.",
+      "High input 5.5 V with bit enabled and 1.65 V bank minimum, otherwise 3.6 V and 1.2 V minimum: p7,9,25,31.",
+      "IDDM OFF 1/5 uA typ/max, internal 175/235 and 365/460 uA, external 32 kHz 10 uA typ: p7.",
+      "Sink/source limits and below-2V conditions: p7; no total sink-current limit: p1.",
+      "100/400 kbit/s modes and four addresses per variant: p12,13.",
+      "-40 to +85 C, HBM 2000/1500 V and front-page up-to-2kV claim: p1,7.",
+      "8-bit register functions, RPULL 42 kohm typ, bank A/B: p9,22,26.",
+      "256-step PWM and which pins blink/breathe; static/single-shot/blink and per-bank lin/log: p1,6,17-19.",
+      "Keypad rows open drain and columns debounced, 16/64 keys, auto sleep/wakeup, key-data/NINT reporting: p11,14,24,30.",
+      "Open-drain active-low NINT, masks and sense selection, write-one/read-RegData clearing by default: p1,4,16,17,23,24.",
+      "Bank-to-bank level shifting without host activity and direction selection: p15,23,29.",
+      "Internal 2MHz/external clock, OSCIO divided output/GPO: p17,23,29.",
+      "POR/NRESET/software reset 0x12 then 0x34, 200ns minimum, counters-only reset/synchronization: p8,12,20,24,29.",
+      "LED/resistor from VBAT, open drain, pull-up and input buffer disabled: p32."
+    ]
+  }
 }

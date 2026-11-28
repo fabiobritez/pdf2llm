@@ -113,4 +113,4 @@ Drafted by agy from the compact datasheet text; checked claim by claim by codex 
 
 ## sx1509b
 
-Drafted during the page-by-page review (2026-11-28) from the corrected md and checked claim by claim against it by the same reviewer; not cross-checked by a second model. Numbers verified automatically by tools/check_llm_fidelity.py.
+Drafted during the first page-by-page review (2026-11-28) from the corrected md. Independently checked by Codex during the second pass: all 15 feature/operation bullets verified against the full md and PDF, 0 issues. Claim evidence is recorded in `reports/review/sx1509b-second-pass.json`. Numbers verified automatically by tools/check_llm_fidelity.py.
