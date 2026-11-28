@@ -31466,5 +31466,67 @@
       "pdf-image"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p31-tape-dimensions-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 31,
+    "old": "The diagram illustrates the dimensions of a tape. It shows a rectangular section with a width W and a height B0. Inside, there are three rectangular cavities. The spacing between the centers of the cavities is labeled A0. The distance from the left edge to the first cavity center is labeled P1. The total length of the tape is labeled K0.",
+    "new": "Carrier tape drawing (description written from the drawing): a strip with a row of sprocket holes along the top edge and three rectangular cavities. W is the overall tape width (vertical, right side); B0 is the cavity length (vertical); A0 is the cavity width (horizontal, below the tape, next to the 'Cavity' label); P1 is the pitch between successive cavity centers (horizontal, above the tape); K0 is the cavity depth, dimensioned on the side profile of the tape at the left.",
+    "evidence": "PDF p31 TAPE DIMENSIONS drawing: A0 is the cavity width (not the spacing between cavities), P1 the cavity pitch (not the distance from the edge), K0 the cavity depth on the side profile (not the 'total length of the tape'), B0 the cavity length; consistent with the definitions table under the drawing. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p31-quadrant-assignments-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 31,
+    "old": "The diagram illustrates a mechanical component, likely a feed roller or a similar device, with the following features:\n\n- Sprocket Holes:** A row of small circles along the top edge of the component.\n- Pocket Quadrants:** Two square areas, each divided into four quadrants labeled Q1, Q2, Q3, and Q4. A third square area is partially visible on the right.\n- User Direction of Feed:** A large black arrow pointing to the right, indicating the direction the user should feed material.\n\nLabels with arrows point to the specific features: \"Sprocket Holes\" points to the top row of circles, \"Pocket Quadrants\" points to the Q4 quadrants, and \"User Direction of Feed\" points to the arrow.",
+    "new": "Quadrant assignments for pin 1 orientation in the tape (description written from the drawing): a section of carrier tape with Sprocket Holes along the top edge, two complete pockets each divided by dashed lines into quadrants Q1 (top left), Q2 (top right), Q3 (bottom left) and Q4 (bottom right), and a third pocket cut off at the right edge. The 'Pocket Quadrants' label points to the pockets; a large arrow to the right is labeled 'User Direction of Feed'.",
+    "evidence": "PDF p31 QUADRANT ASSIGNMENTS drawing: the AI text called the carrier tape 'a feed roller' and had broken bold markup ('Sprocket Holes:**'). The drawing is a tape section with sprocket holes, pockets split into Q1-Q4 and the feed-direction arrow. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p31-quadrant-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 31,
+    "old": "![Technical illustration: Schematic of a feed mechanism with pocket quadrants and sprocket holes.](img/",
+    "new": "![Technical illustration: Quadrant assignments for pin 1 orientation in the carrier tape, with sprocket holes, pocket quadrants Q1-Q4 and the user direction of feed.](img/",
+    "evidence": "PDF p31: the drawing is a carrier-tape section, not a 'feed mechanism'; alt text aligned with the description.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p31-quadrant-alt-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 31,
+    "old": "\n\nTechnical illustration: Schematic of a feed mechanism with pocket quadrants and sprocket holes.\n\n",
+    "new": "\n\nTechnical illustration: Quadrant assignments for pin 1 orientation in the carrier tape, with sprocket holes, pocket quadrants Q1-Q4 and the user direction of feed.\n\n",
+    "evidence": "PDF p31: the drawing is a carrier-tape section, not a 'feed mechanism'; alt text aligned with the description.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p32-box-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 32,
+    "old": "The diagram shows an isometric view of a tape and reel box with its lid open. The box has a rectangular base with a central recess for a reel. The lid is hinged at the back and has a small tab on the right side. A dashed line on the inside of the lid indicates a cutout area.",
+    "new": "The diagram shows an isometric view of an empty tape and reel box with its lid open (description checked against the drawing). The lid is hinged at the back and has a tab on each side; a dashed outline with a small circle is drawn on the inside of the lid.",
+    "evidence": "PDF p32 TAPE AND REEL BOX DIMENSIONS drawing: the box is drawn empty (no 'central recess for a reel'), the lid has tabs on both sides, and the dashed outline inside the lid is not labeled as a cutout. Description corrected from the drawing; W, L, H labels and the table (checked row by row) unchanged.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
   }
 ]
