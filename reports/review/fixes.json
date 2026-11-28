@@ -32493,5 +32493,145 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "m24c64-p10-table5-rw-overbar-on-w-only",
+    "file": "output/m24c64/m24c64.md",
+    "page": 10,
+    "old": "|                                                           | Device type identifier<sup>(1)</sup> |    |    |    | Chip Enable address<sup>(2)</sup> |    |    | $\\overline{\\text{RW}}$ |\n|-----------------------------------------------------------|--------------------------------------|----|----|----|-----------------------------------|----|----|------------------------|\n|                                                           | b7                                   | b6 | b5 | b4 | b3                                | b2 | b1 | b0                     |\n| Device select code when addressing the memory array       | 1                                    | 0  | 1  | 0  | E2                                | E1 | E0 | $\\overline{\\text{RW}}$ |\n| Device select code when accessing the identification page | 1                                    | 0  | 1  | 1  | E2                                | E1 | E0 | $\\overline{\\text{RW}}$ |\n\n",
+    "new": "|                                                           | Device type identifier<sup>(1)</sup> |    |    |    | Chip Enable address<sup>(2)</sup> |    |    | R$\\overline{\\text{W}}$ |\n|-----------------------------------------------------------|--------------------------------------|----|----|----|-----------------------------------|----|----|------------------------|\n|                                                           | b7                                   | b6 | b5 | b4 | b3                                | b2 | b1 | b0                     |\n| Device select code when addressing the memory array       | 1                                    | 0  | 1  | 0  | E2                                | E1 | E0 | R$\\overline{\\text{W}}$ |\n| Device select code when accessing the identification page | 1                                    | 0  | 1  | 1  | E2                                | E1 | E0 | R$\\overline{\\text{W}}$ |\n\n",
+    "evidence": "PDF p10 Table 5 (400 dpi crop): the b0 header and both b0 cells print 'RW' with the overbar over W only (R/W-bar), not over both letters.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p10-rw-bit-overbar",
+    "file": "output/m24c64/m24c64.md",
+    "page": 10,
+    "old": "The 8<sup>th</sup> bit is the Read/Write bit (RW).",
+    "new": "The 8<sup>th</sup> bit is the Read/Write bit (R$\\overline{\\text{W}}$).",
+    "evidence": "PDF p10 (400 dpi crop): 'Read/Write bit (RW)' is printed with an overbar over the W; the conversion dropped it.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p11-tables6-7-spurious-separator-rows",
+    "file": "output/m24c64/m24c64.md",
+    "page": 11,
+    "old": "| A15 | A14 | A13 | A12 | A11 | A10 | A9 | A8 |\n|-----|-----|-----|-----|-----|-----|----|----|\n",
+    "new": "| A15 | A14 | A13 | A12 | A11 | A10 | A9 | A8 |\n",
+    "evidence": "PDF p11 Table 6 is a single row A15 ... A8; the conversion added a second separator line after it, which renders as an extra row of dashes.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p11-table7-spurious-separator-row",
+    "file": "output/m24c64/m24c64.md",
+    "page": 11,
+    "old": "| A7 | A6 | A5 | A4 | A3 | A2 | A1 | A0 |\n|----|----|----|----|----|----|----|----|\n",
+    "new": "| A7 | A6 | A5 | A4 | A3 | A2 | A1 | A0 |\n",
+    "evidence": "PDF p11 Table 7 is a single row A7 ... A0; the conversion added a second separator line after it, which renders as an extra row of dashes.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p12-fig10-write-mode-sequences-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 12,
+    "old": "![Timing diagram for I2C write cycles. The diagram shows three cycles: Byte Write, Page Write, and Page Write (cont'd). Each cycle includes a write cycle (WC) signal, a device selection (Dev sel), a read/write (RW) signal, and data transfer (Byte addr, Data in). Acknowledgments (ACK) are shown at the end of each data transfer. The Page Write cycle is split into two parts: Page Write and Page Write (cont'd).](img/08441fa90c5fd11994626f662ac13f19_img.jpg)\n\nThe diagram illustrates the timing for I2C write cycles, showing the sequence of signals and data transfer for three different scenarios:\n\n- Byte Write:** A single byte is written. The sequence includes a write cycle (WC), device selection (Dev sel), read/write (RW), byte address (Byte addr), and data (Data in). Acknowledgments (ACK) are sent at the end of each data transfer.\n- Page Write:** Multiple bytes are written in a single transaction. The sequence includes a write cycle (WC), device selection (Dev sel), read/write (RW), byte address (Byte addr), and data (Data in 1, Data in 2). Acknowledgments (ACK) are sent at the end of each data transfer.\n- Page Write (cont'd):** A continuation of the Page Write cycle, showing the final data transfer (Data in N) and the Stop signal.\n\nSignals shown:  $\\overline{WC}$ , Dev sel, RW, ACK, Byte addr, Data in, Stop.\n\nTiming diagram for I2C write cycles. The diagram shows three cycles: Byte Write, Page Write, and Page Write (cont'd). Each cycle includes a write cycle (WC) signal, a device selection (Dev sel), a read/write (RW) signal, and data transfer (Byte addr, Data in). Acknowledgments (ACK) are shown at the end of each data transfer. The Page Write cycle is split into two parts: Page Write and Page Write (cont'd).\n\n",
+    "new": "![Write mode sequences with WC = 0 (description written from the drawing): Byte Write, Page Write and Page Write (cont'd) frames, each with the WC (write control) line above it.](img/08441fa90c5fd11994626f662ac13f19_img.jpg)\n\nWrite mode sequences with $\\overline{WC}$ = 0 (description written from the drawing). Byte Write: $\\overline{WC}$ is high, goes low before the Start condition and stays low for the whole frame, returning high only after the transfer ends. The frame is Start, Dev sel (with the R$\\overline{W}$ bit marked after it), ACK, Byte addr, ACK, Byte addr, ACK, Data in, ACK, then a final stop slot. Page Write: $\\overline{WC}$ goes low before Start and stays low; the frame is Start, Dev sel, R$\\overline{W}$, ACK, Byte addr, ACK, Byte addr, ACK, Data in 1, ACK, Data in 2, continuing. Page Write (cont'd): further data bytes, ACK, Data in N, ACK, Stop; $\\overline{WC}$ (cont'd) stays low and returns high after the Stop.\n\n",
+    "evidence": "PDF p12 Figure 10 (400 dpi crop): WC is the write control input (active-low, held low during the frames), and the R/W bit is labeled 'RW' with the overbar on W. The AI text called WC a 'write cycle' signal and RW a 'read/write line' without polarity; the WC transitions were not described.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p13-page-write-wc-overbars",
+    "file": "output/m24c64/m24c64.md",
+    "page": 13,
+    "old": "each of which is acknowledged by the device if write control (WC) is low. If write control (WC) is high,",
+    "new": "each of which is acknowledged by the device if write control ($\\overline{WC}$) is low. If write control ($\\overline{WC}$) is high,",
+    "evidence": "PDF p13 section 5.1.2: both 'write control (WC)' are printed with an overbar (active-low WC); the conversion dropped them.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p13-fig11-write-inhibited-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 13,
+    "old": "![Timing diagram for I2C write cycles showing Byte Write, Page Write, and Page Write (cont'd).](img/3ad00ce93ad9dea9ee0f47535e5355e6_img.jpg)\n\nThe diagram illustrates three stages of I2C write cycles:\n\n- Byte Write:** Shows a single byte transfer. The sequence includes a  $\\overline{WC}$  pulse, followed by a byte containing 'Dev sel', 'Byte addr', 'Byte addr', and 'Data in'. ACKs are generated for each byte, and a 'NO ACK' is generated for the final byte. The sequence ends with a 'Stop' signal.\n- Page Write:** Shows a multi-byte transfer. The sequence includes a  $\\overline{WC}$  pulse, followed by a byte containing 'Dev sel', 'Byte addr', 'Byte addr', 'Data in 1', and 'Data in 2'. ACKs are generated for each byte, and a 'NO ACK' is generated for the final byte. The sequence ends with a 'Stop' signal.\n- Page Write (cont'd):** Shows a continuation of the page write. The sequence includes a  $\\overline{WC}$  pulse, followed by a byte containing 'Data in N'. 'NO ACK' is generated for this byte, and the sequence ends with a 'Stop' signal.\n\nThe timing diagram shows the following signals and their states:\n\n- $\\overline{WC}$ : A high-level pulse that is active during the write cycles.\n- Byte Write: A sequence of bytes (Dev sel, Byte addr, Byte addr, Data in) with ACKs and a final NO ACK.\n- Page Write: A sequence of bytes (Dev sel, Byte addr, Byte addr, Data in 1, Data in 2) with ACKs and a final NO ACK.\n- Page Write (cont'd): A sequence of bytes (Data in N) with a final NO ACK.\n\nThe timing diagram also shows the following labels:\n\n- Start: The beginning of the write cycle.\n- R/W: The Read/Write bit.\n- Stop: The end of the write cycle.\n\nThe diagram is labeled with the following sections:\n\n- Byte Write\n- Page Write\n- WC (cont'd)\n- Page Write (cont'd)\n\nThe diagram is labeled with the following signals:\n\n- $\\overline{WC}$\n- ACK\n- NO ACK\n- Dev sel\n- Byte addr\n- Data in\n- Data in 1\n- Data in 2\n- Data in N\n- R/W\n- Stop\n\nThe diagram is labeled with the following sections:\n\n- Byte Write\n- Page Write\n- WC (cont'd)\n- Page Write (cont'd)\n\nThe diagram is labeled with the following signals:\n\n- $\\overline{WC}$\n- ACK\n- NO ACK\n- Dev sel\n- Byte addr\n- Data in\n- Data in 1\n- Data in 2\n- Data in N\n- R/W\n- Stop\n\nThe diagram is labeled with the following sections:\n\n- Byte Write\n- Page Write\n- WC (cont'd)\n- Page Write (cont'd)\n\nThe diagram is labeled with the following signals:\n\n- $\\overline{WC}$\n- ACK\n- NO ACK\n- Dev sel\n- Byte addr\n- Data in\n- Data in 1\n- Data in 2\n- Data in N\n- R/W\n- Stop\n\nThe diagram is labeled with the following sections:\n\n- Byte Write\n- Page Write\n- WC (cont'd)\n- Page Write (cont'd)\n\nThe diagram is labeled with the following signals:\n\n- $\\overline{WC}$\n- ACK\n- NO ACK\n- Dev sel\n- Byte addr\n- Data in\n- Data in 1\n- Data in 2\n- Data in N\n- R/W\n- Stop\n\nThe diagram is labeled with the following sections:\n\n- Byte Write\n- Page Write\n- WC (cont'd)\n- Page Write (cont'd)\n\nThe diagram is labeled with the following signals:\n\n- $\\overline{WC}$\n- ACK\n- NO ACK\n- Dev sel\n- Byte addr\n- Data in\n- Data in 1\n- Data in 2\n- Data in N\n- R/W\n- Stop\n\nThe diagram is labeled with the following sections:\n\n- Byte Write\n- Page Write\n- WC (cont'd)\n- Page Write (cont'd)\n\nThe diagram is labeled with the following signals:\n\nTiming diagram for I2C write cycles showing Byte Write, Page Write, and Page Write (cont'd).\n\n",
+    "new": "![Write mode sequences with WC = 1 (description written from the drawing): Byte Write, Page Write and Page Write (cont'd) frames with WC held high; data bytes are followed by NO ACK.](img/3ad00ce93ad9dea9ee0f47535e5355e6_img.jpg)\n\nWrite mode sequences with $\\overline{WC}$ = 1 (description written from the drawing). Byte Write: $\\overline{WC}$ is low, goes high before the Start condition and stays high for the whole frame, returning low after the Stop. The frame is Start, Dev sel (with the R/$\\overline{W}$ bit marked after it), ACK, Byte addr, ACK, Byte addr, ACK, Data in, NO ACK, Stop. Page Write: $\\overline{WC}$ goes high before Start and stays high; the frame is Start, Dev sel, R/$\\overline{W}$, ACK, Byte addr, ACK, Byte addr, ACK, Data in 1, NO ACK, Data in 2, continuing. Page Write (cont'd): NO ACK, Data in N, NO ACK, Stop; $\\overline{WC}$ (cont'd) stays high and returns low after the Stop.\n\n",
+    "evidence": "PDF p13 Figure 11: WC is held high during the frames (not 'a pulse'); ACK after Dev sel and the address bytes, NO ACK after each data byte (also after Data in 1 and before Data in N). The AI text repeated the label lists six times, called the data byte the 'final byte' only and described WC as 'a high-level pulse'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p16-read-ops-wc-overbar",
+    "file": "output/m24c64/m24c64.md",
+    "page": 16,
+    "old": "Read operations are performed independently of the state of the write control (WC) signal.",
+    "new": "Read operations are performed independently of the state of the write control ($\\overline{WC}$) signal.",
+    "evidence": "PDF p16 section 5.2: 'write control (WC)' is printed with an overbar.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p16-fig13-read-mode-sequences-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 16,
+    "old": "![Technical illustration: I2C bus timing diagrams for different read modes.](img/b90144cfbb81a2d610d920240fda689d_img.jpg)\n\nThe diagram illustrates the I2C bus timing for five read modes: Current Address Read, Random Address Read, Sequential Current Read, Sequential Random Read, and a final read mode. Each timing diagram shows the sequence of events: Start, ACK, Data, and Stop.\n\n- Current Address Read:** A single read cycle. It starts with a Start condition, followed by a Dev sel (Device Select) byte, a Read/Write (RW) line, a Data out byte, and a Stop condition. The ACK line is high during the Data out byte.\n- Random Address Read:** Multiple read cycles. Each cycle starts with a Start condition, followed by a Dev sel \\*, a Byte addr, a Byte addr, a Dev sel \\*, a Data out byte, and a Stop condition. The ACK line is high during the Dev sel \\* and Data out bytes.\n- Sequential Current Read:** Multiple read cycles. Each cycle starts with a Start condition, followed by a Dev sel, a Data out 1 byte, and a Data out N byte. The ACK line is high during the Data out bytes.\n- Sequential Random Read:** Multiple read cycles. Each cycle starts with a Start condition, followed by a Dev sel \\*, a Byte addr, a Byte addr, a Dev sel \\*, a Data out1 byte, and a Stop condition. The ACK line is high during the Dev sel \\* and Data out1 bytes.\n- Final Read Mode:** A single read cycle. It starts with a Start condition, followed by a Data out N byte, and a Stop condition. The ACK line is high during the Data out N byte.\n\nThe timing diagrams show the following components:\n\n- Start:** The initial condition of the bus.\n- ACK:** The acknowledgment signal from the device.\n- NO ACK:** The lack of an acknowledgment signal.\n- Dev sel:** Device Select byte.\n- Dev sel \\*:** Device Select \\* byte.\n- Data out:** Data output byte.\n- Byte addr:** Byte address byte.\n- RW:** Read/Write line.\n- Stop:** The final condition of the bus.\n\nThe diagrams are labeled:\n\n- Current Address Read\n- Random Address Read\n- Sequential Current Read\n- Sequential Random Read\n- [Unlabeled]\n\nTechnical illustration: I2C bus timing diagrams for different read modes.\n\n",
+    "new": "![Read mode sequences (description written from the drawing): Current Address Read, Random Address Read, Sequential Current Read and Sequential Random Read frames.](img/b90144cfbb81a2d610d920240fda689d_img.jpg)\n\nRead mode sequences (description written from the drawing). Each frame marks Start, the R$\\overline{W}$ bit after each device select byte, ACK/NO ACK above the bytes, and Stop.\n\n- Current Address Read: Start, Dev sel, R$\\overline{W}$, ACK, Data out, NO ACK, Stop.\n- Random Address Read: Start, Dev sel \\*, R$\\overline{W}$, ACK, Byte addr, ACK, Byte addr, ACK, Start, Dev sel \\*, R$\\overline{W}$, ACK, Data out, NO ACK, Stop.\n- Sequential Current Read: Start, Dev sel, R$\\overline{W}$, ACK, Data out 1, ACK, further data bytes (dotted), ACK, Data out N, NO ACK, Stop.\n- Sequential Random Read: Start, Dev sel \\*, R$\\overline{W}$, ACK, Byte addr, ACK, Byte addr, ACK, Start, Dev sel \\*, R$\\overline{W}$, ACK, Data out1, ACK, further data bytes (dotted), continued on a second line: ACK, Data out N, NO ACK, Stop.\n\n",
+    "evidence": "PDF p16 Figure 13: four labeled frames (the fifth row is the continuation of Sequential Random Read, not a 'final read mode'); the last data byte of each read is followed by NO ACK and Stop. The AI text invented a fifth mode, omitted the second Start and NO ACK, and said the 'ACK line is high' during data bytes.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p17-random-read-rw-overbar",
+    "file": "output/m24c64/m24c64.md",
+    "page": 17,
+    "old": "repeats the device select code, with the RW bit set to 1.",
+    "new": "repeats the device select code, with the R$\\overline{W}$ bit set to 1.",
+    "evidence": "PDF p17 section 5.2.1: 'RW bit' printed with an overbar over W (the 'R/W bit' in 5.2.2 has no overbar, checked at 400 dpi, left unchanged).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
