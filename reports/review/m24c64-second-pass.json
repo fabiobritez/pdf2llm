@@ -438,6 +438,6 @@
     "images": "42 images, 42 references, OK",
     "structural": "0 applicable tables",
     "validation": "BAD (existing heuristic false positives): 6 table issues, 11 low-number-coverage pages; geometry 84 OK, 3 mismatched, 8 unverifiable, 240 out of scope",
-    "push": "Each batch attempted; unavailable HTTPS authentication, no conflict"
+    "push": "Early batch attempts failed for unavailable HTTPS authentication; final push succeeded through 129a45f to origin/main; no conflict, rebase or force-push."
   }
 }
