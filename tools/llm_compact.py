@@ -312,7 +312,7 @@ def _inline_plain(text, table=False):
     # TeX commands also occur outside math delimiters. Do not parse ordinary ^/_
     # again: doing so would make flattened nested subscripts non-idempotent.
     text = re.sub(r'\\([_#%&()\[\]])', r'\1', text)
-    text = re.sub(r'\.{3,}', '', text)
+    text = re.sub(r'(?<!\d)\.{3,}|\.{3,}(?!\d)', '', text)
     # Paired prose emphasis only: underscores within identifiers stay literal.
     for _ in range(3):
         for marker in ('**', '__', '*', '_'):

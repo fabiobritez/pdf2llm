@@ -32215,5 +32215,17 @@
       "pdf-image"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p39-pw-images-separate-lines",
+    "file": "output/txb0604/txb0604.md",
+    "page": 39,
+    "old": "![](img/15cfb04d6d02b0e125966b0edb907b68_img.jpg)![Engineering drawing: PW0014A",
+    "new": "![](img/15cfb04d6d02b0e125966b0edb907b68_img.jpg)\n\n![Engineering drawing: PW0014A",
+    "evidence": "PDF p39: the package rendering (top right of the title block) and the PW0014A outline drawing are two separate images; the conversion put both image references on one line, which tools/llm_compact.py parsed as a single figure with a broken alt text (image order check failed). Split onto separate paragraphs; no text change.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
   }
 ]
