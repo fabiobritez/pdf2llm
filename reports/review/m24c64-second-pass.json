@@ -124,6 +124,36 @@
       "render_viewed": true,
       "text_and_words_extracted": true,
       "result": "Tables 9-12 checked cell by cell; Table 11 has two printed Min subcolumns (1.6/1.7), READ -40/-40, WRITE 0/-40, not shifted values."
+    },
+    {
+      "page": 21,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "AC levels and Tables 13-15 (capacitances, impedance MIN, endurance MAX, retention MIN) and notes checked; match."
+    },
+    {
+      "page": 22,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 16 all MIN/MAX, current conditions, VIH pin groups and footnotes checked; match."
+    },
+    {
+      "page": 23,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 17 all values/conditions and 2.5-5.5 V Table 16 override checked; match. Summary must qualify 1 uA by supply."
+    },
+    {
+      "page": 24,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 18 all values/conditions and Table 16 override checked; match. Summary must qualify 1 uA by supply."
+    },
+    {
+      "page": 25,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 19 all timing limits, alternate symbols, WC bars (setup barred, hold unbarred as printed), shared microsecond unit and seven notes checked; match."
     }
   ]
 }
