@@ -49,6 +49,54 @@
       "status": "reviewed",
       "evidence": "All leakage, supply-current and capacitance limits match the MAX columns for both temperature ranges.",
       "fixes": []
+    },
+    {
+      "page": 9,
+      "status": "reviewed",
+      "evidence": "0.9V switching: all 25 data rows, three supply groups, MIN/MAX values and units match.",
+      "fixes": []
+    },
+    {
+      "page": 10,
+      "status": "reviewed",
+      "evidence": "0.9V continuation and 1.2V A-to-B timing: all 16 data rows, Z_OS,B TYP and rates MIN/TYP match.",
+      "fixes": []
+    },
+    {
+      "page": 11,
+      "status": "reviewed",
+      "evidence": "1.2V B-to-A timing, OE times, rise/fall times, skew and Z_OS,A TYP match.",
+      "fixes": []
+    },
+    {
+      "page": 12,
+      "status": "reviewed",
+      "evidence": "1.2V rate continuation and 1.5V timing: all 19 data rows and footnotes match.",
+      "fixes": []
+    },
+    {
+      "page": 13,
+      "status": "reviewed",
+      "evidence": "1.5V continuation: OE, rise/fall, skew, impedance and rates match all three supply groups.",
+      "fixes": []
+    },
+    {
+      "page": 14,
+      "status": "reviewed",
+      "evidence": "1.8V switching table matches; 4 / 11.2 at 125°C and 3.7 / 11.7 at 85°C retained as printed.",
+      "fixes": []
+    },
+    {
+      "page": 15,
+      "status": "reviewed",
+      "evidence": "1.8V continuation: rise/fall, skew, impedance and rate values and MIN/TYP/MAX columns match.",
+      "fixes": []
+    },
+    {
+      "page": 16,
+      "status": "reviewed",
+      "evidence": "T_MAX 12 rows and C_pd 16 rows match; full-size VCCA/VCCB operating-characteristics headers retained.",
+      "fixes": []
     }
   ]
 }
