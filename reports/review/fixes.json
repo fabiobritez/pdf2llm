@@ -34313,5 +34313,145 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ads7953-p37-fig54-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 37,
+    "old": "The flowchart illustrates the sequence for Auto 1 register programming. It starts with the device in any operation mode. A decision diamond asks if the Program Auto 1 register is programmed. If 'No', it loops back to the first step.",
+    "new": "Flowchart (description written from the drawing). It starts with 'Device in any operation mode', entered on a CS falling edge. A decision diamond asks 'Program Auto 1 register?'. If 'No', it loops back to the first step.",
+    "evidence": "PDF p37 Figure 54: the decision diamond reads 'Program Auto 1 register?' (whether to program it, not whether it 'is programmed').",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p37-fig54-cs-inputs",
+    "file": "output/ads7953/ads7953.md",
+    "page": 37,
+    "old": "CS (Clock Signal) is shown entering the first and second steps. The third step is labeled \"Entry into Auto 1 register programming sequence\". The fourth step is labeled \"Auto 1 register programming\".\n\nFlowchart: Flowchart of Auto 1 register programming sequence.\n\n",
+    "new": "A CS (chip select, overbar) falling edge is drawn entering 'Device in any operation mode' and each of the two SDI boxes; the SDI: DI15..12 = 1000 box is labeled \"Entry into Auto 1 register programming sequence\" and the SDI: DI15..0 box \"Auto 1 register programming\".\n\n",
+    "evidence": "PDF p37 Figure 54: CS (overbar, chip select) falling edges enter the first box and both SDI boxes; the side labels belong to the two SDI boxes. The AI text called CS 'Clock Signal' and assigned the labels to 'third' and 'fourth' steps. AI caption line removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p38-fig55-flowchart-text-transcribed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 38,
+    "old": "![Flowchart: Flowchart of device operation in Auto-2 mode across frames.](img/5d782eeb9d1e5871d7f09e0ccdd4cdf1_img.jpg)\n\nThe flowchart illustrates the sequence of device operations in 'Auto-2 mode' across three frames, starting from Frame n-1 and continuing through Frame n+2.\n\nFlowchart: Flowchart of device operation in Auto-2 mode across frames.\n\n",
+    "new": "![Flowchart (description written from the drawing; the box texts below are transcribed from the PDF). Every step is entered on a CS falling edge drawn at the left of its box. It starts at 'Device operation in Manual or Auto -1 mode' (Frame: n-1), followed by the decision 'Change to Auto-2 mode?'; No loops back to the first box, Yes leads through three frame boxes (Frame: n Request for Auto-2 mode; Frame: n+1 Entry into Auto-2 Mode; Frame: n+2 Operation in Auto-2 mode) to 'Continue operation in Auto-2 mode', which has a self-loop.](img/5d782eeb9d1e5871d7f09e0ccdd4cdf1_img.jpg)\n\nFlowchart (description written from the drawing; the box texts below are transcribed from the PDF). Every step is entered on a CS falling edge drawn at the left of its box. It starts at 'Device operation in Manual or Auto -1 mode' (Frame: n-1), followed by the decision 'Change to Auto-2 mode?'; No loops back to the first box, Yes leads through three frame boxes (Frame: n Request for Auto-2 mode; Frame: n+1 Entry into Auto-2 Mode; Frame: n+2 Operation in Auto-2 mode) to 'Continue operation in Auto-2 mode', which has a self-loop.\n\n**Frame: n-1** ($\\overline{CS}$ falling edge): Device operation in Manual or Auto -1 mode\n\nChange to Auto-2 mode? (No: back to the previous box; Yes: next box)\n\n**Frame: n Request for Auto-2 mode** ($\\overline{CS}$ falling edge):\n\n- Sample: Samples and converts channel selected in ‘frame n-1’\n- Mux : Selects channel incremented from previous frame as per Auto-1 sequence, or channel programmed in previous frame in case of manual mode. This channel will be acquired in this frame and sampled at start of ‘frame n+1’\n- Range: As programmed in ‘frame n-1’. Applies to channel selected for acquisition in current frame.\n- SDI : Programming for ‘frame n+1’\n  - DI15..12 = 0011 binary …. Selects Auto-2 mode\n  - DI11=1 enables programming of ‘range and GPIO’\n  - DI10 = x, Device automatically resets to channel0.\n  - DI6.. As per required range for channel to be selected\n  - DI5=0 .. No power down\n  - DI4..0… as per GPIO settings\n- SDO : DO15..0 address(or GPIO data) & conversion data of channel selected in ‘frame n-1’\n- GPIO :\n  - O/P: latched on $\\overline{CS}$ falling edge as per DI3..0 written in frame n -1’\n  - I/P: Input status latched on falling edge of $\\overline{CS}$ and transferred serially on SDO in the same frame\n\n**Frame: n+1 Entry into Auto-2 Mode** ($\\overline{CS}$ falling edge):\n\n- Sample: Samples and converts channel selected in ‘frame n’\n- Mux : Selects channel0 (Auto-2 sequence always starts with Ch-0); this channel will be acquired in this frame and sampled at start of ‘frame n+2’\n- Range: As programmed in ‘frame n’. Applies to channel selected for acquisition in current frame.\n- SDI : Programming for ‘frame n +2’\n  - DI15..12 = 0011 binary …. To continue in Auto-2 mode\n  - DI11=1 enables programming of ‘range and GPIO’\n  - DI10 =0, not to reset channel sequence\n  - DI6.. As per required range for channel to be selected\n  - DI5=0 .. No power down\n  - DI4..0… as per GPIO settings\n- SDO : DO15..0 address(or GPIO data) & conversion data of channel selected in ‘frame n’\n- GPIO :\n  - O/P: latched on $\\overline{CS}$ falling edge as per DI3..0 written in frame ‘n’\n  - I/P: Input status latched on falling edge of $\\overline{CS}$ and transferred serially on SDO in the same frame\n\n**Frame: n+2 Operation in Auto-2 mode** ($\\overline{CS}$ falling edge):\n\n- Sample: Samples and converts channel 0\n- Mux : Selects next higher channel in Auto-2 sequence, this channel will be acquired in this frame and sampled at start of ‘frame n+3’\n- Range: As programmed in ‘frame n+1’. Applies to channel selected for acquisition in current frame.*\n- SDI : Programming for ‘frame n+3’\n  - DI15..12 = 0011 binary …. To continue in Auto-2 mode\n  - DI11=1 enables programming of ‘range and GPIO’\n  - DI10 =0 not to reset channel sequence\n  - DI6.. As per required range for channel to be selected\n  - DI5=0 .. No power down\n  - DI4..0… as per GPIO settings\n- SDO : DO15..0 address(or GPIO data) & conversion data of channel selected in ‘frame n+1’\n- GPIO :\n  - O/P: latched on $\\overline{CS}$ falling edge as per DI3..0 written in frame n+1’\n  - I/P: Input status latched on falling edge of $\\overline{CS}$ and transferred serially on SDO in the same frame\n\n($\\overline{CS}$ falling edge): Continue operation in Auto-2 mode\n\n",
+    "evidence": "PDF p38 Figure 55: the flowchart boxes carry printed (extractable) text for frames n, n+1, n+2 (Sample/Mux/Range/SDI with DI15..12 = 0011 binary, DI11, DI10 = x / DI10 =0, DI6, DI5, DI4..0 / SDO / GPIO) that the conversion reduced to one sentence. Box texts transcribed line by line from the PyMuPDF text, as printed ('Auto -1 mode', 'address(or', 'channel0'); flow described from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "high"
+  },
+  {
+    "id": "ads7953-p32-fig50-range-period-spacing",
+    "file": "output/ads7953/ads7953.md",
+    "page": 32,
+    "old": "- Range: As programmed in ‘frame n’. Applies to channel selected for acquisition in current frame .*",
+    "new": "- Range: As programmed in ‘frame n’. Applies to channel selected for acquisition in current frame.*",
+    "evidence": "PDF p32 Figure 50, frame n+1 box: the '.*' after 'current frame' is a separate text fragment drawn directly after the word; no space in the rendered PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p34-fig52-range-period-spacing",
+    "file": "output/ads7953/ads7953.md",
+    "page": 34,
+    "old": "- Range: As programmed in ‘frame n-1’ . Applies to channel selected for acquisition in current frame .\n",
+    "new": "- Range: As programmed in ‘frame n-1’ . Applies to channel selected for acquisition in current frame.\n",
+    "evidence": "PDF p34 Figure 52, frame n box: the final '.' is a separate text fragment drawn directly after 'frame'; no space in the rendered PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p34-fig52-range-period-spacing-2",
+    "file": "output/ads7953/ads7953.md",
+    "page": 34,
+    "old": "- Range: As programmed in ‘frame n’. Applies to channel selected for acquisition in current frame .\n",
+    "new": "- Range: As programmed in ‘frame n’. Applies to channel selected for acquisition in current frame.\n",
+    "evidence": "PDF p34 Figure 52, frame n+1 box: the final '.' is a separate text fragment drawn directly after 'frame'; no space in the rendered PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p39-fig56-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 39,
+    "old": "![Timing diagram: I2C bus timing diagram showing CS, SCLK, SDI, and SDO signals across multiple frames.](img/4ff00a489baaa34a0c01070de1d613db_img.jpg)\n\nThe diagram illustrates the timing of the I2C bus during multiple frames. The signals are:  $\\overline{CS}$  (chip select), SCLK (clock), SDI (data input), and SDO (data output). The clock cycle is labeled  $t_{CYCLE}$ . The frames are labeled Frame N, Frame (N + 1), Frame (N + 2), and Frame (N + 3). The scan channels are CHy, CH0, CH1, and CH2. The data segments are labeled AUTO-2 Start, AUTO-2, AUTO2, and Data CHx, Data CHy, Data CH0, Data CH1, and Data CH2.\n\n",
+    "new": "![Example Auto-2 mode timing diagram (description written from the drawing). Five consecutive SPI frames; CS is low during each frame and high between frames, with an SCLK burst in each frame. The CS falling edges at the start of the second to fifth frames are marked 'Sample CHy', 'Sample CH0', 'Sample CH1' and 'Sample CH2'; tCYCLE spans one frame (from Sample CHy to Sample CH0). SDI carries 'AUTO-2 Start', 'AUTO-2', 'AUTO-2', 'AUTO2' and 'AUTO-2'; SDO carries 'Data CHx', 'Data CHy', 'Data CH0', 'Data CH1' and 'Data CH2'. The first four frames are labeled 'Frame N' to 'Frame (N + 3)'; an arrow labeled 'Scan channels CH0 ,CH1 and CH2' runs from 'Sample CH0' to the end of the fifth frame.](img/4ff00a489baaa34a0c01070de1d613db_img.jpg)\n\nExample Auto-2 mode timing diagram (description written from the drawing). Five consecutive SPI frames; CS is low during each frame and high between frames, with an SCLK burst in each frame. The CS falling edges at the start of the second to fifth frames are marked 'Sample CHy', 'Sample CH0', 'Sample CH1' and 'Sample CH2'; tCYCLE spans one frame (from Sample CHy to Sample CH0). SDI carries 'AUTO-2 Start', 'AUTO-2', 'AUTO-2', 'AUTO2' and 'AUTO-2'; SDO carries 'Data CHx', 'Data CHy', 'Data CH0', 'Data CH1' and 'Data CH2'. The first four frames are labeled 'Frame N' to 'Frame (N + 3)'; an arrow labeled 'Scan channels CH0 ,CH1 and CH2' runs from 'Sample CH0' to the end of the fifth frame.\n\n",
+    "evidence": "PDF p39 Figure 56: the AI text called it an I2C bus and listed CHy among the scan channels; the drawing shows five SPI frames, Sample labels at the CS falling edges, tCYCLE = one frame and the scan arrow for CH0, CH1, CH2. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p39-fig56-labels-as-printed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 39,
+    "old": "Scan channels CH0, CH1 and CH2\n\nTiming diagram: I2C bus timing diagram showing CS, SCLK, SDI, and SDO signals across multiple frames.\n\n",
+    "new": "Scan channels CH0 ,CH1 and CH2\n\n",
+    "evidence": "PDF p39 Figure 56 label prints 'Scan channels CH0 ,CH1 and CH2'; the 'Timing diagram: I2C bus ...' line is AI caption text, removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p40-fig57-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 40,
+    "old": "![Flowchart: Flowchart of Auto 2 register programming process. CS signal icon CS signal icon](img/132cff7e872feb31f629703959beddd7_img.jpg)\n\nThe flowchart illustrates the process for Auto 2 register programming. It starts with a device in any operation mode. A decision diamond asks if the Program Auto 2 register is programmed. If 'No', it loops back to the device. If 'Yes', it proceeds to a step where the SDI bits (Di15..12 = 1001) and the binary address of the last channel (DI9..6) are set, leading to the end of programming.\n\n```\ngraph TD; A[Device in any operation mode] --> B{Program Auto 2 register?}; B -- No --> A; B -- Yes --> C[\"SDI: Di15..12 = 1001<br/>DI9..6 = binary address of last channel in the sequence<br/>refer tables 6\"]; C --> D([End of Auto 2 register programming]);\n```\n\nCS → A\n\nA [Device in any operation mode]\n\nB {Program Auto 2 register?}\n\nNo → A\n\nYes → C\n\nC [SDI: Di15..12 = 1001  \nDI9..6 = binary address of last channel in the sequence  \nrefer tables 6]\n\nCS → C\n\nAuto 2 register programming\n\nD ([End of Auto 2 register programming])\n\nFlowchart: Flowchart of Auto 2 register programming process. CS signal icon CS signal icon\n\n",
+    "new": "![Auto-2 register programming flowchart (description written from the drawing). 'Device in any operation mode', entered on a CS falling edge, leads to the decision 'Program Auto 2 register?'. No loops back to the first box; Yes leads to the box 'SDI: Di15..12 = 1001 / DI9..6 = binary address of last channel in the sequence / refer tables 6', which is entered on a CS falling edge and labeled 'Auto 2 register programming', and then to 'End of Auto 2 register programming'.](img/132cff7e872feb31f629703959beddd7_img.jpg)\n\nAuto-2 register programming flowchart (description written from the drawing). 'Device in any operation mode', entered on a CS falling edge, leads to the decision 'Program Auto 2 register?'. No loops back to the first box; Yes leads to the box 'SDI: Di15..12 = 1001 / DI9..6 = binary address of last channel in the sequence / refer tables 6', which is entered on a CS falling edge and labeled 'Auto 2 register programming', and then to 'End of Auto 2 register programming'.\n\n```\ngraph TD; A[Device in any operation mode] --> B{Program Auto 2 register?}; B -- No --> A; B -- Yes --> C[\"SDI: Di15..12 = 1001<br/>DI9..6 = binary address of last channel in the sequence<br/>refer tables 6\"]; C --> D([End of Auto 2 register programming]);\n```\n\n",
+    "evidence": "PDF p40 Figure 57: the decision reads 'Program Auto 2 register?' (the AI text said it asks whether the register 'is programmed'); CS falling edges enter the first box and the SDI box. The AI pseudo-list ('CS → A', 'A [Device ...]') and the caption with 'CS signal icon CS signal icon' were replaced by a description written from the drawing; the mermaid graph, which matches the drawing, is kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p41-overview-link-markup",
+    "file": "output/ads7953/ads7953.md",
+    "page": 41,
+    "old": "As discussed previously in [\\*Overview\\*](#), the digital output",
+    "new": "As discussed previously in [*Overview*](#), the digital output",
+    "evidence": "PDF p41 8.5.1 prints the link 'Overview' in italics; the conversion escaped the asterisks so they rendered as literal '*' characters.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
