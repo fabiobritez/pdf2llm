@@ -32102,5 +32102,118 @@
       "pdf-image"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p44-dyy-example-board-layout-title-block",
+    "file": "output/txb0604/txb0604.md",
+    "page": 44,
+    "old": "{43}------------------------------------------------\n\n",
+    "new": "{43}------------------------------------------------\n\n#### EXAMPLE BOARD LAYOUT\n\nDYY0014A\n\nSOT-23-THIN - 1.1 mm max height\n\nPLASTIC SMALL OUTLINE\n\n",
+    "evidence": "PDF p44: the page title block 'EXAMPLE BOARD LAYOUT / DYY0014A / SOT-23-THIN - 1.1 mm max height / PLASTIC SMALL OUTLINE' was missing from the md (as on the other package pages, added like the earlier title-block fixes).",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p44-dyy-land-pattern-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 44,
+    "old": "The diagram shows a symmetrical arrangement of rectangular components. A vertical centerline is labeled 'SYMM' with a center of gravity symbol (CG) at the top. A horizontal centerline is also labeled 'SYMM' with a CG symbol at the intersection.\n\nDimensions and labels include:\n\n- 14X (1.05) - width of the top row of components.\n- 1 - height of the top row of components.\n- 14X (0.3) - height of the second row of components.\n- 12X (0.5) - height of the third row of components.\n- 7 - height of the fourth row of components.\n- (R0.05) TYP - radius of the components.\n- 14 - label for the top row of components on the right.\n- 8 - label for the bottom row of components on the right.\n- (3) - width of the entire symmetrical structure.\n\nThe components are arranged in two vertical columns, with 14 components in the left column and 8 components in the right column.",
+    "new": "LAND PATTERN EXAMPLE, EXPOSED METAL SHOWN, SCALE: 20X (description written from the drawing; dimensions in mm). Fourteen pads with rounded corners ((R0.05) TYP) in two columns: pads 1-7 on the left (1 at the top) and 8-14 on the right (14 at the top, 8 at the bottom); SYMM centerlines in both directions. Pad length 14X (1.05), pad width 14X (0.3), pitch 12X (0.5), (3) between the left and right pad centerlines.",
+    "evidence": "PDF p44 DYY0014A land pattern: the AI text read pin numbers 1 and 7 as row heights, called 14X (0.3) and 12X (0.5) heights of 'rows', described 'a center of gravity symbol' and said the columns have '14 components' and '8 components'. The drawing has pads 1-7 and 8-14, 14X (1.05) x 14X (0.3), 12X (0.5) pitch, (3) column spacing. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p44-dyy-land-pattern-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 44,
+    "old": "![Engineering drawing: Symmetrical component layout with dimensions and centerlines.](img/",
+    "new": "![Engineering drawing: DYY0014A land pattern example, fourteen pads in two columns with dimensions and symmetry lines.](img/",
+    "evidence": "PDF p44: alt text aligned with the description rewritten from the drawing.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p44-dyy-land-pattern-alt-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 44,
+    "old": "\n\nEngineering drawing: Symmetrical component layout with dimensions and centerlines.\n\n",
+    "new": "\n\nEngineering drawing: DYY0014A land pattern example, fourteen pads in two columns with dimensions and symmetry lines.\n\n",
+    "evidence": "PDF p44: repeated alt line aligned with the corrected alt text.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p44-solder-mask-details-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 44,
+    "old": "The diagram illustrates two methods for defining metal under a solder mask:\n\n- NON- SOLDER MASK DEFINED (PREFERRED)**: Shows a green solder mask opening with a blue metal layer that is larger than the opening.\n- SOLDER MASK DEFINED**: Shows a green solder mask opening with a blue metal layer that is smaller than the opening.\n\nLabels: SOLDER MASK OPENING, METAL, METAL UNDER SOLDER MASK, SOLDER MASK OPENING\n\nCaption: NON- SOLDER MASK DEFINED (PREFERRED)\n\nCaption: SOLDER MASK DEFINED",
+    "new": "SOLDER MASK DETAILS (description written from the drawing; no dimensions printed). NON- SOLDER MASK DEFINED (PREFERRED), left: the METAL pad (blue outline) lies inside a larger SOLDER MASK OPENING (green outline). SOLDER MASK DEFINED, right: the SOLDER MASK OPENING (green outline) lies within the larger metal pad, drawn dashed as METAL UNDER SOLDER MASK.",
+    "evidence": "PDF p44 SOLDER MASK DETAILS: the AI text had the two cases reversed (NSMD 'metal larger than the opening', SMD 'metal smaller than the opening'), broken '**' markup and invented 'Caption:' lines. In the drawing NSMD has the metal inside the opening and SMD the opening inside the dashed metal. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p45-dyy-example-stencil-design-title-block",
+    "file": "output/txb0604/txb0604.md",
+    "page": 45,
+    "old": "{44}------------------------------------------------\n\n",
+    "new": "{44}------------------------------------------------\n\n#### EXAMPLE STENCIL DESIGN\n\nDYY0014A\n\nSOT-23-THIN - 1.1 mm max height\n\nPLASTIC SMALL OUTLINE\n\n",
+    "evidence": "PDF p45: the page title block 'EXAMPLE STENCIL DESIGN / DYY0014A / SOT-23-THIN - 1.1 mm max height / PLASTIC SMALL OUTLINE' was missing from the md (as on the other package pages, added like the earlier title-block fixes).",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p45-dyy-stencil-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 45,
+    "old": "The diagram shows a symmetrical arrangement of eight red rectangular elements. The top element is labeled 1, the bottom element is labeled 7, and the rightmost elements are labeled 14 and 8. The top element is 14X (1.05) wide and 14X (0.3) high. The bottom element is 12X (0.5) high. The bottom element has a radius of (R0.05) TYP. Two vertical symmetry lines ( $\\mathcal{C}$ ) are shown, one at the center and one at  $(3)$ . A horizontal symmetry line ( $\\mathcal{C}$ ) is also shown.\n\nSYMM  \n $\\mathcal{C}$\n\n14X (1.05)\n\n1\n\n14\n\n14X (0.3)\n\nSYMM  \n $\\mathcal{C}$\n\n12X (0.5)\n\n7\n\n8\n\n(R0.05) TYP\n\n(3)",
+    "new": "SOLDER PASTE EXAMPLE, BASED ON 0.125 mm THICK STENCIL, SCALE: 20X (description written from the drawing; dimensions in mm). Fourteen stencil apertures (red outlines, rounded corners (R0.05) TYP) in two columns: 1-7 on the left (1 at the top) and 8-14 on the right (14 at the top, 8 at the bottom); SYMM centerlines in both directions. Aperture length 14X (1.05), width 14X (0.3), pitch 12X (0.5), (3) between the left and right aperture centerlines.\n\nSYMM\n\n14X (1.05)\n\n1\n\n14\n\n14X (0.3)\n\nSYMM\n\n12X (0.5)\n\n7\n\n8\n\n(R0.05) TYP\n\n(3)",
+    "evidence": "PDF p45 DYY0014A stencil: the AI text described 'eight' elements (there are fourteen), gave 14X/12X dimensions to single elements, placed a symmetry line 'at (3)' and wrote the centerline symbol as LaTeX '\\mathcal{C}' in the label lines (the symbol is drawn, not in the text layer). Rewritten from the drawing; label lines as in the text layer.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p45-dyy-stencil-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 45,
+    "old": "![Engineering drawing: Symmetrical layout of rectangular elements with spacing dimensions and symmetry lines.](img/",
+    "new": "![Engineering drawing: DYY0014A solder paste stencil example, fourteen apertures in two columns with dimensions and symmetry lines.](img/",
+    "evidence": "PDF p45: alt text aligned with the description rewritten from the drawing.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p45-dyy-stencil-alt-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 45,
+    "old": "\n\nEngineering drawing: Symmetrical layout of rectangular elements with spacing dimensions and symmetry lines.\n\n",
+    "new": "\n\nEngineering drawing: DYY0014A solder paste stencil example, fourteen apertures in two columns with dimensions and symmetry lines.\n\n",
+    "evidence": "PDF p45: repeated alt line aligned with the corrected alt text.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
   }
 ]
