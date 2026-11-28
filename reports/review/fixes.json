@@ -31415,5 +31415,56 @@
       "pdftotext"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "txb0604-p25-typical-application-schematic-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 25,
+    "old": "![Schematic: Block diagram and interconnection of a system controller, TXB064, and flash memory.](img/ea4fd10a9a501c602f2bea0f7f711877_img.jpg)\n\nThe diagram illustrates the connection between three main components: a 1.2 V System Controller, a TXB064, and a 3.3 V Flash Memory.\n\n**Power Supply:**\n\n- 1.2 V is supplied to the System Controller and the TXB064.\n- 3.3 V is supplied to the TXB064 and the Flash Memory.\n- Each component has a 0.1  $\\mu$ F capacitor connected to ground.\n\n**Connections:**\n\n- The System Controller connects to the TXB064 via its OE (Output Enable) pin.\n- Data lines (indicated by double-headed arrows) connect the System Controller to the TXB064 and the TXB064 to the Flash Memory.\n- The System Controller and the TXB064 are both connected to a common GND line.\n\n```\ngraph LR; SC[\"1.2 V<br>System Controller\"] -->|OE| TXB[\"TXB064\"]; SC <-->|Data| TXB; TXB <-->|Data| FM[\"3.3 V<br>Flash Memory\"]; SC -->|GND| TXB; TXB -->|GND| FM;\n```\n\n1.2 V System Controller\n\nTXB064\n\n3.3 V Flash Memory\n\n0.1  $\\mu$ F\n\n0.1  $\\mu$ F\n\nData\n\nData\n\nGND\n\nSchematic: Block diagram and interconnection of a system controller, TXB064, and flash memory.",
+    "new": "![Typical application schematic (description written from the drawing): a 1.2 V System Controller connected through the TXB0604 to a 3.3 V Flash Memory.](img/ea4fd10a9a501c602f2bea0f7f711877_img.jpg)\n\nTypical application schematic (description written from the drawing). The 1.2 V rail, decoupled by a 0.1 μF capacitor to ground, supplies the 1.2 V System Controller and the V<sub>CCA</sub> pin of the TXB0604. The 3.3 V rail, decoupled by a 0.1 μF capacitor to ground, supplies the V<sub>CCB</sub> pin of the TXB0604 and the 3.3 V Flash Memory. A line from the System Controller goes to the OE pin of the TXB0604, which also has a resistor to ground (pulldown; no value printed). Four bidirectional Data lines connect the System Controller to the A side of the TXB0604, and four bidirectional Data lines connect the B side of the TXB0604 to the Flash Memory. The grounds of the System Controller, the TXB0604 (GND pin) and the Flash Memory are tied together.\n\n1.2 V\n\nSystem Controller\n\nTXB0604\n\n3.3 V\n\nFlash Memory\n\n0.1 μF\n\n0.1 μF\n\nV<sub>CCA</sub>\n\nV<sub>CCB</sub>\n\nOE\n\nGND\n\nData\n\nData\n\nTypical application schematic (description written from the drawing): a 1.2 V System Controller connected through the TXB0604 to a 3.3 V Flash Memory.",
+    "evidence": "PDF p25 8.2 Typical Application schematic: the device is labeled TXB0604 (the AI text and the generated mermaid graph said 'TXB064'); only the two supply rails have 0.1 μF capacitors (not 'each component'); OE has a pulldown resistor to ground in addition to the line from the System Controller; there are four Data lines on each side; the GND of all three parts is common. The invented mermaid graph is removed, the label lines are those printed (adding VCCA, VCCB, OE), and the description is rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p26-fig8-1-scope-values",
+    "file": "output/txb0604/txb0604.md",
+    "page": 26,
+    "old": "![Oscilloscope screenshot showing two channels (A1 Output, B1 Output) and a measurement table. The table includes frequency, top voltage, skew, and other parameters for channels C1, C2, and C2.1M.](img/982cedb5d39e222cf34bf53c92a7ee4d_img.jpg)\n\n**TELEDYNE LECROY**  \nEverywhere you look\n\n**Measure**\n\n|        | P1:freq(C1)    | P2:top(C1) | P3:top(C2) | P4:skew(C1.C2) | P5:--- | P6:--- | P7:--- | P8:--- |\n|--------|----------------|------------|------------|----------------|--------|--------|--------|--------|\n| value  | 10.000493 MHz  | 1.972 V    | 3.316 V    | 4.7609 ns      |        |        |        |        |\n| mean   | 34.71 MHz      | > 450.2 mV | 2.046 V    | 2.83 ns        |        |        |        |        |\n| min    | 3.327563 MHz   | > 33 mV    | 39 mV      | -160.8445 ns   |        |        |        |        |\n| max    | 124.830996 MHz | > 3.218 V  | 3.642 V    | 238.1846 ns    |        |        |        |        |\n| sdev   | 19.17 MHz      | > 824.7 mV | 1.470 V    | 34.14 ns       |        |        |        |        |\n| num    | 13.927e+3      | 7.635e+3   | 7.635e+3   | 12.184e+3      |        |        |        |        |\n| status | ✓              | ✓          | ✓          | ✓              |        |        |        |        |\n\n**C1** DC1M 1.00 V/div 1.000 V ofst 530 mV 530 mV  $\\Delta v$  0 mV\n\n**C2** DC1M 1.00 V/div -3.000 V ofst 3.230 V 3.230 V  $\\Delta v$  0 mV\n\n**Tbase** 500 ns **Trigger** C1 DC  \n50.0 ns/div Stop 1.14 V  \n10 kS 20 GS/s Edge Positive  \nX1= -750.00 ns  $\\Delta X$ = 0.00 ns  \nX2= -750.00 ns 1/ $\\Delta X$ = ...\n\nOscilloscope screenshot showing two channels (A1 Output, B1 Output) and a measurement table. The table includes frequency, top voltage, skew, and other parameters for channels C1, C2, and C2.1M.",
+    "new": "![Oscilloscope screenshot (Teledyne LeCroy) of the A1 Output and B1 Output waveforms for a 10MHz signal (description written from the screenshot).](img/982cedb5d39e222cf34bf53c92a7ee4d_img.jpg)\n\nOscilloscope screenshot (Teledyne LeCroy), description written from the screenshot. The upper trace (C1, yellow) is labeled A1 Output and the lower trace (C2, magenta) B1 Output; both are square waves in phase, about five periods across the screen. The A1 Output edges are clean with a small overshoot at the top; the B1 Output has a larger swing and visible ringing on both its high and low levels. Below the traces the scope shows a Measure table (P1:freq(C1), P2:top(C1), P3:top(C2), P4:skew(C1,C2) with value, mean, min, max, sdev, num and status rows) and the channel, timebase and trigger settings.\n\n*[Scope measurement readouts and settings are not transcribed; read them from the image/PDF.]*\n\nOscilloscope screenshot (Teledyne LeCroy) of the A1 Output and B1 Output waveforms for a 10MHz signal (description written from the screenshot).",
+    "evidence": "PDF p26 Figure 8-1 is an oscilloscope screenshot (raster image, no PDF text). The conversion transcribed the scope's Measure statistics table, channel/timebase/trigger boxes and cursor readouts (with misreadings such as 'Δv', 'C2.1M' and 'skew(C1.C2)'); scope readouts are not transcribed, as for the tps6287b20 and tps22990 screenshots. Replaced by a description of the two waveforms from the screenshot and a note to read values from the image/PDF.",
+    "sources": [
+      "fabio-policy",
+      "pdf-image"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p27-layout-example-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 27,
+    "old": "**TXB0604**\n\nConnections:\n\n- Pin 1 (V<sub>CCA</sub>): Bypass Capacitor (0.1 µF) to 0.1 µF capacitor, then to System.\n- Pin 2 (A1): To Controller.\n- Pin 3 (A2): To Controller.\n- Pin 4 (A3): To Controller.\n- Pin 5 (A4): To Controller.\n- Pin 6 (NC): To Controller.\n- Pin 7 (GND): To Controller.\n- Pin 8 (OE): Connected to ground via a resistor, with note \"Keep OE low until V<sub>CCA</sub> and V<sub>CCB</sub> are powered up\".\n- Pin 9 (NC): To System.\n- Pin 10 (B4): To System.\n- Pin 11 (B3): To System.\n- Pin 12 (B2): To System.\n- Pin 13 (B1): To System.\n- Pin 14 (V<sub>CCB</sub>): Bypass Capacitor (0.1 µF) to 0.1 µF capacitor, then to System.\n\nNote: Keep OE low until V<sub>CCA</sub> and V<sub>CCB</sub> are powered up.\n\nSchematic: TXB0604 pinout and connection diagram with bypass capacitors and system links.",
+    "new": "TXB0604\n\nBypass Capacitor\n\n0.1 µF\n\nTo Controller\n\nTo System\n\nKeep OE low until V<sub>CCA</sub> and V<sub>CCB</sub> are powered up\n\nLayout example (description written from the drawing) for the 14-pin package, pins 1-7 on the left and 8-14 on the right. Pin 1 (V<sub>CCA</sub>) and pin 14 (V<sub>CCB</sub>) each have a copper-pour pad with a VIA to Power Plane, connected through a 0.1 µF Bypass Capacitor to a VIA to GND Plane. Pins 2-5 (A1-A4) are routed directly as traces to the left, each marked 'To Controller'. Pins 13-10 (B1-B4) each have a series resistor at the pin, followed by a trace to the right marked 'To System'. Pins 6 and 9 (NC) are not connected. Pin 7 (GND) has a copper-pour pad with a VIA to GND Plane. Pin 8 (OE) goes through a pulldown resistor to a VIA to GND Plane, with the note 'Keep OE low until V<sub>CCA</sub> and V<sub>CCB</sub> are powered up'.\n\nLayout example for the 14-pin TXB0604 (description written from the drawing): A-side traces to the controller, B-side traces through series resistors to the system, bypass capacitors on VCCA and VCCB, OE pulldown.",
+    "evidence": "PDF p27 10.2 Layout Example: the AI pin list routed pin 6 (NC) and pin 7 (GND) 'To Controller' and pin 9 (NC) 'To System', omitted the series resistors on B1-B4, and said the bypass capacitors go 'then to System'. In the drawing NC pins are unconnected, GND has a GND-plane via, B1-B4 have series resistors before the 'To System' traces, each supply pad has a power-plane via and a 0.1 µF capacitor to a GND via, and OE has a pulldown resistor to a GND via. Rewritten from the drawing; printed labels kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p27-layout-example-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 27,
+    "old": "![Schematic: TXB0604 pinout and connection diagram with bypass capacitors and system links.](img/",
+    "new": "![Layout example for the 14-pin TXB0604 (description written from the drawing): A-side traces to the controller, B-side traces through series resistors to the system, bypass capacitors on VCCA and VCCB, OE pulldown.](img/",
+    "evidence": "PDF p27 10.2 Layout Example: alt text aligned with the description rewritten from the drawing (it is a PCB layout example, not a pinout).",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
   }
 ]
