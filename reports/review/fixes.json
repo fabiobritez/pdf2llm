@@ -34719,5 +34719,89 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ads7953-p54-related-docs-link-markup",
+    "file": "output/ads7953/ads7953.md",
+    "page": 54,
+    "old": "- [\\*REF50xx Low-Noise, Very Low Drift, Precision Voltage Reference\\*](#)\n- [\\*OPAx192 36-V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Low Input Bias Current Op Amp with e-trim™\\*](#)",
+    "new": "- [*REF50xx Low-Noise, Very Low Drift, Precision Voltage Reference*](#)\n- [*OPAx192 36-V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Low Input Bias Current Op Amp with e-trim™*](#)",
+    "evidence": "PDF p54 12.1.1 prints both related-document links in italics; the conversion escaped the asterisks, which rendered as literal '*' characters.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p67-reel-tape-figure-descriptions",
+    "file": "output/ads7953/ads7953.md",
+    "page": 67,
+    "old": "![Technical illustration: Reel dimensions showing reel diameter and reel width.](img/a47713c2491e6ce619259ed2f196fd24_img.jpg)\n\n**REEL DIMENSIONS**\n\nReel Diameter\n\nReel W\n\nThe diagram illustrates the dimensions of a fishing reel. A top-down view of the reel shows the outer edge labeled \"Reel Diameter\". A side view of the reel shows the thickness labeled \"Reel W\".\n\nTechnical illustration: Reel dimensions showing reel diameter and reel width.\n\n![Engineering drawing: Tape dimensions diagram showing cavity and spacing measurements.](img/9e26cd5584f423e1b2155fb341db579f_img.jpg)\n\n**TAPE DIMENSIONS**\n\nK0\n\nP1\n\nW\n\nB0\n\nCavity\n\nA0\n\nThe diagram illustrates the dimensions of a tape. It shows a rectangular section with a width W and a height B0. Inside, there are three rectangular cavities. The spacing between the centers of the cavities is labeled A0. The distance from the left edge to the first cavity is labeled P1. The total length of the tape is labeled K0.\n\nEngineering drawing: Tape dimensions diagram showing cavity and spacing measurements.\n\n",
+    "new": "![Reel dimensions drawing (description written from the drawing): front view of a reel with a hub and six spokes, with the overall 'Reel Diameter' dimensioned at the right, and an edge view below it with the 'Reel Width (W1)' dimension.](img/a47713c2491e6ce619259ed2f196fd24_img.jpg)\n\n**REEL DIMENSIONS**\n\nReel Diameter\n\nReel Width (W1)\n\nReel dimensions drawing (description written from the drawing): front view of a reel with a hub and six spokes, with the overall 'Reel Diameter' dimensioned at the right, and an edge view below it with the 'Reel Width (W1)' dimension.\n\n![Tape dimensions drawing (description written from the drawing): a strip of carrier tape with a row of sprocket holes along the top and three rectangular cavities. P1 is the pitch between successive cavity centers, A0 the cavity width (along the tape), B0 the cavity length (across the tape), W the overall tape width, and K0 the cavity depth shown on the side view at the left; one cavity is labeled 'Cavity'.](img/9e26cd5584f423e1b2155fb341db579f_img.jpg)\n\n**TAPE DIMENSIONS**\n\nK0\n\nP1\n\nW\n\nB0\n\nCavity\n\nA0\n\nTape dimensions drawing (description written from the drawing): a strip of carrier tape with a row of sprocket holes along the top and three rectangular cavities. P1 is the pitch between successive cavity centers, A0 the cavity width (along the tape), B0 the cavity length (across the tape), W the overall tape width, and K0 the cavity depth shown on the side view at the left; one cavity is labeled 'Cavity'.\n\n",
+    "evidence": "PDF p67 Tape and Reel Information: the reel label prints 'Reel Width (W1)' (the conversion had 'Reel W') and the AI text called the drawing 'a fishing reel'; the tape description put A0 as the spacing between cavity centers (that is P1; A0 is the cavity width). Both rewritten from the drawings; AI caption lines removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p67-quadrant-figure-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 67,
+    "old": "![Technical illustration: Layout of pocket quadrants and sprocket holes on a feed sheet.](img/0ea87c5f55e5857d0969bc5ca36dccba_img.jpg)\n\nThe diagram illustrates a feed sheet with a row of sprocket holes at the top. Below the holes are three pocket quadrants, each divided into four quadrants labeled Q1, Q2, Q3, and Q4. A thick black arrow points to the right, labeled \"User Direction of Feed\". Arrows point from the labels \"Sprocket Holes\" and \"Pocket Quadrants\" to their respective positions on the sheet.\n\nSprocket Holes\n\nPocket Quadrants\n\nUser Direction of Feed\n\nTechnical illustration: Layout of pocket quadrants and sprocket holes on a feed sheet.\n\n",
+    "new": "![Pin 1 quadrant drawing (description written from the drawing): carrier tape with 'Sprocket Holes' along the top edge and two complete pockets (plus part of a third), each divided by dashed lines into quadrants Q1 (top left), Q2 (top right), Q3 (bottom left) and Q4 (bottom right); arrows labeled 'Pocket Quadrants' point at the pockets, and a large arrow at the right shows the 'User Direction of Feed' to the right.](img/0ea87c5f55e5857d0969bc5ca36dccba_img.jpg)\n\nPin 1 quadrant drawing (description written from the drawing): carrier tape with 'Sprocket Holes' along the top edge and two complete pockets (plus part of a third), each divided by dashed lines into quadrants Q1 (top left), Q2 (top right), Q3 (bottom left) and Q4 (bottom right); arrows labeled 'Pocket Quadrants' point at the pockets, and a large arrow at the right shows the 'User Direction of Feed' to the right.\n\nSprocket Holes\n\nPocket Quadrants\n\nUser Direction of Feed\n\n",
+    "evidence": "PDF p67 Quadrant assignments drawing: two complete pockets plus a partial one (not 'three pocket quadrants'), quadrants Q1-Q4 as drawn, feed direction to the right. Rewritten from the drawing; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p69-box-figure-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 69,
+    "old": "![Technical illustration: Isometric diagram of a tape and reel box with dimension labels.](img/76d19e4271bf243b20d55a98efd51483_img.jpg)\n\n**TAPE AND REEL BOX DIMENSIONS**\n\nThe diagram shows an isometric view of a tape and reel box with its lid open. The box has a rectangular base with a central recess for a reel. The lid is hinged at the back and has a small tab at the front. A dashed line on the inside of the lid indicates a cutout area. Dimension lines are shown for the width (W), length (L), and height (H) of the box.\n\nW\n\nL\n\nH\n\nTechnical illustration: Isometric diagram of a tape and reel box with dimension labels.\n\n",
+    "new": "![Tape and reel box drawing (description written from the drawing): isometric view of an open cardboard box with its lid folded back (side flaps with finger cut-outs, a dashed outline and a round hole drawn on the lid), with the dimensions W (front edge), L (side edge) and H (height) marked.](img/76d19e4271bf243b20d55a98efd51483_img.jpg)\n\n**TAPE AND REEL BOX DIMENSIONS**\n\nTape and reel box drawing (description written from the drawing): isometric view of an open cardboard box with its lid folded back (side flaps with finger cut-outs, a dashed outline and a round hole drawn on the lid), with the dimensions W (front edge), L (side edge) and H (height) marked.\n\nW\n\nL\n\nH\n\n",
+    "evidence": "PDF p69 Tape and Reel Box Dimensions: the AI text added a 'central recess for a reel' and a 'small tab at the front' that are not drawn; rewritten from the drawing (open box, lid with cut-outs, W, L, H). AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p71-tube-figure-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 71,
+    "old": "![Technical illustration: Dimensional diagram of a T-tube and its alignment groove.](img/f468e577645d646f5157ce3eefb4ed96_img.jpg)\n\nThe diagram illustrates the dimensions of a T-tube. On the left, a cross-section of the T-tube is shown with labels for ",
+    "new": "![Tube drawing (description written from the drawing): on the left, the end view of the shipping tube with 'T - Tube height' dimensioned across the top, 'W - Tube width' along the side and 'B - Alignment groove width' at the groove in the left wall; on the right, a side view (shortened by a break) with 'L - Tube length' and a dash-dot center line.](img/f468e577645d646f5157ce3eefb4ed96_img.jpg)\n\nTube drawing (description written from the drawing): on the left, the end view of the shipping tube with 'T - Tube height' dimensioned across the top, 'W - Tube width' along the side and 'B - Alignment groove width' at the groove in the left wall; on the right, a side view (shortened by a break) with 'L - Tube length' and a dash-dot center line.\n\n",
+    "evidence": "PDF p71 Tube drawing: the AI text called the part a 'T-tube' (T is the tube-height dimension label); rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p71-tube-ai-caption-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 71,
+    "old": "**B - Alignment groove width**\n\nTechnical illustration: Dimensional diagram of a T-tube and its alignment groove.\n\n",
+    "new": "**B - Alignment groove width**\n\n",
+    "evidence": "PDF p71: 'Technical illustration: Dimensional diagram of a T-tube ...' is AI caption text, not printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
