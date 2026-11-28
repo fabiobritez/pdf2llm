@@ -110,3 +110,7 @@ Drafted by agy from the compact datasheet text; checked claim by claim by codex 
 - fix: Quiescent current of 2.1 mA typ (4.6 mA max) and shutdown current of 18 µA typ (450 µA max) [p7]. -> Quiescent current is 2.1 mA typ (4.6 mA max) with EN high, I_OUT = 0 mA, device not switching, and MODE low. Shutdown current is 18 µA typ (450 µA max) with EN low and V_SW = 0V; the shutdown maximum 
 - fix: I^2C-compatible interface up to 3.4MHz, optional spread spectrum clocking, and optional stacked operation [p1]. -> I^2C-equipped variants support an interface up to 3.4MHz; optional spread spectrum clocking and stacked operation are supported [p1]. VA variants have no I^2C interface [p3].
 - fix: Selects start-up voltage via VSET1 and VSET2 resistors, and supports voltage adjustment, monitoring, and warnings over I^2C [p1]. -> LA0 and HA0 variants select start-up voltage through VSET1 and VSET2 and support voltage adjustment, monitoring, and warnings over I^2C [p1, p3]. JE2 variants use pin 3 as FSET [p4]; VA variants lack 
+
+## sx1509b
+
+Drafted during the page-by-page review (2026-11-28) from the corrected md and checked claim by claim against it by the same reviewer; not cross-checked by a second model. Numbers verified automatically by tools/check_llm_fidelity.py.

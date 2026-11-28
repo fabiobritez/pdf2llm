@@ -641,3 +641,30 @@ Not changed / open:
 - Running headers/footers, 'PACKAGE OPTION ADDENDUM'/'PACKAGE MATERIALS INFORMATION' page headers, dates, the p1 'An IMPORTANT NOTICE ...' footer and the p74 'IMPORTANT NOTICE' footer label omitted as in the other datasheets. Curly quotes in the p74 notice kept straight (repo-wide).
 - Repo-wide conventions kept: hyphen-minus in the Abs Max/ROC/EC LaTeX cells, LaTeX for symbols, equations and some unit cells (including '\text{ }' spacing such as '390 μF', '1.5 nF'), μ/µ as converted, '|' dropped in the packaging table, `**` in the IMPORTANT NOTICE heading, Datalab heading levels for the package title blocks, merged table cells written once in the first row.
 - Figure descriptions remain AI text where not rewritten (Figures 6-1, 6-2, 6-4, 8-2, 8-3, 8-11, 8-12, 8-17, 8-18, 8-21, the tape-and-reel, box and solder-mask drawings were checked and kept); read values from the image/PDF.
+
+### sx1509b full page-by-page review (2026-11-28)
+
+Scope: all 37 PDF pages of `sx1509b.pdf`, one page at a time in one session. The base is the agent transcription committed in adbcac5 (`reports/review/bases.json`), not a Datalab conversion. Each page was checked as a rendered image (110 dpi page, 220-500 dpi crops of the timing diagrams, block diagrams, schematics, curves and the image-only package and soldering tables) and as `pdftotext -layout` output / PyMuPDF words, against the `{N-1}` section of `output/sx1509b/sx1509b.md`. The Lin/Log table (p19-p20) and the register overview tables (p22, p26, p27) were also compared cell by cell with the PDF words grouped into rows by script.
+14 new fixes (`sx1509b-p*` ids, all low). `replay_fixes.py` reproduces all 16 md files exactly. For sx1509b the `old`/`new` texts keep the `img/` prefix, because its base commit already has it. No pin table, Abs Max, electrical specification, I2C address, Lin/Log, register, package dimension, land pattern or soldering table value was wrong.
+
+| Page(s) | Finding | Fix ids (prefix) | Severity |
+|---|---|---|---|
+| 10 | Figure 3 curves: the descriptions quoted values read off the plots (Fosc 'just above 2.1'/'just above 1.9', VOL 'about 0.1', VOH 'between 3.4 and 3.45'); rewritten with shape and markers only | `-p10-fig3-*-description` | low |
+| 18 | Figure 15: the fade-out staircase ends at the RegData(X) rising edge; it does not start after it | `-p18-fig15-fade-out-timing` | low |
+| 33, 34 | Figures 21 and 23: the side-view frame shows a half-circle symbol with aaa and C, not a 'flatness frame' | `-p33-fig21-*`, `-p34-fig23-*` | low |
+| 35 | Figure 25: one shaded band between two profile outlines, not 'two shaded profile envelopes' | `-p35-fig25-single-shaded-band` | low |
+| 11, 13, 32, 35 | The paragraph after Figures 4, 5, 8, 20 and 25 repeated the alt text with `<sub>`/`<sup>`/overline markup, so `llm_compact.py` kept two copies; made identical to the alt text | `-*-paragraph-same-as-alt`, `-p13-fig8-description-overbar-same-as-alt` | low |
+
+No content error found on p1-p9, p11, p12, p14-p17, p19-p32, p36 or p37. The other figure descriptions (cover application drawing, pinouts, I2C timing, reset timing, frame formats, Figure 8 bit sequence, keypad, level shifting, clock management, LED driver modes, Figure 12 delay curves, Figure 18, application schematic, LED connection, marking) were checked against the drawings and kept.
+After the fixes: `validate.py --all` reports sx1509b REVIEW (unchanged): word/number coverage 100.0/98.1%, geometry 63 / 0 / 31 / 496. The 3 low-coverage pages (p7-p9) and the 7 column-shift issues are false positives: the missing numbers are cell dashes joined to the next value ('- 2000' read as -2000), and the flagged cells are literal expressions as printed ('0.7* VCC1,2', 'VCC1,2 – 0.3', '20+0.1Cb'). Other checks:
+- `check_llm_fidelity.py`: sx1509b 0 spec-table failures (7 tables, 831 cells), numeric subset True.
+- `relocate_images.py --check sx1509b`: OK (40 images). `check_struct_tables.py`: 9 tables, 126 rows, 106 ok, 16 loose, 4 unpaired (merged register cells written once).
+- `unittest discover -s tools -p "test_*.py"`: OK (64 tests).
+
+`sx1509b.llm.md` was generated for the first time with `tools/llm_compact.py sx1509b`. The summary `reports/llm/summaries/sx1509b.md` was written in this session and checked claim by claim against the corrected md (p1, p6-p9, p11-p17, p19, p20, p22-p24, p26, p30, p32-p34); its numbers are all in the datasheet (`check_llm_fidelity.py`). It was not cross-checked by a second model, unlike the other summaries.
+
+Not changed / open:
+- Manufacturer errata and inconsistencies kept as printed: both Figure 3 top graphs titled 'SX1509B IDDM vs.VDDM (Oscillator Enabled)'; Figure 16 'Minimum intensity duration determined by register RegData(x)'; 'This bit is can only be reset' (RegMisc); 'occured'; 'RegInputBufferDisable' (p32) for RegInputDisable; the p1 'Up to 2kV HBM' against 2000 V (SX1508B) / 1500 V (SX1509B) in the Abs Max table; 'RegKeyData' with one register on the SX1508B and RegKeyData1/2 on the SX1509B; '(input actually not being used, LED connection)' in RegInputDisableA.
+- Table 6 address bits printed bold in the PDF (e.g. 0x2**0**) are written without intra-number bold (see adbcac5); the Table 6 ADDR cells and the 'XXXXXX0X' example bits keep their bold.
+- Running headers ('ADVANCED COMMUNICATIONS & SENSING', title block, 'Rev 4 – 26th April 2011', page numbers, www.semtech.com) omitted as in the other datasheets; captions written bold although the PDF prints them italic (repo convention); merged cells repeated per row in the EC tables, written once in the register description tables (repo convention).
+- Figure descriptions remain written text; read values from the image/PDF.
