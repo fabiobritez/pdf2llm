@@ -31989,5 +31989,118 @@
       "pdf-image"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p41-pw0-example-stencil-design-title-block",
+    "file": "output/txb0604/txb0604.md",
+    "page": 41,
+    "old": "{40}------------------------------------------------\n\n",
+    "new": "{40}------------------------------------------------\n\n#### EXAMPLE STENCIL DESIGN\n\nPW0014A\n\nTSSOP - 1.2 mm max height\n\nSMALL OUTLINE PACKAGE\n\n",
+    "evidence": "PDF p41: the page title block 'EXAMPLE STENCIL DESIGN / PW0014A / TSSOP - 1.2 mm max height / SMALL OUTLINE PACKAGE' was missing from the md (as on the other package pages, added like the earlier title-block fixes).",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p41-pw-stencil-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 41,
+    "old": "The diagram shows two vertical columns of rectangular elements, each with a width of 14X (1.5) and a height of 1. The left column has 14 elements, and the right column has 8 elements. The elements are spaced with 14X (0.45) vertical spacing. A horizontal dashed line indicates a centerline with a 'SYMM' symbol. A vertical dashed line also indicates a centerline with a 'SYMM' symbol. The overall width between the two columns is (5.8). The rightmost element in each column is labeled with its count: 14 and 8. The leftmost element in the left column is labeled 7. The spacing between the two columns is 12X (0.65). A tolerance of (R0.05) TYP is indicated for the rightmost elements.\n\nDimensions and labels:\n\n- 14X (1.5)\n- 1\n- 14X (0.45)\n- 12X (0.65)\n- 7\n- 14\n- 8\n- SYMM\n- SYMM\n- (5.8)\n- (R0.05) TYP\n\nEngineering drawing: Dimensioned layout of two vertical columns of rectangular elements with symmetry lines.",
+    "new": "SOLDER PASTE EXAMPLE, BASED ON 0.125 mm THICK STENCIL, SCALE: 10X (description written from the drawing; dimensions in mm). Fourteen stencil apertures (red outlines, rounded corners (R0.05) TYP) in two columns: 1-7 on the left (1 at the top) and 8-14 on the right (14 at the top, 8 at the bottom); SYMM centerlines in both directions. Aperture length 14X (1.5), width 14X (0.45), pitch 12X (0.65), (5.8) between the left and right aperture centerlines.\n\nDimensions and labels:\n\n- 14X (1.5)\n- 1\n- 14X (0.45)\n- 12X (0.65)\n- 7\n- 14\n- 8\n- SYMM\n- SYMM\n- (5.8)\n- (R0.05) TYP\n\nEngineering drawing: PW0014A solder paste stencil example, fourteen apertures in two columns with dimensions and symmetry lines.",
+    "evidence": "PDF p41 PW0014A stencil: the AI text said 'the left column has 14 elements, and the right column has 8', read the pin number '1' as a height, called 14X (0.45) a spacing and 12X (0.65) the spacing between the columns. The drawing has apertures 1-7 and 8-14, 14X (1.5) x 14X (0.45), 12X (0.65) pitch, (5.8) column spacing. Rewritten from the drawing; label list kept; repeated alt line updated.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p41-pw-stencil-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 41,
+    "old": "![Engineering drawing: Dimensioned layout of two vertical columns of rectangular elements with symmetry lines.](img/13fde41d",
+    "new": "![Engineering drawing: PW0014A solder paste stencil example, fourteen apertures in two columns with dimensions and symmetry lines.](img/13fde41d",
+    "evidence": "PDF p41: alt text aligned with the description rewritten from the drawing.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p42-rgy-generic-view-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 42,
+    "old": "A 3D rendering of two black Texas Instruments (TI) integrated circuit packages. The package on the left is a smaller surface-mount chip with the Texas Instruments logo and the text \"TEXAS INSTRUMENTS\" on its top surface. The package on the right is a larger surface-mount chip with a central silver-colored die and a grid of small orange and silver-colored pads around its perimeter.\n\nIllustration: 3D rendering of two Texas Instruments integrated circuit packages.",
+    "new": "3D rendering of the same VQFN package seen from two sides (description written from the image). Left: the top side, black, with the TEXAS INSTRUMENTS logo; the copper terminals show along the lower edge. Right: the bottom side, with a large silver exposed thermal pad in the center (one corner chamfered) and copper terminals around the perimeter.\n\nIllustration: 3D rendering of the RGY 14 VQFN package, top side and bottom side.\n\n4231541/A",
+    "evidence": "PDF p42 GENERIC PACKAGE VIEW: the two renderings are the top and the bottom side of the same package, not 'a smaller' and 'a larger' chip; the bottom shows an exposed pad, not a 'die'. Description rewritten from the image; drawing number 4231541/A (printed at the bottom right) added.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p42-rgy-generic-view-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 42,
+    "old": "![Illustration: 3D rendering of two Texas Instruments integrated circuit packages.](img/",
+    "new": "![Illustration: 3D rendering of the RGY 14 VQFN package, top side and bottom side.](img/",
+    "evidence": "PDF p42: alt text aligned with the description rewritten from the drawing.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p43-dyy-package-outline-title-block",
+    "file": "output/txb0604/txb0604.md",
+    "page": 43,
+    "old": "{42}------------------------------------------------\n\n",
+    "new": "{42}------------------------------------------------\n\n#### PACKAGE OUTLINE\n\nDYY0014A\n\nSOT-23-THIN - 1.1 mm max height\n\nPLASTIC SMALL OUTLINE\n\n",
+    "evidence": "PDF p43: the page title block 'PACKAGE OUTLINE / DYY0014A / SOT-23-THIN - 1.1 mm max height / PLASTIC SMALL OUTLINE' was missing from the md (as on the other package pages, added like the earlier title-block fixes).",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p43-dyy-outline-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 43,
+    "old": "The engineering drawing shows a top view, a side view, and a cross-sectional view of a component. The top view includes a pin 1 index area and dimensions for 3.36, 3.16, 4.3, 4.1 (NOTE 3), 2.1, 1.9, 14, 12X 0.5, 2X 3, and 8. The side view shows the seating plane, a 0.1 C radius, and a 4X 0° - 15° chamfer. The cross-sectional view shows a 4X 4° - 15° chamfer and a 0.2/0.08 radius. Detail A shows a 0.25 gauge plane, a 0° - 8° angle, a 0.63/0.33 dimension, and a 0.1/0.0 dimension.",
+    "new": "The drawing shows the DYY0014A 14-pin SOT-23-THIN package outline (description written from the drawing; dimensions in mm). Top view: pins 1-7 on the left side (1 at the top) and 8-14 on the right side (14 at the top), PIN 1 INDEX AREA (dotted) in the upper-left part of the body. Width across the leads 3.36 / 3.16; body length 4.3 / 4.1 (NOTE 3, datum A); body width 2.1 / 1.9 (datum B). Lead pitch 12X 0.5 (boxed), 2X 3 (boxed) between the pin 1 and pin 7 (and pin 8 and pin 14) centerlines. Lead width 14X 0.3 / 0.11 with position tolerance 0.1 Ⓜ C A B. End view: height 1.1 MAX, body draft 4X 0° - 15°, profile tolerance 0.1 C to the SEATING PLANE (datum C). Side view: body draft 4X 4° - 15°, lead thickness 0.2 / 0.08 TYP; SEE DETAIL A. DETAIL A (TYP): GAUGE PLANE 0.25, standoff 0.1 / 0.0, foot length 0.63 / 0.33, lead angle 0°- 8°.",
+    "evidence": "PDF p43 DYY0014A outline: the AI text called 0.1 C 'a radius', 4X 0°-15° 'a chamfer', 0.2/0.08 'a radius', and gave 0.63/0.33 and 0.1/0.0 without meaning. 0.1 C is a profile tolerance to the seating plane, the angles are body drafts, 0.2/0.08 the lead thickness, 0.63/0.33 the foot length and 0.1/0.0 the standoff. Rewritten from the drawing and the PDF text layer; the label list is kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p43-dyy-outline-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 43,
+    "old": "![Engineering drawing: Dimensioned mechanical drawing of a component with seating plane and detail views.](img/",
+    "new": "![Engineering drawing: DYY0014A SOT-23-THIN package outline, top, end and side views with DETAIL A.](img/",
+    "evidence": "PDF p43: alt text aligned with the description rewritten from the drawing.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p43-dyy-outline-alt-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 43,
+    "old": "\n\nEngineering drawing: Dimensioned mechanical drawing of a component with seating plane and detail views.\n\n",
+    "new": "\n\nEngineering drawing: DYY0014A SOT-23-THIN package outline, top, end and side views with DETAIL A.\n\n",
+    "evidence": "PDF p43: repeated alt line aligned with the corrected alt text.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
   }
 ]
