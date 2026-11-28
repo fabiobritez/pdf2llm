@@ -147,6 +147,54 @@
       "status": "reviewed",
       "evidence": "Dummy-cycle prose, both equations, diagram and functional modes match; printed The ensure, specificy and 4.16ns retained.",
       "fixes": []
+    },
+    {
+      "page": 25,
+      "status": "reviewed",
+      "evidence": "Application warning, supply rails, bypass capacitors, OE pulldown, four data lines and Table 8-1 match.",
+      "fixes": []
+    },
+    {
+      "page": 26,
+      "status": "reviewed",
+      "evidence": "Design procedure, equations (3)/(4) and variable definitions match, including printed wording draft estimate and is the counting. Scope figure description agrees; measured readouts remain image-only.",
+      "fixes": []
+    },
+    {
+      "page": 27,
+      "status": "reviewed",
+      "evidence": "Power sequencing, OE conditions, all layout guidelines and each trace, resistor, bypass and via in the layout match.",
+      "fixes": []
+    },
+    {
+      "page": 28,
+      "status": "reviewed",
+      "evidence": "Support sections, ESD text and both revision tables, dates and page references match.",
+      "fixes": []
+    },
+    {
+      "page": 29,
+      "status": "reviewed",
+      "evidence": "Mechanical/packaging introduction matches.",
+      "fixes": []
+    },
+    {
+      "page": 30,
+      "status": "reviewed",
+      "evidence": "Five orderable rows and all six notes/disclaimer match; combined Package/Pins and Qty/Carrier cells preserve association.",
+      "fixes": []
+    },
+    {
+      "page": 31,
+      "status": "reviewed",
+      "evidence": "Five tape/reel rows, dimensions, orientation quadrants and drawings match.",
+      "fixes": []
+    },
+    {
+      "page": 32,
+      "status": "reviewed",
+      "evidence": "All five box-size rows and open-box drawing match.",
+      "fixes": []
     }
   ]
 }
