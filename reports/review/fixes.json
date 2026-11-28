@@ -35335,5 +35335,47 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ads7953-p1-second-pass-important-notice",
+    "file": "output/ads7953/ads7953.md",
+    "page": 1,
+    "old": "![](img/9b2de8a7f1d09170ac0cab11f5bd2408_img.jpg)",
+    "new": "![](img/9b2de8a7f1d09170ac0cab11f5bd2408_img.jpg)\n\nAn IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, intellectual property matters and other important disclaimers. PRODUCTION DATA.",
+    "evidence": "PDF p1 bottom notice is printed below the block diagram and device information; the transcription retained only its warning icon, omitting the complete notice.",
+    "sources": [
+      "pdf-image",
+      "pdftotext-layout",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p6-second-pass-vqfn-ads7951-cs-overbar-duplicate",
+    "file": "output/ads7953/ads7953.md",
+    "page": 6,
+    "old": "![Pinout diagram for ADS7951/ADS7955/ADS7959. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is CH7, pin 19 is SDO. Pin 7 is CH6, pin 18 is SDI. Pin 8 is CH5, pin 17 is SCLK. Pin 9 is CH4, pin 16 is CS. Pin 10 is CH3, pin 15 is AGND. Pin 11 is CH2, pin 14 is +VA. Pin 12 is CH1, pin 13 is CH0. The text 'ADS7951/ ADS7955/ ADS7959' is centered in the package.](img/573c8f9e728e343b6864e1070c14b8cf_img.jpg)\n\nPinout diagram for ADS7951/ADS7955/ADS7959. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is CH7, pin 19 is SDO. Pin 7 is CH6, pin 18 is SDI. Pin 8 is CH5, pin 17 is SCLK. Pin 9 is CH4, pin 16 is  $\\overline{CS}$ . Pin 10 is CH3, pin 15 is AGND. Pin 11 is CH2, pin 14 is +VA. Pin 12 is CH1, pin 13 is CH0. The text 'ADS7951/ ADS7955/ ADS7959' is centered in the package.\n\nPinout diagram for ADS7951/ADS7955/ADS7959. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is CH7, pin 19 is SDO. Pin 7 is CH6, pin 18 is SDI. Pin 8 is CH5, pin 17 is SCLK. Pin 9 is CH4, pin 16 is CS. Pin 10 is CH3, pin 15 is AGND. Pin 11 is CH2, pin 14 is +VA. Pin 12 is CH1, pin 13 is CH0. The text 'ADS7951/ ADS7955/ ADS7959' is centered in the package.",
+    "new": "![Pinout diagram for ADS7951/ADS7955/ADS7959. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is CH7, pin 19 is SDO. Pin 7 is CH6, pin 18 is SDI. Pin 8 is CH5, pin 17 is SCLK. Pin 9 is CH4, pin 16 is CS (overbar). Pin 10 is CH3, pin 15 is AGND. Pin 11 is CH2, pin 14 is +VA. Pin 12 is CH1, pin 13 is CH0. The text 'ADS7951/ ADS7955/ ADS7959' is centered in the package.](img/573c8f9e728e343b6864e1070c14b8cf_img.jpg)\n\nPinout diagram for ADS7951/ADS7955/ADS7959. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is CH7, pin 19 is SDO. Pin 7 is CH6, pin 18 is SDI. Pin 8 is CH5, pin 17 is SCLK. Pin 9 is CH4, pin 16 is CS (overbar). Pin 10 is CH3, pin 15 is AGND. Pin 11 is CH2, pin 14 is +VA. Pin 12 is CH1, pin 13 is CH0. The text 'ADS7951/ ADS7955/ ADS7959' is centered in the package.",
+    "evidence": "PDF p6 24-pin VQFN drawing prints a bar over CS at pin 16. Preserve that polarity in the description and remove the extra duplicated paragraph (three copies were present).",
+    "sources": [
+      "pdf-image",
+      "pdftotext-layout",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p6-second-pass-vqfn-ads7950-cs-overbar-duplicate",
+    "file": "output/ads7953/ads7953.md",
+    "page": 6,
+    "old": "![Pinout diagram for ADS7950/ADS7954/ADS7958. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is NC, pin 19 is SDO. Pin 7 is NC, pin 18 is SDI. Pin 8 is CH3, pin 17 is SCLK. Pin 9 is CH2, pin 16 is CS. Pin 10 is CH1, pin 15 is AGND. Pin 11 is CH0, pin 14 is +VA. Pin 12 is NC, pin 13 is NC. The text 'ADS7950/ ADS7954/ ADS7958' is centered in the package.](img/1d27fed9c01eb99f6535283f35fe3bbf_img.jpg)\n\nPinout diagram for ADS7950/ADS7954/ADS7958. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is NC, pin 19 is SDO. Pin 7 is NC, pin 18 is SDI. Pin 8 is CH3, pin 17 is SCLK. Pin 9 is CH2, pin 16 is  $\\overline{CS}$ . Pin 10 is CH1, pin 15 is AGND. Pin 11 is CH0, pin 14 is +VA. Pin 12 is NC, pin 13 is NC. The text 'ADS7950/ ADS7954/ ADS7958' is centered in the package.\n\nPinout diagram for ADS7950/ADS7954/ADS7958. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is NC, pin 19 is SDO. Pin 7 is NC, pin 18 is SDI. Pin 8 is CH3, pin 17 is SCLK. Pin 9 is CH2, pin 16 is CS. Pin 10 is CH1, pin 15 is AGND. Pin 11 is CH0, pin 14 is +VA. Pin 12 is NC, pin 13 is NC. The text 'ADS7950/ ADS7954/ ADS7958' is centered in the package.",
+    "new": "![Pinout diagram for ADS7950/ADS7954/ADS7958. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is NC, pin 19 is SDO. Pin 7 is NC, pin 18 is SDI. Pin 8 is CH3, pin 17 is SCLK. Pin 9 is CH2, pin 16 is CS (overbar). Pin 10 is CH1, pin 15 is AGND. Pin 11 is CH0, pin 14 is +VA. Pin 12 is NC, pin 13 is NC. The text 'ADS7950/ ADS7954/ ADS7958' is centered in the package.](img/1d27fed9c01eb99f6535283f35fe3bbf_img.jpg)\n\nPinout diagram for ADS7950/ADS7954/ADS7958. The chip is a 24-pin square package. Pin 1 is +VA, pin 24 is REFP. Pin 2 is AGND, pin 23 is REFM. Pin 3 is MXO, pin 22 is GPIO. Pin 4 is AINP, pin 21 is +VBD. Pin 5 is AINM, pin 20 is BDGND. Pin 6 is NC, pin 19 is SDO. Pin 7 is NC, pin 18 is SDI. Pin 8 is CH3, pin 17 is SCLK. Pin 9 is CH2, pin 16 is CS (overbar). Pin 10 is CH1, pin 15 is AGND. Pin 11 is CH0, pin 14 is +VA. Pin 12 is NC, pin 13 is NC. The text 'ADS7950/ ADS7954/ ADS7958' is centered in the package.",
+    "evidence": "PDF p6 24-pin VQFN drawing prints a bar over CS at pin 16. Preserve that polarity in the description and remove the extra duplicated paragraph (three copies were present).",
+    "sources": [
+      "pdf-image",
+      "pdftotext-layout",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
