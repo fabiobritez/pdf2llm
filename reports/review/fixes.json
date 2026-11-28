@@ -31182,5 +31182,148 @@
       "pdf-image"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p16-tmax-heading-subtitle-split",
+    "file": "output/txb0604/txb0604.md",
+    "page": 16,
+    "old": "### 5.10 Switching Characteristics: $T_{MAX}$ (-40°C to 125°C) over operating free-air temperature range (unless otherwise noted)\n",
+    "new": "### 5.10 Switching Characteristics: $T_{MAX}$ (-40°C to 125°C)\n\nover operating free-air temperature range (unless otherwise noted)\n",
+    "evidence": "PDF p16: the 5.10 heading ends at '(-40°C to 125°C)'; 'over operating free-air temperature range (unless otherwise noted)' is the regular 9 pt line below it, not part of the heading (same layout as 5.1-5.9).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p16-tmax-unit-column",
+    "file": "output/txb0604/txb0604.md",
+    "page": 16,
+    "old": "| $T_{MAX}$ - Maximum Data Rate | All channel switching<br>50% Duty Cycle<br>Input<br>20% of pulse > $0.7*V_{CCO}$<br>20% of pulse < $0.3*V_{CCO}$ | TX Line: 20-inch<br>+ 50pF Cload | 0.9V            | $1.8 \\pm 0.15V$ | 69                                     | 89  | Mbps |      |",
+    "new": "| $T_{MAX}$ - Maximum Data Rate | All channel switching<br>50% Duty Cycle<br>Input<br>20% of pulse > $0.7*V_{CCO}$<br>20% of pulse < $0.3*V_{CCO}$ | TX Line: 20-inch<br>+ 50pF Cload | 0.9V            | $1.8 \\pm 0.15V$ | 69                                     | 89  |      | Mbps |",
+    "evidence": "PDF p16 5.10 table: the unit 'Mbps' is at x=529 in the UNIT column, a merged cell spanning all twelve rows; the MAX column is empty. The md had 'Mbps' under MAX and UNIT empty.",
+    "sources": [
+      "pdf-word-geometry",
+      "pdf-image"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p18-fig5-1-figure-curve-table-removed",
+    "file": "output/txb0604/txb0604.md",
+    "page": 18,
+    "old": "V<sub>CCB</sub> = 3.3V\n\nThe line chart shows OE Pin Input Capacitance (pF) on the y-axis (ranging from 0 to 5) versus V<sub>CCA</sub> (V) on the x-axis (ranging from 0 to 2.5). Four data series are shown for temperatures: -40C (black), 25C (red), 85C (dark blue), and 125C (cyan). All series show a slight decrease in capacitance as V<sub>CCA</sub> increases. The capacitance values are approximately 2.8 pF at 1.0 V and 2.5 pF at 2.0 V.\n\n| V<sub>CCA</sub> (V) | -40C (pF) | 25C (pF) | 85C (pF) | 125C (pF) |\n|---------------------|-----------|----------|----------|-----------|\n| 1.0                 | 2.8       | 2.8      | 2.85     | 2.9       |\n| 1.5                 | 2.65      | 2.65     | 2.7      | 2.75      |\n| 2.0                 | 2.5       | 2.5      | 2.55     | 2.6       |",
+    "new": "V<sub>CCB</sub>= 3.3V\n\nOE Pin Input Capacitance (pF) on the y-axis (0 to 5) versus V<sub>CCA</sub> (V) on the x-axis (0 to 2.5), four curves for -40C (black), 25C (red), 85C (dark blue) and 125C (cyan), drawn from V<sub>CCA</sub> = 0.9 V to 2 V (description written from the graph; read values from the image/PDF). All four curves decrease slightly and almost linearly with V<sub>CCA</sub> and nearly overlap; the -40C curve is lowest, the 125C curve highest.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*",
+    "evidence": "PDF p18 Figure 5-1: the AI description quoted capacitances read off the plot ('approximately 2.8 pF at 1.0 V and 2.5 pF at 2.0 V') and a table of estimated values (none printed in the PDF). Removed per the figure-description policy and replaced by the shape/order of the curves (curves start at 0.9 V); 'VCCB= 3.3V' as printed.",
+    "sources": [
+      "fabio-policy",
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p18-fig5-2-figure-curve-table-removed",
+    "file": "output/txb0604/txb0604.md",
+    "page": 18,
+    "old": "V<sub>CCB</sub> = 3.3V\n\nThe graph plots A Port I/O Capacitance (pF) on the y-axis (0 to 6) against V<sub>CCA</sub> (V) on the x-axis (0 to 2.5). Four data series are shown for temperatures: -40C (black), 25C (red), 85C (dark blue), and 125C (cyan). All curves show a slight decrease in capacitance as V<sub>CCA</sub> increases from 1.0V to 2.0V.\n\n| V<sub>CCA</sub> (V) | -40C (pF) | 25C (pF) | 85C (pF) | 125C (pF) |\n|---------------------|-----------|----------|----------|-----------|\n| 1.0                 | 4.1       | 4.2      | 4.4      | 4.5       |\n| 1.5                 | 4.1       | 4.2      | 4.4      | 4.5       |\n| 2.0                 | 4.1       | 4.2      | 4.4      | 4.5       |",
+    "new": "V<sub>CCB</sub>= 3.3V\n\nA Port I/O Capacitance (pF) on the y-axis (0 to 6) versus V<sub>CCA</sub> (V) on the x-axis (0 to 2.5), four curves for -40C (black), 25C (red), 85C (dark blue) and 125C (cyan), drawn from V<sub>CCA</sub> = 0.9 V to 2 V (description written from the graph; read values from the image/PDF). The curves are almost flat, decreasing very slightly with V<sub>CCA</sub>, and are separated by temperature: 125C highest, then 85C, 25C, and -40C lowest.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*",
+    "evidence": "PDF p18 Figure 5-2: the AI description had a table of capacitances estimated from the plot (not printed in the PDF; it even gave constant values per temperature). Removed per the figure-description policy and replaced by the shape/order of the curves (125C highest, -40C lowest; curves start at 0.9 V); 'VCCB= 3.3V' as printed.",
+    "sources": [
+      "fabio-policy",
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p18-fig5-3-figure-curve-table-removed",
+    "file": "output/txb0604/txb0604.md",
+    "page": 18,
+    "old": "V<sub>CCB</sub> = 3.3V\n\nThe line chart shows B Port I/O Capacitance (pF) on the y-axis (ranging from 4 to 8) versus VCCA (V) on the x-axis (ranging from 0 to 2.5). Four temperature curves are shown: -40C (black), 25C (red), 85C (dark blue), and 125C (cyan). All curves are nearly identical, showing a slight increase in capacitance from approximately 6.9 pF at 0.9 V to 7.0 pF at 2.0 V.\n\n| VCCA (V) | -40C (pF) | 25C (pF) | 85C (pF) | 125C (pF) |\n|----------|-----------|----------|----------|-----------|\n| 0.9      | 6.9       | 6.9      | 6.9      | 6.9       |\n| 1.0      | 7.0       | 7.0      | 7.0      | 7.0       |\n| 1.5      | 7.0       | 7.0      | 7.0      | 7.0       |\n| 2.0      | 7.0       | 7.0      | 7.0      | 7.0       |",
+    "new": "V<sub>CCB</sub>= 3.3V\n\nB Port I/O Capacitance (pF) on the y-axis (4 to 8) versus V<sub>CCA</sub> (V) on the x-axis (0 to 2.5; the axis is labeled V<sub>CCA</sub> although the caption says V<sub>CCB</sub>), four curves for -40C (black), 25C (red), 85C (dark blue) and 125C (cyan), drawn from 0.9 V to 2 V (description written from the graph; read values from the image/PDF). All four curves are flat and almost overlap.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*",
+    "evidence": "PDF p18 Figure 5-3: the AI description quoted values read off the plot ('approximately 6.9 pF at 0.9 V to 7.0 pF at 2.0 V', 'slight increase') and a table of estimated values (not printed in the PDF). The curves are flat. Removed per the figure-description policy and replaced by the shape of the curves; the x-axis label VCCA (V) vs the caption's VCCB noted as printed; 'VCCB= 3.3V' as printed.",
+    "sources": [
+      "fabio-policy",
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p19-zo-50w-as-printed",
+    "file": "output/txb0604/txb0604.md",
+    "page": 19,
+    "old": "- PRR 10MHz\n- $Z_O = 50\\Omega$\n",
+    "new": "- PRR 10MHz\n- Z<sub>O</sub> = 50W\n",
+    "evidence": "PDF p19 generator characteristics: the bullet is printed 'ZO = 50W' (span ' = 50W' in ArialMT, rendered as the letter W, not Ω); manufacturer erratum kept as printed.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p19-fig6-1-alt-omega",
+    "file": "output/txb0604/txb0604.md",
+    "page": 19,
+    "old": "![Circuit: Test circuit with a 15 pF capacitor and a 1 M\\Omega resistor to ground.](img/12de9b926df0384ec07702671827c9cd_img.jpg)",
+    "new": "![Circuit: Test circuit with a 15 pF capacitor and a 1 MΩ resistor to ground.](img/12de9b926df0384ec07702671827c9cd_img.jpg)",
+    "evidence": "PDF p19 Figure 6-1: the resistor is labeled '1 MΩ'; the alt text contained a literal LaTeX '\\Omega' outside math mode.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p19-fig6-1-alt-omega-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 19,
+    "old": "\n\nCircuit: Test circuit with a 15 pF capacitor and a 1 M\\Omega resistor to ground.\n",
+    "new": "\n\nCircuit: Test circuit with a 15 pF capacitor and a 1 MΩ resistor to ground.\n",
+    "evidence": "PDF p19 Figure 6-1: same as the alt text, '1 MΩ' instead of a literal '\\Omega'.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p19-fig6-3-vcco-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 19,
+    "old": "2 x V<sub>CC</sub>\n\nOpen\n\nThe circuit shows a test setup. On the left, the 'From Output Under Test' line connects to a 15 pF capacitor to ground. It then connects to a 50 k $\\Omega$  resistor to ground. From this node, a 50 k $\\Omega$  resistor leads to a switch S1. Switch S1 has two positions: '2 x V<sub>CC</sub>' (indicated by a circle) and 'Open' (indicated by an open circle).",
+    "new": "2 x V<sub>CCO</sub>\n\nOpen\n\nLoad circuit for enable and disable time (description written from the drawing). The 'From Output Under Test' line has a 15 pF capacitor to ground and a 50 kΩ resistor to ground. From the same line a second 50 kΩ resistor goes in series to the switch S1, which selects one of two terminals drawn as open circles: '2 x V<sub>CCO</sub>' or 'Open'.",
+    "evidence": "PDF p19 Figure 6-3: the S1 terminal is labeled '2 x VCCO' (subscript CCO; also Table 6-1 '2 × VCCO'), not '2 x VCC'; both switch terminals are drawn as identical open circles (the AI text called one 'a circle' and the other 'an open circle'). Label line and description corrected from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p19-table6-1-note-list-item",
+    "file": "output/txb0604/txb0604.md",
+    "page": 19,
+    "old": "\n\n(1) See [Figure 6-3](#)",
+    "new": "\n\n- (1) See [Figure 6-3](#)",
+    "evidence": "PDF p19 Table 6-1 note (1); written as a '- (1)' footnote item like the other table notes.",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p20-fig6-4-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 20,
+    "old": "The diagram illustrates the timing relationship between an input signal and an output signal. The input signal (top) transitions between 0 V and  $V_{CC1}$ , with a high level of  $V_{CC1}$ . The output signal (bottom) transitions between  $V_{OL}$  and  $V_{OH}$ , with a high level of  $V_{CC0}$ .\n\nKey parameters and voltage levels are indicated:\n\n- Input high level:  $V_{CC1}$\n- Input low level: 0 V\n- Input transition threshold:  $V_{CC1} / 2$\n- Output high level:  $V_{OH}$\n- Output low level:  $V_{OL}$\n- Output transition threshold:  $V_{CC0} / 2$\n- Input rise time:  $t_{PLH}$\n- Input fall time:  $t_{PHL}$\n- Output rise time:  $t_r$\n- Output fall time:  $t_f$\n- Output high level duration: 0.9  $V_{CC0}$\n- Output low level duration: 0.1  $V_{CC0}$\n\nThe diagram shows that the output signal is a scaled version of the input signal, with the high level reduced to 0.9  $V_{CC0}$  and the low level reduced to 0.1  $V_{CC0}$ . The transition times  $t_{PLH}$ ,  $t_{PHL}$ ,  $t_r$ , and  $t_f$  are marked with vertical dashed lines.",
+    "new": "Voltage waveforms for propagation delay, rise and fall time (description written from the drawing). Input (top): a positive pulse from 0 V to V<sub>CCI</sub>; the V<sub>CCI</sub> / 2 crossing is marked on its rising and falling edges. Output (bottom): a positive pulse from V<sub>OL</sub> to V<sub>OH</sub>, with dashed reference levels at 0.9 V<sub>CCO</sub> and 0.1 V<sub>CCO</sub> and the V<sub>CCO</sub> / 2 crossing marked on both edges. t<sub>PLH</sub> is measured from the input rising-edge V<sub>CCI</sub> / 2 point to the output rising-edge V<sub>CCO</sub> / 2 point; t<sub>PHL</sub> from the input falling-edge V<sub>CCI</sub> / 2 point to the output falling-edge V<sub>CCO</sub> / 2 point. t<sub>r</sub> is the time of the output rising edge between the 0.1 V<sub>CCO</sub> and 0.9 V<sub>CCO</sub> levels, t<sub>f</sub> the time of the falling edge between the same two levels.",
+    "evidence": "PDF p20 Figure 6-4: the AI text wrote VCC1/VCC0 for VCCI/VCCO, called tPLH/tPHL 'input rise/fall time' and 0.9/0.1 VCCO 'output high/low level duration', and said the output is 'a scaled version of the input'. In the drawing tPLH/tPHL go from the input VCCI/2 crossings to the output VCCO/2 crossings and tr/tf span the 0.1 VCCO-0.9 VCCO levels of the output edges (consistent with note C). Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
   }
 ]
