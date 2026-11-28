@@ -34453,5 +34453,89 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ads7953-p42-fig58-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 42,
+    "old": "The flowchart illustrates the process of GPIO register programming. It starts with a device in any operation mode. A decision diamond asks if the GPIO register is being programmed. If 'No', it loops back to the device state. If 'Yes', it proceeds to a step where SDI: DI15..12 = 0100, referring to table 9 for DI11..00 data. This step is preceded by a 'GPIO register programming' label and a 'CS' signal.",
+    "new": "Flowchart (description written from the drawing). It starts with 'Device in any operation mode', entered on a CS falling edge. A decision diamond asks 'Program GPIO register?'. If 'No', it loops back to the first box. If 'Yes', it proceeds to the box 'SDI: DI15..12 = 0100 / Refer table 9 for DI11..00 data', which is entered on a CS falling edge and labeled 'GPIO register programming'.",
+    "evidence": "PDF p42 Figure 58: the decision reads 'Program GPIO register?'; CS falling edges enter the first box and the SDI box. Description aligned with the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p42-fig58-ai-caption-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 42,
+    "old": "End of GPIO register programming\n\nFlowchart: Flowchart of GPIO register programming process.\n\n",
+    "new": "End of GPIO register programming\n\n",
+    "evidence": "PDF p42: 'Flowchart: Flowchart of GPIO register programming process.' is AI caption text, not printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p44-fig59-cs-annotation",
+    "file": "output/ads7953/ads7953.md",
+    "page": 44,
+    "old": "- $\\overline{CS}$ : Control Signal (low level)\n- Entry into alarm register programming sequence\n- Alarm register programming sequence",
+    "new": "- $\\overline{CS}$ falling edge (drawn entering 'Device in any operation mode' and both SDI boxes)\n- Entry into alarm register programming sequence (label of the SDI: DI15..12 = 11XX box)\n- Alarm register programming sequence (label of the SDI: DI15..0 box)",
+    "evidence": "PDF p44 Figure 59: CS (chip select, overbar) falling-edge symbols enter the first box and the two SDI boxes; the AI text called it 'Control Signal (low level)'. The side labels belong to the two SDI boxes.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p44-fig59-ai-caption-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 44,
+    "old": "- Yes (from Program another group of four channels? to SDI: DI15..12 = 11XX)\n\nFlowchart: Flowchart of alarm programming sequence for a device.\n\n",
+    "new": "- Yes (from Program another group of four channels? to SDI: DI15..12 = 11XX)\n\n",
+    "evidence": "PDF p44: 'Flowchart: Flowchart of alarm programming sequence for a device.' is AI caption text, not printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p46-fig60-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 46,
+    "old": "![Schematic: Circuit schematic of an ADC connected to a reference voltage source and host interface.](img/4767b6e106f34fe8b63a6838810bf913_img.jpg)\n\nThe diagram illustrates a circuit schematic for an ADC (Analog-to-Digital Converter) connected to a host and a reference voltage source.\n\n**ADC Block:**\n\n- Inputs:**\n  - MXO:** Ch0, Ch1, Ch2 (connected to the left side of the ADC).\n  - Chn\\*** (connected to the bottom of the MXO section).\n  - AINP:** Connected to the top of the ADC.\n- Outputs:**\n  - GPIO 0, H Alarm\n  - GPIO 1, L Alarm\n  - GPIO 2, Range\n  - GPIO 3,  $\\overline{PD}$\n  - SDO\n  - SDI\n  - SCLK\n  - $\\overline{CS}$\n\n**Reference Voltage:**\n\n- A **REF5025** reference voltage source is connected to the **REF** pin of the ADC.\n- A **10  $\\mu$ F** capacitor is connected between the **REF** pin and ground.\n\n**Host Connection:**\n\n- The ADC is connected to a **To Host** interface, which includes GPIO 0, H Alarm, GPIO 1, L Alarm, GPIO 2, Range, GPIO 3,  $\\overline{PD}$ , SDO, SDI, SCLK, and  $\\overline{CS}$ .\n\n**Note:**\n\nFrom sensors, INA etc.  \nThere is a restriction on  \nsource impedance.  \n $R_{SOURCE} \\leq 50 \\Omega$\n\n```\ngraph TD; REF5025[REF5025] -->|REF| ADC[ADC]; ADC -->|GPIO 0, H Alarm| Host[To Host]; ADC -->|GPIO 1, L Alarm| Host; ADC -->|GPIO 2, Range| Host; ADC -->|GPIO 3, PD| Host; ADC -->|SDO| Host; ADC -->|SDI| Host; ADC -->|SCLK| Host; ADC -->|CS| Host; Chn*[Chn*] --> ADC; Ch0[Ch0] --> ADC; Ch1[Ch1] --> ADC; Ch2[Ch2] --> ADC; AINP[AINP] --> ADC;\n```\n\nSchematic: Circuit schematic of an ADC connected to a reference voltage source and host interface.\n\n",
+    "new": "![Typical application diagram (description written from the drawing). Inside the device, inputs Ch0, Ch1, Ch2 ... Chn* (fed 'From sensors, INA etc.', with the note 'There is a restriction on source impedance. RSOURCE ≤ 50 Ω') are switched by the multiplexer (dashed box) onto the MXO pin; outside the device MXO is wired directly to AINP, which drives the ADC input. The ADC output goes to SDO. On the right, grouped as 'To Host': GPIO 0, H Alarm and GPIO 1, L Alarm are outputs; GPIO 2, Range and GPIO 3, PD (overbar) are inputs; SDO is an output; SDI, SCLK and CS (overbar) are inputs. The REF pin, which feeds the ADC reference, is driven by the o/p of an external REF5025 and decoupled by a 10 µF capacitor to ground.](img/4767b6e106f34fe8b63a6838810bf913_img.jpg)\n\nTypical application diagram (description written from the drawing). Inside the device, inputs Ch0, Ch1, Ch2 ... Chn* (fed 'From sensors, INA etc.', with the note 'There is a restriction on source impedance. R<sub>SOURCE</sub> ≤ 50 Ω') are switched by the multiplexer (dashed box) onto the MXO pin; outside the device MXO is wired directly to AINP, which drives the ADC input. The ADC output goes to SDO. On the right, grouped as 'To Host': GPIO 0, H Alarm and GPIO 1, L Alarm are outputs; GPIO 2, Range and GPIO 3, $\\overline{PD}$ are inputs; SDO is an output; SDI, SCLK and $\\overline{CS}$ are inputs. The REF pin, which feeds the ADC reference, is driven by the o/p of an external REF5025 and decoupled by a 10 µF capacitor to ground.\n\n",
+    "evidence": "PDF p46 Figure 60: the AI text and mermaid graph listed GPIO 2 Range, GPIO 3 PD, SDI, SCLK and CS as ADC outputs to the host and Ch0-Ch2/Chn as direct ADC inputs; the drawing shows arrows into the device for GPIO 2, GPIO 3, SDI, SCLK, CS, the multiplexer driving MXO and the external MXO-AINP short. Rewritten from the drawing; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p46-adcss-as-printed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 46,
+    "old": "The ADS79xx device family offers 12/10/8-bit ADCs with 16/12/8/4 channel",
+    "new": "The ADS79xx device family offers 12/10/8-bit ADCSs with 16/12/8/4 channel",
+    "evidence": "PDF p46 9.1.1 prints 'ADCSs' (manufacturer typo, kept as printed).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
