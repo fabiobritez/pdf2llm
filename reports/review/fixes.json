@@ -32227,5 +32227,19 @@
       "pdf-image"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p23-second-pass-current-voltage-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 23,
+    "old": "![Graph of I_IN vs V_IN showing a triangular waveform. The y-axis is labeled I_IN and the x-axis is labeled V_IN. The waveform starts at the origin, rises linearly to a peak of V_T/1 k, drops sharply to a minimum of +/- (V_D +/- V_T)/1 k, and then rises linearly back to the x-axis.](img/844077b3034f0030b404207db0ad76b4_img.jpg)\n\nA graph showing the relationship between  $I_{IN}$  (y-axis) and  $V_{IN}$  (x-axis). The waveform is a triangular pulse. It starts at the origin  $(0, 0)$ , rises linearly to a peak value of  $V_T/1\\text{ k}$ , drops sharply to a minimum value of  $\\pm(V_D \\pm V_T)/1\\text{ k}$ , and then rises linearly back to the x-axis.\n\nGraph of I\\_IN vs V\\_IN showing a triangular waveform. The y-axis is labeled I\\_IN and the x-axis is labeled V\\_IN. The waveform starts at the origin, rises linearly to a peak of V\\_T/1 k, drops sharply to a minimum of +/- (V\\_D +/- V\\_T)/1 k, and then rises linearly back to the x-axis.",
+    "new": "![Current-voltage characteristic: input current I_IN versus input voltage V_IN, with two rising straight branches separated by a vertical drop.](img/844077b3034f0030b404207db0ad76b4_img.jpg)\n\nDescription written from the graph: I<sub>IN</sub> is on the vertical axis and V<sub>IN</sub> on the horizontal axis. The characteristic rises in a straight line from the origin to the dashed level V<sub>T</sub>/1 k, drops vertically to the dashed level ±(V<sub>D</sub> ± V<sub>T</sub>)/1 k, then rises in a straight line back to the horizontal axis. This is a current-versus-voltage characteristic; read values from the image/PDF.\n\nCurrent-voltage characteristic: input current I_IN versus input voltage V_IN, with two rising straight branches separated by a vertical drop.",
+    "evidence": "PDF p23 Figure 7-2, full-page render and 220 dpi crop: the horizontal axis is V_IN, not time. The existing alt, description and repeated alt incorrectly call the characteristic a waveform/triangular pulse. Retain the printed symbolic current levels (including both ± signs) and describe the two branches and vertical drop without deriving numerical values.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]

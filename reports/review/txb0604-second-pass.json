@@ -97,6 +97,56 @@
       "status": "reviewed",
       "evidence": "T_MAX 12 rows and C_pd 16 rows match; full-size VCCA/VCCB operating-characteristics headers retained.",
       "fixes": []
+    },
+    {
+      "page": 17,
+      "status": "reviewed",
+      "evidence": "All 16 operating-capacitance rows and conditions match, including printed outputs-disabled wording with OE=V_CCA at 2V/3.3V.",
+      "fixes": []
+    },
+    {
+      "page": 18,
+      "status": "reviewed",
+      "evidence": "All three capacitance plots, curve order, axes, conditions and captions match; no estimated value tables remain. Figure 5-3 V_CCA axis / V_CCB caption discrepancy is printed.",
+      "fixes": []
+    },
+    {
+      "page": 19,
+      "status": "reviewed",
+      "evidence": "Three load circuits and switch-position table match, including 2 x V_CCO, 50 kΩ branches and printed Z_O = 50W.",
+      "fixes": []
+    },
+    {
+      "page": 20,
+      "status": "reviewed",
+      "evidence": "Propagation-delay diagram and four notes match, with V_CCI/V_CCO crossings and t_r/t_f at 0.1/0.9 V_CCO.",
+      "fixes": []
+    },
+    {
+      "page": 21,
+      "status": "reviewed",
+      "evidence": "Overview and full bidirectional block diagram checked: supplies, shifters, output resistors and transistor paths match.",
+      "fixes": []
+    },
+    {
+      "page": 22,
+      "status": "reviewed",
+      "evidence": "Architecture prose and T1-T4 diagram match; input and output inverters, supply connections and one-shots checked.",
+      "fixes": []
+    },
+    {
+      "page": 23,
+      "status": "reviewed",
+      "evidence": "Corrected Figure 7-2 description: current-voltage characteristic was called a triangular pulse. Printed symbolic labels retained. Driver requirement, termination drawing and enable/disable prose match.",
+      "fixes": [
+        "txb0604-p23-second-pass-current-voltage-description"
+      ]
+    },
+    {
+      "page": 24,
+      "status": "reviewed",
+      "evidence": "Dummy-cycle prose, both equations, diagram and functional modes match; printed The ensure, specificy and 4.16ns retained.",
+      "fixes": []
     }
   ]
 }
