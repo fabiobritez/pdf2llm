@@ -30781,5 +30781,241 @@
       "pdftotext"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p1-typical-application-block-diagram-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 1,
+    "old": "![Schematic: Block diagram of a processor, flip-flop, and peripheral with power supplies.](img/4d4c0d9569f139f1b68b2c2549c9a299_img.jpg)\n\nA block diagram showing a Processor on the left and a Peripheral on the right, both connected to a central red flip-flop. The Processor and Peripheral are both connected to the  $V_{CCA}$  and  $V_{CCB}$  power supplies. The Processor and Peripheral have square wave signals, while the flip-flop has a clock input and two outputs.\n\n$V_{CCA}$\n\n$V_{CCB}$\n\nProcessor\n\nPeripheral\n\nSchematic: Block diagram of a processor, flip-flop, and peripheral with power supplies.",
+    "new": "![Typical application block diagram (description written from the drawing): a Processor, the TXB0604 (red block) and a Peripheral connected in a row.](img/4d4c0d9569f139f1b68b2c2549c9a299_img.jpg)\n\nTypical application block diagram (description written from the drawing). The Processor (left) connects to the TXB0604 (red block, middle) and the TXB0604 connects to the Peripheral (right), each link drawn as a double-headed arrow with a square-wave signal above it; the wave on the Peripheral side is drawn taller than on the Processor side. Inside the TXB0604 block two buffers in opposite directions are connected in parallel between its two sides (bidirectional path). V<sub>CCA</sub> supplies the Processor and the TXB0604; V<sub>CCB</sub> supplies the TXB0604 and the Peripheral. There is no flip-flop or clock input.\n\n$V_{CCA}$\n\n$V_{CCB}$\n\nProcessor\n\nPeripheral\n\nTypical application block diagram (description written from the drawing): a Processor, the TXB0604 (red block) and a Peripheral connected in a row.",
+    "evidence": "PDF p1 Typical Application Block Diagram: the AI text described a central red flip-flop with a clock input and two outputs, and both supplies on both Processor and Peripheral. The drawing shows the TXB0604 as a red block with two antiparallel buffers between Processor and Peripheral (double-headed arrows, square-wave signals); VCCA supplies the Processor and the TXB0604, VCCB the TXB0604 and the Peripheral. Rewritten from the drawing; the label lines are kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p3-fig4-1-pinout-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 3,
+    "old": "![Schematic: Pinout diagram of an 8-pin dual-channel optocoupler.](img/69edc2887e907309499ac95b47ab6905_img.jpg)\n\nA schematic diagram of an 8-pin dual-channel optocoupler. The pins are numbered 1 to 8 on both sides of the package. Pin 1 is labeled V<sub>CCA</sub>, pin 14 is labeled V<sub>CCB</sub>. Pins 2, 3, 4, and 5 are labeled A1, A2, A3, and A4, respectively. Pins 13, 12, 11, and 10 are labeled B1, B2, B3, and B4, respectively. Pins 6 and 9 are labeled NC. Pin 7 is labeled GND, and pin 8 is labeled OE. The internal circuit shows two separate channels, each consisting of a light-emitting diode (LED) and a photodiode (PD) connected in series.\n\n| Pin Number | Pin Name        |\n|------------|-----------------|\n| 1          | V<sub>CCA</sub> |\n| 2          | A1              |\n| 3          | A2              |\n| 4          | A3              |\n| 5          | A4              |\n| 6          | NC              |\n| 7          | GND             |\n| 8          | OE              |\n| 9          | NC              |\n| 10         | B4              |\n| 11         | B3              |\n| 12         | B2              |\n| 13         | B1              |\n| 14         | V<sub>CCB</sub> |\n\nSchematic: Pinout diagram of an 8-pin dual-channel optocoupler.",
+    "new": "![Pinout of the 14-pin DYY (SOT23-THN) or PW (TSSOP) package, top view (description written from the drawing).](img/69edc2887e907309499ac95b47ab6905_img.jpg)\n\nPinout of the 14-pin DYY or PW package, top view (description written from the drawing). Left side, top to bottom: pin 1 V<sub>CCA</sub>, 2 A1, 3 A2, 4 A3, 5 A4, 6 NC, 7 GND. Right side, bottom to top: pin 8 OE, 9 NC, 10 B4, 11 B3, 12 B2, 13 B1, 14 V<sub>CCB</sub>. Inside the package each pair A1-B1, A2-B2, A3-B3 and A4-B4 is joined by two antiparallel buffers (one pointing from A to B, one from B to A), drawn between pins 2-13, 3-12, 4-11 and 5-10.\n\n| Pin Number | Pin Name        |\n|------------|-----------------|\n| 1          | V<sub>CCA</sub> |\n| 2          | A1              |\n| 3          | A2              |\n| 4          | A3              |\n| 5          | A4              |\n| 6          | NC              |\n| 7          | GND             |\n| 8          | OE              |\n| 9          | NC              |\n| 10         | B4              |\n| 11         | B3              |\n| 12         | B2              |\n| 13         | B1              |\n| 14         | V<sub>CCB</sub> |\n\nPinout of the 14-pin DYY (SOT23-THN) or PW (TSSOP) package, top view (description written from the drawing).",
+    "evidence": "PDF p3 Figure 4-1: a 14-pin DYY/PW pinout (pins 1-7 VCCA, A1-A4, NC, GND on the left; 8-14 OE, NC, B4-B1, VCCB on the right) with two antiparallel buffers between each A/B pair. The AI text called it an '8-pin dual-channel optocoupler' with LEDs and photodiodes. Rewritten from the drawing (pin table already correct, matches Table 4-1).",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p3-fig4-2-pinout-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 3,
+    "old": "![Schematic: Pinout diagram of an 16-pin microcontroller package with exposed center pad.](img/2df09d249c38abee55dbf0526dd6da0a_img.jpg)\n\nA 16-pin square package diagram. Pin 1 is  $V_{CCA}$ , pin 14 is  $V_{CCB}$ . Pins 2-6 are A1, A2, A3, A4, NC. Pins 7, 8 are GND, OE. Pins 9-13 are B1, B2, B3, B4, NC. A dashed line indicates the exposed center pad.\n\n| Pin | Label     |\n|-----|-----------|\n| 1   | $V_{CCA}$ |\n| 14  | $V_{CCB}$ |\n| 2   | A1        |\n| 3   | A2        |\n| 4   | A3        |\n| 5   | A4        |\n| 6   | NC        |\n| 7   | GND       |\n| 8   | OE        |\n| 13  | B1        |\n| 12  | B2        |\n| 11  | B3        |\n| 10  | B4        |\n| 9   | NC        |\n\nExposed Center Pad\n\nSchematic: Pinout diagram of an 16-pin microcontroller package with exposed center pad.",
+    "new": "![Pinout of the 14-pin RGY (VQFN) package with exposed thermal pad, top view (description written from the drawing).](img/2df09d249c38abee55dbf0526dd6da0a_img.jpg)\n\nPinout of the 14-pin RGY package, top view (description written from the drawing). Top edge: pin 1 V<sub>CCA</sub> and pin 14 V<sub>CCB</sub>. Left side, top to bottom: pins 2-6 A1, A2, A3, A4, NC. Bottom edge: pin 7 GND and pin 8 OE. Right side, bottom to top: pin 9 NC, 10 B4, 11 B3, 12 B2, 13 B1. A dashed outline in the center marks the Exposed Center Pad.\n\n| Pin | Label     |\n|-----|-----------|\n| 1   | $V_{CCA}$ |\n| 14  | $V_{CCB}$ |\n| 2   | A1        |\n| 3   | A2        |\n| 4   | A3        |\n| 5   | A4        |\n| 6   | NC        |\n| 7   | GND       |\n| 8   | OE        |\n| 13  | B1        |\n| 12  | B2        |\n| 11  | B3        |\n| 10  | B4        |\n| 9   | NC        |\n\nExposed Center Pad\n\nPinout of the 14-pin RGY (VQFN) package with exposed thermal pad, top view (description written from the drawing).",
+    "evidence": "PDF p3 Figure 4-2: 14-pin RGY VQFN (the AI text said '16-pin microcontroller package') and the right side reads 13 B1, 12 B2, 11 B3, 10 B4, 9 NC from top to bottom (the AI text listed 'pins 9-13 are B1, B2, B3, B4, NC'). Rewritten from the drawing; the pin table was already correct (matches Table 4-1).",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p3-fig4-3-pinout-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 3,
+    "old": "![Schematic: Pinout diagram of an 8-pin microcontroller package.](img/f89631cc38aa971e8d15cbffe28f1183_img.jpg)\n\nA schematic diagram of an 8-pin microcontroller package. The pins are labeled A1 through A4 on the left, B1 through B4 on the right, and GND and OE at the bottom. The pins are numbered 1 through 12. Pin 1 is a ground pin, and pin 2 is the output enable (OE) pin. The package is not to scale.\n\n| Pin | Number | Label |\n|-----|--------|-------|\n| A1  | 3      |       |\n| A2  | 4      |       |\n| A3  | 5      |       |\n| A4  | 6      |       |\n|     | 2      |       |\n|     | 7      |       |\n|     | 8      |       |\n|     | 1      |       |\n| B1  | 12     |       |\n| B2  | 11     |       |\n| B3  | 10     |       |\n| B4  | 9      |       |\n|     | GND    |       |\n|     | OE     |       |\n\nV<sub>CCA</sub> V<sub>CCB</sub>\n\nNot to scale\n\nSchematic: Pinout diagram of an 8-pin microcontroller package.",
+    "new": "![Pinout of the 12-pin RWB (X2QFN) package, top view (description written from the drawing).](img/f89631cc38aa971e8d15cbffe28f1183_img.jpg)\n\nPinout of the 12-pin RWB package, top view (description written from the drawing). Left side, top to bottom: pins 3-6 A1, A2, A3, A4. Top edge: two elongated pads, pin 2 V<sub>CCA</sub> and pin 1 V<sub>CCB</sub> (pin 1 pad has a chamfered corner). Right side, top to bottom: pin 12 B1, 11 B2, 10 B3, 9 B4. Bottom edge: two elongated pads, pin 7 GND and pin 8 OE. Marked 'Not to scale'.\n\n| Pin | Name |\n|-----|------|\n| 1 | V<sub>CCB</sub> |\n| 2 | V<sub>CCA</sub> |\n| 3 | A1 |\n| 4 | A2 |\n| 5 | A3 |\n| 6 | A4 |\n| 7 | GND |\n| 8 | OE |\n| 9 | B4 |\n| 10 | B3 |\n| 11 | B2 |\n| 12 | B1 |\n\nV<sub>CCA</sub> V<sub>CCB</sub>\n\nNot to scale\n\nPinout of the 12-pin RWB (X2QFN) package, top view (description written from the drawing).",
+    "evidence": "PDF p3 Figure 4-3 (RWB X2QFN): pins 3-6 A1-A4 left, 2 VCCA and 1 VCCB top, 12-9 B1-B4 right, 7 GND and 8 OE bottom (consistent with the RWB column of Table 4-1). The AI text called it an '8-pin microcontroller package' with 'pin 1 ground, pin 2 OE', and its table left VCCA/VCCB/GND/OE unassigned. Description and pin table rebuilt from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p3-fig4-4-pinout-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 3,
+    "old": "![Schematic: Pinout diagram of an 8-pin microcontroller package.](img/062ad684575a714449a7e040c0e1ec00_img.jpg)\n\nA schematic diagram of an 8-pin microcontroller package. The pins are labeled: OE (top), V<sub>CCA</sub> (left), V<sub>CCB</sub> (right), A1-A4 (left), B1-B4 (right), and GND (bottom). The pins are numbered 1 through 12. Pin 12 is the OE pin.\n\n| Pin    | Label           | Number |\n|--------|-----------------|--------|\n| Top    | OE              | 12     |\n| Left   | V<sub>CCA</sub> | 1      |\n| Left   | A1              | 2      |\n| Left   | A2              | 3      |\n| Left   | A3              | 4      |\n| Left   | A4              | 5      |\n| Bottom | GND             | 6      |\n| Right  | B1              | 10     |\n| Right  | B2              | 9      |\n| Right  | B3              | 8      |\n| Right  | B4              | 7      |\n| Top    | V<sub>CCB</sub> | 11     |\n\nSchematic: Pinout diagram of an 8-pin microcontroller package.",
+    "new": "![Pinout of the 12-pin RUT (UQFN) package, top view (description written from the drawing).](img/062ad684575a714449a7e040c0e1ec00_img.jpg)\n\nPinout of the 12-pin RUT package, top view (description written from the drawing), pads drawn dashed. Left side, top to bottom: pin 1 V<sub>CCA</sub>, 2 A1, 3 A2, 4 A3, 5 A4. Top edge: pin 12 OE. Right side, top to bottom: pin 11 V<sub>CCB</sub>, 10 B1, 9 B2, 8 B3, 7 B4. Bottom edge: pin 6 GND.\n\n| Pin    | Label           | Number |\n|--------|-----------------|--------|\n| Top    | OE              | 12     |\n| Left   | V<sub>CCA</sub> | 1      |\n| Left   | A1              | 2      |\n| Left   | A2              | 3      |\n| Left   | A3              | 4      |\n| Left   | A4              | 5      |\n| Bottom | GND             | 6      |\n| Right  | B1              | 10     |\n| Right  | B2              | 9      |\n| Right  | B3              | 8      |\n| Right  | B4              | 7      |\n| Right  | V<sub>CCB</sub> | 11     |\n\nPinout of the 12-pin RUT (UQFN) package, top view (description written from the drawing).",
+    "evidence": "PDF p3 Figure 4-4 (RUT UQFN): 12 pins, VCCA/A1-A4 = 1-5 left, OE 12 top, VCCB 11 and B1-B4 = 10-7 right, GND 6 bottom (matches the RUT column of Table 4-1). The AI text said '8-pin microcontroller package' and put VCCA/VCCB on the left/right edges generically; its table placed VCCB (pin 11) on the top edge, but pin 11 is the top pad of the right side. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p3-fig4-1-nc-note-minus-sign",
+    "file": "output/txb0604/txb0604.md",
+    "page": 3,
+    "old": "NC – No internal connection\n\n**Figure 4-1.",
+    "new": "NC − No internal connection\n\n**Figure 4-1.",
+    "evidence": "PDF p3 note under Figure 4-1: 'NC − No internal connection' is printed with U+2212 MINUS SIGN (pdftotext bytes e2 88 92), not an en dash.",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p3-fig4-2-nc-note-minus-sign",
+    "file": "output/txb0604/txb0604.md",
+    "page": 3,
+    "old": "NC – No internal connection\n\n**Figure 4-2.",
+    "new": "NC − No internal connection\n\n**Figure 4-2.",
+    "evidence": "PDF p3 note under Figure 4-2: 'NC − No internal connection' is printed with U+2212 MINUS SIGN (pdftotext bytes e2 88 92), not an en dash.",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p6-r-theta-ja-no-comma",
+    "file": "output/txb0604/txb0604.md",
+    "page": 6,
+    "old": "| R<sub>θ,JA</sub> ",
+    "new": "| R<sub>θJA</sub> ",
+    "evidence": "PDF p6 Thermal Information: the symbol is printed R with subscript 'θJA' (pdftotext 'RθJA'); the comma after θ was added by the conversion.",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p6-r-theta-jc-top-no-comma",
+    "file": "output/txb0604/txb0604.md",
+    "page": 6,
+    "old": "| R<sub>θ,JC(top)</sub> ",
+    "new": "| R<sub>θJC(top)</sub> ",
+    "evidence": "PDF p6 Thermal Information: the symbol is printed R with subscript 'θJC(top)' (pdftotext 'RθJC(top)'); the comma after θ was added by the conversion.",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p6-r-theta-jb-no-comma",
+    "file": "output/txb0604/txb0604.md",
+    "page": 6,
+    "old": "| R<sub>θ,JB</sub> ",
+    "new": "| R<sub>θJB</sub> ",
+    "evidence": "PDF p6 Thermal Information: the symbol is printed R with subscript 'θJB' (pdftotext 'RθJB'); the comma after θ was added by the conversion.",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p6-r-theta-jc-bottom-no-comma",
+    "file": "output/txb0604/txb0604.md",
+    "page": 6,
+    "old": "| R<sub>θ,JC(bottom)</sub> ",
+    "new": "| R<sub>θJC(bottom)</sub> ",
+    "evidence": "PDF p6 Thermal Information: the symbol is printed R with subscript 'θJC(bottom)' (pdftotext 'RθJC(bottom)'); the comma after θ was added by the conversion.",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p6-thermal-note-link-asterisks",
+    "file": "output/txb0604/txb0604.md",
+    "page": 6,
+    "old": "see the [\\*Semiconductor and IC Package Thermal Metrics\\*](#) application note.",
+    "new": "see the [Semiconductor and IC Package Thermal Metrics](#) application note.",
+    "evidence": "PDF p6 note (1): the document title is a link printed in italics; the escaped '\\*' rendered as literal asterisks. Written as a plain link like the other datasheets.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p7-voha-vola-columns",
+    "file": "output/txb0604/txb0604.md",
+    "page": 7,
+    "old": "| V<sub>OHA</sub> | Port A output high voltage                                   | I<sub>OH</sub> = −20μA                               | 0.9V to 1.2V    | 1.65V to 3.6V   | VCCA - 0.2                                     |     | VCCA - 0.2 |                |     | V    |      |\n|                 |                                                              |                                                      | 1.2V to 2V      |                 | VCCA - 0.4                                     |     | VCCA - 0.4 |                |     |      |      |\n| V<sub>OLA</sub> | Port A output low voltage                                    | I<sub>OL</sub> = 20μA                                | 0.9V to 2V      | 1.65V to 3.6V   | 0.04                                           |     |            | 0.04           |     |      | V    |",
+    "new": "| V<sub>OHA</sub> | Port A output high voltage                                   | I<sub>OH</sub> = −20μA                               | 0.9V to 1.2V    | 1.65V to 3.6V   | VCCA - 0.2                                     |     |            | VCCA - 0.2            |     |      | V    |\n|                 |                                                              |                                                      | 1.2V to 2V      |                 | VCCA - 0.4                                     |     |            | VCCA - 0.4            |     |      |      |\n| V<sub>OLA</sub> | Port A output low voltage                                    | I<sub>OL</sub> = 20μA                                | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 0.04       |                       |     | 0.04 | V    |",
+    "evidence": "PDF p7 EC rows V_OHA/V_OLA (word x positions): 'VCCA - 0.2' (0.9V to 1.2V) and 'VCCA - 0.4' (1.2V to 2V) are at x=361 and x=445, i.e. the MIN columns of both temperature ranges (MIN headers at x=372/456), and the unit V is in UNIT; V_OLA 0.04 is at x=427 and x=511, the two MAX columns. The md had the second VCCA value under MAX (85°C), 'V' under MAX (125°C) and both 0.04 under MIN. VCCA is printed full-size (span size 7.0, same as the value), kept as printed.",
+    "sources": [
+      "pdf-word-geometry",
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p8-ec-values-in-max-columns",
+    "file": "output/txb0604/txb0604.md",
+    "page": 8,
+    "old": "| V<sub>OLB</sub>                   | Port B output low voltage                           | I<sub>OL</sub> = 20μA                                                 | 0.9V to 2V      | 1.65V to 3.6V   | 0.05                                           |     |     | 0.06           |     |     | V    |\n| I<sub>I</sub>                     | Input leakage current                               | OE<br>V<sub>I</sub> = V<sub>CC</sub> or GND                           | 0.9V to 2V      | 1.65V to 3.6V   | ±0.16                                          |     |     | ±0.84          |     |     | μA   |\n| I<sub>OFF</sub>                   | Input leakage current                               | A Port<br>V<sub>I</sub> = V<sub>CC</sub> or GND                       | 0V              | 0V to 3.6V      | ±0.68                                          |     |     | ±3.89          |     |     | μA   |\n|                                   |                                                     | B Port<br>V<sub>I</sub> = V<sub>CC</sub> or GND                       | 0V to 2V        | 0V              | ±0.62                                          |     |     | ±1.45          |     |     | μA   |\n| I<sub>OZ</sub>                    | High-impedance state output current                 | OE = GND                                                              | 0.9V to 2V      | 1.65V to 3.6V   | ±0.34                                          |     |     | ±2.01          |     |     | μA   |\n| I<sub>CCA</sub>                   | V<sub>CCA</sub> supply current                      | V<sub>I</sub> = V<sub>CCI</sub> or GND,<br>I<sub>O</sub> = 0          | 0.9V            | 1.65V to 3.6V   | 5.37                                           |     |     | 16.19          |     |     | μA   |\n|                                   |                                                     |                                                                       | 1.1V to 2V      | 1.65V to 3.6V   | 8.49                                           |     |     | 23.03          |     |     | μA   |\n|                                   |                                                     |                                                                       | 2V              | 0V              | 4.06                                           |     |     | 18.88          |     |     | μA   |\n|                                   |                                                     |                                                                       | 0V              | 3.6V            | 1.6                                            |     |     | 9.5            |     |     | μA   |\n| I<sub>CCB</sub>                   | V<sub>CCB</sub> supply current                      | V<sub>I</sub> = V<sub>CCI</sub> or GND,<br>I<sub>O</sub> = 0          | 0.9V            | 1.65V to 3.6V   | 9.53                                           |     |     | 12.55          |     |     | μA   |\n|                                   |                                                     |                                                                       | 1.1V to 2V      | 1.65V to 3.6V   | 9.53                                           |     |     | 12.55          |     |     | μA   |\n|                                   |                                                     |                                                                       | 2V              | 0V              | 0.3                                            |     |     | 3              |     |     | μA   |\n|                                   |                                                     |                                                                       | 0V              | 3.6V            | 1.4                                            |     |     | 4.95           |     |     | μA   |\n| I<sub>CCA</sub> + I<sub>CCB</sub> | Combined supply current                             | V<sub>I</sub> = V<sub>CCI</sub> or GND<br>I<sub>O</sub> = 0           | 0.9V to 1.2V    | 1.65V to 3.6V   | 14.85                                          |     |     | 26.7           |     |     | μA   |\n|                                   |                                                     | V<sub>I</sub> = V<sub>CCI</sub> or GND<br>I<sub>O</sub> = 0           | 1.2V to 2V      | 1.65V to 3.6V   | 17.99                                          |     |     | 34.23          |     |     |      |\n| I<sub>CCZA</sub>                  | High-impedance state V<sub>CCA</sub> supply current | V<sub>I</sub> = V<sub>CCI</sub> or GND<br>I<sub>O</sub> = 0, OE = GND | 0.9V to 2V      | 1.65V to 3.6V   | 5.66                                           |     |     | 20.39          |     |     | μA   |\n| I<sub>CCZB</sub>                  | High-impedance state V<sub>CCB</sub> supply current | V<sub>I</sub> = V<sub>CCI</sub> or GND<br>I<sub>O</sub> = 0, OE = GND | 0.9V to 2V      | 1.65V to 3.6V   | 3.95                                           |     |     | 7.62           |     |     | μA   |\n| C<sub>I</sub>                     | Control Input Capacitance                           | OE                                                                    | 0.9V to 2V      | 1.65V to 3.6V   | 3.01                                           |     |     | 3.02           |     |     | pF   |\n| C<sub>Io</sub>                    | Input-to-output internal capacitance                | A port                                                                | 0.9V to 2V      | 1.65V to 3.6V   | 4.71                                           |     |     | 6.57           |     |     | pF   |\n| C<sub>Io</sub>                    | Input-to-output internal capacitance                | B port                                                                | 0.9V to 2V      | 1.65V to 3.6V   | 7.45                                           |     |     | 7.49           |     |     | pF   |",
+    "new": "| V<sub>OLB</sub>                   | Port B output low voltage                           | I<sub>OL</sub> = 20μA                                                 | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 0.05 |                |     | 0.06 | V    |\n| I<sub>I</sub>                     | Input leakage current                               | OE<br>V<sub>I</sub> = V<sub>CC</sub> or GND                           | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | ±0.16 |                |     | ±0.84 | μA   |\n| I<sub>OFF</sub>                   | Input leakage current                               | A Port<br>V<sub>I</sub> = V<sub>CC</sub> or GND                       | 0V              | 0V to 3.6V      |                                                |     | ±0.68 |                |     | ±3.89 | μA   |\n|                                   |                                                     | B Port<br>V<sub>I</sub> = V<sub>CC</sub> or GND                       | 0V to 2V        | 0V              |                                                |     | ±0.62 |                |     | ±1.45 | μA   |\n| I<sub>OZ</sub>                    | High-impedance state output current                 | OE = GND                                                              | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | ±0.34 |                |     | ±2.01 | μA   |\n| I<sub>CCA</sub>                   | V<sub>CCA</sub> supply current                      | V<sub>I</sub> = V<sub>CCI</sub> or GND,<br>I<sub>O</sub> = 0          | 0.9V            | 1.65V to 3.6V   |                                                |     | 5.37 |                |     | 16.19 | μA   |\n|                                   |                                                     |                                                                       | 1.1V to 2V      | 1.65V to 3.6V   |                                                |     | 8.49 |                |     | 23.03 | μA   |\n|                                   |                                                     |                                                                       | 2V              | 0V              |                                                |     | 4.06 |                |     | 18.88 | μA   |\n|                                   |                                                     |                                                                       | 0V              | 3.6V            |                                                |     | 1.6 |                |     | 9.5 | μA   |\n| I<sub>CCB</sub>                   | V<sub>CCB</sub> supply current                      | V<sub>I</sub> = V<sub>CCI</sub> or GND,<br>I<sub>O</sub> = 0          | 0.9V            | 1.65V to 3.6V   |                                                |     | 9.53 |                |     | 12.55 | μA   |\n|                                   |                                                     |                                                                       | 1.1V to 2V      | 1.65V to 3.6V   |                                                |     | 9.53 |                |     | 12.55 | μA   |\n|                                   |                                                     |                                                                       | 2V              | 0V              |                                                |     | 0.3 |                |     | 3   | μA   |\n|                                   |                                                     |                                                                       | 0V              | 3.6V            |                                                |     | 1.4 |                |     | 4.95 | μA   |\n| I<sub>CCA</sub> + I<sub>CCB</sub> | Combined supply current                             | V<sub>I</sub> = V<sub>CCI</sub> or GND<br>I<sub>O</sub> = 0           | 0.9V to 1.2V    | 1.65V to 3.6V   |                                                |     | 14.85 |                |     | 26.7 | μA   |\n|                                   |                                                     | V<sub>I</sub> = V<sub>CCI</sub> or GND<br>I<sub>O</sub> = 0           | 1.2V to 2V      | 1.65V to 3.6V   |                                                |     | 17.99 |                |     | 34.23 |      |\n| I<sub>CCZA</sub>                  | High-impedance state V<sub>CCA</sub> supply current | V<sub>I</sub> = V<sub>CCI</sub> or GND<br>I<sub>O</sub> = 0, OE = GND | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 5.66 |                |     | 20.39 | μA   |\n| I<sub>CCZB</sub>                  | High-impedance state V<sub>CCB</sub> supply current | V<sub>I</sub> = V<sub>CCI</sub> or GND<br>I<sub>O</sub> = 0, OE = GND | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 3.95 |                |     | 7.62 | μA   |\n| C<sub>I</sub>                     | Control Input Capacitance                           | OE                                                                    | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 3.01 |                |     | 3.02 | pF   |\n| C<sub>Io</sub>                    | Input-to-output internal capacitance                | A port                                                                | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 4.71 |                |     | 6.57 | pF   |\n| C<sub>Io</sub>                    | Input-to-output internal capacitance                | B port                                                                | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 7.45 |                |     | 7.49 | pF   |",
+    "evidence": "PDF p8 EC table (word x positions): every value from V_OLB to C_io is right-aligned at x=423-431 and x=508-521, under the MAX headers of both temperature ranges (MAX at x=425 and 509; MIN at 372 and 456); MIN and TYP are empty. The md had all of them under MIN. Moved to MAX; V_OHB VCCB - 0.2/0.4 stay under MIN as printed.",
+    "sources": [
+      "pdf-word-geometry",
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "high"
+  },
+  {
+    "id": "txb0604-p8-ci-cio-lowercase-subscripts",
+    "file": "output/txb0604/txb0604.md",
+    "page": 8,
+    "old": "| C<sub>I</sub>                     | Control Input Capacitance ",
+    "new": "| C<sub>i</sub>                     | Control Input Capacitance ",
+    "evidence": "PDF p8: the symbols are printed C with lowercase subscripts 'i' and 'io' (spans 'C' 7.0 pt + 'i'/'io' 5.2 pt).",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p8-cio-a-port-lowercase-subscript",
+    "file": "output/txb0604/txb0604.md",
+    "page": 8,
+    "old": "| C<sub>Io</sub>                    | Input-to-output internal capacitance                | A port                                                                | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 4.71 |                |     | 6.57 | pF   |",
+    "new": "| C<sub>io</sub>                    | Input-to-output internal capacitance                | A port                                                                | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 4.71 |                |     | 6.57 | pF   |",
+    "evidence": "PDF p8: the symbol is printed C with lowercase subscript 'io' (spans 'C' 7.0 pt + 'io' 5.2 pt).",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p8-cio-b-port-lowercase-subscript",
+    "file": "output/txb0604/txb0604.md",
+    "page": 8,
+    "old": "| C<sub>Io</sub>                    | Input-to-output internal capacitance                | B port                                                                | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 7.45 |                |     | 7.49 | pF   |",
+    "new": "| C<sub>io</sub>                    | Input-to-output internal capacitance                | B port                                                                | 0.9V to 2V      | 1.65V to 3.6V   |                                                |     | 7.45 |                |     | 7.49 | pF   |",
+    "evidence": "PDF p8: the symbol is printed C with lowercase subscript 'io' (spans 'C' 7.0 pt + 'io' 5.2 pt).",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p8-ec-footnotes-two-items",
+    "file": "output/txb0604/txb0604.md",
+    "page": 8,
+    "old": "- (1) V<sub>CCI</sub> is the V<sub>CC</sub> associated with the input port  \n(2) V<sub>CCO</sub>",
+    "new": "- (1) V<sub>CCI</sub> is the V<sub>CC</sub> associated with the input port\n- (2) V<sub>CCO</sub>",
+    "evidence": "PDF p8 notes (1) and (2) are two separate footnotes; the md joined them with a hard line break inside one list item.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "low"
   }
 ]
