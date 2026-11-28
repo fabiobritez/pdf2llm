@@ -41,6 +41,7 @@ for ST in $STAGES; do
       ( set -a; . "$ENVF"; set +a; nice "$PY" pdf2llm.py "$NAME.pdf" --yes ) > "$LOG/$NAME.datalab.out" 2>&1 \
         || { echo "datalab failed (see $LOG/$NAME.datalab.out)"; exit 1; }
       rm -f output/$NAME/$NAME.html output/$NAME/$NAME.json output/$NAME/$NAME.chunks.json
+      git add "output/$NAME"   # images must be tracked so relocate_images.py can `git mv` them into img/
       "$PY" tools/relocate_images.py "$NAME" > /dev/null
       git add "$NAME.pdf" "output/$NAME" && git commit -qm "$NAME: Datalab first-pass conversion (base for fixes.json)"
       BASE=$(git rev-parse --short HEAD)
