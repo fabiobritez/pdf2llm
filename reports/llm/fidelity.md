@@ -26,11 +26,11 @@ Before figure deduplication (diagnostic only): source numeric tokens 6325, compa
 
 Spec tables: 16; rows: 282; nonempty cells checked: 977; failures: 0.
 
-Whole document after permitted figure deduplication: source numeric tokens 8190, compact 8192; equal: False; source subset: True.
+Whole document after permitted figure deduplication: source numeric tokens 8042, compact 8044; equal: False; source subset: True.
 
 - Extra numeric tokens: {'271': 2}.
 
-Before figure deduplication (diagnostic only): source numeric tokens 8850, compact 8192; equal: False; source subset: False.
+Before figure deduplication (diagnostic only): source numeric tokens 8776, compact 8044; equal: False; source subset: False.
 
 ## ina190
 

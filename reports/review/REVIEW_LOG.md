@@ -856,3 +856,32 @@ Not changed / open:
 - Conventions kept from the conversion: '-' instead of '–' in several EC cells and in the flowchart/graph text, Datalab heading levels ('######' continued headings), revision-history and TOC rendered as tables, link targets '#', the running part-number header and the folder icons on p1 not transcribed.
 - Figure descriptions are written text (all drawings rewritten or checked); read values from the image/PDF. The 24-pin VQFN pinout texts on p6 (correct apart from REFV) and some label lists extracted by Datalab from drawings were kept.
 - `tools/review/add_datasheet.sh` had an uncommitted `GIT_TERMINAL_PROMPT=0` line not made by this review; left uncommitted.
+
+#### second pass (Codex, 2026-11-28)
+
+Independent review of **all 87 PDF pages, in page order**, against the full Markdown from base `ce76e14`. Every page was rendered at 110 dpi and visually inspected, with per-page `pdftotext -layout` extraction and PyMuPDF word coordinates. The installed `pdftotext` is a pdfminer wrapper accepting `-layout` as a no-op; column placement was established from the images and word positions. Enlarged 250–300 dpi crops resolved ambiguous labels and dimension endpoints. Pages 81–83 are raster-only and were checked visually. Per-page decisions and the summary claim references are recorded in [ads7953-second-pass.json](ads7953-second-pass.json).
+
+Nine confirmed corrections recorded as exact replacements in `fixes.json`:
+
+| Page | Correction | Fix id (after `ads7953-`) |
+|---|---|---|
+| 1 | Restored the omitted first-page IMPORTANT NOTICE / PRODUCTION DATA paragraph. | `p1-second-pass-important-notice` |
+| 6 | Preserved the CS overbar in both 24-pin VQFN descriptions and removed extra repeated description paragraphs. | `p6-second-pass-vqfn-ads7951-cs-overbar-duplicate`, `p6-second-pass-vqfn-ads7950-cs-overbar-duplicate` |
+| 11 | Restored lowercase ψ in all four thermal characterization symbols. | `p11-second-pass-thermal-lowercase-psi` |
+| 71 | Removed a residual generated paragraph calling the shipping tube a “T-tube” and its dash-dot centerline dashed. | `p71-second-pass-tube-residual-generated-paragraph` |
+| 75, 76, 79, 80 | Specified that 3.825 / 4.8 dimensions span opposite terminal row centerlines. On p76, 0.694 TYP is the thermal aperture center's distance to the package symmetry axis, rather than separation between apertures. | `p75-second-pass-dimension-endpoints`, `p76-second-pass-dimension-endpoints`, `p79-second-pass-dimension-endpoints`, `p80-second-pass-dimension-endpoints` |
+
+No other confirmed correction. Specification limits, units and columns; all pinouts; register bits and output codes; timing, flowchart and circuit connections; captions, notes and image references were checked. An additional coordinate-based comparison of every purchase/packing data row on p56–65 and p67–72 verified **375 rows with zero differences**, including wrapped markings. No estimated curve-value tables remain. Manufacturer errata listed in the first pass remain as printed; in particular Figure 70's reference capacitor is labeled **1 µF**, although the layout prose specifies **10 µF**. No new unresolved content question.
+
+All **16 summary bullets (9 features, 7 operation)** were independently checked claim by claim against the full md and PDF; no summary change required. The cross-check is now recorded in `reports/llm/summaries/CROSSCHECK.md`. `ads7953.llm.md` was regenerated with `tools/llm_compact.py ads7953` and checked against deterministic generation byte for byte.
+
+Checks:
+
+- `replay_fixes.py`: all 19 full md files reproduced exactly, 2735 fixes, 0 differences.
+- `validate.py --all`: completed successfully; ads7953 remains REVIEW, 87 pages, 87.6/82.5% word/number coverage, 4 low-coverage pages, 8 table findings. Geometry remains 185 OK / 2 mismatched / 11 unverifiable. The eight findings were independently checked: right-aligned MAX expressions spanning the geometric TYP boundary (p12/p15), MSB First spanning MIN–MAX (p13/p15/p16), blank printed SINAD units (p14/p16), and printed 1.05 TYP > 1 MAX (p15). Low numeric coverage is drawing-axis information, rather than newly confirmed prose/specification loss.
+- `check_llm_fidelity.py`: all 19 datasheets pass; ads7953 16 specification tables / 282 rows / 977 cells, 0 failures, numeric source subset True. Extra `271` tokens come from the retained SLUA271 URLs.
+- `relocate_images.py --check ads7953`: 105 images / 105 references, OK.
+- `check_struct_tables.py ads7953`: 10 tables / 158 rows, 83 OK / 59 loose / 0 missing / 16 unpaired. The unpaired rows are the drawn VQFN pinouts already checked visually.
+- `unittest discover -s tools -p 'test_*.py'`: 64 tests, OK. `git diff --check`: clean.
+
+Small correction commits were pushed successfully to `origin/main`; no conflict, rebase or force-push was needed. No Datalab call or port opening. The pre-existing modification to `tools/review/add_datasheet.sh` was left untouched and uncommitted.

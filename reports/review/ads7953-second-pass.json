@@ -1,0 +1,812 @@
+{
+  "datasheet": "ads7953",
+  "date": "2026-11-28",
+  "reviewer": "Codex",
+  "base": "ce76e14",
+  "pdf_sha256": "e7922065e4d1691d2c1b9599273a07d1854331a47f7818d70fe830e9a8811d8b",
+  "method": "Independent sequential visual review of every PDF page rendered at 110 dpi, compared with its full Markdown section; per-page pdftotext -layout and PyMuPDF sorted text/word-coordinate extraction. The installed pdftotext is a pdfminer wrapper accepting -layout as a no-op; images and word coordinates establish column placement. Enlarged crops at 250-300 dpi checked ambiguous labels/dimension endpoints. Scratch extractions under /tmp/ads7953-second-pass; raster p81-83 visually checked.",
+  "pages": [
+    {
+      "page": 1,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Features, description, application block diagram and device information checked; restored omitted first-page important notice.",
+      "fix_ids": [
+        "ads7953-p1-second-pass-important-notice"
+      ],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 2,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Contents and revision B-to-C entries checked, including printed x versus multiplication sign.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 3,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Revision history and numeric references checked, including duplicate full-scale-span entries as printed.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 4,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Revision history continuation and table/figure references checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 5,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Device comparison and all six TSSOP/VQFN pinouts checked pin by pin, including NC pins and mirrored numbering.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 6,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Both 24-pin pinouts and TSSOP pin-function rows checked; CS overbar retained consistently and redundant paragraphs removed.",
+      "fix_ids": [
+        "ads7953-p6-second-pass-vqfn-ads7951-cs-overbar-duplicate",
+        "ads7953-p6-second-pass-vqfn-ads7950-cs-overbar-duplicate"
+      ],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 7,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "TSSOP pin functions, dual GPIO functions, power/ground/NC assignments and footnote checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 8,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "VQFN pin-function rows checked, including all 16 channel assignments.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 9,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "VQFN GPIO/alarm and supply/NC rows and footnote checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 10,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Absolute maximum, ESD and recommended conditions checked cell by cell; retained printed MSL3 260C.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 11,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Both thermal tables checked cell by cell; lowercase psi restored for four characterization symbols.",
+      "fix_ids": [
+        "ads7953-p11-second-pass-thermal-lowercase-psi"
+      ],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 12,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "12-bit EC MIN/TYP/MAX/unit cells, grade selectors and notes checked; absolute-range expression belongs to right-aligned MAX cell.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 13,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "12-bit dynamic/reference/alarm/digital/supply rows and notes checked; VOL remains in printed MIN and MSB First spans the limits.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 14,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "10-bit EC cells and notes checked; retained printed alarm maximum 4092 and blank SINAD unit.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 15,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "10-bit supply/digital and 8-bit analog/system cells checked; retained printed 1.05 TYP / 1 MAX static-current anomaly.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 16,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "8-bit dynamics/reference/alarm/digital/supply cells checked; retained negative SFDR and blank SINAD unit as printed.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 17,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "All timing rows checked by voltage condition, MIN/NOM/MAX and units; notes checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 18,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 1-2 checked for sampling, acquisition, conversion and GPIO timing, bit order and timing endpoints.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 19,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 3-4 checked for 10/8-bit result positions, clock edges, three-state and setup/hold endpoints.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 20,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 5-10 checked: axes, conditions, current trends, voltage ordering and powerdown distinctions; no estimated value tables.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 21,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 11-16 checked: DNL/INL polarity, offset trends, printed axes and test conditions.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 22,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 17-22 checked: gain/offset and SNR/SINAD curves, axes and conditions.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 23,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 23-28 checked: THD/SFDR and temperature trends; enlarged crop confirms Figure 23 omits dB from its y-axis label.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 24,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 29-34 checked: input frequency and resistance curve labels, axes and conditions.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 25,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 35-40 checked: source-resistance order and channel variation axes and shapes.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 26,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 41-45 checked: crosstalk crossing, leakage label-arrow endpoints (enlarged crop) and histogram shapes.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 27,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 46-48 checked: code axes, DNL/INL traces and FFT annotations; no estimated value tables.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 28,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Overview checked paragraph by paragraph, including sampling/conversion edges, GPIO latching, alarm timing and powerdown.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 29,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Functional diagram connections and arrow directions checked; reference decoupling, PD overbar and sequencing prose checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 30,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Mode retention, reset masks, program/control registers and power-up prose checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 31,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figure 49 transitions and loops checked against graph/list; programming notes checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 32,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figure 50 checked box by box: every frame's sample, mux, range, SDI, SDO and GPIO text.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 33,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Manual timing and Table 1 checked, including N+2 latency and printed DOI5..DOI2 typo; rising-edge prose retained as printed.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 34,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figure 52 Auto-1 entry checked box by box, including reset behavior, frames and SDI/GPIO fields.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 35,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Auto-1 timing example checked against channel order, frame labels, tCYCLE and command/data lanes.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 36,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 2 checked bit by bit, including reset state, range, powerdown and GPIO mapping.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 37,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Auto-1 programming flowchart and Tables 3-4 checked, including two frames and every channel-enable bit; figure's tables 4,5 reference retained as printed.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 38,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Auto-2 entry flowchart checked box by box for all frame fields and channel-zero reset.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 39,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Auto-2 example prose and timing checked, including CH0/1/2 and printed grammatical errors.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 40,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 5 and Auto-2 programming flowchart checked, including DI9..6 and 1001.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 41,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Tables 6-9 checked: register commands, continued operation and all voltage/binary/hex output codes; enlarged crop confirms DI15-12.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 42,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 10 and GPIO programming text/flowchart checked; figure's table 9 reference retained as printed.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 43,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Tables 11-12 checked bit by bit, GPIO/QFN restrictions, group/device mappings and nine-frame programming text.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 44,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Alarm flowchart checked for both No loops, DI12 exit and group re-entry; table 8 references retained as printed.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 45,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 13 checked bit by bit, alarm register selection, exit bit and threshold comparison; DI11-14 typo retained as printed.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 46,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Input-charge calculations and source impedance prose checked; Figure 60 circuit, GPIO directions and reference capacitor verified.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 47,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Common-buffer/PGA circuit and gain control connections checked; input-current and absolute-range prose verified.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 48,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Equivalent circuit values/branches checked; unbuffered circuit, source limits and design procedure checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 49,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Figures 64-65 checked for 12/10/8-bit order, logarithmic resistance axis and curve shapes.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 50,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "OPA192 supply/input/feedback/RC connections and design prose checked; printed ADS79xx-Q1 and form hold wording retained.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 51,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Buffered application curves, input-range captions and supply/decoupling requirements checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 52,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Layout guidance and TSSOP layout checked against traces, six interior vias, capacitor values and pin-1 orientation.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 53,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "VQFN layout checked against every named pin, RC option, nine interior vias and four printed 1-uF capacitors; reference-capacitor conflict with prose retained as drawn.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 54,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Documentation, all related-link table rows, update/community text and trademarks checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 55,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "ESD caution, glossary and mechanical/packaging introduction checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 56,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7950SBDBT through ADS7951SBDBTR.B checked, including markings and MSL variants.",
+      "fix_ids": [],
+      "packing_rows_verified": 24
+    },
+    {
+      "page": 57,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7951SBRGER through ADS7952SBDBT.B checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 22
+    },
+    {
+      "page": 58,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7952SBDBTG4 through ADS7952SRHBR checked, including separate B marking line.",
+      "fix_ids": [],
+      "packing_rows_verified": 21
+    },
+    {
+      "page": 59,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7952SRHBR.A through ADS7953SDBTR.B checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 23
+    },
+    {
+      "page": 60,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7953SRHBR through ADS7955SDBTR checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 22
+    },
+    {
+      "page": 61,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7955SDBTR.A through ADS7956SRHBT.A checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 22
+    },
+    {
+      "page": 62,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7956SRHBT.B through ADS7957SRHBT.A checked, including G4 variants.",
+      "fix_ids": [],
+      "packing_rows_verified": 21
+    },
+    {
+      "page": 63,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7957SRHBT.B through ADS7959SRGER checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 23
+    },
+    {
+      "page": 64,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Packaging rows ADS7959SRGER.A through ADS7961SDBT.B checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 23
+    },
+    {
+      "page": 65,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Final packaging rows and footnotes 1-5 checked, including warranties and actual shipping-label reflow note.",
+      "fix_ids": [],
+      "packing_rows_verified": 12
+    },
+    {
+      "page": 66,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Marking footnote, disclaimer, qualified-version list and Q100 note checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 67,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Reel, tape, quadrant drawings and first tape/reel table checked against printed dimensions and orientations.",
+      "fix_ids": [],
+      "packing_rows_verified": 16
+    },
+    {
+      "page": 68,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Tape/reel continuation checked row by row, including pitch, SPQ and Q1/Q2.",
+      "fix_ids": [],
+      "packing_rows_verified": 35
+    },
+    {
+      "page": 69,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Box drawing and first box-dimension table checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 18
+    },
+    {
+      "page": 70,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Box-dimension continuation checked row by row.",
+      "fix_ids": [],
+      "packing_rows_verified": 33
+    },
+    {
+      "page": 71,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Tube views and first tube table checked; removed residual generated T-tube/dashed-centerline paragraph.",
+      "fix_ids": [
+        "ads7953-p71-second-pass-tube-residual-generated-paragraph"
+      ],
+      "packing_rows_verified": 29
+    },
+    {
+      "page": 72,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Tube table continuation checked row by row, including 30/38-pin quantities and micrometer height unit.",
+      "fix_ids": [],
+      "packing_rows_verified": 31
+    },
+    {
+      "page": 73,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Generic RGE24 rendering and package text checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 74,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "RGE24 outline checked: mirrored numbering, dimensions, tolerances, pad 25 and notes.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 75,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "RGE24 land pattern and solder mask details checked; dimension description now identifies opposite row centerlines.",
+      "fix_ids": [
+        "ads7953-p75-second-pass-dimension-endpoints"
+      ],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 76,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "RGE24 stencil checked; corrected 0.694 from aperture separation to center-to-symmetry-axis distance, and specified 3.825 row centerlines.",
+      "fix_ids": [
+        "ads7953-p76-second-pass-dimension-endpoints"
+      ],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 77,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Generic RHB32 rendering and package text checked.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 78,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "RHB32 outline checked: mirrored numbering, dimensions, tolerances, pad 33 and notes.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 79,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "RHB32 land pattern and solder mask details checked; dimension description now identifies opposite row centerlines.",
+      "fix_ids": [
+        "ads7953-p79-second-pass-dimension-endpoints"
+      ],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 80,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "RHB32 stencil and aperture centers checked; dimension description now identifies opposite row centerlines.",
+      "fix_ids": [
+        "ads7953-p80-second-pass-dimension-endpoints"
+      ],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 81,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Raster DBT30 outline visually checked for all dimensions, datums, lead detail and notes; text extraction is empty.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 82,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Raster DBT30 land pattern and solder mask details visually checked, including 30X pitch as printed; text extraction is empty.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 83,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Raster DBT30 stencil visually checked, including 15+15 apertures, 5.8 column centers and notes; text extraction is empty.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 84,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "DBT38 outline checked for 19+19 pins, dimensions, tolerances, lead detail and notes; retained printed 38 X 0.5.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 85,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "DBT38 land pattern and solder mask details checked for pin orientation and dimension endpoints.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 86,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "DBT38 stencil checked for 19+19 apertures, dimensions, thickness, scale and notes.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    },
+    {
+      "page": 87,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Final notice checked paragraph by paragraph, including copyright 2026 and Last updated 10/2025.",
+      "fix_ids": [],
+      "packing_rows_verified": 0
+    }
+  ],
+  "packing_audit": {
+    "rows": 375,
+    "mismatches": 0,
+    "method": "Exact part-number anchors in PDF word coordinates, physical left-to-right columns on the same baseline plus wrapped rightmost markings, compared against every Markdown data row on p56-65 and p67-72; whitespace, HTML tags and literal vertical separators normalized."
+  },
+  "summary_review": [
+    {
+      "bullet": 1,
+      "claim": "ADS79xx is a family of twelve pin-compatible single-ended SAR ADCs with 1-MHz sample rate (1 MSPS): 12-bit ADS7950/51/52/53, 10-bit ADS7954/55/56/57 and 8-bit ADS7958/59/60/61 with 4, 8, 12 or 16 channels; the ADS7953 is the 16-channel 12-bit device [p1, p5].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 2,
+      "claim": "Analog supply +VA 2.7 V to 5.25 V; I/O supply +VBD 1.7 V to 5.25 V (recommended maximum V(+VA)); operating temperature -40 °C to 125 °C [p1, p10, p13].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 3,
+      "claim": "External reference on REFP: V_REF 2 V to 3 V (2.5 V typical, 10-µF ceramic decoupling capacitor between REFP and REFM); two software-selectable unipolar input ranges, Range 1 = 0 to V_REF and Range 2 = 0 to 2 × V_REF (only while 2xV_REF ≤ +VA) [p12, p13, p29].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 4,
+      "claim": "SPI-compatible serial interface (CS, SCLK, SDI, SDO) up to 20 MHz SCLK; each conversion frame is 16 SCLK cycles, conversion time 800 ns max at 20 MHz SCLK [p10, p12, p17].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 5,
+      "claim": "12-bit devices (ADS795XSB grade): INL -1 to 1 LSB (±0.5 typ), DNL -0.99 to 1 LSB, 12 bits no missing codes; SNR 71.7 dB typ and THD -82 dB typ at 100 kHz; small-signal bandwidth 47 MHz at -3 dB; input capacitance 15 pF [p12, p13].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 6,
+      "claim": "Supply current in normal mode at 1 MHz throughput: 1.8 mA typ at +VA = 2.7 to 3.6 V, 2.3 mA typ / 3 mA max at +VA = 4.7 to 5.25 V; power-down current 1 µA typ; typical power dissipation 14.5 mW (+VA = 5 V, +VBD = 3 V) at 1 MSPS [p1, p13].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 7,
+      "claim": "Two programmable alarm thresholds (high and low) per channel, signalled on GPIO0/GPIO1; four individually configurable GPIOs in the TSSOP packages, only GPIO0 in the VQFN packages [p1, p28, p43].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 8,
+      "claim": "Multiplexer output (MXO) and ADC input (AINP) are separate pins, so one external buffer, PGA or filter can serve all channels [p28, p46, p47].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 9,
+      "claim": "Packages: 30-pin and 38-pin TSSOP (DBT), 24-pin VQFN (RGE, 4.00 mm × 4.00 mm) and 32-pin VQFN (RHB, 5.00 mm × 5.00 mm); 4/8-channel devices use the 30-pin TSSOP / 24-pin VQFN, 12/16-channel devices the 38-pin TSSOP / 32-pin VQFN [p1, p5, p6].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 10,
+      "claim": "Each frame starts on the CS falling edge, which samples the selected channel and starts the conversion; SDO shifts out a 16-bit word, MSB first: a 4-bit channel address (or the GPIO3-GPIO0 data when DI04 = 1) followed by the conversion result; SDO goes to 3-state on the 16th SCLK falling edge [p28, p33].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 11,
+      "claim": "At the same time the device reads a 16-bit word on SDI, latched on SCLK rising edges. Bits DI15-12 select the operation: 0001 Manual mode, 0010 Auto-1 mode, 0011 Auto-2 mode, 0000 continue in the selected mode, 1000 Auto-1 program register, 1001 Auto-2 program register, 0100 GPIO program register, 11bb alarm programming for group bb [p33, p36, p37, p40, p41, p43, p45].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 12,
+      "claim": "A new multiplexer channel is selected on the second SCLK falling edge; in Manual mode the channel requested in frame N is converted and its data output in frame N + 2 [p28, p29, p33].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 13,
+      "claim": "Auto-1 mode scans the channels enabled in a 16-bit program register (one bit per channel, programmed over two frames) in ascending order; Auto-2 mode scans from channel 0 up to the last channel written to DI09-06 of its program register (one frame) [p29, p30, p37, p40, p41].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 14,
+      "claim": "DI06 selects the input range; DI05 = 1 powers the device down on the 16th SCLK falling edge in the next data frame (in the TSSOP packages GPIO3 can also act as an asynchronous active-low power-down input). After power-up or reset the device is in Manual mode on channel 0 (SDO invalid in the first frame; invalid conversions after power up or reset: 1 max) and power-up time is 1 µs max [p13, p28, p29, p33].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 15,
+      "claim": "Alarm thresholds are 10-bit values compared with the upper 10 bits of the 12-bit result; each group of four channels needs 9 CS frames to program. The alarm is asserted on the 12th SCLK falling edge of the converting frame and reset on the 10th SCLK falling edge of the next frame [p28, p43, p45].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    },
+    {
+      "bullet": 16,
+      "claim": "With MXO shorted to AINP, TI recommends a source impedance of 50 Ω or less; a common ADC driver buffer between MXO and AINP relaxes this restriction. Supplies need a 1-µF ceramic decoupling capacitor at each supply pin [p46, p47, p51].",
+      "result": "Verified against full Markdown and PDF; no correction required."
+    }
+  ],
+  "new_fixes": 9,
+  "open_questions": []
+}

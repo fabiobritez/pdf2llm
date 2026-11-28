@@ -7778,9 +7778,9 @@
     {
       "confidence": "high",
       "detail": "0.2: Markdown MAX, PDF TYP",
-      "line": 630,
+      "line": 628,
       "md_column": "MAX",
-      "md_line": 630,
+      "md_line": 628,
       "page": 12,
       "parameter": "Absolute input range / Range 1",
       "pdf_column": "TYP",
@@ -7791,7 +7791,7 @@
     {
       "confidence": "high",
       "detail": "Text/expression in MIN",
-      "line": 690,
+      "line": 688,
       "page": 13,
       "row": "Data format MSB first |  |  | MSB First |  |  | ",
       "type": "column shift"
@@ -7799,7 +7799,7 @@
     {
       "confidence": "review",
       "detail": "No unit in this parameter group",
-      "line": 740,
+      "line": 738,
       "page": 14,
       "row": "Signal-to-noise + distortion | 100 kHz | 60 |  |  | ",
       "type": "missing unit"
@@ -7807,7 +7807,7 @@
     {
       "confidence": "high",
       "detail": "Text/expression in MIN",
-      "line": 772,
+      "line": 770,
       "page": 15,
       "row": "Data format MSB first |  |  | MSB First |  |  | ",
       "type": "column shift"
@@ -7815,7 +7815,7 @@
     {
       "confidence": "review",
       "detail": "TYP > MAX",
-      "line": 777,
+      "line": 775,
       "page": 15,
       "row": " |  | At +VA = 2.7 to 3.6 V static state |  | 1.05 | 1 | ",
       "type": "ordering"
@@ -7823,9 +7823,9 @@
     {
       "confidence": "high",
       "detail": "0.2: Markdown MAX, PDF TYP",
-      "line": 794,
+      "line": 792,
       "md_column": "MAX",
-      "md_line": 794,
+      "md_line": 792,
       "page": 15,
       "parameter": "Absolute input range / Range 1",
       "pdf_column": "TYP",
@@ -7836,7 +7836,7 @@
     {
       "confidence": "review",
       "detail": "No unit in this parameter group",
-      "line": 829,
+      "line": 827,
       "page": 16,
       "row": "Signal-to-noise + distortion |  | 100 kHz | 49 |  |  | ",
       "type": "missing unit"
@@ -7844,7 +7844,7 @@
     {
       "confidence": "high",
       "detail": "Text/expression in MIN",
-      "line": 847,
+      "line": 845,
       "page": 16,
       "row": "Data format |  |  | MSB First |  |  | ",
       "type": "column shift"
