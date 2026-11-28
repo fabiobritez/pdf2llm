@@ -46,7 +46,7 @@ fuera de Git.
 
 `output/<n>/` contiene:
 
-- `<n>.md`: transcripción completa y literal del datasheet. Sobre la conversión original solo tiene tres cosas: las correcciones verificadas de `reports/review/fixes.json`, las rutas de imagen pasadas a `img/` y los epígrafes de figura que faltaban. Es la fuente de verdad. `python3 tools/replay_fixes.py` lo reproduce byte a byte: parte del commit 6439792, aplica `fixes.json` y luego pasa las rutas a `img/`.
+- `<n>.md`: transcripción completa y literal del datasheet. Sobre la conversión original solo tiene tres cosas: las correcciones verificadas de `reports/review/fixes.json`, las rutas de imagen pasadas a `img/` y los epígrafes de figura que faltaban. Es la fuente de verdad. `python3 tools/replay_fixes.py` lo reproduce byte a byte: parte del commit 6439792 (o, para los datasheets transcritos sin Datalab, del commit indicado en `reports/review/bases.json`), aplica `fixes.json` y luego pasa las rutas a `img/`.
 - `<n>.llm.md`: versión compacta para LLM, generada con `tools/llm_compact.py`. Empieza con un resumen de características clave y funcionamiento general, redactado por un modelo, verificado afirmación por afirmación por un segundo modelo y con todos los números comprobados contra el datasheet. Luego van un índice de secciones y el detalle compacto. Las figuras aparecen como "description only, not data".
 - `img/`: las imágenes que referencia el `.md`; no hay ninguna sin uso.
 - `<n>.metadata.json`: metadatos de la conversión de Datalab.
