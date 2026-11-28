@@ -1,7 +1,13 @@
 #!/bin/bash
 # Add a new datasheet end to end with agent CLIs (no Datalab).
 # usage: tools/review/add_datasheet.sh <name> [<pdf-path-or-url>] [stage ...]
-#   stages (default: all): convert review cross docs-check
+#   stages (default: datalab review cross):
+#   datalab : first pass with Datalab (paid API, 1 job). Key from ~/.config/pdf2llm/datalab.env
+#             (mode 600, NEVER in the repo or on a command line: `DATALAB_API_KEY=...`). Keeps only
+#             .md + .metadata.json + img/, commits that as the base and records it in
+#             reports/review/bases.json.
+#   convert : alternative first pass without Datalab: claude opus transcribes page by page.
+#             Use instead of `datalab` (sx1509b was done this way, then cross-checked against Datalab).
 #   convert : claude opus transcribes the PDF page by page (convert_prompt.tmpl), commits + pushes
 #   review  : claude opus exhaustive page-by-page review (claude_review_prompt.tmpl), fixes in fixes.json,
 #             regenerates <name>.llm.md, REVIEW_LOG entry
@@ -13,8 +19,8 @@
 export PATH=$HOME/.local/bin:$PATH
 set -u
 NAME=$1; shift
-SRC=""; case "${1:-}" in convert|review|cross|docs-check) ;; "") ;; *) SRC=$1; shift;; esac
-STAGES=${*:-convert review cross}
+SRC=""; case "${1:-}" in datalab|convert|review|cross) ;; "") ;; *) SRC=$1; shift;; esac
+STAGES=${*:-datalab review cross}
 REPO=${REPO:-$(cd "$(dirname "$0")/../.." && pwd)}
 HERE=$REPO/tools/review
 LOG=${LOG:-$HOME/work/add-datasheet}; mkdir -p "$LOG"
@@ -27,6 +33,27 @@ for ST in $STAGES; do
   [ -f "$LOG/$NAME.$ST.done" ] && continue
   git pull --rebase --autostash -q origin main
   case $ST in
+    datalab)
+      ENVF=${DATALAB_ENV:-$HOME/.config/pdf2llm/datalab.env}
+      [ -f "$ENVF" ] || { echo "missing $ENVF (DATALAB_API_KEY=... , chmod 600)"; exit 1; }
+      PY=${PY:-$HOME/.venvs/pdf2llm/bin/python}
+      echo "$(date) start $NAME datalab" >> "$LOG/progress.log"
+      ( set -a; . "$ENVF"; set +a; nice "$PY" pdf2llm.py "$NAME.pdf" --yes ) > "$LOG/$NAME.datalab.out" 2>&1 \
+        || { echo "datalab failed (see $LOG/$NAME.datalab.out)"; exit 1; }
+      rm -f output/$NAME/$NAME.html output/$NAME/$NAME.json output/$NAME/$NAME.chunks.json
+      "$PY" tools/relocate_images.py "$NAME" > /dev/null
+      git add "$NAME.pdf" "output/$NAME" && git commit -qm "$NAME: Datalab first-pass conversion (base for fixes.json)"
+      BASE=$(git rev-parse --short HEAD)
+      "$PY" - "$NAME" "$BASE" <<'PYEOF'
+import json, sys
+p = "reports/review/bases.json"
+d = json.load(open(p))
+d[sys.argv[1]] = sys.argv[2]
+open(p, "w").write(json.dumps(d, indent=2) + "\n")
+PYEOF
+      git add reports/review/bases.json && git commit -qm "$NAME: record base commit $BASE"
+      git push -q origin main || echo "push failed (credentials?); commits stay local"
+      touch "$LOG/$NAME.$ST.done"; echo "$(date) end $NAME datalab" >> "$LOG/progress.log"; continue;;
     convert) T=$HERE/convert_prompt.tmpl;;
     review|cross) T=$HERE/claude_review_prompt.tmpl;;
     *) echo "unknown stage $ST"; continue;;
@@ -35,7 +62,7 @@ for ST in $STAGES; do
   sed "s/__NAME__/$NAME/g" "$T" > "$P"
   if [ "$ST" != convert ]; then cat >> "$P" <<NOTE
 
-Nota: la base de $NAME no es Datalab sino la transcripción inicial hecha por agentes (ver reports/review/bases.json y tools/review/convert_prompt.tmpl). Las correcciones van igual en reports/review/fixes.json y tools/replay_fixes.py debe seguir reproduciendo todos los .md.
+Nota: la base de $NAME es el commit de reports/review/bases.json (conversión Datalab o transcripción inicial de agente, no necesariamente el 6439792). Las correcciones van igual en reports/review/fixes.json y tools/replay_fixes.py debe seguir reproduciendo todos los .md.
 NOTE
   fi
   [ "$ST" = cross ] && cat >> "$P" <<NOTE
