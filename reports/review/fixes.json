@@ -32241,5 +32241,33 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p33-second-pass-optional-terminal-reference-width",
+    "file": "output/txb0604/txb0604.md",
+    "page": 33,
+    "old": "(0.15) between the terminal and the body edge; the pin 1 terminal has a chamfered corner (PIN 1 ID).",
+    "new": "reference width (0.15) across the terminal at the package edge; the pin 1 terminal has a chamfered corner (PIN 1 ID).",
+    "evidence": "PDF p33: The 250 dpi optional-terminal detail shows the (0.15) arrows spanning the terminal width at the package edge, not a gap between terminal and body.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p36-second-pass-end-view-horizontal-dimensions",
+    "file": "output/txb0604/txb0604.md",
+    "page": 36,
+    "old": "- End view: standoff 0.05 / 0.00, (0.13) TYP terminal thickness.",
+    "new": "- End view: horizontal terminal projection beyond the body 0.05 / 0.00; horizontal extent from the outer terminal edge to the inner terminal edge (0.13) TYP.",
+    "evidence": "PDF p36: The end-view dimension lines for 0.05/0.00 and (0.13) TYP are horizontal. The first spans the terminal projection beyond the body; the second spans the terminal from its outer edge to its inner edge. Neither is a vertical standoff or terminal thickness.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]

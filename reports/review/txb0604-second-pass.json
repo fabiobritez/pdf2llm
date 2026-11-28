@@ -195,6 +195,34 @@
       "status": "reviewed",
       "evidence": "All five box-size rows and open-box drawing match.",
       "fixes": []
+    },
+    {
+      "page": 33,
+      "status": "reviewed",
+      "evidence": "RUT outline and notes checked; corrected optional-terminal (0.15) reference from a nonexistent body gap to the terminal width at the package edge.",
+      "fixes": [
+        "txb0604-p33-second-pass-optional-terminal-reference-width"
+      ]
+    },
+    {
+      "page": 34,
+      "status": "reviewed",
+      "evidence": "RUT land pattern, all 12 pad positions and dimensions, mask details and note 3 match.",
+      "fixes": []
+    },
+    {
+      "page": 35,
+      "status": "reviewed",
+      "evidence": "RUT stencil, all 12 apertures, dimensions, thickness, scale and note 4 match.",
+      "fixes": []
+    },
+    {
+      "page": 36,
+      "status": "reviewed",
+      "evidence": "RWB outline and notes checked; corrected horizontal end-view dimensions previously called standoff and thickness.",
+      "fixes": [
+        "txb0604-p36-second-pass-end-view-horizontal-dimensions"
+      ]
     }
   ]
 }
