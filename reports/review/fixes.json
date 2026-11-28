@@ -33221,5 +33221,19 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "m24c64-p15-second-pass-polling-annotation-target",
+    "file": "output/m24c64/m24c64.md",
+    "page": 15,
+    "old": "An annotation points to the 'Start condition' step, stating: 'First byte of instruction with  $R\\bar{W} = 0$  already decoded by the device'.",
+    "new": "An annotation points to the YES path after 'ACK returned', before 'Next operation is addressing the memory', stating: 'First byte of instruction with  $R\\bar{W} = 0$  already decoded by the device'.",
+    "evidence": "PDF p15 Figure 12: horizontal annotation arrow points to the downward YES branch from ACK returned, immediately before the next-operation decision; it does not point at the Start condition box. Confirmed in rendered PDF and word coordinates.",
+    "sources": [
+      "codex-second-pass",
+      "pdf-render-visual",
+      "pdf-word-geometry"
+    ],
+    "severity": "low"
   }
 ]

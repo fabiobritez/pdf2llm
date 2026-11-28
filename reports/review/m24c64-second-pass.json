@@ -64,6 +64,36 @@
       "render_viewed": true,
       "text_and_words_extracted": true,
       "result": "Table 5 all bit cells and W-only overbars checked; match."
+    },
+    {
+      "page": 11,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Write sequence and Tables 6/7 A15-A0 checked; W-only bars match."
+    },
+    {
+      "page": 12,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Byte write and Figure 10 WC low, ACK and byte order checked; match."
+    },
+    {
+      "page": 13,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Page roll-over and Figure 11 WC high/NO ACK checked; match."
+    },
+    {
+      "page": 14,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Identification and lock bit patterns (A10, xxxx xx1x), four-byte ECC and cycling budget checked; match."
+    },
+    {
+      "page": 15,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Polling flowchart branches match; corrected description annotation target: YES path after ACK, not Start condition box."
     }
   ]
 }
