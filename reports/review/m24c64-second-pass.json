@@ -244,6 +244,36 @@
       "render_viewed": true,
       "text_and_words_extracted": true,
       "result": "SO8N footprint all four dimension labels and inner/outer spans checked; match."
+    },
+    {
+      "page": 41,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "WLCSP8 3-2-3 bump arrangement, diagonal pitch, reference marks and tolerance frames checked; match."
+    },
+    {
+      "page": 42,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 27 all six numeric columns and footprint dimensions checked; aaa-eee printed in Typ retained."
+    },
+    {
+      "page": 43,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 28 example segments and each code definition/footnote checked; match."
+    },
+    {
+      "page": 44,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Table 29 unsawn-wafer example, F8H+, thickness/test/grade codes and engineering-sample notes checked; match."
+    },
+    {
+      "page": 45,
+      "render_viewed": true,
+      "text_and_words_extracted": true,
+      "result": "Revision history dates, revisions, all changed-section references and WC overbars checked; printed joined words retained."
     }
   ]
 }
