@@ -1,0 +1,120 @@
+{
+ "tables": 10,
+ "rows": 158,
+ "ok": 83,
+ "loose": 59,
+ "issues": [
+  {
+   "line": 327,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "1|AGND|9|CH11|17|CH3|25|SDI"
+  },
+  {
+   "line": 328,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "2|MXO|10|CH10|18|CH2|26|SDO"
+  },
+  {
+   "line": 329,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "3|AINP|11|CH9|19|CH1|27|BDGND"
+  },
+  {
+   "line": 330,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "4|AINM|12|CH8|20|CH0|28|+VBD"
+  },
+  {
+   "line": 331,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "5|CH15|13|CH7|21|+VA|29|GPIO"
+  },
+  {
+   "line": 332,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "6|CH14|14|CH6|22|AGND|30|REFM"
+  },
+  {
+   "line": 333,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "7|CH13|15|CH5|23|CS|31|REFP"
+  },
+  {
+   "line": 334,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "8|CH12|16|CH4|24|SCLK|32|+VA"
+  },
+  {
+   "line": 394,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "1|AGND|9|CH9|17|CH1|25|SDI"
+  },
+  {
+   "line": 395,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "2|MXO|10|CH8|18|CH0|26|SDO"
+  },
+  {
+   "line": 396,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "3|AINP|11|CH7|19|NC|27|BDGND"
+  },
+  {
+   "line": 397,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "4|AINM|12|CH6|20|NC|28|+VBD"
+  },
+  {
+   "line": 398,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "5|NC|13|CH5|21|+VA|29|GPIO"
+  },
+  {
+   "line": 399,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "6|NC|14|CH4|22|AGND|30|REFM"
+  },
+  {
+   "line": 400,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "7|CH11|15|CH3|23|CS|31|REFP"
+  },
+  {
+   "line": 401,
+   "page": 5,
+   "status": "unpaired",
+   "tokens": [],
+   "row": "8|CH10|16|CH2|24|SCLK|32|+VA"
+  }
+ ]
+}
