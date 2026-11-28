@@ -33263,5 +33263,19 @@
       "pdf-word-geometry"
     ],
     "severity": "low"
+  },
+  {
+    "id": "m24c64-p32-second-pass-footprint-center-pad",
+    "file": "output/m24c64/m24c64.md",
+    "page": 32,
+    "old": "five circular pads, two in the top row, one in the middle offset to the right, two in the bottom row; dimensions",
+    "new": "five circular pads, two in the top row, one in the middle centered between the columns, two in the bottom row; dimensions",
+    "evidence": "PDF p32 Figure 21: middle pad center lies halfway between the two outer column centerlines, not offset to the right. Generated alt text contradicted both the drawing and its following description.",
+    "sources": [
+      "codex-second-pass",
+      "pdf-render-visual",
+      "pdf-word-geometry"
+    ],
+    "severity": "low"
   }
 ]
