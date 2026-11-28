@@ -32633,5 +32633,257 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "m24c64-p19-table8-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 19,
+    "old": "- 1. Compliant with JEDEC Std J-STD-020 (for small body, Sn-Pb or Pb-free assembly), the ST ECOPACK 7191395 specification, and the European directive on Restrictions of Hazardous Substances (RoHS directive 2011/65/EU of July 2011).*\n- 2. Positive and negative pulses applied on different combinations of pin connections, according to ANSI/ESDA/JEDEC JS-001 (C1=100 pF, R1=1500 Ω).*\n- 3. 4000 V for devices identified with process letter K.*\n\n",
+    "new": "1. *Compliant with JEDEC Std J-STD-020 (for small body, Sn-Pb or Pb-free assembly), the ST ECOPACK 7191395 specification, and the European directive on Restrictions of Hazardous Substances (RoHS directive 2011/65/EU of July 2011).*\n2. *Positive and negative pulses applied on different combinations of pin connections, according to ANSI/ESDA/JEDEC JS-001 (C1=100 pF, R1=1500 Ω).*\n3. *4000 V for devices identified with process letter K.*\n\n",
+    "evidence": "PDF p19 Table 8 notes are numbered 1.-3. in italics (like the Table 5 notes); the conversion had '- 1. ...*' list items with an unmatched closing asterisk.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p21-fig14-ac-waveform-description",
+    "file": "output/m24c64/m24c64.md",
+    "page": 21,
+    "old": "![Technical illustration: Input voltage levels and timing reference levels for digital logic.](img/79e1709a7317ead45379cbb8ff3ba802_img.jpg)\n\nInput voltage levels\n\nInput and output  \nTiming reference levels\n\n0.8V<sub>CC</sub>\n\n0.7V<sub>CC</sub>\n\n0.3V<sub>CC</sub>\n\n0.2V<sub>CC</sub>\n\nThe diagram shows two digital logic waveforms. The left waveform has a high level at 0.8V<sub>CC</sub> and a low level at 0.2V<sub>CC</sub>. The right waveform has a high level at 0.7V<sub>CC</sub> and a low level at 0.3V<sub>CC</sub>. Both waveforms have a flat transition region. Dotted horizontal lines indicate the timing reference levels at 0.7V<sub>CC</sub> and 0.3V<sub>CC</sub>.\n\nTechnical illustration: Input voltage levels and timing reference levels for digital logic.\n\n",
+    "new": "![AC measurement I/O waveform (description written from the drawing): a waveform switching between the input voltage levels 0.8VCC and 0.2VCC, with dotted input and output timing reference levels at 0.7VCC and 0.3VCC.](img/79e1709a7317ead45379cbb8ff3ba802_img.jpg)\n\nInput voltage levels\n\nInput and output  \nTiming reference levels\n\n0.8V<sub>CC</sub>\n\n0.7V<sub>CC</sub>\n\n0.3V<sub>CC</sub>\n\n0.2V<sub>CC</sub>\n\nAC measurement I/O waveform (description written from the drawing). A waveform drawn as crossing rising and falling edges (a high and a low trace that swap at each edge) between the input voltage levels 0.8V<sub>CC</sub> (top) and 0.2V<sub>CC</sub> (bottom), labeled on the left. Dotted horizontal lines mark the input and output timing reference levels 0.7V<sub>CC</sub> and 0.3V<sub>CC</sub>, labeled on the right; vertical lines mark where the edges cross these levels.\n\n",
+    "evidence": "PDF p21 Figure 14: a single waveform with crossing edges between 0.8VCC and 0.2VCC (input levels) and dotted 0.7VCC/0.3VCC timing reference levels. The AI text described 'two digital logic waveforms' with 'a flat transition region'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p21-table13-e0-wc-spacing",
+    "file": "output/m24c64/m24c64.md",
+    "page": 21,
+    "old": "Input impedance (E2, E1, E0, $\\overline{WC}$)<sup>(2)</sup>",
+    "new": "Input impedance (E2, E1, E0,$\\overline{WC}$)<sup>(2)</sup>",
+    "evidence": "PDF p21 Table 13 prints 'Input impedance (E2, E1, E0,WC)' with no space after the last comma (PyMuPDF word 'E0,WC)(2)').",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p21-table13-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 21,
+    "old": "- 1. Evaluated by characterization – Not tested in production.*\n- 2. Input impedance when the memory is selected (after a start condition).*\n\n",
+    "new": "1. *Evaluated by characterization – Not tested in production.*\n2. *Input impedance when the memory is selected (after a start condition).*\n\n",
+    "evidence": "PDF p21 Table 13 notes 1. and 2. in italics; conversion had '- 1. ...*' with unmatched asterisks.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p21-table14-vcc-min-max-subscripts-a",
+    "file": "output/m24c64/m24c64.md",
+    "page": 21,
+    "old": "T<sub>A</sub> ≤ 25 °C, V<sub>CC(min)</sub> < V<sub>CC</sub> < V<sub>CC(max)</sub>",
+    "new": "T<sub>A</sub> ≤ 25 °C, V<sub>CC</sub>(min) < V<sub>CC</sub> < V<sub>CC</sub>(max)",
+    "evidence": "PDF p21 Table 14 spans: 'V' 8.0 + 'CC' 6.4 + '(min)' 8.0 — only CC is subscript, (min)/(max) are full size (same form as V_CC(min) in section 2.6.1).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p21-table14-vcc-min-max-subscripts-b",
+    "file": "output/m24c64/m24c64.md",
+    "page": 21,
+    "old": "T<sub>A</sub> = 85 °C, V<sub>CC(min)</sub> < V<sub>CC</sub> < V<sub>CC(max)</sub>",
+    "new": "T<sub>A</sub> = 85 °C, V<sub>CC</sub>(min) < V<sub>CC</sub> < V<sub>CC</sub>(max)",
+    "evidence": "PDF p21 Table 14 second row: same spans as the first row, (min)/(max) full size.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p21-table14-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 21,
+    "old": "- 1. The Write cycle endurance is evaluated by characterization and qualification. For devices embedding the ECC functionality (see* [\\*Section 5.1.5 ECC \\(error correction code\\) and write cycling\\*](#)), *the write cycle endurance is defined for group of four bytes located at addresses [4\\*N, 4\\*N+1, 4\\*N+2, 4\\*N+3] where N is an integer.*\n- 2. A Write cycle is executed when either a page write, a byte write, a write Identification Page or a lock identification page instruction is decoded. When using the byte write, the Page Write or the write identification page, refer also to* [\\*Section 5.1.5 ECC \\(error correction code\\) and write cycling\\*](#)\n\n",
+    "new": "1. *The Write cycle endurance is evaluated by characterization and qualification. For devices embedding the ECC functionality (see [Section 5.1.5 ECC \\(error correction code\\) and write cycling](#)), the write cycle endurance is defined for group of four bytes located at addresses [4\\*N, 4\\*N+1, 4\\*N+2, 4\\*N+3] where N is an integer.*\n2. *A Write cycle is executed when either a page write, a byte write, a write Identification Page or a lock identification page instruction is decoded. When using the byte write, the Page Write or the write identification page, refer also to [Section 5.1.5 ECC \\(error correction code\\) and write cycling](#)*\n\n",
+    "evidence": "PDF p21 Table 14 notes 1. and 2. are italic paragraphs with a link to Section 5.1.5; the conversion had '- 1.' items, unmatched asterisks and '\\*' inside the link text.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p21-table15-note-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 21,
+    "old": "- 1. The data retention behavior is checked in production, while the data retention limit defined in this table is extracted from characterization and qualification results.*\n\n",
+    "new": "1. *The data retention behavior is checked in production, while the data retention limit defined in this table is extracted from characterization and qualification results.*\n\n",
+    "evidence": "PDF p21 Table 15 note 1. in italics; conversion had '- 1. ...*'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p22-table16-vil-wc-ei-spacing",
+    "file": "output/m24c64/m24c64.md",
+    "page": 22,
+    "old": "| Input low voltage<br>(SCL, SDA, $\\overline{WC}$, Ei)<br><sup>(3)</sup> |",
+    "new": "| Input low voltage<br>(SCL, SDA, $\\overline{WC}$,Ei)<br><sup>(3)</sup> |",
+    "evidence": "PDF p22 Table 16 V_IL parameter prints '(SCL, SDA, WC,Ei)' with no space before Ei (PyMuPDF word 'WC,Ei)').",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p22-table16-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 22,
+    "old": "- 1. Evaluated by characterization - Not tested in production.*\n- 2. The device is not selected after power-up, after a read instruction (after the stop condition), or after the completion of the internal write cycle t*<sub>*W*</sub> *(t*<sub>*W*</sub> *is triggered by the correct decoding of a write instruction).*\n- 3. Ei inputs should be tied to V*<sub>*SS*</sub> *(see Section 2.3 Chip enable (E2, E1, E0)).*\n- 4. Ei inputs should be tied to V*<sub>*CC*</sub> *(see Section 2.3 Chip enable (E2, E1, E0))*\n\n",
+    "new": "1. *Evaluated by characterization - Not tested in production.*\n2. *The device is not selected after power-up, after a read instruction (after the stop condition), or after the completion of the internal write cycle t<sub>W</sub> (t<sub>W</sub> is triggered by the correct decoding of a write instruction).*\n3. *Ei inputs should be tied to V<sub>SS</sub> (see [Section 2.3 Chip enable (E2, E1, E0)](#)).*\n4. *Ei inputs should be tied to V<sub>CC</sub> (see [Section 2.3 Chip enable (E2, E1, E0)](#))*\n\n",
+    "evidence": "PDF p22 Table 16 notes 1.-4.: italic text with t_W, V_SS, V_CC subscripts and links to Section 2.3; the conversion split the italics around each <sub> and left unmatched asterisks.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p23-table17-notes-markup-vcc-as-printed",
+    "file": "output/m24c64/m24c64.md",
+    "page": 23,
+    "old": "- 1. If the application uses the voltage range R device with 2.5 V ≤ V*<sub>*CC*</sub> ≤ *5.5 V and -40 °C < TA < +85 °C, refer to Table 16 instead of this table.*\n- 2. Evaluated by characterization - Not tested in production.*\n- 3. The device is not selected after power-up, after a read instruction (after the stop condition), or after the completion of the internal write cycle t*<sub>*W*</sub> *(t*<sub>*W*</sub> *is triggered by the correct decoding of a write instruction).*\n- 4. Ei inputs should be tied to V*<sub>*SS*</sub> *(see Section 2.3 Chip enable (E2, E1, E0))*\n- 5. Ei inputs should be tied to V*<sub>*CC*</sub> *(see Section 2.3 Chip enable (E2, E1, E0))*\n\n",
+    "new": "1. *If the application uses the voltage range R device with 2.5 V ≤ Vcc ≤ 5.5 V and -40 °C < TA < +85 °C, refer to [Table 16](#) instead of this table.*\n2. *Evaluated by characterization - Not tested in production.*\n3. *The device is not selected after power-up, after a read instruction (after the stop condition), or after the completion of the internal write cycle t<sub>W</sub> (t<sub>W</sub> is triggered by the correct decoding of a write instruction).*\n4. *Ei inputs should be tied to V<sub>SS</sub> (see [Section 2.3 Chip enable (E2, E1, E0)](#))*\n5. *Ei inputs should be tied to V<sub>CC</sub> (see [Section 2.3 Chip enable (E2, E1, E0)](#))*\n\n",
+    "evidence": "PDF p23 Table 17 notes 1.-5. (italic): note 1 spans print '2.5 V ≤ Vcc ≤ 5.5 V and -40 °C < TA < +85 °C' all at 8.0 pt (lowercase 'Vcc', no subscripts); the conversion had V_CC and broken italic markup around the subscripts.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p24-table18-fc-equals-spacing",
+    "file": "output/m24c64/m24c64.md",
+    "page": 24,
+    "old": "V<sub>CC</sub> = 1.6 V or 1.7 V, f<sub>c</sub> = 400 kHz",
+    "new": "V<sub>CC</sub> = 1.6 V or 1.7 V, f<sub>c</sub>= 400 kHz",
+    "evidence": "PDF p24 Table 18 I_CC row prints 'fc= 400 kHz' (word 'fc=' at x 307), as in Table 17.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p24-table18-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 24,
+    "old": "- 1. If the application uses the voltage range F device with 2.5 V ≤ V*<sub>*CC*</sub> ≤ *5.5 V and -40 °C < TA < +85 °C, refer to Table 16 instead of this table.*\n- 2. Evaluated by characterization - Not tested in production.*\n- 3. The device is not selected after power-up, after a read instruction (after the stop condition), or after the completion of the internal write cycle t*<sub>*W*</sub> *(t*<sub>*W*</sub> *is triggered by the correct decoding of a write instruction).*\n- 4. Ei inputs should be tied to V*<sub>*SS*</sub> *(see Section 2.3 Chip enable (E2, E1, E0))*\n- 5. Ei inputs should be tied to V*<sub>*CC*</sub> *(see Section 2.3 Chip enable (E2, E1, E0))*\n\n",
+    "new": "1. *If the application uses the voltage range F device with 2.5 V ≤ V<sub>CC</sub> ≤ 5.5 V and -40 °C < TA < +85 °C, refer to [Table 16](#) instead of this table.*\n2. *Evaluated by characterization - Not tested in production.*\n3. *The device is not selected after power-up, after a read instruction (after the stop condition), or after the completion of the internal write cycle t<sub>W</sub> (t<sub>W</sub> is triggered by the correct decoding of a write instruction).*\n4. *Ei inputs should be tied to V<sub>SS</sub> (see [Section 2.3 Chip enable (E2, E1, E0)](#))*\n5. *Ei inputs should be tied to V<sub>CC</sub> (see [Section 2.3 Chip enable (E2, E1, E0)](#))*\n\n",
+    "evidence": "PDF p24 Table 18 notes 1.-5. are italic with V_CC/V_SS/t_W subscripts and links (Table 16, Section 2.3); the conversion split the italics around each <sub> and left unmatched asterisks.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p25-table19-alt-tsu-thd-wc-as-printed",
+    "file": "output/m24c64/m24c64.md",
+    "page": 25,
+    "old": "| $t_{WLDL}^{(1)(6)}$ | $t_{SU:WC}$  | $\\overline{WC}$ set up time (before the start condition)          | 0                | -              | $\\mu s$ |\n| $t_{DHWH}^{(1)(7)}$ | $t_{HD:WC}$  | WC hold time (after the stop condition)                           | 1                | -              |         |",
+    "new": "| $t_{WLDL}^{(1)(6)}$ | tSU:WC      | $\\overline{WC}$ set up time (before the start condition)          | 0                | -              | $\\mu s$ |\n| $t_{DHWH}^{(1)(7)}$ | tHD:WC      | WC hold time (after the stop condition)                           | 1                | -              |         |",
+    "evidence": "PDF p25 Table 19 Alt. column: spans 'tSU:WC' and 'tHD:WC' are single 8.0 pt spans (no subscript), unlike the other Alt. symbols; 'WC hold time' is printed without overbar (kept).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p25-table19-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 25,
+    "old": "- 1. Evaluated by characterization - Not tested in production.*\n- 2. With*  $C_L = 10 \\text{ pF}$ .\n- 3. There is no min. or max. values for the input signal rise and fall times. It is however recommended by the I*<sup>2</sup>*C specification that the input signal rise and fall times be more than 20 ns and less than 300 ns when*  $f_C < 400 \\text{ kHz}$ .\n- 4. To avoid spurious start and stop conditions, a minimum delay is placed between*  $SCL=1$  *and the falling or rising edge of SDA.*\n5.  $t_{CLQV}$  *is the time (from the falling edge of SCL) required by the SDA bus line to reach either*  $0.3 V_{CC}$  or  $0.7 V_{CC}$ , *assuming that*  $R_{bus} \\times C_{bus}$  *time constant is within the values specified in Figure 15.*\n6.  $\\overline{WC}=0$  *set up time condition to enable the execution of a WRITE command*\n7.  $\\overline{WC}=0$  *hold time condition to enable the execution of a WRITE command.*\n\n",
+    "new": "1. *Evaluated by characterization - Not tested in production.*\n2. *With C<sub>L</sub> = 10 pF.*\n3. *There is no min. or max. values for the input signal rise and fall times. It is however recommended by the I²C specification that the input signal rise and fall times be more than 20 ns and less than 300 ns when f<sub>C</sub> < 400 kHz.*\n4. *To avoid spurious start and stop conditions, a minimum delay is placed between SCL=1 and the falling or rising edge of SDA.*\n5. *t<sub>CLQV</sub> is the time (from the falling edge of SCL) required by the SDA bus line to reach either 0.3 V<sub>CC</sub> or 0.7 V<sub>CC</sub>, assuming that R<sub>bus</sub> × C<sub>bus</sub> time constant is within the values specified in [Figure 15](#).*\n6. *$\\overline{WC}$=0 set up time condition to enable the execution of a WRITE command*\n7. *$\\overline{WC}$=0 hold time condition to enable the execution of a WRITE command.*\n\n",
+    "evidence": "PDF p25 Table 19 notes 1.-7. are italic, numbered paragraphs; 'I²C' printed with a superscript-two character, 'With CL = 10 pF.' The conversion mixed '- 1.' items and plain '5.' items with unmatched asterisks and LaTeX fragments.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p26-table20-notes-markup",
+    "file": "output/m24c64/m24c64.md",
+    "page": 26,
+    "old": "- 1. There is no min. or max. values for the input signal rise and fall times. It is however recommended by the I*<sup>2</sup>*C specification that the input signal rise and fall times be less than 120 ns when*  $f_C < 1$  *MHz.*\n- 2. Evaluated by characterization - Not tested in production.*\n- 3. With*  $C_L = 10$  *pF.*\n- 4. To avoid spurious start and stop conditions, a minimum delay is placed between SCL=1 and the falling or rising edge of SDA.*\n5.  $t_{CLQV}$  *is the time (from the falling edge of SCL) required by the SDA bus line to reach either 0.3*  $V_{CC}$  *or 0.7*  $V_{CC}$ , *assuming that the*  $R_{bus} \\times C_{bus}$  *time constant is within the values specified in Figure 16.*\n6.  $\\overline{WC}=0$  *set up time condition to enable the execution of a WRITE command.*\n7.  $\\overline{WC}=0$  *hold time condition to enable the execution of a WRITE command.*\n\n",
+    "new": "1. *There is no min. or max. values for the input signal rise and fall times. It is however recommended by the I²C specification that the input signal rise and fall times be less than 120 ns when f<sub>C</sub> < 1 MHz.*\n2. *Evaluated by characterization - Not tested in production.*\n3. *With C<sub>L</sub> = 10 pF.*\n4. *To avoid spurious start and stop conditions, a minimum delay is placed between SCL=1 and the falling or rising edge of SDA.*\n5. *t<sub>CLQV</sub> is the time (from the falling edge of SCL) required by the SDA bus line to reach either 0.3 V<sub>CC</sub> or 0.7 V<sub>CC</sub>, assuming that the Rbus × Cbus time constant is within the values specified in [Figure 16](#).*\n6. *$\\overline{WC}$=0 set up time condition to enable the execution of a WRITE command.*\n7. *$\\overline{WC}$=0 hold time condition to enable the execution of a WRITE command.*\n\n",
+    "evidence": "PDF p26 Table 20 notes 1.-7. (italic): 'I²C' with a superscript-two character; note 5 prints 'Rbus × Cbus' as a single 8.0 pt span (no subscripts, unlike Table 19 note 5). The conversion had '- 1.' items, unmatched asterisks and LaTeX fragments.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "m24c64-p27-fig15-figure-curve-table-removed",
+    "file": "output/m24c64/m24c64.md",
+    "page": 27,
+    "old": "![Line chart: Bus line pull up resistor versus bus line capacitor.](img/939b79420df0cf962959ccef56f3371f_img.jpg)\n\nA log-log line chart showing the relationship between Bus line pull up resistor (k $\\Omega$ ) on the y-axis and Bus line capacitor (pF) on the x-axis. The chart includes two data points and their corresponding equations:\n\n- Here  $R_{bus} \\times C_{bus} = 120\\text{ ns}$\n- $R_{bus} \\times C_{bus} = 400\\text{ ns}$\n\n| Bus line capacitor (pF) | Bus line pull up resistor (k$\\Omega$) |\n|-------------------------|---------------------------------------|\n| 10                      | ~40                                   |\n| 30                      | 4                                     |\n| 100                     | ~3.2                                  |\n| ~400                    | 1                                     |\n\nThe chart shows a linear decrease in pull up resistor as the bus line capacitor increases.\n\nLine chart: Bus line pull up resistor versus bus line capacitor.\n\nThe  $R_{bus} \\times C_{bus}$  time constant must be below the 400 ns time constant line represented on the left\n\n![Circuit: I2C bus connection between an I2C bus master and an M24xxx chip.](img/088921fa3f5a44c8551815122517eefd_img.jpg)\n\nThe diagram shows an I2C bus connection. An I2C bus master is connected to an M24xxx chip. The bus is powered by V<sub>cc</sub> and grounded through a capacitor C<sub>bus</sub>. A pull-up resistor R<sub>bus</sub> is placed between the V<sub>cc</sub> line and the bus. The bus lines are SCL and SDA.\n\nV<sub>cc</sub>\n\nR<sub>bus</sub>\n\nI<sup>2</sup>C bus master\n\nSCL\n\nSDA\n\nM24xxx\n\nC<sub>bus</sub>\n\nGND\n\nCircuit: I2C bus connection between an I2C bus master and an M24xxx chip.\n\nDT37916V3",
+    "new": "![Maximum Rbus versus Cbus at fC = 400 kHz (description written from the graph): log-log chart with one straight descending line labeled Rbus x Cbus = 400 ns and a marked point labeled Here Rbus x Cbus= 120 ns; I2C bus circuit on the right.](img/939b79420df0cf962959ccef56f3371f_img.jpg)\n\nLog-log chart (description written from the graph; read values from the image/PDF): y-axis 'Bus line Pull up resistor (kΩ)' with labels 1, 4, 10, 100; x-axis 'Bus line capacitor (pF)' with labels 10, 30, 100, 1000. One straight line falls from upper left to lower right and is labeled R<sub>bus</sub> x C<sub>bus</sub> = 400 ns. A point at 30 pF / 4 kΩ, marked with dashed lines to both axes and lying below the line, is labeled 'Here R<sub>bus</sub> x C<sub>bus</sub>= 120 ns'.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nThe R<sub>bus</sub> x C<sub>bus</sub> time constant must be below the 400 ns time constant line represented on the left\n\n![Circuit (description written from the drawing): I2C bus master and M24xxx connected by SCL and SDA, pull-up resistor Rbus from VCC to the SDA line, capacitor Cbus from the SDA line to ground.](img/088921fa3f5a44c8551815122517eefd_img.jpg)\n\nCircuit (description written from the drawing). An I<sup>2</sup>C bus master (left) and an M24xxx (right) are connected by the SCL and SDA lines; both blocks are wired to V<sub>CC</sub> at the top and to ground at the bottom. R<sub>bus</sub> is connected from the V<sub>CC</sub> node down to the SDA line (junction dot on SDA; the vertical line crosses SCL without a junction), and C<sub>bus</sub> from the SDA line to the ground node.\n\nDT37916V3",
+    "evidence": "PDF p27 Figure 15: the AI text had a table of resistor values estimated from the line (~40, ~3.2 kΩ, ~400 pF) and said the circuit's Rbus is 'placed between the Vcc line and the bus' and Cbus 'grounds the bus'; the graph has one 400 ns line and the printed point 30 pF/4 kΩ (120 ns). The side text prints 'x' (not ×). Circuit checked at 300 dpi: Rbus from VCC to SDA, Cbus from SDA to ground.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "m24c64-p27-fig16-figure-curve-table-removed",
+    "file": "output/m24c64/m24c64.md",
+    "page": 27,
+    "old": "![Line chart: Bus line pull-up resistor versus bus line capacitor.](img/155bd5ec49c26532be9f04b06904002e_img.jpg)\n\nA line chart showing the relationship between Bus line pull-up resistor (k $\\Omega$ ) on the y-axis and Bus line capacitor (pF) on the x-axis. The y-axis is logarithmic, ranging from 1 to 100. The x-axis is logarithmic, ranging from 10 to 100. A blue line shows a decreasing trend. Two points are highlighted with dashed lines: one at (30 pF, 4 k $\\Omega$ ) labeled \"Here  $R_{bus} \\times C_{bus} = 120\\text{ ns}$ \" and another at (30 pF, 150 ns) labeled \" $R_{bus} \\times C_{bus} = 150\\text{ ns}$ \".\n\n| Bus line capacitor (pF) | Bus line pull-up resistor (k$\\Omega$) |\n|-------------------------|---------------------------------------|\n| 10                      | ~18                                   |\n| 30                      | 4                                     |\n| 100                     | ~1.8                                  |\n\nLine chart: Bus line pull-up resistor versus bus line capacitor.\n\nThe  $R_{bus} \\times C_{bus}$  time constant must be below the 150 ns time constant line represented on the left\n\n![Circuit: I2C bus connection schematic between an I2C bus master and M24xxx.](img/82b40cb8b2a5ac361973859400fa128a_img.jpg)\n\nA circuit diagram showing an I2C bus connection. An I2C bus master is connected to an M24xxx chip. The connection includes a pull-up resistor  $R_{bus}$  to  $V_{cc}$ , a pull-down capacitor  $C_{bus}$  to ground, and shared SCL and SDA lines.\n\nThe diagram shows an I2C bus connection. On the left is a box labeled \"I<sup>2</sup>C bus master\". On the right is a box labeled \"M24xxx\". They are connected by two parallel lines labeled \"SCL\" and \"SDA\". A resistor  $R_{bus}$  is connected between the SCL line and the  $V_{cc}$  supply. A capacitor  $C_{bus}$  is connected between the SDA line and ground.\n\nCircuit: I2C bus connection schematic between an I2C bus master and M24xxx.\n\nDT19745V6",
+    "new": "![Maximum Rbus versus Cbus at fC = 1 MHz (description written from the graph): log-log chart with one straight descending line labeled Rbus x Cbus = 150 ns and a marked point labeled Here Rbus x Cbus = 120 ns; I2C bus circuit on the right.](img/155bd5ec49c26532be9f04b06904002e_img.jpg)\n\nLog-log chart (description written from the graph; read values from the image/PDF): y-axis 'Bus line pull-up resistor (kΩ )' with labels 1, 4, 10, 100; x-axis 'Bus line capacitor (pF)' with labels 10, 30, 100. One straight line falls from upper left to lower right and is labeled R<sub>bus</sub> x C<sub>bus</sub> = 150 ns. A point at 30 pF / 4 kΩ, marked with dashed lines to both axes and lying just below the line, is labeled 'Here R<sub>bus</sub> x C<sub>bus</sub> = 120 ns'.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nThe R<sub>bus</sub> x C<sub>bus</sub> time constant must be below the 150 ns time constant line represented on the left\n\n![Circuit (description written from the drawing): I2C bus master and M24xxx connected by SCL and SDA, pull-up resistor Rbus from VCC to the SDA line, capacitor Cbus from the SDA line to ground.](img/82b40cb8b2a5ac361973859400fa128a_img.jpg)\n\nCircuit (description written from the drawing). An I<sup>2</sup>C bus master (left) and an M24xxx (right) are connected by the SCL and SDA lines; both blocks are wired to V<sub>CC</sub> at the top and to ground at the bottom. R<sub>bus</sub> is connected from the V<sub>CC</sub> node down to the SDA line (junction dot on SDA; the vertical line crosses SCL without a junction), and C<sub>bus</sub> from the SDA line to the ground node.\n\nDT19745V6",
+    "evidence": "PDF p27 Figure 16: the AI text placed a point at '(30 pF, 150 ns)', listed estimated values (~18, ~1.8 kΩ) and connected Rbus to the SCL line and Cbus to SDA in a second, contradicting description. The graph has one 150 ns line and the printed point 30 pF/4 kΩ (120 ns); Rbus and Cbus both connect to the SDA line.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
