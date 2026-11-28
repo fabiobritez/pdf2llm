@@ -223,6 +223,36 @@
       "fixes": [
         "txb0604-p36-second-pass-end-view-horizontal-dimensions"
       ]
+    },
+    {
+      "page": 37,
+      "status": "reviewed",
+      "evidence": "RWB land/mask details checked; corrected endpoints of (1.3) dimension to side-pad centerlines.",
+      "fixes": [
+        "txb0604-p37-second-pass-land-pattern-dimension-reference"
+      ]
+    },
+    {
+      "page": 38,
+      "status": "reviewed",
+      "evidence": "RWB stencil checked, including 96% coverage and 8X METAL; corrected endpoints of (1.3) dimension to side-aperture centerlines.",
+      "fixes": [
+        "txb0604-p38-second-pass-stencil-dimension-reference"
+      ]
+    },
+    {
+      "page": 39,
+      "status": "reviewed",
+      "evidence": "PW outline, dimensions, lead profile and notes checked; removed spurious em dash before SEE DETAIL A.",
+      "fixes": [
+        "txb0604-p39-second-pass-detail-a-label"
+      ]
+    },
+    {
+      "page": 40,
+      "status": "reviewed",
+      "evidence": "PW land pattern, all 14 pads, pitch, mask details, drawing revision and notes 6/7 match.",
+      "fixes": []
     }
   ]
 }

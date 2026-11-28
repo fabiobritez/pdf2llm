@@ -32269,5 +32269,47 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "txb0604-p37-second-pass-land-pattern-dimension-reference",
+    "file": "output/txb0604/txb0604.md",
+    "page": 37,
+    "old": "(1.3) between the pad 12 and pad 9 centerlines,",
+    "new": "(1.3) between the vertical centerlines of the left-side pads (1, 2) and right-side pads (8, 7),",
+    "evidence": "PDF p37: The (1.3) horizontal dimension ends at the vertical centerlines of the side pads, visibly offset outward from the centers of pads 12 and 9; confirmed in the 250 dpi crop.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p38-second-pass-stencil-dimension-reference",
+    "file": "output/txb0604/txb0604.md",
+    "page": 38,
+    "old": "(1.3) between the aperture 12 and aperture 9 centerlines,",
+    "new": "(1.3) between the vertical centerlines of the left-side apertures (1, 2) and right-side apertures (8, 7),",
+    "evidence": "PDF p38: The (1.3) dimension ends at the vertical centerlines of side apertures 1/2 and 8/7, not the centers of apertures 12 and 9; confirmed in the 250 dpi crop.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p39-second-pass-detail-a-label",
+    "file": "output/txb0604/txb0604.md",
+    "page": 39,
+    "old": "\n\n—SEE DETAIL A\n\n",
+    "new": "\n\nSEE DETAIL A\n\n",
+    "evidence": "PDF p39: The side-view callout reads SEE DETAIL A. The drawn leader/arrow is not a printed em dash; the PDF text extraction also contains no dash before SEE.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
