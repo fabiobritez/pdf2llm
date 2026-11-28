@@ -34803,5 +34803,215 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ads7953-p73-rge-generic-view",
+    "file": "output/ads7953/ads7953.md",
+    "page": 73,
+    "old": "![Illustration: 3D rendering of a Texas Instruments integrated circuit package and chip.](img/a880c633a38683fa2e0b465de3ea97fb_img.jpg)\n\nA 3D rendering of a black Texas Instruments (TI) integrated circuit package. The package is shown from a perspective view, revealing its top surface with the TI logo and the text \"TEXAS INSTRUMENTS\". The package is a surface-mount type with a grid of small rectangular pads. In the foreground, a close-up view of the top surface shows a large, square, light-colored silicon die surrounded by a ring of pads. The package is set against a plain white background.\n\nIllustration: 3D rendering of a Texas Instruments integrated circuit package and chip.\n\n",
+    "new": "### GENERIC PACKAGE VIEW\n\n**RGE 24**\n\n**VQFN - 1 mm max height**\n\nPLASTIC QUAD FLATPACK - NO LEAD\n\n![Generic package view (description written from the image): 3D rendering of two 24-pin VQFN packages, one showing the top with the TEXAS INSTRUMENTS logo and one showing the bottom with six terminals on each side around a large exposed thermal pad.](img/a880c633a38683fa2e0b465de3ea97fb_img.jpg)\n\nGeneric package view (description written from the image): 3D rendering of two 24-pin VQFN packages, one showing the top with the TEXAS INSTRUMENTS logo and one showing the bottom with six terminals on each side around a large exposed thermal pad.\n\n",
+    "evidence": "PDF p73: the page header 'GENERIC PACKAGE VIEW / RGE 24 / VQFN - 1 mm max height / PLASTIC QUAD FLATPACK - NO LEAD' was missing (the RHB generic view on p77 has it); the AI text described 'a ring of pads' around 'a silicon die' and 'a grid of small rectangular pads'. The rendering shows the top and the bottom (terminals and exposed thermal pad) of the package. Rewritten; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p73-rge-generic-view-drawing-id",
+    "file": "output/ads7953/ads7953.md",
+    "page": 73,
+    "old": "Refer to the product data sheet for package details.\n\n{73}",
+    "new": "Refer to the product data sheet for package details.\n\n4204104/H\n\n{73}",
+    "evidence": "PDF p73 prints the drawing number '4204104/H' at the bottom right; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p74-rge-outline-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 74,
+    "old": "![Engineering drawing: Top, side, and front views of a 24-pin surface-mount electronic component with dimensions.](img/5bba23cc120ad806779f82df1c01bebf_img.jpg)\n\nThe engineering drawing shows three views of a 24-pin surface-mount component:\n\n- Top View:** A square package with a 4.1 x 3.9 mm footprint. A 2.7 x 2.5 mm area in the top-left corner is labeled \"PIN 1 INDEX AREA\". Dimensions are 4.1 (3.9) mm by 4.1 (3.9) mm.\n- Side View:** A rectangular profile showing the seating plane. Dimensions include 1 MAX, 0.05 (0.00), and a 0.08 (C) tolerance for the seating plane.\n- Front View:** A detailed view of the 24-pin package. Pin 1 is at the top-left. Pin 1 ID is optional. Dimensions include 2.7±0.1 mm for the package width, 2X 2.5 mm for the pin spacing, 7 and 12 pins on the top, 6 and 13 pins on the sides, 2X 2.5 mm for the bottom, and 1 and 18 pins on the bottom. Symmetry is indicated with a centerline and \"SYMM\" labels. Pin 1 ID is optional.\n\nDimensions and Tolerances:\n\n- Top View: 4.1 (3.9) mm x 4.1 (3.9) mm\n- Side View: 1 MAX, 0.05 (0.00), 0.08 (C)\n- Front View: 2.7±0.1 mm, 2X 2.5 mm, 7, 12, 6, 13, 2X 2.5 mm, 1, 18, 24, 19\n- Pin 1 ID: Optional\n- Tolerances: 0.08 (C), 0.30 (0.18), 0.48 (0.28), 0.1 (M) C A B, 0.05 (M) C\n\nReference Callouts: A, B, C\n\n4219016 / A 08/2017\n\nEngineering drawing: Top, side, and front views of a 24-pin surface-mount electronic component with dimensions.\n\n",
+    "new": "![RGE0024H package outline (description written from the drawing; dimensions in mm as printed). Top view: square body 4.1/3.9 (max/min) in both directions, datums B (horizontal) and A (vertical), shaded 'PIN 1 INDEX AREA' in the upper-left corner. Side view: height '1 MAX', standoff 0.05/0.00, 'SEATING PLANE' datum C with coplanarity 0.08 C. Bottom view: exposed thermal pad 25, '□ 2.7±0.1', with a chamfered corner marked 'PIN 1 ID (OPTIONAL)'; 24 terminals, six per side (1-6 left, 7-12 top, 13-18 right, 19-24 bottom), pitch '20X 0.5', span '2X 2.5' between end terminals on each side, terminal width '24X 0.30/0.18' and length '24X 0.48/0.28', positional tolerances '0.1 Ⓜ C A B' and '0.05 Ⓜ C', 'SYMM' center lines. Side detail: terminal end '(0.2) TYP'.](img/5bba23cc120ad806779f82df1c01bebf_img.jpg)\n\nRGE0024H package outline (description written from the drawing; dimensions in mm as printed). Top view: square body 4.1/3.9 (max/min) in both directions, datums B (horizontal) and A (vertical), shaded 'PIN 1 INDEX AREA' in the upper-left corner. Side view: height '1 MAX', standoff 0.05/0.00, 'SEATING PLANE' datum C with coplanarity 0.08 C. Bottom view: exposed thermal pad 25, '□ 2.7±0.1', with a chamfered corner marked 'PIN 1 ID (OPTIONAL)'; 24 terminals, six per side (1-6 left, 7-12 top, 13-18 right, 19-24 bottom), pitch '20X 0.5', span '2X 2.5' between end terminals on each side, terminal width '24X 0.30/0.18' and length '24X 0.48/0.28', positional tolerances '0.1 Ⓜ C A B' and '0.05 Ⓜ C', 'SYMM' center lines. Side detail: terminal end '(0.2) TYP'.\n\n4219016 / A 08/2017\n\n",
+    "evidence": "PDF p74 RGE0024H package outline (120 dpi renders): the AI text read '4.1 x 3.9 mm footprint', put a '2.7 x 2.5 mm' pin-1 area in the corner, '7 and 12 pins on the top, 6 and 13 pins on the sides', '1 and 18 pins on the bottom' and listed tolerances as '0.30 (0.18)'; the drawing shows a 4.1/3.9 square body, a 2.7±0.1 exposed pad 25, terminals 1-6/7-12/13-18/19-24, 20X 0.5 pitch, 2X 2.5 spans, 24X 0.30/0.18 and 0.48/0.28 terminals. Rewritten from the drawing; drawing number kept; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p75-rge-land-pattern-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 75,
+    "old": "![Engineering drawing: Top view layout and dimensions of a 28-pin surface-mount electronic component.](img/9f50279046b74a4e66a1a0144c3b1d11_img.jpg)\n\nThe diagram shows a top-down view of a 28-pin surface-mount component. The component has a central square pad with a  $\\text{R}0.05$  radius and a  $\\text{Ø}0.2$  via. The pad is labeled \"SYMM\" with a center of gravity (CG) symbol. The component is  $3.825$  units wide and  $3.825$  units long. The pinout is as follows:\n\n- Top row: 24, 25, 19\n- Bottom row: 7, 12\n- Left column: 6, 20X (0.5), 24X (0.24), 24X (0.58)\n- Right column: 18, 13\n\nDimensions and spacing are indicated:\n\n- Overall width:  $(3.825)$\n- Overall height:  $(3.825)$\n- Pad width:  $(\\square 2.7)$\n- Pad height:  $2X(1.1)$\n- Pad spacing:  $2X(1.1)$\n- Pin spacing:  $20X(0.5)$ ,  $24X(0.24)$ ,  $24X(0.58)$\n- Pad offset: 1\n\nThe diagram includes a  $\\text{SYMM}$  symbol and a  $\\text{CG}$  symbol.\n\nEngineering drawing: Top view layout and dimensions of a 28-pin surface-mount electronic component.\n\nLAND PATTERN EXAMPLE  \nSCALE: 20X\n\n![Engineering drawing: Comparison of non-solder mask defined and solder mask defined package dimensions.](img/64544fbada794f3cdf4f78f5d83613e4_img.jpg)\n\nThe diagram illustrates two package dimension definitions:\n\n- NON SOLDER MASK DEFINED (PREFERRED):** Shows a metal pad (blue line) with a solder mask opening (green line) that is 0.07 MAX ALL AROUND.\n- SOLDER MASK DEFINED:** Shows a solder mask opening (blue line) with a metal pad (green line) that is 0.07 MIN ALL AROUND.\n\nDimensions are specified as 0.07 MAX ALL AROUND for the non-solder mask defined package and 0.07 MIN ALL AROUND for the solder mask defined package.\n\nEngineering drawing: Comparison of non-solder mask defined and solder mask defined package dimensions.\n\n",
+    "new": "![RGE0024H example board land pattern, scale 20X (description written from the drawing; dimensions in mm, in parentheses = reference). 24 terminal pads, six per side (1-6 left, 7-12 bottom, 13-18 right, 19-24 top), pad length '24X (0.58)', width '24X (0.24)', pitch '20X (0.5)', corner radius '(R0.05)'. Center thermal pad 25, '(□2.7)', with five '(Ø0.2) VIA TYP' (center, above, below, left, right) spaced '2X (1.1)' vertically and horizontally. Overall pad-row extents '(3.825)' in both directions; 'SYMM' center lines.](img/9f50279046b74a4e66a1a0144c3b1d11_img.jpg)\n\nRGE0024H example board land pattern, scale 20X (description written from the drawing; dimensions in mm, in parentheses = reference). 24 terminal pads, six per side (1-6 left, 7-12 bottom, 13-18 right, 19-24 top), pad length '24X (0.58)', width '24X (0.24)', pitch '20X (0.5)', corner radius '(R0.05)'. Center thermal pad 25, '(□2.7)', with five '(Ø0.2) VIA TYP' (center, above, below, left, right) spaced '2X (1.1)' vertically and horizontally. Overall pad-row extents '(3.825)' in both directions; 'SYMM' center lines.\n\nLAND PATTERN EXAMPLE  \nSCALE: 20X\n\n![Solder mask details (description written from the drawing): 'NON SOLDER MASK DEFINED (PREFERRED)': the solder mask opening is 0.07 MAX ALL AROUND the metal pad; 'SOLDER MASK DEFINED': the solder mask opening is 0.07 MIN ALL AROUND inside the metal, labeled 'METAL UNDER SOLDER MASK'.](img/64544fbada794f3cdf4f78f5d83613e4_img.jpg)\n\nSolder mask details (description written from the drawing): 'NON SOLDER MASK DEFINED (PREFERRED)': the solder mask opening is 0.07 MAX ALL AROUND the metal pad; 'SOLDER MASK DEFINED': the solder mask opening is 0.07 MIN ALL AROUND inside the metal, labeled 'METAL UNDER SOLDER MASK'.\n\n",
+    "evidence": "PDF p75 RGE0024H example board layout (110 dpi render): the AI text called it a '28-pin' component, gave one Ø0.2 via (five are drawn), 'Top row: 24, 25, 19', a 'CG' symbol and mixed pin numbers with dimensions; rewritten from the drawing (24 pads, 20X (0.5), 24X (0.58)/(0.24), pad 25 □2.7 with five vias at 2X (1.1), (3.825) extents). Solder mask detail description kept in substance and rewritten; AI captions removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p75-rge-board-layout-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 75,
+    "old": "{74}------------------------------------------------\n\n",
+    "new": "{74}------------------------------------------------\n\n### EXAMPLE BOARD LAYOUT\n\n**RGE0024H**\n\n**VQFN - 1 mm max height**\n\nPLASTIC QUAD FLATPACK- NO LEAD\n\n",
+    "evidence": "PDF p75 prints the page title 'EXAMPLE BOARD LAYOUT / RGE0024H / VQFN - 1 mm max height / PLASTIC QUAD FLATPACK- NO LEAD' (as on the package outline page); missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p76-rge-stencil-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 76,
+    "old": "![Engineering drawing: Solder paste example layout for a quad package with dimensions and pad counts.](img/7c92fa3f1d1b465cc1d3c48a1a8728ff_img.jpg)\n\nThe diagram illustrates a solder paste example for a 16-pad quad package. The package is 3.825 mm by 3.825 mm. The central 4x4 area (1.188 mm square) is the exposed pad, with 78% printed coverage by area. The pads are numbered 6, 7, 12, 13, 18, 19, 24, 25. Dimensions include 24X (0.58), 24X (0.24), 20X (0.5), 1, and (0.694) TYP. Symmetry lines (SYMM) are shown.\n\n",
+    "new": "![RGE0024H example stencil design, scale 20X (description written from the drawing; dimensions in mm, in parentheses = reference). 24 terminal apertures, six per side (1-6 left, 7-12 bottom, 13-18 right, 19-24 top), '24X (0.58)' by '24X (0.24)', pitch '20X (0.5)'. The exposed pad 25 is printed through four square apertures '4X (□1.188)' separated by '(0.694) TYP' in both directions, corner radius '(R0.05) TYP', 'METAL TYP' between them; overall extents '(3.825)' in both directions; 'SYMM' center lines.](img/7c92fa3f1d1b465cc1d3c48a1a8728ff_img.jpg)\n\nRGE0024H example stencil design, scale 20X (description written from the drawing; dimensions in mm, in parentheses = reference). 24 terminal apertures, six per side (1-6 left, 7-12 bottom, 13-18 right, 19-24 top), '24X (0.58)' by '24X (0.24)', pitch '20X (0.5)'. The exposed pad 25 is printed through four square apertures '4X (□1.188)' separated by '(0.694) TYP' in both directions, corner radius '(R0.05) TYP', 'METAL TYP' between them; overall extents '(3.825)' in both directions; 'SYMM' center lines.\n\n",
+    "evidence": "PDF p76 RGE0024H example stencil design: the AI text called it a '16-pad quad package' with a 'central 4x4 area (1.188 mm square)' and pads '6, 7, 12, 13, 18, 19, 24, 25'; the drawing shows 24 terminal apertures and the exposed pad printed through 4X (□1.188) apertures at (0.694) TYP. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p76-rge-stencil-ai-caption-removed",
+    "file": "output/ads7953/ads7953.md",
+    "page": 76,
+    "old": "4219016 / A 08/2017\n\nEngineering drawing: Solder paste example layout for a quad package with dimensions and pad counts.\n\n",
+    "new": "4219016 / A 08/2017\n\n",
+    "evidence": "PDF p76: the 'Engineering drawing: Solder paste example ...' line is AI caption text, not printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p76-rge-stencil-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 76,
+    "old": "{75}------------------------------------------------\n\n",
+    "new": "{75}------------------------------------------------\n\n### EXAMPLE STENCIL DESIGN\n\n**RGE0024H**\n\n**VQFN - 1 mm max height**\n\nPLASTIC QUAD FLATPACK- NO LEAD\n\n",
+    "evidence": "PDF p76 prints the page title 'EXAMPLE STENCIL DESIGN / RGE0024H / VQFN - 1 mm max height / PLASTIC QUAD FLATPACK- NO LEAD'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p77-rhb-generic-view-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 77,
+    "old": "![Illustration: 3D rendering of a Texas Instruments integrated circuit package and chip die.](img/b8b30b7a99aa84e981f8b6ab7de49e15_img.jpg)\n\nA 3D rendering of a Texas Instruments (TI) integrated circuit. The package is a black rectangular surface with the TI logo and the text \"TEXAS INSTRUMENTS\" in white. A smaller, square chip die is shown in the foreground, with a light gray surface and a black border with gold-colored leads.\n\nIllustration: 3D rendering of a Texas Instruments integrated circuit package and chip die.\n\n",
+    "new": "![Generic package view (description written from the image): 3D rendering of two 32-pin VQFN packages, one showing the top with the TEXAS INSTRUMENTS logo and one showing the bottom with eight terminals on each side around a large exposed thermal pad.](img/b8b30b7a99aa84e981f8b6ab7de49e15_img.jpg)\n\nGeneric package view (description written from the image): 3D rendering of two 32-pin VQFN packages, one showing the top with the TEXAS INSTRUMENTS logo and one showing the bottom with eight terminals on each side around a large exposed thermal pad.\n\n",
+    "evidence": "PDF p77: the AI text described 'a smaller, square chip die'; the rendering shows the package top and the bottom with terminals and exposed thermal pad. Rewritten; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p78-rhb-outline-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 78,
+    "old": "![Engineering drawing: Top, side, and end views of a 32-pin surface-mount electronic component with dimensions.](img/719ef0f734259484038b2434e5dc3f24_img.jpg)\n\nThe engineering drawing shows three views of a 32-pin surface-mount component:\n\n- Top View:** A square package with a 5.1 x 4.9 mm footprint. A 5.1 x 4.9 mm area in the top-left corner is shaded and labeled \"PIN 1 INDEX AREA\". Reference callouts B and A are shown.\n- Side View:** A rectangular profile showing the 1 MAX height and 0.05 to 0.00 height relative to the seating plane. Reference callout C is shown.\n- End View:** A rectangular profile showing the 32-pin pitch and 25-pin pitch. Reference callouts 0.1(M) C, A, B, and 0.05(M) C are shown.\n\nDimensions and labels include:\n\n- Top View: 5.1, 4.9, PIN 1 INDEX AREA\n- Side View: 1 MAX, 0.05, 0.00, C, SEATING PLANE, 0.08 C\n- End View: 2X 3.5, 3.25, 3.05, 9, 16, 17, 24, 32, 25, 33, SYMM, 28X 0.5, 8, 2X 3.5, 1, (0.2) TYP, PIN 1 ID (OPTIONAL), SYMM, 32X 0.5, 0.3, 32X 0.3, 0.1(M) C, A, B, 0.05(M) C\n\nEngineering drawing: Top, side, and end views of a 32-pin surface-mount electronic component with dimensions.\n\n",
+    "new": "![RHB0032D package outline (description written from the drawing; dimensions in mm as printed). Top view: square body 5.1/4.9 (max/min) in both directions, datums B and A, shaded 'PIN 1 INDEX AREA' in the upper-left corner. Side view: height '1 MAX', standoff 0.05/0.00, 'SEATING PLANE' datum C with coplanarity 0.08 C. Bottom view: exposed thermal pad 33, '□ 3.25/3.05', with a chamfered corner marked 'PIN 1 ID (OPTIONAL)'; 32 terminals, eight per side (1-8 left, 9-16 top, 17-24 right, 25-32 bottom), pitch '28X 0.5', span '2X 3.5' between end terminals on each side, terminal width '32X 0.3/0.2' and length '32X 0.5/0.3', positional tolerances '0.1 Ⓜ C A B' and '0.05 Ⓜ C', 'SYMM' center lines. Side detail: terminal end '(0.2) TYP'.](img/719ef0f734259484038b2434e5dc3f24_img.jpg)\n\nRHB0032D package outline (description written from the drawing; dimensions in mm as printed). Top view: square body 5.1/4.9 (max/min) in both directions, datums B and A, shaded 'PIN 1 INDEX AREA' in the upper-left corner. Side view: height '1 MAX', standoff 0.05/0.00, 'SEATING PLANE' datum C with coplanarity 0.08 C. Bottom view: exposed thermal pad 33, '□ 3.25/3.05', with a chamfered corner marked 'PIN 1 ID (OPTIONAL)'; 32 terminals, eight per side (1-8 left, 9-16 top, 17-24 right, 25-32 bottom), pitch '28X 0.5', span '2X 3.5' between end terminals on each side, terminal width '32X 0.3/0.2' and length '32X 0.5/0.3', positional tolerances '0.1 Ⓜ C A B' and '0.05 Ⓜ C', 'SYMM' center lines. Side detail: terminal end '(0.2) TYP'.\n\n",
+    "evidence": "PDF p78 RHB0032D package outline (110 dpi render): the AI text put a '5.1 x 4.9 mm' pin-1 area in the corner and described an 'End View' with '32-pin pitch and 25-pin pitch'; the drawing shows a 5.1/4.9 square body, a □3.25/3.05 exposed pad 33, terminals 1-8/9-16/17-24/25-32 at 28X 0.5 pitch, 2X 3.5 spans, 32X 0.3/0.2 and 0.5/0.3 terminals. Rewritten from the drawing; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p78-rhb-outline-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 78,
+    "old": "{77}------------------------------------------------\n\n",
+    "new": "{77}------------------------------------------------\n\n### PACKAGE OUTLINE\n\n**RHB0032D**\n\n**VQFN - 1 mm max height**\n\nPLASTIC QUAD FLATPACK-NO LEAD\n\n",
+    "evidence": "PDF p78 prints the page title 'PACKAGE OUTLINE / RHB0032D / VQFN - 1 mm max height / PLASTIC QUAD FLATPACK-NO LEAD'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p79-rhb-land-pattern-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 79,
+    "old": "![Engineering drawing: Top view layout and dimensions of a square component with peripheral pads.](img/04f7b8f64493f6d83188232f10f86fe2_img.jpg)\n\nThe diagram shows a top-down view of a square component with a central square area and a perimeter of rectangular pads. The central square has a diameter of 0.2 (Ø0.2) and is labeled 'VIA TYP'. The perimeter pads are numbered 8, 9, 16, 17, 24, 25, 32, and 33. Symmetry lines are indicated with 'SYMM' and '⌞'. Dimensions are provided for the overall size (4.8), pad spacing (3.15), and various pad dimensions (0.6, 0.25, 0.5, 1, 2X 1.33).\n\nDimensions and labels:\n\n- Overall width: (4.8)\n- Overall height: (4.8)\n- Pad spacing: (□ 3.15)\n- Pad 32 width: 32X (0.6)\n- Pad 32 height: 32X (0.25)\n- Pad 33 width: 28X (0.5)\n- Pad 33 height: 1\n- Pad 33 diameter: (Ø0.2)\n- Pad 33 label: VIA TYP\n- Pad 33 symmetry: SYMM ⌞\n- Pad 33 spacing: 2X (1.33)\n- Pad 32 spacing: 2X (1.33)\n- Pad 8 label: (R0.05) TYP\n\nEngineering drawing: Top view layout and dimensions of a square component with peripheral pads.\n\nLAND PATTERN EXAMPLE  \nEXPOSED METAL SHOWN  \nSCALE: 15X\n\n![Engineering drawing: Comparison of non-solder mask defined and solder mask defined metal pad dimensions.](img/907ece8ef4e70ee3f584e07ad4fd2df4_img.jpg)\n\nThe diagram illustrates two scenarios for metal pad dimensions:\n\n- NON SOLDER MASK DEFINED (PREFERRED)**: Shows a metal pad with a 0.07 MAX ALL AROUND clearance from the solder mask opening. Labels include: 0.07 MAX ALL AROUND, METAL, SOLDER MASK OPENING, and EXPOSED METAL.\n- SOLDER MASK DEFINED**: Shows a metal pad with a 0.07 MIN ALL AROUND clearance from the solder mask opening. Labels include: 0.07 MIN ALL AROUND, SOLDER MASK OPENING, EXPOSED METAL, and METAL UNDER SOLDER MASK.\n\nBoth diagrams specify a 0.07 inch tolerance for the metal pad relative to the solder mask opening.\n\nEngineering drawing: Comparison of non-solder mask defined and solder mask defined metal pad dimensions.\n\n",
+    "new": "![RHB0032D example board land pattern, exposed metal shown, scale 15X (description written from the drawing; dimensions in mm, in parentheses = reference). 32 terminal pads, eight per side (1-8 left, 9-16 bottom, 17-24 right, 25-32 top), pad length '32X (0.6)', width '32X (0.25)', pitch '28X (0.5)', corner radius '(R0.05) TYP'. Center thermal pad 33, '(□3.15)', with five '(Ø0.2) VIA TYP' (center, above, below, left, right) spaced '2X (1.33)' vertically and horizontally. Overall pad-row extents '(4.8)' in both directions; 'SYMM' center lines.](img/04f7b8f64493f6d83188232f10f86fe2_img.jpg)\n\nRHB0032D example board land pattern, exposed metal shown, scale 15X (description written from the drawing; dimensions in mm, in parentheses = reference). 32 terminal pads, eight per side (1-8 left, 9-16 bottom, 17-24 right, 25-32 top), pad length '32X (0.6)', width '32X (0.25)', pitch '28X (0.5)', corner radius '(R0.05) TYP'. Center thermal pad 33, '(□3.15)', with five '(Ø0.2) VIA TYP' (center, above, below, left, right) spaced '2X (1.33)' vertically and horizontally. Overall pad-row extents '(4.8)' in both directions; 'SYMM' center lines.\n\nLAND PATTERN EXAMPLE  \nEXPOSED METAL SHOWN  \nSCALE: 15X\n\n![Solder mask details (description written from the drawing): 'NON SOLDER MASK DEFINED (PREFERRED)': the solder mask opening is 0.07 MAX ALL AROUND the metal pad (labels METAL, EXPOSED METAL, SOLDER MASK OPENING); 'SOLDER MASK DEFINED': the solder mask opening is 0.07 MIN ALL AROUND inside the metal (labels SOLDER MASK OPENING, EXPOSED METAL, METAL UNDER SOLDER MASK).](img/907ece8ef4e70ee3f584e07ad4fd2df4_img.jpg)\n\nSolder mask details (description written from the drawing): 'NON SOLDER MASK DEFINED (PREFERRED)': the solder mask opening is 0.07 MAX ALL AROUND the metal pad (labels METAL, EXPOSED METAL, SOLDER MASK OPENING); 'SOLDER MASK DEFINED': the solder mask opening is 0.07 MIN ALL AROUND inside the metal (labels SOLDER MASK OPENING, EXPOSED METAL, METAL UNDER SOLDER MASK).\n\n",
+    "evidence": "PDF p79 RHB0032D example board layout: the AI text called the Ø0.2 via 'the central square', listed 'Pad 33 width: 28X (0.5)', 'Pad 32 width: 32X (0.6)' and stated a '0.07 inch tolerance' (the drawing is in mm); rewritten from the drawing (32 pads 32X (0.6)/(0.25) at 28X (0.5), pad 33 (□3.15) with five vias at 2X (1.33), (4.8) extents). AI captions removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p79-rhb-board-layout-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 79,
+    "old": "{78}------------------------------------------------\n\n",
+    "new": "{78}------------------------------------------------\n\n### EXAMPLE BOARD LAYOUT\n\n**RHB0032D**\n\n**VQFN - 1 mm max height**\n\nPLASTIC QUAD FLATPACK-NO LEAD\n\n",
+    "evidence": "PDF p79 prints the page title 'EXAMPLE BOARD LAYOUT / RHB0032D / VQFN - 1 mm max height / PLASTIC QUAD FLATPACK-NO LEAD'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ads7953-p80-rhb-stencil-description",
+    "file": "output/ads7953/ads7953.md",
+    "page": 80,
+    "old": "![Engineering drawing: Dimensioned layout of a square component with four internal sections and surrounding pins.](img/f97535cdaa4fe017f4659512f4f78028_img.jpg)\n\nThe diagram shows a square component with a 4.8-inch width and height. It features four internal rectangular sections, each 3.3 inches wide and 3.3 inches high, arranged in a 2x2 grid. The sections are connected by a central cross. The outer edges of the sections are rounded with a 0.05-inch radius.\n\nThe component is surrounded by a grid of pins. The top row has 8 pins, the bottom row has 9 pins, the left column has 8 pins, and the right column has 17 pins. The total number of pins is 32.\n\nDimensions are provided for the spacing between pins:\n\n- Horizontal spacing: 4X (0.6), 2X (0.785), 2X (0.785).\n- Vertical spacing: 1, 32X (0.25), 28X (0.5).\n\nSymmetry lines are indicated with \"SYMM\" and \"⊥\" symbols.\n\nThe drawing includes a blue box around the four internal sections and a diagonal line in the bottom-right section.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the left side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the right side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the left side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the right side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the left side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the right side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the left side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the right side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the left side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the right side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the left side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the right side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the left side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the right side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the left side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the right side.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the bottom center.\n\nThe drawing is labeled with \"SYMM\" and \"⊥\" at the top center.\n\nEngineering drawing: Dimensioned layout of a square component with four internal sections and surrounding pins.\n\n",
+    "new": "![RHB0032D example stencil design, scale 15X (description written from the drawing; dimensions in mm, in parentheses = reference). 32 terminal apertures, eight per side (1-8 left, 9-16 bottom, 17-24 right, 25-32 top), '32X (0.6)' by '32X (0.25)', pitch '28X (0.5)', corner radius '(R0.05) TYP'. The exposed pad 33 is printed through four square apertures '4X (□1.37)' whose centers are '2X (0.785)' from the center lines in both directions (the lower-right aperture is drawn with a diagonal line); overall extents '(4.8)' in both directions; 'SYMM' center lines.](img/f97535cdaa4fe017f4659512f4f78028_img.jpg)\n\nRHB0032D example stencil design, scale 15X (description written from the drawing; dimensions in mm, in parentheses = reference). 32 terminal apertures, eight per side (1-8 left, 9-16 bottom, 17-24 right, 25-32 top), '32X (0.6)' by '32X (0.25)', pitch '28X (0.5)', corner radius '(R0.05) TYP'. The exposed pad 33 is printed through four square apertures '4X (□1.37)' whose centers are '2X (0.785)' from the center lines in both directions (the lower-right aperture is drawn with a diagonal line); overall extents '(4.8)' in both directions; 'SYMM' center lines.\n\n",
+    "evidence": "PDF p80 RHB0032D example stencil design: the AI text gave the dimensions in inches ('4.8-inch', '3.3 inches'), counted '9 pins' at the bottom and '17' on the right, and repeated 'The drawing is labeled with SYMM' 34 times; the drawing shows 32 apertures 32X (0.6)/(0.25) at 28X (0.5), the exposed pad 33 as 4X (□1.37) apertures at 2X (0.785), (4.8) extents. Rewritten from the drawing; AI caption removed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ads7953-p80-rhb-stencil-header",
+    "file": "output/ads7953/ads7953.md",
+    "page": 80,
+    "old": "{79}------------------------------------------------\n\n",
+    "new": "{79}------------------------------------------------\n\n### EXAMPLE STENCIL DESIGN\n\n**RHB0032D**\n\n**VQFN - 1 mm max height**\n\nPLASTIC QUAD FLATPACK-NO LEAD\n\n",
+    "evidence": "PDF p80 prints the page title 'EXAMPLE STENCIL DESIGN / RHB0032D / VQFN - 1 mm max height / PLASTIC QUAD FLATPACK-NO LEAD'; missing in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
