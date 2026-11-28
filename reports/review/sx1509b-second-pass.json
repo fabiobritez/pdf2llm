@@ -1,0 +1,132 @@
+{
+  "method": "Independent second pass: each PDF page rendered at 108 dpi and inspected, with higher-resolution crops where needed; pdftotext -layout and PyMuPDF word positions extracted for all pages. Independent Datalab output is a second opinion only, never the authority or replay base. Difference counts are SequenceMatcher token opcodes (autojunk=False), per page, after validate.normalize, stripping image-only lines, Markdown links and emphasis/pipes/headings; repeated image-description paragraphs remain. Counts include presentation and description differences; a hunk may include several errors. No independent conversion content is copied into this report.",
+  "pages": [
+    {
+      "page": 1,
+      "status": "reviewed",
+      "differences": 19,
+      "datalab_error_hunks": [
+        "p01-02",
+        "p01-07",
+        "p01-13",
+        "p01-15"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "PDF feature list says GPO; application drawing says OSCIO, and shows an RGB LED rather than an LED matrix. Ordering information, prose and numbers match repo."
+    },
+    {
+      "page": 2,
+      "status": "reviewed",
+      "differences": 1,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "TOC entries, hierarchy and all referenced page numbers agree."
+    },
+    {
+      "page": 3,
+      "status": "reviewed",
+      "differences": 1,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "TOC continuation: sections 7.3/7.4 p34, section 8 p35, section 9 p36 agree."
+    },
+    {
+      "page": 4,
+      "status": "reviewed",
+      "differences": 18,
+      "datalab_error_hunks": [
+        "p04-03",
+        "p04-04",
+        "p04-05",
+        "p04-06",
+        "p04-07",
+        "p04-08",
+        "p04-09",
+        "p04-10",
+        "p04-11",
+        "p04-12",
+        "p04-14",
+        "p04-15",
+        "p04-16",
+        "p04-18"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All 20 pin rows, types, (*1) references and pinout match PDF; independent description has another part name and loses VCC1/footnote digits."
+    },
+    {
+      "page": 5,
+      "status": "reviewed",
+      "differences": 32,
+      "datalab_error_hunks": [
+        "p05-03",
+        "p05-04",
+        "p05-05",
+        "p05-06",
+        "p05-07",
+        "p05-08",
+        "p05-09",
+        "p05-10",
+        "p05-11",
+        "p05-12",
+        "p05-13",
+        "p05-14",
+        "p05-15",
+        "p05-16",
+        "p05-17",
+        "p05-18",
+        "p05-19",
+        "p05-20",
+        "p05-22",
+        "p05-23",
+        "p05-30"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All 28 pin rows and pinout match PDF. Independent output loses footnote digits and invents pin 0."
+    },
+    {
+      "page": 6,
+      "status": "reviewed",
+      "differences": 13,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Feature matrix checked cell by cell: all PWM/blink/breathe/row/column checkmarks agree. Expanded Markdown headers preserve merged PDF headings."
+    },
+    {
+      "page": 7,
+      "status": "reviewed",
+      "differences": 24,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "Absolute maximum and electrical tables checked by column, including 2000/1500 V HBM, 200/150 V MM, +/-100 mA under MIN, currents, supply-relative limits and footnotes. Repetition of merged labels/units is equivalent."
+    },
+    {
+      "page": 8,
+      "status": "reviewed",
+      "differences": 33,
+      "datalab_error_hunks": [
+        "p08-06",
+        "p08-16",
+        "p08-20"
+      ],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All timing/reset/address/OSCIO cells agree. PDF says RegInterruptSource; OSCIO conditions literally print =<. Timing drawing and repeated SCL/SDA rows are present in repo; Datalab embeds the timing drawing inside a table cell."
+    },
+    {
+      "page": 9,
+      "status": "reviewed",
+      "differences": 5,
+      "datalab_error_hunks": [],
+      "repo_error_hunks": [],
+      "other_hunks": "All remaining hunks: formatting, merged-cell representation, boilerplate, or equivalent figure descriptions; no correction required.",
+      "evidence": "All I2C timing MIN/TYP/MAX/UNIT cells, oscillator rows and eight notes agree, including OSCIN, RPULL IO[0-7], 1250 ns and Hs-mode."
+    }
+  ]
+}
