@@ -62,7 +62,7 @@ PYEOF
   sed "s/__NAME__/$NAME/g" "$T" > "$P"
   if [ "$ST" != convert ]; then cat >> "$P" <<NOTE
 
-Nota: la base de $NAME es el commit de reports/review/bases.json (conversión Datalab o transcripción inicial de agente, no necesariamente el 6439792). Las correcciones van igual en reports/review/fixes.json y tools/replay_fixes.py debe seguir reproduciendo todos los .md.
+Nota: la base de $NAME es el commit de reports/review/bases.json (conversión Datalab o transcripción inicial de agente, no necesariamente el 6439792). Si la base es Datalab: sus descripciones de figuras (alt y párrafo siguiente) son texto generado por IA y suelen traer tablas de valores estimados leídas de curvas, histogramas o capturas de osciloscopio; eliminalas y reemplazalas por una descripción de forma/orden de curvas y una nota de que los valores se leen de la imagen/PDF (patrón de los fixes *-figure-curve-table-removed); verificá además cada descripción de diagrama, pinout y circuito contra el dibujo. Las correcciones van igual en reports/review/fixes.json y tools/replay_fixes.py debe seguir reproduciendo todos los .md.
 NOTE
   fi
   [ "$ST" = cross ] && cat >> "$P" <<NOTE
