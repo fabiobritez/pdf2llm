@@ -31325,5 +31325,95 @@
       "pdftotext"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "txb0604-p21-functional-block-diagram-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 21,
+    "old": "![Circuit: Circuit schematic with input and output buffers, level shifters, and transistors.](img/4cc7cdce3d498d8b0ba033a9be24ade5_img.jpg)\n\nThe diagram shows a circuit schematic with two main paths connecting input A to output B.\n\n**Top Path:**\n\n- Input buffer (VCCA) connected to a Level Shifter (VCCB).\n- The Level Shifter output is split into two branches.\n- Each branch contains a transistor (NPN) and a buffer (Output Buffer) with a 1 k $\\Omega$  resistor.\n- The top branch connects to VCCB and the bottom branch connects to ground.\n\n**Bottom Path:**\n\n- A transistor (NPN) is connected to VCCA and the input line.\n- The transistor output is split into two branches.\n- Each branch contains a buffer (Output Buffer) with a 1 k $\\Omega$  resistor.\n- The two branches are connected to a Level Shifter (VCCA).\n- The Level Shifter output is connected to an Input buffer (VCCB).\n- The Input buffer is connected to the output line B.\n\nThe circuit includes two level shifters and two output buffers, each with a 1 k $\\Omega$  resistor.\n\n**Components and Labels:**\n\n- Input buffer (top)\n- Level Shifter (top)\n- Output Buffer (top)\n- 1 k $\\Omega$  resistor (top)\n- VCCB (top)\n- VCCA (top)\n- Input buffer (bottom)\n- Level Shifter (bottom)\n- Output Buffer (bottom)\n- 1 k $\\Omega$  resistor (bottom)\n- VCCB (bottom)\n- VCCA (bottom)\n\n**Connections:**\n\n- Input A (left)\n- Output B (right)\n\n**Transistors:**\n\n- NPN transistor (top right)\n- NPN transistor (bottom left)\n\n**Buffers:**\n\n- Output Buffer (top)\n- Output Buffer (bottom)\n\n**Level Shifters:**\n\n- Level Shifter (top)\n- Level Shifter (bottom)\n\nCircuit: Circuit schematic with input and output buffers, level shifters, and transistors.",
+    "new": "![Functional block diagram of one TXB0604 channel between pin A and pin B (description written from the drawing).](img/4cc7cdce3d498d8b0ba033a9be24ade5_img.jpg)\n\nFunctional block diagram of one channel (description written from the drawing). Two paths connect the A pin (left) and the B pin (right).\n\nA to B (top): A drives an Input buffer supplied by VCCA, followed by a Level Shifter supplied by VCCB (step symbol, ground below). The level-shifter output node feeds three blocks in parallel: an Output Buffer whose output goes through a 1 kΩ series resistor to the B node; a one-shot drawn with a negative pulse that drives the gate of a P-channel transistor from VCCB to the B node (pull-up); and a one-shot drawn with a positive pulse that drives the gate of an N-channel transistor from the B node to ground (pull-down).\n\nB to A (bottom): B drives an Input buffer supplied by VCCB, followed by a Level Shifter supplied by VCCA. Its output node feeds, in the same arrangement, an Output Buffer with a 1 kΩ series resistor to the A node, a negative-pulse one-shot driving a P-channel transistor from VCCA to the A node, and a positive-pulse one-shot driving an N-channel transistor from the A node to ground.\n\nFunctional block diagram of one TXB0604 channel between pin A and pin B (description written from the drawing).",
+    "evidence": "PDF p21 7.2 Functional Block Diagram: the AI text described NPN transistors, two branches 'each with a 1 kΩ resistor' and a bottom path with a transistor 'connected to VCCA and the input line', followed by repetitive label lists. The drawing has, per direction, input buffer -> level shifter -> output buffer with 1 kΩ series resistor, plus two one-shots driving a P-channel pull-up (to VCCB / VCCA) and an N-channel pull-down on the output node. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p22-fig7-1-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 22,
+    "old": "![Circuit: Logic circuit schematic with one-shot timers and inverters.](img/90ddf538ef276510e2b631f7b96654e6_img.jpg)\n\nThe diagram illustrates a digital logic circuit. It features four one-shot timers (T1, T2, T3, T4) and four inverters. The circuit is powered by VCCA and VCCB. Inputs A and B are connected to the circuit. Terminals T1 and T2 are connected to VCCB, and T3 and T4 are connected to ground. A 1 k $\\Omega$  resistor is placed between the outputs of two inverters. Dashed lines indicate feedback paths between the one-shot timers and the inverters.",
+    "new": "![Architecture of the TXB0604 I/O cell (description written from the drawing): two inverter paths between A and B, each with a 1 kΩ output resistor and two one-shots driving the T1-T4 transistors.](img/90ddf538ef276510e2b631f7b96654e6_img.jpg)\n\nArchitecture of the TXB0604 I/O cell (description written from the drawing). A to B (top): A drives an inverter supplied from VCCA (dashed supply line); its output node drives a second inverter supplied from VCCB, whose output goes through a 1 kΩ resistor to B. The same node drives two One Shot blocks: one drives the gate (drawn with a bubble) of T1, a P-channel transistor between VCCB and B; the other drives the gate of T2, an N-channel transistor between B and ground. B to A (bottom): B drives an inverter supplied from VCCB; its output node drives a second inverter supplied from VCCA, whose output goes through a 1 kΩ resistor to A, and two One Shot blocks driving T3 (P-channel, bubble gate, between VCCA and A) and T4 (N-channel, between A and ground). The dashed lines are the supply connections of the four inverters.",
+    "evidence": "PDF p22 Figure 7-1: T1-T4 are transistors (T1/T3 P-channel with bubble gates to VCCB/VCCA, T2/T4 N-channel to ground), each driven by a separate 'One Shot' block; the AI text called T1-T4 'one-shot timers', put T3/T4 on ground and T1/T2 on VCCB only, placed the 1 kΩ 'between the outputs of two inverters' and called the dashed supply lines 'feedback paths'. Rewritten from the drawing; consistent with 7.3.1 (PMOS T1, T3; NMOS T2, T4).",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p22-fig7-1-alt-repeat",
+    "file": "output/txb0604/txb0604.md",
+    "page": 22,
+    "old": "T4\n\nOne Shot\n\nCircuit: Logic circuit schematic with one-shot timers and inverters.\n\n**Figure 7-1.",
+    "new": "T4\n\nOne Shot\n\nArchitecture of the TXB0604 I/O cell (description written from the drawing): two inverter paths between A and B, each with a 1 kΩ output resistor and two one-shots driving the T1-T4 transistors.\n\n**Figure 7-1.",
+    "evidence": "PDF p22 Figure 7-1: repeated alt line updated to the corrected alt text (T1-T4 are transistors, not one-shot timers).",
+    "sources": [
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p23-fig7-3-zos-zs-subscripts",
+    "file": "output/txb0604/txb0604.md",
+    "page": 23,
+    "old": "A schematic diagram showing a transmission line model. On the left, a triangle represents the \"Output impedance of device,  $Z_{os}$ \". It is connected to an \"External Series Resistor,  $Z_s$ \" (represented by a zig-zag line). This is followed by a cylindrical section labeled \"PCB trace or connector\" with the note \"Typically  $Z = 50\\Omega$ \". The line then connects to a receiver device, represented by another triangle on the right.\n\nReceiver device\n\nExternal Series Resistor,  $Z_s$\n\nOutput impedance of device,  $Z_{os}$\n\nPCB trace or connector  \nTypically  $Z = 50\\Omega$",
+    "new": "A schematic diagram showing a transmission line model. On the left, a buffer triangle (the device output) is labeled below \"Output impedance of device,  $Z_{OS}$ \". Its output is connected to an \"External Series Resistor,  $Z_S$ \" (represented by a zig-zag line). This is followed by a cylindrical section labeled \"PCB trace or connector\" with the note \"Typically  $Z = 50\\Omega$ \". The line then connects to a receiver device, represented by another triangle on the right.\n\nReceiver device\n\nExternal Series Resistor,  $Z_S$\n\nOutput impedance of device,  $Z_{OS}$\n\nPCB trace or connector  \nTypically  $Z = 50\\Omega$",
+    "evidence": "PDF p23 Figure 7-3 labels: 'Z' + subscript 'OS' and 'Z' + subscript 'S' in uppercase (spans 'Z' 7.0 pt + 'OS'/'S' 4.5 pt); the md had lowercase 'os'/'s'. The left triangle is the device output buffer with the impedance label printed below it.",
+    "sources": [
+      "pymupdf-text",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p24-specificy-as-printed",
+    "file": "output/txb0604/txb0604.md",
+    "page": 24,
+    "old": "such as the ISSI IS25LQ040B, specify 8 dummy cycles",
+    "new": "such as the ISSI IS25LQ040B, specificy 8 dummy cycles",
+    "evidence": "PDF p24: the sentence reads 'such as the ISSI IS25LQ040B, specificy 8 dummy cycles at 104MHz frequency' (pdftotext and render); manufacturer typo kept as printed.",
+    "sources": [
+      "pdftotext",
+      "pdf-image"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "txb0604-p24-fig7-4-alt",
+    "file": "output/txb0604/txb0604.md",
+    "page": 24,
+    "old": "![Timing diagram showing /CS, CLK, and IO_0...3 signals. The diagram illustrates the transition from input to output during dummy cycles. The CLK signal has a period of 1/frequency. The IO_0...3 signal shows a transition from a low state to a high state, followed by a series of dummy cycles (indicated by a double-headed arrow labeled 'Dummy cycles'). During these dummy cycles, the IOs switch from Input to Output (indicated by a blue arrow). The duration of a dummy cycle is t_DCW = 40ns.](img/6a555cff11e140861ce08db72b01a6a2_img.jpg)",
+    "new": "![Timing diagram of QSPI dummy clock cycles (description written from the drawing): /CS, CLK and IO0...3, with the Dummy cycles interval and tDCW = 40ns marked.](img/6a555cff11e140861ce08db72b01a6a2_img.jpg)",
+    "evidence": "PDF p24 Figure 7-4: the AI alt text said 'The duration of a dummy cycle is t_DCW = 40ns' and that IO 'shows a transition from a low state to a high state, followed by a series of dummy cycles'. In the drawing tDCW is a red arrow starting at the beginning of the Dummy cycles interval, shorter than that interval (which spans three CLK periods); IO0...3 is idle (mid-level line) during the dummy cycles. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "txb0604-p24-fig7-4-labels-description",
+    "file": "output/txb0604/txb0604.md",
+    "page": 24,
+    "old": "Time period =  $1/\\text{frequency}$   \nTotal time period of dummy cycles =  $N$   \n $N \\times 1/\\text{frequency} > t_{\\text{DCW}}$\n\n/CS\n\nCLK\n\nIO<sub>0...3</sub>\n\nDummy cycles\n\nIOs switch from Input to Output\n\n$t_{\\text{DCW}} = 40\\text{ns}$\n\nTiming diagram showing /CS, CLK, and IO\\_0...3 signals. The diagram illustrates the transition from input to output during dummy cycles. The CLK signal has a period of 1/frequency. The IO\\_0...3 signal shows a transition from a low state to a high state, followed by a series of dummy cycles (indicated by a double-headed arrow labeled 'Dummy cycles'). During these dummy cycles, the IOs switch from Input to Output (indicated by a blue arrow). The duration of a dummy cycle is t\\_DCW = 40ns.",
+    "new": "Time period = 1/frequency  \nTotal time period of dummy cycles = N  \nN x 1/frequency > t<sub>DCW</sub>\n\n/CS\n\nCLK\n\nIO<sub>0...3</sub>\n\nDummy cycles\n\nIOs switch from Input to Output\n\nt<sub>DCW</sub> = 40ns\n\nDescription written from the drawing: /CS goes low at the start and stays low. CLK then toggles continuously. IO<sub>0...3</sub> goes low with /CS, then shows four data cycles (crossing eye shapes), then stays at an idle mid level during the Dummy cycles interval, marked between two dotted vertical lines by a double-headed arrow spanning three CLK periods. A red double-headed arrow t<sub>DCW</sub> = 40ns starts at the beginning of the dummy interval and ends before its end. At the second dotted line a blue arrow labeled 'IOs switch from Input to Output' marks where IO<sub>0...3</sub> resumes with four further data cycles. The text above the diagram reads: Time period = 1/frequency; Total time period of dummy cycles = N; N x 1/frequency > t<sub>DCW</sub>.",
+    "evidence": "PDF p24 Figure 7-4: the label 'N x 1/frequency > tDCW' is printed with the letter x (pdftotext 'N x 1/frequency'); the repeated AI paragraph had the same timing errors as the alt text (tDCW called the duration of a dummy cycle). Labels kept as printed and the paragraph rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext"
+    ],
+    "severity": "medium"
   }
 ]
