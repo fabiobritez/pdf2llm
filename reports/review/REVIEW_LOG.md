@@ -917,3 +917,29 @@ Not changed / open:
 - Manufacturer errata kept as printed: Figure 30 note 'ONLY ONE OF FOUR CHANNELS SHOWN' (2-channel part); MFR_TEMP_1_GAIN 'Value = Y • 2^14' while the example uses 2^–14 (p56); graph labels 2972 F27 under Figure 26, 2972 F28 under Figure 27 and 2972 F45 under Figure 46; 'APERATURE'; 'MR_RETRY_COUNT' in the TOC; 'AUX_FAULTB' in the V_DDIO pin description; the EC header 'V_DD33 = V_DDIO, V_DD33, V_DD25, REFP and REFM pins floating'; '(READ_ VOUT)' in the V_EE equation; 'This will bring you great happiness.'; 'programing'.
 - Conventions kept from the conversion: Datalab heading levels, LaTeX for symbols in prose, '-5.0' with hyphen in the UT_FAULT_LIMIT default, comment cells spanning several rows written once (Tables 1, 2, 6), links as `<a href="#">`, running headers/footers omitted. The PDF itself mixes U+00B5 and U+03BC micro signs; each page keeps the character of its text layer.
 - Figure descriptions are written text (all drawings checked or rewritten); read values from the image/PDF. Figure 44 (thermal photograph) keeps its printed labels (Switcher 35.9, Inductor 31.5, Ts 29.8, 23.0-37.0 °C scale).
+
+#### second pass (2026-11-29, Codex)
+
+Independent second pass after the complete Claude review: **all 112 PDF pages reviewed in page order**, starting from the current full Markdown and the original PDF, with the Datalab base `979324c` from `bases.json`. Each page was rendered at 110 dpi and visually inspected, its text extracted with `pdftotext -layout` and PyMuPDF, and its word coordinates saved for comparison with its `{N-1}` Markdown section. The installed `pdftotext` wrapper accepts but ignores `-layout`; images and PyMuPDF coordinates supplied column placement. Higher-resolution crops resolved p8 enable-output notation (250 dpi), Figure 15 timing endpoints (230 dpi), Figure 28 (240 dpi), Eq3 on p99 (300 dpi), Figure 41 arrows (280 dpi) and the p110 package note (350 dpi). Per-page decisions for pages 1–112, summary claim references, checks and artifact hashes are in [ltc2972-second-pass.json](ltc2972-second-pass.json).
+
+Four confirmed fixes were appended to `fixes.json` (2 medium, 2 low):
+
+| Page | Correction | Fix id |
+|---|---|---|
+| 41 | Figure 15 alt and repeated description conflated the end of TOFF_DELAY with the later POWERGOOD transition. Each delay ends at the start of its V_OUT falling ramp; POWERGOOD falls later during that ramp. | `ltc2972-p41-second-pass-toff-delay-endpoints` |
+| 93 | Joined the On State Operation sentence across the left/right column break before V_DCn(NOM). | `ltc2972-p93-second-pass-column-paragraph` |
+| 99 | Joined the TRIM-pin configuration sentence across the column break before “set the DAC polarity bit”. Equations 1–11 match the PDF, including strict > in Eq3. | `ltc2972-p99-second-pass-column-paragraph` |
+| 102 | Figure 41 alt and repeated description called FAULTB and SHARE_CLK inputs. Both have arrows at both ends; WDI/RESETB is the input. | `ltc2972-p102-second-pass-fig41-bidirectional-pins` |
+
+The compact file was regenerated with `tools/llm_compact.py ltc2972` and checked byte for byte against the generator. All 15 summary bullets (9 features, 6 operation) were independently checked against the full Markdown and PDF. Three bullets were qualified: the DC CMRR and energy-error test conditions; optional deglitching specifically for output OV/UV responses; and automatic EEPROM fault logging only when enabled/unlocked on latch-off, excluding discharge faults. Exact edits and claim/page references are recorded in `summary_review` in the per-page record, with an entry in `reports/llm/summaries/CROSSCHECK.md`.
+
+Checks:
+
+- `replay_fixes.py`: all 20 Markdown files reproduced exactly, 2913 fixes, 0 differences.
+- `validate.py --all`: LTC2972 remains REVIEW, 99.0% word / 99.9% number coverage, 0 low-coverage text pages, geometry 154 OK / 1 mismatched / 3 unverifiable. The same four p8 findings were visually rechecked: dimensionless N_TS has no printed unit; V_IH has 0.7 • V_VDDIO under MIN; V_IL has 0.3 • V_VDDIO under MAX (the geometry heuristic assigns the expression's leftmost number to TYP). No transcription repair is warranted for these findings.
+- `check_struct_tables.py`: LTC2972 80 tables / 514 rows, 431 OK / 83 loose / 0 missing / 0 unpaired.
+- `check_llm_fidelity.py`: 20/20 pass; LTC2972 30 spec tables / 477 rows / 3475 cells, 0 failures, numeric source subset True.
+- `relocate_images.py --check ltc2972`: 88 images / 88 references, OK.
+- `unittest discover -s tools -p 'test_*.py'`: 64 tests, OK. `git diff --check`: clean.
+
+No new unresolved transcription doubt. Manufacturer inconsistencies remain literal, including differing ON_OFF_CONFIG defaults (p25/p36), the positive 2^14 versus negative example exponent on p56, p57 tau_INV naming, p68 MFR_FIRST_FAULT code 0xB6, anomalous decimal/hex/loop labels in the fault-log example, Figure 30's four-channel note, and p110's printed `M0-220`. Figure descriptions contain no inferred curve-value tables; numeric labels in drawings and the thermal photograph remain as printed. Commits were kept small and pushed to `origin main` without force.
