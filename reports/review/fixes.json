@@ -37337,5 +37337,89 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p90-fig22-fig23-descriptions-and-split-sentence",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 90,
+    "old": "All functionality is available when using this\n\n![Circuit: LTC2972* power supply regulator circuit schematic with input and output capacitors.](img/832a0ce332e784fe80289e9f00f56574_img.jpg)\n\nThe diagram shows a circuit schematic for the LTC2972\\* power supply regulator. The input voltage  $V_{PWR}$  is connected to the  $V_{PWR}$  pin. A  $0.1\\mu F$  capacitor is connected between  $V_{PWR}$  and ground. The  $V_{IN\\_SNS}$  pin is connected to the output line. The  $V_{DD33}$  pin is connected to a  $0.1\\mu F$  capacitor to ground. The  $V_{DD33}$  pin is also connected to a  $0.1\\mu F$  capacitor to ground. The  $V_{DD25}$  pin is connected to a  $0.1\\mu F$  capacitor to ground. The  $V_{DD25}$  pin is also connected to a  $0.1\\mu F$  capacitor to ground. The GND pin is connected to ground. The LTC2972\\* chip is labeled with pin numbers  $V_{PWR}$ ,  $V_{IN\\_SNS}$ ,  $V_{DD33}$ ,  $V_{DD33}$ ,  $V_{DD25}$ ,  $V_{DD25}$ , and GND. A note states: \"\\*SOME DETAILS OMITTED FOR CLARITY\".\n\n4.5V <  $V_{PWR}$  < 15V\n\n0.1 $\\mu F$\n\n0.1 $\\mu F$\n\n0.1 $\\mu F$\n\n$V_{PWR}$\n\n$V_{IN\\_SNS}$\n\n$V_{DD33}$\n\n$V_{DD33}$\n\nLTC2972\\*\n\n$V_{DD25}$\n\n$V_{DD25}$\n\nGND\n\n\\*SOME DETAILS OMITTED FOR CLARITY\n\n2972 F22\n\nCircuit: LTC2972\\* power supply regulator circuit schematic with input and output capacitors.\n\n**Figure 22. Powering LTC2972 Directly from an Intermediate Bus**\n\n![Circuit: Pinout and external power supply schematic for LTC2972*.](img/4aeaa51a3999fab21171224e238cb571_img.jpg)\n\nThe diagram shows the pinout of the LTC2972\\* integrated circuit. The pins are labeled V<sub>PWR</sub>, V<sub>DD33</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, and V<sub>DD25</sub>. An external 3.3V supply is connected to V<sub>PWR</sub>. Two 0.1 µF capacitors are connected to V<sub>DD33</sub>, each with its other terminal grounded. Two 0.1 µF capacitors are connected to V<sub>DD25</sub>, each with its other terminal grounded. The GND pin is connected to ground. A note on the right states: \"\\*SOME DETAILS OMITTED FOR CLARITY\". The part number 2972 F23 is at the bottom right.\n\nEXTERNAL 3.3V\n\nV<sub>PWR</sub>\n\n0.1 µF\n\nV<sub>DD33</sub>\n\nV<sub>DD33</sub>\n\nLTC2972\\*\n\n0.1 µF\n\nV<sub>DD25</sub>\n\nV<sub>DD25</sub>\n\nGND\n\n\\*SOME DETAILS OMITTED FOR CLARITY\n\n2972 F23\n\nCircuit: Pinout and external power supply schematic for LTC2972\\*.\n\n**Figure 23. Powering LTC2972 from External 3.3V Supply**\n\nalternate power method. The higher voltages needed for the  $V_{OUT\\_EN}$  pins and bias for the  $V_{SENSE}$  pins are charge pumped from  $V_{DD33}$ .\n\n",
+    "new": "All functionality is available when using this alternate power method. The higher voltages needed for the V<sub>OUT_EN</sub> pins and bias for the V<sub>SENSE</sub> pins are charge pumped from V<sub>DD33</sub>.\n\n![Figure 22 schematic (description written from the PDF drawing). The bus '4.5V < V_PWR < 15V' connects to V_PWR, which has a 0.1µF capacitor to ground, and also to V_IN_SNS. The two V_DD33 pins are tied together with a 0.1µF capacitor to ground, and the two V_DD25 pins are tied together with a 0.1µF capacitor to ground. GND to ground. Note: '*SOME DETAILS OMITTED FOR CLARITY'. Drawing label 2972 F22.](img/832a0ce332e784fe80289e9f00f56574_img.jpg)\n\nFigure 22 schematic (description written from the PDF drawing). The bus '4.5V < V\\_PWR < 15V' connects to V\\_PWR, which has a 0.1µF capacitor to ground, and also to V\\_IN\\_SNS. The two V\\_DD33 pins are tied together with a 0.1µF capacitor to ground, and the two V\\_DD25 pins are tied together with a 0.1µF capacitor to ground. GND to ground. Note: '\\*SOME DETAILS OMITTED FOR CLARITY'. Drawing label 2972 F22.\n\n4.5V < V<sub>PWR</sub> < 15V\n\n\\*SOME DETAILS OMITTED FOR CLARITY\n\n2972 F22\n\n**Figure 22. Powering LTC2972 Directly from an Intermediate Bus**\n\n![Figure 23 schematic (description written from the PDF drawing). EXTERNAL 3.3V connects to V_PWR and to the two V_DD33 pins, which are tied together with a 0.1µF capacitor to ground; the two V_DD25 pins are tied together with a 0.1µF capacitor to ground. GND to ground. Note: '*SOME DETAILS OMITTED FOR CLARITY'. Drawing label 2972 F23.](img/4aeaa51a3999fab21171224e238cb571_img.jpg)\n\nFigure 23 schematic (description written from the PDF drawing). EXTERNAL 3.3V connects to V\\_PWR and to the two V\\_DD33 pins, which are tied together with a 0.1µF capacitor to ground; the two V\\_DD25 pins are tied together with a 0.1µF capacitor to ground. GND to ground. Note: '\\*SOME DETAILS OMITTED FOR CLARITY'. Drawing label 2972 F23.\n\nEXTERNAL 3.3V\n\n\\*SOME DETAILS OMITTED FOR CLARITY\n\n2972 F23\n\n**Figure 23. Powering LTC2972 from External 3.3V Supply**\n\n",
+    "evidence": "PDF p90 (170 dpi crops): the sentence 'All functionality is available when using this alternate power method.' continues from the left to the right column; the conversion inserted Figures 22-23 in the middle of it. Figure 22 AI text said V_IN_SNS goes to 'the output line' and listed two capacitors each on V_DD33 and V_DD25 (one 0.1µF each, pins tied); Figure 23 AI text connected the external 3.3V to V_PWR only (it also feeds the tied V_DD33 pins). Sentence joined, figures moved after it with descriptions rewritten from the drawings; printed labels and captions kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p90-fig24-input-current-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 90,
+    "old": "![Circuit: LTC2972* sensor interface circuit diagram.](img/5991fee3b3434eb80d4f55a227b45ffe_img.jpg)\n\nThe diagram shows the LTC2972\\* sensor interface. A 4.5V < V<sub>IN\\_SNS</sub> < 15V input is connected to the V<sub>IN\\_SNS</sub> pin. A 0.1 µF capacitor (C<sub>IN</sub>) is connected to the V<sub>IN\\_SNS\\_CAP</sub> pin and ground. The LTC2972\\* block has a 350 Ω internal resistor. The I<sub>IN\\_SNSP</sub> pin is connected to a sense resistor (R<sub>SENSE</sub>) and the LOAD. The I<sub>IN\\_SNSM</sub> pin is connected to the LOAD. The GND pin is connected to ground. The LTC2972\\* block is labeled 2972 F24.\n\n\\*SOME DETAILS OMITTED FOR CLARITY\n\nCircuit: LTC2972\\* sensor interface circuit diagram.\n\n",
+    "new": "![Figure 24 schematic (description written from the PDF drawing). The supply '4.5V < V_IN_SNS < 15V' connects to the LTC2972* V_IN_SNS pin and to I_IN_SNSP; R_SENSE runs from the I_IN_SNSP node to the I_IN_SNSM node, which feeds the LOAD (LOAD to ground). Inside the LTC2972* a 350Ω resistor connects V_IN_SNS to V_IN_SNS_CAP, which has C_IN 0.1µF to ground. GND to ground. Drawing label 2972 F24.](img/5991fee3b3434eb80d4f55a227b45ffe_img.jpg)\n\nFigure 24 schematic (description written from the PDF drawing). The supply '4.5V < V\\_IN\\_SNS < 15V' connects to the LTC2972\\* V\\_IN\\_SNS pin and to I\\_IN\\_SNSP; R\\_SENSE runs from the I\\_IN\\_SNSP node to the I\\_IN\\_SNSM node, which feeds the LOAD (LOAD to ground). Inside the LTC2972\\* a 350Ω resistor connects V\\_IN\\_SNS to V\\_IN\\_SNS\\_CAP, which has C\\_IN 0.1µF to ground. GND to ground. Drawing label 2972 F24.\n\n\\*SOME DETAILS OMITTED FOR CLARITY\n\n",
+    "evidence": "PDF p90 Figure 24 (170 dpi crop): the AI text connected I_IN_SNSP to 'a sense resistor and the LOAD' and I_IN_SNSM 'to the LOAD' without the supply connection, and omitted the 350Ω V_IN_SNS to V_IN_SNS_CAP path. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p91-fig25-figure-curve-values-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 91,
+    "old": "![Line chart: TUE_IIN versus VIIN_SNS for high, medium, and low ranges.](img/7f228001c8c028ac077fb5def89326e8_img.jpg)\n\nA line graph showing the relationship between TUE\\_IIN ( $\\mu$ V) on the y-axis and VIIN\\_SNS (mV) on the x-axis. The x-axis ranges from 0 to 100 mV, and the y-axis ranges from 0 to 700  $\\mu$ V. Three linear series are plotted, each with a positive slope, representing different ranges:\n\n- HIGH RANGE**: Red line, starting at approximately (0, 100)  $\\mu$ V and ending at (100, 600)  $\\mu$ V.\n- MEDIUM RANGE**: Blue line, starting at approximately (0, 80)  $\\mu$ V and ending at (50, 330)  $\\mu$ V.\n- LOW RANGE**: Green line, starting at approximately (0, 60)  $\\mu$ V and ending at (20, 150)  $\\mu$ V.\n\nThe graph is titled 'HIGH RANGE', 'MEDIUM RANGE', and 'LOW RANGE' respectively.\n\n2979 F25\n\nLine chart: TUE\\_IIN versus VIIN\\_SNS for high, medium, and low ranges.\n\n",
+    "new": "![Figure 25 graph (description written from the PDF drawing; read values from the image/PDF). TUE_IIN (µV) from 0 to 700 versus V_IIN_SNS (mV) from 0 to 100; three rising straight lines labeled HIGH RANGE (longest, spanning the full axis), MEDIUM RANGE and LOW RANGE (shortest), the lower ranges lying slightly below the higher ones. Drawing label 2972 F25.](img/7f228001c8c028ac077fb5def89326e8_img.jpg)\n\nFigure 25 graph (description written from the PDF drawing; read values from the image/PDF). TUE\\_IIN (µV) from 0 to 700 versus V\\_IIN\\_SNS (mV) from 0 to 100; three rising straight lines labeled HIGH RANGE (longest, spanning the full axis), MEDIUM RANGE and LOW RANGE (shortest), the lower ranges lying slightly below the higher ones. Drawing label 2972 F25.\n\nHIGH RANGE\n\nMEDIUM RANGE\n\nLOW RANGE\n\n",
+    "evidence": "PDF p91 Figure 25 (160 dpi crops): the AI description gave start/end coordinates estimated from the lines and read the label 2972 F25 as '2979 F25'. Replaced by the printed axes and labels with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p91-fig25-caption-micro-sign",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 91,
+    "old": "**Figure 25. TUE\\_IIN vs READ\\_IIN Input Voltage in**  $\\mu$ V",
+    "new": "**Figure 25. TUE\\_IIN vs READ\\_IIN Input Voltage in µV**",
+    "evidence": "PDF p91 Figure 25 caption 'TUE_IIN vs READ_IIN Input Voltage in µV' is all bold with µ; the conversion closed the bold before a LaTeX '$\\mu$' fragment.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p91-fig26-figure-description-rewritten",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 91,
+    "old": "![Line chart: TUE_IN versus V_IIN_SNS for high, medium, and low ranges.](img/91e1f604527f292075a070e03c7b55f1_img.jpg)\n\nA line chart showing the relationship between TUE\\_IN (RELATIVE %) on a logarithmic y-axis (ranging from 0.5 to 10) and V\\_IIN\\_SNS (mV) on a logarithmic x-axis (ranging from 1 to 100). Three curves are plotted: a red curve for HIGH RANGE, a blue curve for MEDIUM RANGE, and a green curve for LOW RANGE. All curves show a decreasing trend as V\\_IIN\\_SNS increases. An arrow points to the red curve with the label 'MEDIUM RANGE'.\n\nTUE\\_IN (RELATIVE %)\n\nV\\_IIN\\_SNS (mV)\n\nHIGH RANGE\n\nMEDIUM RANGE\n\nLOW RANGE\n\n2070.593\n\nLine chart: TUE\\_IN versus V\\_IIN\\_SNS for high, medium, and low ranges.\n\n",
+    "new": "![Figure 26 graph (description written from the PDF drawing; read values from the image/PDF). TUE_IIN (RELATIVE %) on a log axis from 0.5 to 10 versus V_IIN_SNS (mV) on a log axis from 1 to 100; three falling curves labeled HIGH RANGE (highest and longest), MEDIUM RANGE (arrow) and LOW RANGE (lowest and shortest). Drawing label printed as 2972 F27.](img/91e1f604527f292075a070e03c7b55f1_img.jpg)\n\nFigure 26 graph (description written from the PDF drawing; read values from the image/PDF). TUE\\_IIN (RELATIVE %) on a log axis from 0.5 to 10 versus V\\_IIN\\_SNS (mV) on a log axis from 1 to 100; three falling curves labeled HIGH RANGE (highest and longest), MEDIUM RANGE (arrow) and LOW RANGE (lowest and shortest). Drawing label printed as 2972 F27.\n\nTUE\\_IIN (RELATIVE %)\n\nV<sub>IIN\\_SNS</sub> (mV)\n\nHIGH RANGE\n\nMEDIUM RANGE\n\nLOW RANGE\n\n",
+    "evidence": "PDF p91 Figure 26 (160 dpi crops): the AI description called the y axis 'TUE_IN', said the MEDIUM RANGE arrow points to the red (HIGH RANGE) curve and read the drawing label (printed '2972 F27') as '2070.593'. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p91-fig27-filter-schematic-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 91,
+    "old": "![Circuit: Circuit schematic for LTC2972* sensor interface with load and sense resistors.](img/bbddeb46a8bee133d49003273fcfc8dd_img.jpg)\n\nThe diagram shows a circuit schematic for the LTC2972\\* integrated circuit. The circuit includes a load connected to sense resistors R2 (100Ω) and R3 (10Ω), with a sense resistor RSENSE. The input voltage  $V_{IN\\_SNS}$  ranges from 4.5V to 15V. Capacitors C1 (1μF), C2 (1μF), and C3 (10μF) are connected to the input line. The LTC2972\\* block contains diodes D1, D2, D3, and D4, with input currents  $I_{IN\\_SNSP}$  and  $I_{IN\\_SNSM}$ . Capacitor  $C_{IN}$  (0.01μF) is connected to  $V_{IN\\_SNS\\_CAP}$  (350Ω) and GND.\n\n**Components and Values:**\n\n- $V_{IN\\_SNS}$ : 4.5V <  $V_{IN\\_SNS}$  < 15V\n- R3: 10Ω\n- R1: 100Ω\n- R2: 100Ω\n- RSENSE:\n- C3: 10μF\n- C2: 1μF\n- C1: 1μF\n- $V_{IN\\_SNS\\_CAP}$ : 350Ω\n- $C_{IN}$ : 0.01μF\n- LTC2972\\* (2972 F28): Diodes D1, D2, D3, D4\n\n**Connections:**\n\n- Load is connected to R2 and R3.\n- RSENSE is connected to the load and the input line.\n- Capacitors C1, C2, and C3 are connected to the input line.\n- The LTC2972\\* block is connected to the input line and GND.\n- Capacitor  $C_{IN}$  is connected to  $V_{IN\\_SNS\\_CAP}$  and GND.\n\nCircuit: Circuit schematic for LTC2972\\* sensor interface with load and sense resistors.\n\n",
+    "new": "![Figure 27 schematic (description written from the PDF drawing). The supply node '4.5V < V_IN_SNS < 15V' feeds: R3 10Ω to the LTC2972* V_IN_SNS pin (that node has C3 10µF to ground); R1 100Ω to I_IN_SNSP; and R_SENSE down to the LOAD (LOAD to ground). R2 100Ω connects the R_SENSE/LOAD node to I_IN_SNSM. C2 1µF connects the V_IN_SNS node to the I_IN_SNSP line and C1 1µF connects the V_IN_SNS node to the I_IN_SNSM line. Inside the LTC2972*: antiparallel diodes D1/D2 between V_IN_SNS and I_IN_SNSP, antiparallel diodes D3/D4 between V_IN_SNS and I_IN_SNSM, and a 350Ω resistor from V_IN_SNS to V_IN_SNS_CAP, which has C_IN 0.01µF to ground. GND to ground. Drawing label printed as 2972 F28.](img/bbddeb46a8bee133d49003273fcfc8dd_img.jpg)\n\nFigure 27 schematic (description written from the PDF drawing). The supply node '4.5V < V\\_IN\\_SNS < 15V' feeds: R3 10Ω to the LTC2972\\* V\\_IN\\_SNS pin (that node has C3 10µF to ground); R1 100Ω to I\\_IN\\_SNSP; and R\\_SENSE down to the LOAD (LOAD to ground). R2 100Ω connects the R\\_SENSE/LOAD node to I\\_IN\\_SNSM. C2 1µF connects the V\\_IN\\_SNS node to the I\\_IN\\_SNSP line and C1 1µF connects the V\\_IN\\_SNS node to the I\\_IN\\_SNSM line. Inside the LTC2972\\*: antiparallel diodes D1/D2 between V\\_IN\\_SNS and I\\_IN\\_SNSP, antiparallel diodes D3/D4 between V\\_IN\\_SNS and I\\_IN\\_SNSM, and a 350Ω resistor from V\\_IN\\_SNS to V\\_IN\\_SNS\\_CAP, which has C\\_IN 0.01µF to ground. GND to ground. Drawing label printed as 2972 F28.\n\n",
+    "evidence": "PDF p91 Figure 27 (160 dpi crop): the AI text said the load connects to R2 and R3, put the 350Ω on V_IN_SNS_CAP as a value, and did not give where C1/C2/C3, R1 and the diodes connect. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
