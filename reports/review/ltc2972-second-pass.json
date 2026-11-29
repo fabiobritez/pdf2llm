@@ -604,6 +604,38 @@
       "fix_ids": [
         "ltc2972-p99-second-pass-column-paragraph"
       ]
+    },
+    {
+      "page": 100,
+      "status": "reviewed",
+      "findings": "Sense-resistor/DCR/multiphase/IMON circuits and equations, negative-voltage sensing, and DC1613 power/ORing connections checked. Figure 41 description corrected: FAULTB/SHARE_CLK bidirectional, WDI/RESETB input (280 dpi arrow crop).",
+      "fix_ids": []
+    },
+    {
+      "page": 101,
+      "status": "reviewed",
+      "findings": "Sense-resistor/DCR/multiphase/IMON circuits and equations, negative-voltage sensing, and DC1613 power/ORing connections checked. Figure 41 description corrected: FAULTB/SHARE_CLK bidirectional, WDI/RESETB input (280 dpi arrow crop).",
+      "fix_ids": []
+    },
+    {
+      "page": 102,
+      "status": "reviewed",
+      "findings": "Sense-resistor/DCR/multiphase/IMON circuits and equations, negative-voltage sensing, and DC1613 power/ORing connections checked. Figure 41 description corrected: FAULTB/SHARE_CLK bidirectional, WDI/RESETB input (280 dpi arrow crop).",
+      "fix_ids": [
+        "ltc2972-p102-second-pass-fig41-bidirectional-pins"
+      ]
+    },
+    {
+      "page": 103,
+      "status": "reviewed",
+      "findings": "Sense-resistor/DCR/multiphase/IMON circuits and equations, negative-voltage sensing, and DC1613 power/ORing connections checked. Figure 41 description corrected: FAULTB/SHARE_CLK bidirectional, WDI/RESETB input (280 dpi arrow crop).",
+      "fix_ids": []
+    },
+    {
+      "page": 104,
+      "status": "reviewed",
+      "findings": "Sense-resistor/DCR/multiphase/IMON circuits and equations, negative-voltage sensing, and DC1613 power/ORing connections checked. Figure 41 description corrected: FAULTB/SHARE_CLK bidirectional, WDI/RESETB input (280 dpi arrow crop).",
+      "fix_ids": []
     }
   ]
 }

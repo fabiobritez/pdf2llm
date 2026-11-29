@@ -37939,5 +37939,19 @@
       "PyMuPDF-word-coordinates"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p102-second-pass-fig41-bidirectional-pins",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 102,
+    "old": "![Figure 41 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V_IBUS < 15V' feeds V_PWR and V_IN_SNS. REFP (1.23V TYP) has 0.1µF to REFM and is tied to V_SENSEP1; a 0.1µF capacitor connects V_SENSEP1 to V_SENSEM1, with the note '1µA AT 0.5V' on the V_SENSEM1 current. The divider R1 = 4.99k (from the REFP/V_SENSEP1 line) and R2 = 120k (to V_EE = –12V) has its midpoint on V_SENSEM1. SDA, SCL, ALERTB and CONTROL form the PMBus INTERFACE; WDI/RESETB, FAULTB and SHARE_CLK are inputs on the left; ASEL0 and ASEL1 are tied together; WP and GND to ground; PWRGD and WDI/RESETB on the right. Drawing label 2972 F41.](img/d3f0eb93239fde2cb96b2baf46d62d6c_img.jpg)\n\nFigure 41 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V\\_IBUS < 15V' feeds V\\_PWR and V\\_IN\\_SNS. REFP (1.23V TYP) has 0.1µF to REFM and is tied to V\\_SENSEP1; a 0.1µF capacitor connects V\\_SENSEP1 to V\\_SENSEM1, with the note '1µA AT 0.5V' on the V\\_SENSEM1 current. The divider R1 = 4.99k (from the REFP/V\\_SENSEP1 line) and R2 = 120k (to V\\_EE = –12V) has its midpoint on V\\_SENSEM1. SDA, SCL, ALERTB and CONTROL form the PMBus INTERFACE; WDI/RESETB, FAULTB and SHARE\\_CLK are inputs on the left; ASEL0 and ASEL1 are tied together; WP and GND to ground; PWRGD and WDI/RESETB on the right. Drawing label 2972 F41.\n",
+    "new": "![Figure 41 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V_IBUS < 15V' feeds V_PWR and V_IN_SNS. REFP (1.23V TYP) has 0.1µF to REFM and is tied to V_SENSEP1; a 0.1µF capacitor connects V_SENSEP1 to V_SENSEM1, with the note '1µA AT 0.5V' on the V_SENSEM1 current. The divider R1 = 4.99k (from the REFP/V_SENSEP1 line) and R2 = 120k (to V_EE = –12V) has its midpoint on V_SENSEM1. SDA, SCL, ALERTB and CONTROL form the PMBus INTERFACE; WDI/RESETB is an input on the left, while FAULTB and SHARE_CLK are bidirectional; ASEL0 and ASEL1 are tied together; WP and GND to ground; PWRGD and WDI/RESETB on the right. Drawing label 2972 F41.](img/d3f0eb93239fde2cb96b2baf46d62d6c_img.jpg)\n\nFigure 41 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V\\_IBUS < 15V' feeds V\\_PWR and V\\_IN\\_SNS. REFP (1.23V TYP) has 0.1µF to REFM and is tied to V\\_SENSEP1; a 0.1µF capacitor connects V\\_SENSEP1 to V\\_SENSEM1, with the note '1µA AT 0.5V' on the V\\_SENSEM1 current. The divider R1 = 4.99k (from the REFP/V\\_SENSEP1 line) and R2 = 120k (to V\\_EE = –12V) has its midpoint on V\\_SENSEM1. SDA, SCL, ALERTB and CONTROL form the PMBus INTERFACE; WDI/RESETB is an input on the left, while FAULTB and SHARE\\_CLK are bidirectional; ASEL0 and ASEL1 are tied together; WP and GND to ground; PWRGD and WDI/RESETB on the right. Drawing label 2972 F41.\n",
+    "evidence": "PDF p102 Figure 41, visually inspected at 280 dpi: WDI/RESETB left arrow points into LTC2972, but FAULTB and SHARE_CLK each have arrowheads at BOTH ends. The prior AI description incorrectly called all three inputs. Correct both alt text and repeated description to identify FAULTB/SHARE_CLK as bidirectional. Pin functions p16 also identify these as In/Out.",
+    "sources": [
+      "Codex-second-pass",
+      "pdf-render-visual",
+      "PyMuPDF-word-coordinates"
+    ],
+    "severity": "medium"
   }
 ]
