@@ -36945,5 +36945,103 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p57-delta-t-period",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 57,
+    "old": "$$\\Delta t = 4 \\cdot t_{\\text{CONV\\_SENSE}} \\text{ (One complete",
+    "new": "$$\\Delta t = 4 \\cdot t_{\\text{CONV\\_SENSE}}. \\text{ (One complete",
+    "evidence": "PDF p57 prints 'Δt = 4 • tCONV_SENSE. (One complete external temperature loop period)' with a period after t_CONV_SENSE (130 dpi crop); the conversion dropped it.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p58-sequencing-table-vout-enn-ton-delay",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 58,
+    "old": "command = ON to $V_{\\text{OUT\\_EN}}$ pin = ON.",
+    "new": "command = ON to V<sub>OUT_EN<i>n</i></sub> pin = ON.",
+    "evidence": "PDF p58 Sequencing Timing Limits table prints V with subscript OUT_EN followed by an oblique 'n' (PyMuPDF span font HelveticaLTStd-CondObl), i.e. V_OUT_ENn; the conversion dropped the channel index n.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p58-sequencing-table-vout-enn-ton-rise",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 58,
+    "old": "Time from when the $V_{\\text{OUT\\_EN}}$ pin goes high",
+    "new": "Time from when the V<sub>OUT_EN<i>n</i></sub> pin goes high",
+    "evidence": "PDF p58 Sequencing Timing Limits table prints V with subscript OUT_EN followed by an oblique 'n' (PyMuPDF span font HelveticaLTStd-CondObl), i.e. V_OUT_ENn; the conversion dropped the channel index n.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p58-sequencing-table-vout-enn-ton-max",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 58,
+    "old": "Maximum time from $V_{\\text{OUT\\_EN}}$ pin on assertion",
+    "new": "Maximum time from V<sub>OUT_EN<i>n</i></sub> pin on assertion",
+    "evidence": "PDF p58 Sequencing Timing Limits table prints V with subscript OUT_EN followed by an oblique 'n' (PyMuPDF span font HelveticaLTStd-CondObl), i.e. V_OUT_ENn; the conversion dropped the channel index n.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p58-sequencing-table-vout-enn-toff-delay",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 58,
+    "old": "command = OFF to $V_{\\text{OUT\\_EN}}$ pin = OFF.",
+    "new": "command = OFF to V<sub>OUT_EN<i>n</i></sub> pin = OFF.",
+    "evidence": "PDF p58 Sequencing Timing Limits table prints V with subscript OUT_EN followed by an oblique 'n' (PyMuPDF span font HelveticaLTStd-CondObl), i.e. V_OUT_ENn; the conversion dropped the channel index n.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p58-ton-toff-rounding-micro-sign",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 58,
+    "old": "TON\\_DELAY and TOFF\\_DELAY are internally limited to 13.1 seconds, and rounded to the nearest 10 $\\mu$ s when smaller than 655ms, or rounded to the nearest 200 $\\mu$ s when larger than 655ms. TON\\_RISE and TON\\_MAX\\_FAULT\\_LIMIT are internally limited to 655ms, and rounded to the nearest 10 $\\mu$ s. The read value of these commands always returns what was last written and does not reflect internal limiting.",
+    "new": "TON\\_DELAY and TOFF\\_DELAY are internally limited to 13.1 seconds, and rounded to the nearest 10µs when smaller than 655ms, or rounded to the nearest 200µs when larger than 655ms. TON\\_RISE and TON\\_MAX\\_FAULT\\_LIMIT are internally limited to 655ms, and rounded to the nearest 10µs. The read value of these commands always returns what was last written and does not reflect internal limiting.",
+    "evidence": "PDF p58 prints 'nearest 10µs' / '200µs' / '10µs'; the conversion wrote LaTeX '$\\mu$ s' fragments.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p59-restart-delay-micro-signs",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 59,
+    "old": "This command essentially sets the off time of a CONTROL pin initiated restart. If the CONTROL pin is toggled off for at least 10 $\\mu$ s then on, all dependent channels are disabled, held off for a time = Mfr\\_restart\\_delay, then sequenced back on. CONTROL pin transitions whose OFF time exceeds Mfr\\_restart\\_delay are not affected by this command. A value of all zeros disables this feature. This delay is counted using SHARE\\_CLK only.\n\nThis delay is internally limited to 13.1 seconds, and rounded to the nearest 200 $\\mu$ s.",
+    "new": "This command essentially sets the off time of a CONTROL pin initiated restart. If the CONTROL pin is toggled off for at least 10µs then on, all dependent channels are disabled, held off for a time = Mfr\\_restart\\_delay, then sequenced back on. CONTROL pin transitions whose OFF time exceeds Mfr\\_restart\\_delay are not affected by this command. A value of all zeros disables this feature. This delay is counted using SHARE\\_CLK only.\n\nThis delay is internally limited to 13.1 seconds, and rounded to the nearest 200µs.",
+    "evidence": "PDF p59 MFR_RESTART_DELAY prints 'at least 10µs' and 'nearest 200µs'; LaTeX '$\\mu$ s' fragments in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
