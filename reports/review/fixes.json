@@ -37421,5 +37421,103 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p93-fig28-on-sequence-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 93,
+    "old": "![Technical illustration: Timing diagram of VOUT response to VOUT_OV_FAULT_LIMIT and VOUT_COMMAND.](img/114902bbeea56bda01b64b43fad41920_img.jpg)\n\nThe diagram illustrates the timing of VOUT (output voltage) in response to VOUT\\_OV\\_FAULT\\_LIMIT and VOUT\\_COMMAND. The VOUT signal starts at a low level, remains at that level during TON\\_DELAY, then rises during TON\\_RISE to VDC(NOM), and finally steps up to VOUT\\_COMMAND. The VOUT\\_OV\\_FAULT\\_LIMIT is a dashed line at VDC(NOM), and the VOUT\\_UV\\_FAULT\\_LIMIT is a solid line at VOUT\\_COMMAND. The TON\\_MAX\\_FAULT\\_LIMIT is indicated at the end of the TON\\_RISE phase.\n\n**Signals and Labels:**\n\n- VCONTROL: A high-level signal that remains constant.\n- VOUT\\_EN: A low-level signal that steps high at the start of TON\\_DELAY.\n- VOUT\\_OV\\_FAULT\\_LIMIT: A dashed horizontal line representing the over-voltage fault limit.\n- VOUT\\_COMMAND: A solid horizontal line representing the command voltage.\n- VOUT: The output voltage signal, which starts low, rises to VDC(NOM), and then steps up to VOUT\\_COMMAND.\n- VDC(NOM): The nominal DC voltage level.\n- VOUT\\_UV\\_FAULT\\_LIMIT: A solid horizontal line representing the under-voltage fault limit.\n- TON\\_DELAY: The delay time before the output voltage starts to rise.\n- TON\\_RISE: The time it takes for the output voltage to rise from 0 to VDC(NOM).\n- TON\\_MAX\\_FAULT\\_LIMIT: The maximum fault time limit, which is the sum of TON\\_DELAY and TON\\_RISE.\n\n**Footnote:** 2972 F28\n\nTechnical illustration: Timing diagram of VOUT response to VOUT\\_OV\\_FAULT\\_LIMIT and VOUT\\_COMMAND.\n\n",
+    "new": "![Figure 28 timing diagram (description written from the PDF drawing). V_CONTROL goes high; TON_DELAY runs from that edge to the rising edge of V_OUT_EN. V_OUT then ramps up from zero, flattens briefly at V_DC(NOM) at the end of TON_RISE (TON_RISE runs from the V_OUT_EN edge), and then rises to V_OUT_COMMAND. A gray band spans from zero up to the dashed VOUT_OV_FAULT_LIMIT line; after TON_MAX_FAULT_LIMIT (measured from the V_OUT_EN edge) the band ends at the dashed VOUT_UV_FAULT_LIMIT line below V_OUT_COMMAND. Drawing label 2972 F28.](img/114902bbeea56bda01b64b43fad41920_img.jpg)\n\nFigure 28 timing diagram (description written from the PDF drawing). V\\_CONTROL goes high; TON\\_DELAY runs from that edge to the rising edge of V\\_OUT\\_EN. V\\_OUT then ramps up from zero, flattens briefly at V\\_DC(NOM) at the end of TON\\_RISE (TON\\_RISE runs from the V\\_OUT\\_EN edge), and then rises to V\\_OUT\\_COMMAND. A gray band spans from zero up to the dashed VOUT\\_OV\\_FAULT\\_LIMIT line; after TON\\_MAX\\_FAULT\\_LIMIT (measured from the V\\_OUT\\_EN edge) the band ends at the dashed VOUT\\_UV\\_FAULT\\_LIMIT line below V\\_OUT\\_COMMAND. Drawing label 2972 F28.\n\n",
+    "evidence": "PDF p93 Figure 28 (250 dpi crop): the AI text said V_OUT 'remains low during TON_DELAY then rises to VDC(NOM)', put VOUT_OV_FAULT_LIMIT 'at VDC(NOM)' and VOUT_UV_FAULT_LIMIT 'at VOUT_COMMAND', said V_CONTROL 'remains constant' and V_OUT_EN steps high at the start of TON_DELAY, and that TON_MAX_FAULT_LIMIT is the sum of TON_DELAY and TON_RISE. Rewritten from the drawing (V_OUT_EN rises at the end of TON_DELAY; TON_RISE and TON_MAX_FAULT_LIMIT both start at that edge; OV limit above, UV limit below V_OUT_COMMAND).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p94-fig29-restart-timing-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 94,
+    "old": "![Timing diagram showing VCONTROL and VOUT_ENO signals. VCONTROL has a pulse during the CONTROL PIN BOUNCE. VOUT_ENO is high during TOFF DELAY0, then goes low during MFR RESTART DELAY and TON DELAY0. The diagram is labeled 2972 F29.](img/50d533fa0795f3e7780db917b3f5e496_img.jpg)\n\nThe diagram illustrates the timing relationship between the  $V_{CONTROL}$  and  $V_{OUT\\_ENO}$  signals. The  $V_{CONTROL}$  signal is shown as a square wave with a high level during the **CONTROL PIN BOUNCE** period. The  $V_{OUT\\_ENO}$  signal is shown as a square wave that is high during the **TOFF DELAY0** period, then transitions to a low level during the **MFR RESTART DELAY** and **TON DELAY0** periods. The diagram is labeled 2972 F29.\n\n**Labels and Timers:**\n\n- CONTROL PIN BOUNCE**: The duration of the high pulse in  $V_{CONTROL}$ .\n- TOFF DELAY0**: The duration of the high level in  $V_{OUT\\_ENO}$  before it transitions to low.\n- MFR RESTART DELAY**: The duration of the low level in  $V_{OUT\\_ENO}$  following the transition from high.\n- TON DELAY0**: The duration of the low level in  $V_{OUT\\_ENO}$ .\n\n**Signal Names:**\n\n- $V_{CONTROL}$\n- $V_{OUT\\_ENO}$\n\n**Reference:** 2972 F29\n\nTiming diagram showing VCONTROL and VOUT\\_ENO signals. VCONTROL has a pulse during the CONTROL PIN BOUNCE. VOUT\\_ENO is high during TOFF DELAY0, then goes low during MFR RESTART DELAY and TON DELAY0. The diagram is labeled 2972 F29.\n\n",
+    "new": "![Figure 29 timing diagram (description written from the PDF drawing). V_CONTROL starts high and bounces: it goes low, high, low, high and low again ('CONTROL PIN BOUNCE', from the first falling edge to the start of the last low pulse), then returns high and stays high (break marks indicate elapsed time). V_OUT_EN0 goes low TOFF_DELAY0 after the first falling edge of V_CONTROL. MFR_RESTART_DELAY runs from the start of the last low pulse of V_CONTROL; TON_DELAY0 follows it, and at its end V_OUT_EN0 goes high again. Drawing label 2972 F29.](img/50d533fa0795f3e7780db917b3f5e496_img.jpg)\n\nFigure 29 timing diagram (description written from the PDF drawing). V\\_CONTROL starts high and bounces: it goes low, high, low, high and low again ('CONTROL PIN BOUNCE', from the first falling edge to the start of the last low pulse), then returns high and stays high (break marks indicate elapsed time). V\\_OUT\\_EN0 goes low TOFF\\_DELAY0 after the first falling edge of V\\_CONTROL. MFR\\_RESTART\\_DELAY runs from the start of the last low pulse of V\\_CONTROL; TON\\_DELAY0 follows it, and at its end V\\_OUT\\_EN0 goes high again. Drawing label 2972 F29.\n\n",
+    "evidence": "PDF p94 Figure 29 (260 dpi crop): the AI text wrote V_OUT_ENO (letter O), described V_CONTROL as one high pulse during the bounce (it is a series of low pulses) and said V_OUT_EN0 is high during TOFF_DELAY0 and low during TON_DELAY0 without the edges. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p94-ton-delays-lowercase-s",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 94,
+    "old": "according to their respective TON\\_DELAYS.",
+    "new": "according to their respective TON\\_DELAYs.",
+    "evidence": "PDF p94 Automatic Restart prints 'their respective TON_DELAYs.' with a lowercase plural s (PyMuPDF text); the conversion capitalized it.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p95-auxfaultb-paragraph-join",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 95,
+    "old": "assert low in response to VOUT\\_OV\n\nor VOUT\\_UV fault conditions.",
+    "new": "assert low in response to VOUT\\_OV or VOUT\\_UV fault conditions.",
+    "evidence": "PDF p95 'Configuring the AUXFAULTB Output': '... assert low in response to VOUT_OV or VOUT_UV fault conditions.' is one sentence continuing into the next column; the conversion split the paragraph at the column break.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p95-faultbn-italic-not-subscript",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 95,
+    "old": "- The MFR\\_FAULTB<sub>*n*</sub>\\_PROPAGATE command acts like a programmable switch that allows faulted\\_off conditions from a particular channel (PAGE) to propagate to either FAULTB output. The MFR\\_FAULTB<sub>*n*</sub>\\_RESPONSE command controls similar switches on the inputs to each channel that allow any channel to shut down in response to any combination of the FAULTB pins. Channels responding to a FAULTB pin pulling low will attempt a new start sequence when the FAULTB pin in question is released by the faulted channel.",
+    "new": "- The MFR\\_FAULTB*n*\\_PROPAGATE command acts like a programmable switch that allows faulted\\_off conditions from a particular channel (PAGE) to propagate to either FAULTB output. The MFR\\_FAULTB*n*\\_RESPONSE command controls similar switches on the inputs to each channel that allow any channel to shut down in response to any combination of the FAULTB pins. Channels responding to a FAULTB pin pulling low will attempt a new start sequence when the FAULTB pin in question is released by the faulted channel.",
+    "evidence": "PDF p95 prints MFR_FAULTBn_PROPAGATE / MFR_FAULTBn_RESPONSE with a full-size oblique n on the baseline (PyMuPDF span HelveticaLTStd-CondObl, same size and origin as the text); the conversion made it a subscript.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p96-fig30-crowbar-schematic-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 96,
+    "old": "![Circuit: Circuit schematic of an LTC2972+ DC/DC converter with sense and load connections.](img/487c58c79e44e6cf98b6368b6667b9c6_img.jpg)\n\nThe diagram illustrates a circuit schematic for an LTC2972+ DC/DC converter. The converter is powered by  $V_{IN}$  and  $V_{OUT}$ . It features a sense circuit with an LTC4210-1 timer, a diode  $Q1$  (SI4894BDY), and a battery  $BAT54$ . The LTC2972+ has pins for  $I_{IN\\_SNSM}$ ,  $I_{IN\\_SNSP}$ ,  $V_{IN\\_SNS}$ ,  $V_{PWR}$ ,  $V_{DAC0}$ ,  $V_{SENSEP0}$ ,  $V_{SENSEMO}$ ,  $V_{OUT\\_ENO}$ ,  $AUXFAULTB$ ,  $V_{DD33}$ ,  $V_{DD33}$ ,  $V_{DD25}$ , and  $V_{DD25}$ . A load is connected to  $V_{FB}$ ,  $V_{SENSEMO}$ , and  $V_{OUT\\_ENO}$ . A DC/DC converter is shown with  $V_{FB}$ ,  $SGND$ ,  $RUN/SS$ , and  $GND$  pins. The schematic includes various resistors, capacitors, and a diode  $S4010DS3$ . A note at the bottom right states: \"\\*SOME DETAILS OMITTED FOR CLARITY ONLY ONE OF FOUR CHANNELS SHOWN\".\n\n$R_{SENSE}$  0.007 $\\Omega$   \n $Q1$  SI4894BDY  \n $4.5V < V_{IBUS} < 15V$   \n $C_{BYPASS}$   \n $V_{IN}$   \n $I_{IN\\_SNSM}$   $I_{IN\\_SNSP}$   \n $V_{IN\\_SNS}$   \n $V_{OUT}$   \n $V_{PWR}$   \n $V_{DAC0}$   \n $V_{SENSEP0}$   \nDC/DC CONVERTER  \n $V_{FB}$   \nLOAD  \n $V_{SENSEMO}$   \n $V_{OUT\\_ENO}$   \nSGND  \nRUN/SS  \nGND  \n $0.01\\mu F$   \nREFP  \nREFM  \nGND  \n $AUXFAULTB$   \n $V_{DD33}$   $V_{DD33}$   $V_{DD25}$   $V_{DD25}$   \n\\*SOME DETAILS OMITTED FOR CLARITY ONLY ONE OF FOUR CHANNELS SHOWN  \n $0.1\\mu F$   $0.1\\mu F$\n\nComponents and values shown in the schematic:\n\n- LTC4210-1:  $V_{CC}$ ,  $GATE$  (100 $\\Omega$ ),  $ON$ ,  $TIMER$  (68 $\\Omega$ ),  $GND$  (0.01 $\\mu F$ )\n- $R_{SENSE}$ : 0.007 $\\Omega$\n- $Q1$ : SI4894BDY\n- $BAT54$\n- $MMBT2907$ : 10k, 1k (1/4W), 10k\n- $S4010DS3$\n- $C_{BYPASS}$\n- $C_{DD33}$ : 0.1 $\\mu F$\n- $C_{DD25}$ : 0.1 $\\mu F$\n- $R_{GATE}$ : 100 $\\Omega$\n- $R_{GATE}$ : 68 $\\Omega$\n- $R_{GATE}$ : 10k\n- $R_{GATE}$ : 1k (1/4W)\n- $R_{GATE}$ : 10k\n- $R_{GATE}$ : 4.99k\n- $R_{GATE}$ : 24.3k\n- $R_{GATE}$ : 10k\n\nThe schematic shows a complex interconnection of components, including a sense circuit, a battery, and a DC/DC converter, all tied to the LTC2972+ converter.\n\nCircuit: Circuit schematic of an LTC2972+ DC/DC converter with sense and load connections.\n\n",
+    "new": "![Figure 30 schematic (description written from the PDF drawing). The intermediate bus '4.5V < V_IBUS < 15V' passes through R_SENSE 0.007Ω and the MOSFET Q1 Si4894BDY to V_IN of the DC/DC CONVERTER (C_BYPASS to ground). An LTC4210-1 hot-swap controller senses R_SENSE (V_CC and SENSE pins), drives the Q1 gate through 100Ω (68Ω in series with 0.01µF from GATE to ground), has TIMER with 0.22µF to ground, and its ON pin sits on a 24.3k/10k divider from the bus. The LTC2972* I_IN_SNSM and I_IN_SNSP pins connect across R_SENSE; V_IN_SNS and V_PWR connect to the bus ahead of R_SENSE (V_PWR with 0.1µF to ground). V_DAC0 drives the converter V_FB node through the feedback resistor network; V_SENSEP0/V_SENSEM0 connect across the LOAD on V_OUT; V_OUT_EN0 drives RUN/SS; SGND and GND to ground. REFP-REFM have a 0.01µF capacitor; V_DD33 pins and V_DD25 pins each have 0.1µF to ground; GND to ground. AUXFAULTB connects through a BAT54 Schottky diode to the LTC4210-1 ON node (pulling ON low turns Q1 off) and through 4.99k to the base of an MMBT2907 PNP (emitter on the V_PWR line, 10k and 0.01µF from base to emitter) whose collector drives, through 1k 1/4W with 10k to ground, the gate of the S4010DS3 SCR from the bus to ground (crowbar). Note on the drawing: '*SOME DETAILS OMITTED FOR CLARITY ONLY ONE OF FOUR CHANNELS SHOWN' (as printed). Drawing label 2972 F30.](img/487c58c79e44e6cf98b6368b6667b9c6_img.jpg)\n\nFigure 30 schematic (description written from the PDF drawing). The intermediate bus '4.5V < V\\_IBUS < 15V' passes through R\\_SENSE 0.007Ω and the MOSFET Q1 Si4894BDY to V\\_IN of the DC/DC CONVERTER (C\\_BYPASS to ground). An LTC4210-1 hot-swap controller senses R\\_SENSE (V\\_CC and SENSE pins), drives the Q1 gate through 100Ω (68Ω in series with 0.01µF from GATE to ground), has TIMER with 0.22µF to ground, and its ON pin sits on a 24.3k/10k divider from the bus. The LTC2972\\* I\\_IN\\_SNSM and I\\_IN\\_SNSP pins connect across R\\_SENSE; V\\_IN\\_SNS and V\\_PWR connect to the bus (V\\_PWR with 0.1µF to ground). V\\_DAC0 drives the converter V\\_FB node through the feedback resistor network; V\\_SENSEP0/V\\_SENSEM0 connect across the LOAD on V\\_OUT; V\\_OUT\\_EN0 drives RUN/SS; SGND and GND to ground. REFP-REFM have a 0.01µF capacitor; V\\_DD33 pins and V\\_DD25 pins each have 0.1µF to ground; GND to ground. AUXFAULTB connects through a BAT54 Schottky diode to the LTC4210-1 ON node (pulling ON low turns Q1 off) and through 4.99k to the base of an MMBT2907 PNP (emitter on the V_PWR line, 10k and 0.01µF from base to emitter) whose collector drives, through 1k 1/4W with 10k to ground, the gate of the S4010DS3 SCR from the bus to ground (crowbar). Note on the drawing: '\\*SOME DETAILS OMITTED FOR CLARITY ONLY ONE OF FOUR CHANNELS SHOWN' (as printed). Drawing label 2972 F30.\n\n",
+    "evidence": "PDF p96 Figure 30 (140 dpi page render): the AI text called Q1 a diode and BAT54 a battery, invented 'R_GATE' values for all resistors, wrote 'LTC2972+', V_SENSEMO/V_OUT_ENO (letter O) and listed 0.01µF as a GND value. Rewritten from the drawing; the printed note 'ONLY ONE OF FOUR CHANNELS SHOWN' is kept as printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p96-fig31-fault-management-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 96,
+    "old": "![Schematic: Fault response and propagation logic diagram for two event processors.](img/61d000f6a2a1ff2f0da0b51fb732fafb_img.jpg)\n\nThe diagram illustrates the fault response and propagation logic for two event processors. On the left, two event processors, 'CHANNEL 0 EVENT PROCESSOR PAGE = 0' and 'CHANNEL 1 EVENT PROCESSOR PAGE = 1', receive inputs from 'MFR\\_FAULTB0\\_RESPONSE, PAGE = 0' and 'MFR\\_FAULTB1\\_RESPONSE, PAGE = 0' (via switches) and 'MFR\\_FAULTB0\\_RESPONSE, PAGE = 1' and 'MFR\\_FAULTB1\\_RESPONSE, PAGE = 1' (via switches). Each processor outputs 'FAULTED\\_OFF' and 'MFR\\_FAULTB0\\_PROPAGATE\\_CHAN0' and 'MFR\\_FAULTB1\\_PROPAGATE\\_CHAN0' (via switches) to a 4-input AND gate. The outputs of the AND gate and the 'FAULTED\\_OFF' lines from both processors feed into two 4-input OR gates. The first OR gate's output controls the 'FAULTB0' line (via an inverter and a transistor to ground). The second OR gate's output controls the 'FAULTB1' line (via an inverter and a transistor to ground).\n\nMFR\\_FAULTB0\\_RESPONSE, PAGE = 0  \nMFR\\_FAULTB1\\_RESPONSE, PAGE = 0  \nMFR\\_FAULTB0\\_RESPONSE, PAGE = 1  \nMFR\\_FAULTB1\\_RESPONSE, PAGE = 1\n\nCHANNEL 0 EVENT PROCESSOR PAGE = 0  \nFAULTED\\_OFF  \nMFR\\_FAULTB0\\_PROPAGATE\\_CHAN0  \nMFR\\_FAULTB1\\_PROPAGATE\\_CHAN0\n\nCHANNEL 1 EVENT PROCESSOR PAGE = 1  \nFAULTED\\_OFF  \nMFR\\_FAULTB0\\_PROPAGATE\\_CHAN1  \nMFR\\_FAULTB1\\_PROPAGATE\\_CHAN1\n\nFAULTB0  \nFAULTB1\n\n2972 F31\n\nSchematic: Fault response and propagation logic diagram for two event processors.\n\n",
+    "new": "![Figure 31 block diagram (description written from the PDF drawing). CHANNEL 0 EVENT PROCESSOR PAGE = 0 and CHANNEL 1 EVENT PROCESSOR PAGE = 1 each receive the FAULTB0 and FAULTB1 pin states (fed back through input buffers from the pins) through switches labeled MFR_FAULTB0_RESPONSE, PAGE = 0 / MFR_FAULTB1_RESPONSE, PAGE = 0 (channel 0) and MFR_FAULTB0_RESPONSE, PAGE = 1 / MFR_FAULTB1_RESPONSE, PAGE = 1 (channel 1). Each processor's FAULTED_OFF output passes through switches MFR_FAULTB0_PROPAGATE_CHANn and MFR_FAULTB1_PROPAGATE_CHANn to the OR gate of the FAULTB0 or FAULTB1 output; each OR gate drives an open-drain transistor pulling the FAULTB0 or FAULTB1 pin low. Drawing label 2972 F31.](img/61d000f6a2a1ff2f0da0b51fb732fafb_img.jpg)\n\nFigure 31 block diagram (description written from the PDF drawing). CHANNEL 0 EVENT PROCESSOR PAGE = 0 and CHANNEL 1 EVENT PROCESSOR PAGE = 1 each receive the FAULTB0 and FAULTB1 pin states (fed back through input buffers from the pins) through switches labeled MFR\\_FAULTB0\\_RESPONSE, PAGE = 0 / MFR\\_FAULTB1\\_RESPONSE, PAGE = 0 (channel 0) and MFR\\_FAULTB0\\_RESPONSE, PAGE = 1 / MFR\\_FAULTB1\\_RESPONSE, PAGE = 1 (channel 1). Each processor's FAULTED\\_OFF output passes through switches MFR\\_FAULTB0\\_PROPAGATE\\_CHANn and MFR\\_FAULTB1\\_PROPAGATE\\_CHANn to the OR gate of the FAULTB0 or FAULTB1 output; each OR gate drives an open-drain transistor pulling the FAULTB0 or FAULTB1 pin low. Drawing label 2972 F31.\n\nMFR\\_FAULTB0\\_RESPONSE, PAGE = 0  \nMFR\\_FAULTB1\\_RESPONSE, PAGE = 0  \nMFR\\_FAULTB0\\_RESPONSE, PAGE = 1  \nMFR\\_FAULTB1\\_RESPONSE, PAGE = 1\n\nCHANNEL 0 EVENT PROCESSOR PAGE = 0  \nFAULTED\\_OFF  \nMFR\\_FAULTB0\\_PROPAGATE\\_CHAN0  \nMFR\\_FAULTB1\\_PROPAGATE\\_CHAN0\n\nCHANNEL 1 EVENT PROCESSOR PAGE = 1  \nFAULTED\\_OFF  \nMFR\\_FAULTB0\\_PROPAGATE\\_CHAN1  \nMFR\\_FAULTB1\\_PROPAGATE\\_CHAN1\n\nFAULTB0  \nFAULTB1\n\n2972 F31\n\n",
+    "evidence": "PDF p96 Figure 31 (140 dpi render): the AI description was truncated mid-sentence and did not describe the switch/OR-gate/open-drain structure. Description rewritten from the drawing; the printed label lists kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
