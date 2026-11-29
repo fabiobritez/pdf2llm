@@ -660,6 +660,30 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. DCR thermal calibration equations 1.1-1.6, printed Figure 44 temperatures, GUI screenshot description, bypass/layout prose and stencil/unused-input drawings checked; no estimated plot/screenshot value tables added.",
       "fix_ids": []
+    },
+    {
+      "page": 109,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Complete design checklist, recommended solder-pad geometry and package dimensions/orientation/pin counts/notes, revision history/disclaimer, Figure 48 pin/component connections and related-part table checked. p110 note-1 crop at 350 dpi confirms printed M0-220; retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 110,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Complete design checklist, recommended solder-pad geometry and package dimensions/orientation/pin counts/notes, revision history/disclaimer, Figure 48 pin/component connections and related-part table checked. p110 note-1 crop at 350 dpi confirms printed M0-220; retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 111,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Complete design checklist, recommended solder-pad geometry and package dimensions/orientation/pin counts/notes, revision history/disclaimer, Figure 48 pin/component connections and related-part table checked. p110 note-1 crop at 350 dpi confirms printed M0-220; retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 112,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Complete design checklist, recommended solder-pad geometry and package dimensions/orientation/pin counts/notes, revision history/disclaimer, Figure 48 pin/component connections and related-part table checked. p110 note-1 crop at 350 dpi confirms printed M0-220; retained.",
+      "fix_ids": []
     }
   ]
 }
