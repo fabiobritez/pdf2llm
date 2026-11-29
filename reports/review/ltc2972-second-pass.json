@@ -70,6 +70,54 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. EC values, MIN/TYP/MAX/units, full-temperature dots, conditions, notes 1-13 and PMBus timing labels checked; p8 enable-output crop inspected at 250 dpi. Manufacturer header wording retained.",
       "fix_ids": []
+    },
+    {
+      "page": 12,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. All G01-G34 plot titles, printed axes/conditions/labels and qualitative descriptions inspected; no inferred curve-value tables remain. Clipped final G22 tick retained as described.",
+      "fix_ids": []
+    },
+    {
+      "page": 13,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. All G01-G34 plot titles, printed axes/conditions/labels and qualitative descriptions inspected; no inferred curve-value tables remain. Clipped final G22 tick retained as described.",
+      "fix_ids": []
+    },
+    {
+      "page": 14,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. All G01-G34 plot titles, printed axes/conditions/labels and qualitative descriptions inspected; no inferred curve-value tables remain. Clipped final G22 tick retained as described.",
+      "fix_ids": []
+    },
+    {
+      "page": 15,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. All G01-G34 plot titles, printed axes/conditions/labels and qualitative descriptions inspected; no inferred curve-value tables remain. Clipped final G22 tick retained as described.",
+      "fix_ids": []
+    },
+    {
+      "page": 16,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Pin-function table rows and footnote, block-diagram connectivity/pin numbers and operation bullets compared with PDF.",
+      "fix_ids": []
+    },
+    {
+      "page": 17,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Pin-function table rows and footnote, block-diagram connectivity/pin numbers and operation bullets compared with PDF.",
+      "fix_ids": []
+    },
+    {
+      "page": 18,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Pin-function table rows and footnote, block-diagram connectivity/pin numbers and operation bullets compared with PDF.",
+      "fix_ids": []
+    },
+    {
+      "page": 19,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Pin-function table rows and footnote, block-diagram connectivity/pin numbers and operation bullets compared with PDF.",
+      "fix_ids": []
     }
   ]
 }
