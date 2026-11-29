@@ -276,6 +276,42 @@
       "status": "reviewed",
       "findings": "Configuration fields, tracking equations/conditions and Figures 15-18 checked. Figure 15 AI descriptions corrected to distinguish TOFF_DELAY endpoints from subsequent POWERGOOD falls; other content matches.",
       "fix_ids": []
+    },
+    {
+      "page": 46,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM unlock/erase/read/write sequences, busy behavior, input-voltage commands, energy byte order/ranges and input-current calibration equations/limits checked.",
+      "fix_ids": []
+    },
+    {
+      "page": 47,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM unlock/erase/read/write sequences, busy behavior, input-voltage commands, energy byte order/ranges and input-current calibration equations/limits checked.",
+      "fix_ids": []
+    },
+    {
+      "page": 48,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM unlock/erase/read/write sequences, busy behavior, input-voltage commands, energy byte order/ranges and input-current calibration equations/limits checked.",
+      "fix_ids": []
+    },
+    {
+      "page": 49,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM unlock/erase/read/write sequences, busy behavior, input-voltage commands, energy byte order/ranges and input-current calibration equations/limits checked.",
+      "fix_ids": []
+    },
+    {
+      "page": 50,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM unlock/erase/read/write sequences, busy behavior, input-voltage commands, energy byte order/ranges and input-current calibration equations/limits checked.",
+      "fix_ids": []
+    },
+    {
+      "page": 51,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM unlock/erase/read/write sequences, busy behavior, input-voltage commands, energy byte order/ranges and input-current calibration equations/limits checked.",
+      "fix_ids": []
     }
   ]
 }
