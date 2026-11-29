@@ -312,6 +312,42 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. EEPROM unlock/erase/read/write sequences, busy behavior, input-voltage commands, energy byte order/ranges and input-current calibration equations/limits checked.",
       "fix_ids": []
+    },
+    {
+      "page": 52,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Output-voltage/current and external-temperature commands, DAC fields and calibration/thermal equations checked. Printed p56 positive 2^14 versus negative example exponent and p57 tau_INV naming inconsistency retained; Figure 19 parallel RC verified.",
+      "fix_ids": []
+    },
+    {
+      "page": 53,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Output-voltage/current and external-temperature commands, DAC fields and calibration/thermal equations checked. Printed p56 positive 2^14 versus negative example exponent and p57 tau_INV naming inconsistency retained; Figure 19 parallel RC verified.",
+      "fix_ids": []
+    },
+    {
+      "page": 54,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Output-voltage/current and external-temperature commands, DAC fields and calibration/thermal equations checked. Printed p56 positive 2^14 versus negative example exponent and p57 tau_INV naming inconsistency retained; Figure 19 parallel RC verified.",
+      "fix_ids": []
+    },
+    {
+      "page": 55,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Output-voltage/current and external-temperature commands, DAC fields and calibration/thermal equations checked. Printed p56 positive 2^14 versus negative example exponent and p57 tau_INV naming inconsistency retained; Figure 19 parallel RC verified.",
+      "fix_ids": []
+    },
+    {
+      "page": 56,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Output-voltage/current and external-temperature commands, DAC fields and calibration/thermal equations checked. Printed p56 positive 2^14 versus negative example exponent and p57 tau_INV naming inconsistency retained; Figure 19 parallel RC verified.",
+      "fix_ids": []
+    },
+    {
+      "page": 57,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Output-voltage/current and external-temperature commands, DAC fields and calibration/thermal equations checked. Printed p56 positive 2^14 versus negative example exponent and p57 tau_INV naming inconsistency retained; Figure 19 parallel RC verified.",
+      "fix_ids": []
     }
   ]
 }
