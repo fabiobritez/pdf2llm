@@ -384,6 +384,42 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. Timing limits/rounding, restart and SHARE_CLK behavior, PG block diagram (comparator polarity, barred VOUT_EN, 3-bit delays and 2-bit operation), PG/PWRGD fields, watchdog limits and response summary checked. Printed p61 b14 overvoltage wording and p63 retry default/reference retained.",
       "fix_ids": []
+    },
+    {
+      "page": 64,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Response/retry/delay bit ranges and choices, shared external fault behavior/propagation, CLEAR_FAULTS and STATUS_BYTE/WORD mapping checked. Printed MR_RETRY_COUNT heading and p68 MFR_FIRST_FAULT code 0xB6 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 65,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Response/retry/delay bit ranges and choices, shared external fault behavior/propagation, CLEAR_FAULTS and STATUS_BYTE/WORD mapping checked. Printed MR_RETRY_COUNT heading and p68 MFR_FIRST_FAULT code 0xB6 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 66,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Response/retry/delay bit ranges and choices, shared external fault behavior/propagation, CLEAR_FAULTS and STATUS_BYTE/WORD mapping checked. Printed MR_RETRY_COUNT heading and p68 MFR_FIRST_FAULT code 0xB6 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 67,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Response/retry/delay bit ranges and choices, shared external fault behavior/propagation, CLEAR_FAULTS and STATUS_BYTE/WORD mapping checked. Printed MR_RETRY_COUNT heading and p68 MFR_FIRST_FAULT code 0xB6 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 68,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Response/retry/delay bit ranges and choices, shared external fault behavior/propagation, CLEAR_FAULTS and STATUS_BYTE/WORD mapping checked. Printed MR_RETRY_COUNT heading and p68 MFR_FIRST_FAULT code 0xB6 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 69,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Response/retry/delay bit ranges and choices, shared external fault behavior/propagation, CLEAR_FAULTS and STATUS_BYTE/WORD mapping checked. Printed MR_RETRY_COUNT heading and p68 MFR_FIRST_FAULT code 0xB6 retained.",
+      "fix_ids": []
     }
   ]
 }
