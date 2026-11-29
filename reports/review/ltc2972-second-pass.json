@@ -492,6 +492,42 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. Telemetry reset exponents/hex words, Table 5 granularity and saturation, raw sense-voltage formula, Figure 21 buffer direction/size, fault-log state/locking and Table 6 bytes 0-254 checked. Printed 300ms seconds and Position_last-170 retained.",
       "fix_ids": []
+    },
+    {
+      "page": 82,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Table 7 positions 0-35 and complete fault-log example preamble/cyclical/reserved bytes 0-254 compared by page and column. Printed anomalies (p84 58/40 and 59/41, absent decimal 132, Read_in and Status_temperature2 labels) retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 83,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Table 7 positions 0-35 and complete fault-log example preamble/cyclical/reserved bytes 0-254 compared by page and column. Printed anomalies (p84 58/40 and 59/41, absent decimal 132, Read_in and Status_temperature2 labels) retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 84,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Table 7 positions 0-35 and complete fault-log example preamble/cyclical/reserved bytes 0-254 compared by page and column. Printed anomalies (p84 58/40 and 59/41, absent decimal 132, Read_in and Status_temperature2 labels) retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 85,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Table 7 positions 0-35 and complete fault-log example preamble/cyclical/reserved bytes 0-254 compared by page and column. Printed anomalies (p84 58/40 and 59/41, absent decimal 132, Read_in and Status_temperature2 labels) retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 86,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Table 7 positions 0-35 and complete fault-log example preamble/cyclical/reserved bytes 0-254 compared by page and column. Printed anomalies (p84 58/40 and 59/41, absent decimal 132, Read_in and Status_temperature2 labels) retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 87,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Table 7 positions 0-35 and complete fault-log example preamble/cyclical/reserved bytes 0-254 compared by page and column. Printed anomalies (p84 58/40 and 59/41, absent decimal 132, Read_in and Status_temperature2 labels) retained.",
+      "fix_ids": []
     }
   ]
 }
