@@ -35461,5 +35461,313 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p1-title-part-number",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 1,
+    "old": "\n\n# 2-Channel PMBus Power System Manager",
+    "new": "\n\n# LTC2972\n\n# 2-Channel PMBus Power System Manager",
+    "evidence": "PDF p1 prints the part number LTC2972 as the title above the subtitle (as kept for ltc2975); the conversion dropped it.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p1-typical-application-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 1,
+    "old": "![Circuit: LTC2972 power management IC circuit schematic with DC/DC converters.](img/7cea8cfa9ce0cdc9fe5f3f27384ed943_img.jpg)\n\nThe diagram shows a circuit schematic centered on the LTC2972 power management IC. The IC has a control pin connected to a 4.5V  $\\leq V_{IBUS} \\leq 15V$  supply. It has a fault pin connected to a DC/DC converter's RUN pin. The V<sub>IN</sub> and V<sub>OUT</sub> of the left DC/DC converter are connected to the LTC2972's V<sub>IN\\_SNS</sub> and V<sub>PWR</sub> pins, respectively. The right DC/DC converter's V<sub>IN</sub> and V<sub>OUT</sub> are connected to the LTC2972's I<sub>IN\\_SNSM</sub> and I<sub>IN\\_SNSM</sub> pins. The LTC2972's SCL and SDA pins are connected to a PMBus interface. The V<sub>DD33</sub> pin is connected to a 100nF capacitor to ground. The V<sub>DDIO</sub> pin is connected to ground. The LTC2972's V<sub>DAC0</sub>, V<sub>OUT\\_EN0</sub>, PG0, and T<sub>SENSE0</sub> pins are connected to the left DC/DC converter's V<sub>FB</sub>, R<sub>10</sub>, R<sub>30</sub>, and R<sub>20</sub>. The LTC2972's V<sub>DAC1</sub>, V<sub>OUT\\_EN1</sub>, PG1, and T<sub>SENSE1</sub> pins are connected to the right DC/DC converter's V<sub>FB</sub>, R<sub>10</sub>, R<sub>30</sub>, and R<sub>20</sub>. A note at the bottom left states: \"NOTE: SOME DETAILS OMITTED FOR CLARITY\". A note at the bottom right states: \"\\*LTC2972 MAY ALSO BE POWERED DIRECTLY FROM AN EXTERNAL 3.3V SUPPLY\".\n\n**Components and Labels:**\n\n- IBC:** IN, OUT\n- DC/DC CONVERTER (Left):** V<sub>IN</sub>, V<sub>OUT</sub>, RUN, V<sub>FB</sub>\n- DC/DC CONVERTER (Right):** V<sub>IN</sub>, V<sub>OUT</sub>, V<sub>FB</sub>, RUN\n- LTC2972:** CONTROL, FAULT, PWRGD, V<sub>IN\\_SNS</sub>, V<sub>PWR</sub>, I<sub>IN\\_SNSM</sub>, I<sub>IN\\_SNSM</sub>, ALERTB, SCL, SDA, V<sub>DD33</sub>, V<sub>DDIO</sub>, I<sub>SENSEP0</sub>, I<sub>SENSEM0</sub>, V<sub>SENSEP0</sub>, V<sub>SENSEM0</sub>, V<sub>DAC0</sub>, V<sub>OUT\\_EN0</sub>, PG0, T<sub>SENSE0</sub>, I<sub>SENSEP1</sub>, I<sub>SENSEM1</sub>, V<sub>SENSEP1</sub>, V<sub>SENSEM1</sub>, V<sub>DAC1</sub>, V<sub>OUT\\_EN1</sub>, PG1, T<sub>SENSE1</sub>\n- PMBus INTERFACE:** SCL, SDA\n- Resistors:** R<sub>10</sub>, R<sub>30</sub>, R<sub>20</sub>\n- Capacitors:** 100nF\n- Diodes:** D<sub>1</sub>, D<sub>2</sub>\n\n**Notes:**\n\n- NOTE: SOME DETAILS OMITTED FOR CLARITY\n- \\*LTC2972 MAY ALSO BE POWERED DIRECTLY FROM AN EXTERNAL 3.3V SUPPLY\n\nCircuit: LTC2972 power management IC circuit schematic with DC/DC converters.\n\n**Closed-Loop Servo Error vs Temperature**\n\n",
+    "new": "![Typical application schematic (description written from the PDF drawing). DC_IN feeds an IBC (IN, OUT) whose OUT is the intermediate bus, labeled 4.5V ≤ V_IBUS ≤ 15V. V_IN_SNS and V_PWR* connect to the bus; the bus then runs through a sense resistor whose two ends connect to I_IN_SNSP and I_IN_SNSM, and from the I_IN_SNSM side to V_IN of both DC/DC CONVERTERs (left and right). Each converter V_OUT goes through R_SNS to its LOAD; I_SENSEP0/I_SENSEM0 (I_SENSEP1/I_SENSEM1) connect across R_SNS and V_SENSEP0/V_SENSEM0 (V_SENSEP1/V_SENSEM1) across the LOAD, whose other side is grounded. The converter V_FB node sits between R20 (from the output) and R10 (to ground), and V_DAC0 (V_DAC1) drives that node through R30. V_OUT_EN0 (V_OUT_EN1) drives the converter RUN pin. T_SENSE0 and T_SENSE1 each connect to a diode-connected PNP transistor returned to the LTC2972 ground at the bottom. PG0 and PG1 are outputs. ALERTB (output), SCL (input) and SDA (bidirectional) form the PMBus INTERFACE; CONTROL (input), FAULT (bidirectional) and PWRGD (output) are brought out on the left. V_DD33* and V_DDIO are tied together with a capacitor to ground (no value printed). Notes on the drawing: 'NOTE: SOME DETAILS OMITTED FOR CLARITY' and '*LTC2972 MAY ALSO BE POWERED DIRECTLY FROM AN EXTERNAL 3.3V SUPPLY'.](img/7cea8cfa9ce0cdc9fe5f3f27384ed943_img.jpg)\n\nTypical application schematic (description written from the PDF drawing). DC\\_IN feeds an IBC (IN, OUT) whose OUT is the intermediate bus, labeled 4.5V ≤ V\\_IBUS ≤ 15V. V\\_IN\\_SNS and V\\_PWR\\* connect to the bus; the bus then runs through a sense resistor whose two ends connect to I\\_IN\\_SNSP and I\\_IN\\_SNSM, and from the I\\_IN\\_SNSM side to V\\_IN of both DC/DC CONVERTERs (left and right). Each converter V\\_OUT goes through R\\_SNS to its LOAD; I\\_SENSEP0/I\\_SENSEM0 (I\\_SENSEP1/I\\_SENSEM1) connect across R\\_SNS and V\\_SENSEP0/V\\_SENSEM0 (V\\_SENSEP1/V\\_SENSEM1) across the LOAD, whose other side is grounded. The converter V\\_FB node sits between R20 (from the output) and R10 (to ground), and V\\_DAC0 (V\\_DAC1) drives that node through R30. V\\_OUT\\_EN0 (V\\_OUT\\_EN1) drives the converter RUN pin. T\\_SENSE0 and T\\_SENSE1 each connect to a diode-connected PNP transistor returned to the LTC2972 ground at the bottom. PG0 and PG1 are outputs. ALERTB (output), SCL (input) and SDA (bidirectional) form the PMBus INTERFACE; CONTROL (input), FAULT (bidirectional) and PWRGD (output) are brought out on the left. V\\_DD33\\* and V\\_DDIO are tied together with a capacitor to ground (no value printed). Notes on the drawing: 'NOTE: SOME DETAILS OMITTED FOR CLARITY' and '\\*LTC2972 MAY ALSO BE POWERED DIRECTLY FROM AN EXTERNAL 3.3V SUPPLY'.\n\n2972 TA01a\n\n**Closed-Loop Servo Error vs Temperature**\n\n",
+    "evidence": "PDF p1 Typical Application drawing (260 dpi crop): the AI text connected CONTROL to the bus, FAULT to RUN, the converters' V_OUT to V_PWR, V_OUT_EN/PG/T_SENSE to R10/R30/R20, invented a 100nF capacitor, D1/D2 diodes and a duplicated I_IN_SNSM, and said V_DDIO goes to ground. Rewritten from the drawing (V_OUT_EN drives RUN, V_DAC through R30 to V_FB, T_SENSE to diode-connected PNPs, V_DD33/V_DDIO tied with an unvalued capacitor); drawing label 2972 TA01a added.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p1-servo-error-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 1,
+    "old": "![Line chart: Error percentage of reading versus temperature for 80 parts soldered down.](img/4a4646a696af04e604f014c503b5730a_img.jpg)\n\n80 PARTS SOLDERED DOWN  \nV<sub>IN</sub> = 1.0V\n\nThe graph shows the error percentage of reading on the y-axis (ranging from -0.25 to 0.25) versus temperature in degrees Celsius on the x-axis (ranging from -50 to 100). Multiple colored lines represent individual parts, all showing a peak in error around 25 to 30 degrees Celsius. The error generally increases as temperature rises above 50 degrees Celsius.\n\n| Temperature (°C) | Error (% of Reading) (Range) |\n|------------------|------------------------------|\n| -50              | -0.09 to -0.03               |\n| -25              | -0.08 to -0.02               |\n| 0                | -0.05 to 0.00                |\n| 25               | -0.05 to 0.01                |\n| 50               | -0.06 to 0.00                |\n| 75               | -0.06 to 0.00                |\n| 100              | -0.03 to 0.01                |\n\nLine chart: Error percentage of reading versus temperature for 80 parts soldered down.\n\n",
+    "new": "![Closed-Loop Servo Error vs Temperature graph (description written from the PDF drawing; read values from the image/PDF). ERROR (% OF READING) from –0.25 to 0.25 versus TEMPERATURE (°C) from –50 to 100; a dense band of overlapping colored curves, one per part, labeled 80 PARTS SOLDERED DOWN, V_IN = 1.0V.](img/4a4646a696af04e604f014c503b5730a_img.jpg)\n\n80 PARTS SOLDERED DOWN  \nV<sub>IN</sub> = 1.0V\n\nClosed-Loop Servo Error vs Temperature graph (description written from the PDF drawing; read values from the image/PDF). ERROR (% OF READING) from –0.25 to 0.25 versus TEMPERATURE (°C) from –50 to 100; a dense band of overlapping colored curves, one per part, labeled 80 PARTS SOLDERED DOWN, V\\_IN = 1.0V.\n\n",
+    "evidence": "PDF p1 Closed-Loop Servo Error vs Temperature: the AI description added a table of error ranges estimated from the 80 curves and claimed a peak at 25-30°C; removed and replaced by the printed axes, labels and a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p4-pinout-rewritten-from-drawing",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 4,
+    "old": "![Top view diagram of a 44-lead plastic QFN package. The package is a square with a 7mm by 6mm footprint. Pin 45 is in the center and is labeled GND. Pins are numbered 1-44. Pin 45 is GND. Pin labels include VIN_SNS_CAP, GND, DNC, VIN_SNS, VPWR, VDD33, VDD33, VDD25, VDD25, TSENSE0, TSENSE1, PWRGD, ISENSEP1, VSENSE0, VSENSE0, ISENSEP0, REFM, REFP, ASEL1, ASELO, VDDIO, CONTROL1, CONTROL0, SHARE_CLK, PG0, PG1, WD/RESETB, FAULTB0, FAULTB1, WP, SDA, SCL, ALERTB. Pin 45 is GND.](img/476d6fb9044a040636d52619c7c43b1a_img.jpg)\n\nTOP VIEW\n\nPin Labels:  $I_{IN\\_SNSM}$ ,  $I_{IN\\_SNSP}$ , AUXFAULTTB,  $V_{OUT\\_EN0}$ ,  $V_{OUT\\_EN1}$ ,  $V_{DAC1}$ ,  $V_{DAC0}$ ,  $V_{SENSEM1}$ ,  $V_{SENSEP1}$ ,  $I_{SENSEM1}$\n\nPin Numbers: 44, 43, 42, 41, 40, 39, 38, 37, 36, 35, 34, 33, 32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22\n\nPin Labels:  $V_{IN\\_SNS\\_CAP}$ , GND, DNC,  $V_{IN\\_SNS}$ ,  $V_{PWR}$ ,  $V_{DD33}$ ,  $V_{DD33}$ ,  $V_{DD25}$ ,  $V_{DD25}$ ,  $T_{SENSE0}$ ,  $T_{SENSE1}$ , PWRGD,  $I_{SENSEP1}$ ,  $V_{SENSE0}$ ,  $V_{SENSEP0}$ ,  $I_{SENSEP0}$ , REFM, REFP, ASEL1, ASELO,  $V_{DDIO}$ , CONTROL1, CONTROL0, SHARE\\_CLK, PG0, PG1, WD/RESETB, FAULTB0, FAULTB1, WP, SDA, SCL, ALERTB\n\n45 GND\n\nUJF PACKAGE  \n44-LEAD (6mm × 7mm) PLASTIC QFN\n\n$T_{JMAX} = 125^{\\circ}C$ ,  $\\theta_{JCtop} = 13.57^{\\circ}C/W$ ,  $\\theta_{JCbottom} = 2.82^{\\circ}C/W$   \nEXPOSED PAD (PIN 45) IS GND, MUST BE SOLDERED TO PCB\n\nTop view diagram of a 44-lead plastic QFN package. The package is a square with a 7mm by 6mm footprint. Pin 45 is in the center and is labeled GND. Pins are numbered 1-44. Pin 45 is GND. Pin labels include VIN\\_SNS\\_CAP, GND, DNC, VIN\\_SNS, VPWR, VDD33, VDD33, VDD25, VDD25, TSENSE0, TSENSE1, PWRGD, ISENSEP1, VSENSE0, VSENSE0, ISENSEP0, REFM, REFP, ASEL1, ASELO, VDDIO, CONTROL1, CONTROL0, SHARE\\_CLK, PG0, PG1, WD/RESETB, FAULTB0, FAULTB1, WP, SDA, SCL, ALERTB. Pin 45 is GND.\n\n",
+    "new": "![Pin Configuration diagram (pin names written from the PDF drawing). UJF PACKAGE, 44-LEAD (6mm × 7mm) PLASTIC QFN, TOP VIEW: pins 1-12 down the left side, 13-22 along the bottom (left to right), 23-34 up the right side, 35-44 along the top (right to left), exposed pad 45 GND in the center. Pins: 1 V_IN_SNS_CAP; 2 GND; 3 DNC; 4 V_IN_SNS; 5 V_PWR; 6 V_DD33; 7 V_DD33; 8 V_DD25; 9 V_DD25; 10 T_SENSE0; 11 T_SENSE1; 12 PWRGD; 13 SHARE_CLK; 14 PG0; 15 PG1; 16 WDI/RESETB; 17 FAULTB0; 18 FAULTB1; 19 WP; 20 SDA; 21 SCL; 22 ALERTB; 23 CONTROL0; 24 CONTROL1; 25 V_DDIO; 26 ASEL0; 27 ASEL1; 28 REFP; 29 REFM; 30 I_SENSEP0; 31 I_SENSEM0; 32 V_SENSEP0; 33 V_SENSEM0; 34 I_SENSEP1; 35 I_SENSEM1; 36 V_SENSEP1; 37 V_SENSEM1; 38 V_DAC0; 39 V_DAC1; 40 V_OUT_EN1; 41 V_OUT_EN0; 42 AUXFAULTB; 43 I_IN_SNSP; 44 I_IN_SNSM; 45 (exposed pad) GND.](img/476d6fb9044a040636d52619c7c43b1a_img.jpg)\n\nPin Configuration diagram (pin names written from the PDF drawing). UJF PACKAGE, 44-LEAD (6mm × 7mm) PLASTIC QFN, TOP VIEW: pins 1-12 down the left side, 13-22 along the bottom (left to right), 23-34 up the right side, 35-44 along the top (right to left), exposed pad 45 GND in the center. Pins: 1 V\\_IN\\_SNS\\_CAP; 2 GND; 3 DNC; 4 V\\_IN\\_SNS; 5 V\\_PWR; 6 V\\_DD33; 7 V\\_DD33; 8 V\\_DD25; 9 V\\_DD25; 10 T\\_SENSE0; 11 T\\_SENSE1; 12 PWRGD; 13 SHARE\\_CLK; 14 PG0; 15 PG1; 16 WDI/RESETB; 17 FAULTB0; 18 FAULTB1; 19 WP; 20 SDA; 21 SCL; 22 ALERTB; 23 CONTROL0; 24 CONTROL1; 25 V\\_DDIO; 26 ASEL0; 27 ASEL1; 28 REFP; 29 REFM; 30 I\\_SENSEP0; 31 I\\_SENSEM0; 32 V\\_SENSEP0; 33 V\\_SENSEM0; 34 I\\_SENSEP1; 35 I\\_SENSEM1; 36 V\\_SENSEP1; 37 V\\_SENSEM1; 38 V\\_DAC0; 39 V\\_DAC1; 40 V\\_OUT\\_EN1; 41 V\\_OUT\\_EN0; 42 AUXFAULTB; 43 I\\_IN\\_SNSP; 44 I\\_IN\\_SNSM; 45 (exposed pad) GND.\n\n**UJF PACKAGE**  \n44-LEAD (6mm × 7mm) PLASTIC QFN  \nT<sub>JMAX</sub> = 125°C, θ<sub>JCtop</sub> = 13.57°C/W, θ<sub>JCbottom</sub> = 2.82°C/W  \nEXPOSED PAD (PIN 45) IS GND, MUST BE SOLDERED TO PCB\n\n",
+    "evidence": "PDF p4 Pin Configuration (220 dpi crop, PyMuPDF words): the AI alt text and the 'Pin Labels'/'Pin Numbers' lists had no pin-number mapping, misspelled AUXFAULTTB, ASELO, VSENSE0 (x2), WD/RESETB, listed only 10 top labels and dropped ISENSEM0/VSENSEM0/VSENSEP1 etc. Rewritten pin by pin from the drawing (1-44 + exposed pad 45 GND); package caption lines kept as printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "high"
+  },
+  {
+    "id": "ltc2972-p5-ec-header-markup",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 5,
+    "old": "## **ELECTRICAL CHARACTERISTICS** **The** ● **denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T**<sub>**J**</sub> = **25°C. V**<sub>**PWR**</sub> = **V**<sub>**IN\\_SNS**</sub> = **12V, V**<sub>**DD33**</sub> = **V**<sub>**DDIO**</sub>, **V**<sub>**DD33**</sub>, **V**<sub>**DD25**</sub>, **REFP and REFM pins floating, unless otherwise indicated. C**<sub>**VDD33**</sub> = **100nF, C**<sub>**VDD25**</sub> = **100nF, C**<sub>**VIN\\_SNS\\_CAP**</sub> = **10nF and C**<sub>**REF**</sub> = **100nF. (Note 2)**\n",
+    "new": "## ELECTRICAL CHARACTERISTICS\n\nThe ● denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T<sub>J</sub> = 25°C. V<sub>PWR</sub> = V<sub>IN\\_SNS</sub> = 12V, V<sub>DD33</sub> = V<sub>DDIO</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, REFP and REFM pins floating, unless otherwise indicated. C<sub>VDD33</sub> = 100nF, C<sub>VDD25</sub> = 100nF, C<sub>VIN\\_SNS\\_CAP</sub> = 10nF and C<sub>REF</sub> = 100nF. (Note 2)\n",
+    "evidence": "PDF p5 Electrical Characteristics heading: the conversion merged the heading and the conditions paragraph into one '##' line with bold fragments split around subscripts; heading and paragraph separated, text unchanged (all words match the PDF).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p5-current-sense-resolution-abs-bars",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 5,
+    "old": "| Current Sense Resolution with IOUT_CAL_GAIN = 1Ω | 0mV ≤  V<sub>IN_ADC</sub>  < 16mV (Note 5)                                                                                                       |   |       | 15.625 |       | µA/LSB       |\n|                                   |                                                  | 16mV ≤  V<sub>IN_ADC</sub>  < 32mV                                                                                                               |   |       | 31.25  |       | µA/LSB       |\n|                                   |                                                  | 32mV ≤  V<sub>IN_ADC</sub>  < 63.9mV                                                                                                             |   |       | 62.5   |       | µA/LSB       |\n|                                   |                                                  | 63.9mV ≤  V<sub>IN_ADC</sub>  < 127.9mV                                                                                                          |   |       | 125    |       | µA/LSB       |\n|                                   |                                                  | 127.9mV ≤  V<sub>IN_ADC</sub>                                                                                                                    |   |       | 250    |       | µA/LSB       |\n",
+    "new": "| Current Sense Resolution with IOUT_CAL_GAIN = 1Ω | 0mV ≤ \\|V<sub>IN_ADC</sub>\\| < 16mV (Note 5)                                                                                                       |   |       | 15.625 |       | µA/LSB       |\n|                                   |                                                  | 16mV ≤ \\|V<sub>IN_ADC</sub>\\| < 32mV                                                                                                               |   |       | 31.25  |       | µA/LSB       |\n|                                   |                                                  | 32mV ≤ \\|V<sub>IN_ADC</sub>\\| < 63.9mV                                                                                                             |   |       | 62.5   |       | µA/LSB       |\n|                                   |                                                  | 63.9mV ≤ \\|V<sub>IN_ADC</sub>\\| < 127.9mV                                                                                                          |   |       | 125    |       | µA/LSB       |\n|                                   |                                                  | 127.9mV ≤ \\|V<sub>IN_ADC</sub>\\|                                                                                                                   |   |       | 250    |       | µA/LSB       |\n",
+    "evidence": "PDF p5 Current Sense Resolution conditions print '0mV ≤ |VIN_ADC| < 16mV' etc. with absolute-value bars (PyMuPDF '|VIN_ADC|'); the conversion dropped the bars (pipe characters), leaving double spaces. Restored as escaped pipes in the five rows.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p6-ec-header-markup",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 6,
+    "old": "## **ELECTRICAL CHARACTERISTICS**\n\nThe ● **denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T**<sub>**J**</sub> = **25°C. V**<sub>**PWR**</sub> = **V**<sub>**IN\\_SNS**</sub> = **12V, V**<sub>**DD33**</sub> = **V**<sub>**DDIO**</sub>, **V**<sub>**DD33**</sub>, **V**<sub>**DD25**</sub>, **REFP and REFM pins floating, unless otherwise indicated. C**<sub>**VDD33**</sub> = **100nF, C**<sub>**VDD25**</sub> = **100nF, C**<sub>**VIN\\_SNS\\_CAP**</sub> = **10nF and C**<sub>**REF**</sub> = **100nF. (Note 2)**\n",
+    "new": "## ELECTRICAL CHARACTERISTICS\n\nThe ● denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T<sub>J</sub> = 25°C. V<sub>PWR</sub> = V<sub>IN\\_SNS</sub> = 12V, V<sub>DD33</sub> = V<sub>DDIO</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, REFP and REFM pins floating, unless otherwise indicated. C<sub>VDD33</sub> = 100nF, C<sub>VDD25</sub> = 100nF, C<sub>VIN\\_SNS\\_CAP</sub> = 10nF and C<sub>REF</sub> = 100nF. (Note 2)\n",
+    "evidence": "PDF p6 Electrical Characteristics (continued) heading: bold fragments split around subscripts; heading and conditions paragraph normalized, text unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p6-tue-curr-sns-abs-bars",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 6,
+    "old": "| TUE_ADC_<br>CURR_SNS   | Total Unadjusted Error (Note 3) | Current Sense Inputs 20mV ≤  V<sub>IN_ADC</sub>  ≤ 170mV<br>Mfr_config_imon_sel = 0                                                                     | ● |     |      | ±0.3  | % of Reading |\n|                        |                                 | Current Sense Inputs  V<sub>IN_ADC</sub>  ≤ 20mV<br>Mfr_config_imon_sel = 0                                                                             | ● |     |      | ±60   | µV           |\n|                        |                                 | Current Sense Inputs V<sub>IN_ADC</sub> ≥ 1V<br>Mfr_config_imon_sel = 1                                                                                 | ● |     |      | ±0.25 | % of Reading |\n|                        |                                 | Current Sense Inputs 0 ≤ V<sub>IN_ADC</sub> ≤ 1V<br>Mfr_config_imon_sel = 1                                                                             | ● |     |      | ±2.5  | mV           |\n",
+    "new": "| TUE_ADC_<br>CURR_SNS   | Total Unadjusted Error (Note 3) | Current Sense Inputs 20mV ≤ \\|V<sub>IN_ADC</sub>\\| ≤ 170mV<br>Mfr_config_imon_sel = 0                                                                     | ● |     |      | ±0.3  | % of Reading |\n|                        |                                 | Current Sense Inputs \\|V<sub>IN_ADC</sub>\\| ≤ 20mV<br>Mfr_config_imon_sel = 0                                                                             | ● |     |      | ±60   | µV           |\n|                        |                                 | Current Sense Inputs V<sub>IN_ADC</sub> ≥ 1V<br>Mfr_config_imon_sel = 1                                                                                 | ● |     |      | ±0.25 | % of Reading |\n|                        |                                 | Current Sense Inputs 0 ≤ V<sub>IN_ADC</sub> ≤ 1V<br>Mfr_config_imon_sel = 1                                                                             | ● |     |      | ±2.5  | mV           |\n",
+    "evidence": "PDF p6 TUE_ADC_CURR_SNS conditions print '20mV ≤ |VIN_ADC| ≤ 170mV' and '|VIN_ADC| ≤ 20mV' with absolute-value bars; the conversion dropped them.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p6-isense-diff-current-abs-bars-170mV",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 6,
+    "old": "Inputs,  V<sub>IN_DIFF</sub>  = 170mV",
+    "new": "Inputs, \\|V<sub>IN_DIFF</sub>\\| = 170mV",
+    "evidence": "PDF p6 I_IN_ISENSE Differential Input Current condition prints '|VIN_DIFF| = 170mV' with absolute-value bars; the conversion dropped them.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p6-isense-diff-current-abs-bars-60V",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 6,
+    "old": "Inputs,  V<sub>IN_DIFF</sub>  = 6.0V",
+    "new": "Inputs, \\|V<sub>IN_DIFF</sub>\\| = 6.0V",
+    "evidence": "PDF p6 I_IN_ISENSE Differential Input Current condition prints '|VIN_DIFF| = 6.0V' with absolute-value bars; the conversion dropped them.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p6-sense-input-current-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 6,
+    "old": "\n### **Sense Input Current Characteristics (Note 7)**\n\n|                       |                            |                                                                                                                            |   |  |  |     |    |\n|-----------------------|----------------------------|----------------------------------------------------------------------------------------------------------------------------|---|--|--|-----|----|\n",
+    "new": "| <b>Sense Input Current Characteristics (Note 7)</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p6: 'Sense Input Current Characteristics (Note 7)' is a section row inside the Electrical Characteristics table (same SYMBOL/PARAMETER/CONDITIONS/MIN/TYP/MAX/UNITS columns); the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p6-dac-output-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 6,
+    "old": "\n### **DAC Output Characteristics**\n\n|                     |                                             |                                                                          |   |     |      |      |        |\n|---------------------|---------------------------------------------|--------------------------------------------------------------------------|---|-----|------|------|--------|\n",
+    "new": "| <b>DAC Output Characteristics</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p6: 'DAC Output Characteristics' is a section row inside the Electrical Characteristics table (same SYMBOL/PARAMETER/CONDITIONS/MIN/TYP/MAX/UNITS columns); the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p6-vfs-vdac-merged-conditions",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 6,
+    "old": "| DAC Code = 0x3FF Buffer Gain Setting_0                                   |",
+    "new": "| DAC Code = 0x3FF, DAC Polarity = 1, Buffer Gain Setting_0                |",
+    "evidence": "PDF p6 V_FS_VDAC: 'DAC Code = 0x3FF' / 'DAC Polarity = 1' is one merged condition cell spanning both rows, next to the per-row 'Buffer Gain Setting_0' / 'Setting_1' cells (170 dpi crop); the conversion split the merged cell line by line so DAC Code appeared only in row 1 and DAC Polarity only in row 2. Written as in ltc2975.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p6-vfs-vdac-merged-conditions-row2",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 6,
+    "old": "| DAC Polarity = 1 Buffer Gain Setting_1                                   |",
+    "new": "| DAC Code = 0x3FF, DAC Polarity = 1, Buffer Gain Setting_1                |",
+    "evidence": "See p6-vfs-vdac-merged-conditions (second row, Buffer Gain Setting_1).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p7-ec-header-markup",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 7,
+    "old": "## **ELECTRICAL CHARACTERISTICS The l denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T<sub>J</sub> = 25°C. V<sub>PWR</sub> = V<sub>IN\\_SNS</sub> = 12V, V<sub>DD33</sub> = V<sub>DDIO</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, REFP and REFM pins floating, unless otherwise indicated. C<sub>VDD33</sub> = 100nF, C<sub>VDD25</sub> = 100nF, C<sub>VIN\\_SNS\\_CAP</sub> = 10nF and C<sub>REF</sub> = 100nF. (Note 2)**\n",
+    "new": "## ELECTRICAL CHARACTERISTICS\n\nThe ● denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T<sub>J</sub> = 25°C. V<sub>PWR</sub> = V<sub>IN\\_SNS</sub> = 12V, V<sub>DD33</sub> = V<sub>DDIO</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, REFP and REFM pins floating, unless otherwise indicated. C<sub>VDD33</sub> = 100nF, C<sub>VDD25</sub> = 100nF, C<sub>VIN\\_SNS\\_CAP</sub> = 10nF and C<sub>REF</sub> = 100nF. (Note 2)\n",
+    "evidence": "PDF p7 Electrical Characteristics (continued) heading: the conversion put the whole conditions paragraph in the bold '##' heading and wrote the full-temperature bullet as the letter 'l' (the PDF bullet glyph); normalized to the heading plus paragraph with ●, text unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p7-bullet-and-micro-sign",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 7,
+    "old": "| C<sub>OUT</sub>                             | Output Capacitance                                                     | V<sub>DAC<i>n</i></sub> Hi-Z                                                                      |   |      | 10    |       | pF           |\n| t<sub>S_VDAC</sub>                          | DAC Output Update Rate                                                 | Fast Servo Mode                                                                                   |   |      | 500   |       | μs           |\n| Voltage Supervisor Characteristics          |                                                                        |                                                                                                   |   |      |       |       |              |\n| V<sub>IN_VS</sub>                           | Input Voltage Range (Programmable)                                     | V<sub>IN_VS</sub> = (V<sub>SENSEP<i>n</i></sub> – V<sub>SENSEM<i>n</i></sub>) Low Resolution Mode | • | 0    |       | 6     | V            |\n|                                             |                                                                        | High Resolution Mode                                                                              | • | 0    |       | 3.8   | V            |\n|                                             |                                                                        | Single-Ended Voltage: V<sub>SENSEM<i>n</i></sub>                                                  | • | –0.1 |       | 0.1   | V            |\n| N_VS                                        | Voltage Sensing Resolution                                             | 0V to 3.8V Range: High Resolution Mode                                                            |   |      | 4     |       | mV/LSB       |\n|                                             |                                                                        | 0V to 6V Range: Low Resolution Mode                                                               |   |      | 8     |       | mV/LSB       |\n| TUE_VS                                      | Total Unadjusted Error                                                 | 2V ≤ V<sub>IN_VS</sub> ≤ 6V, Low Resolution Mode                                                  | • |      |       | ±1.25 | % of Reading |\n|                                             |                                                                        | V<sub>IN_VS</sub> ≤ 2V, Low Resolution Mode                                                       |   |      |       | ±25   | mV           |\n|                                             |                                                                        | 1.5V < V<sub>IN_VS</sub> ≤ 3.8V, High Resolution Mode                                             | • |      |       | ±1.0  | % of Reading |\n|                                             |                                                                        | 0.8V ≤ V<sub>IN_VS</sub> ≤ 1.5V, High Resolution Mode                                             | • |      |       | ±1.5  | % of Reading |\n|                                             |                                                                        | V<sub>IN_VS</sub> ≤ 0.8V, High Resolution Mode                                                    |   |      |       | ±12   | mV           |\n| t<sub>S_VS</sub>                            | Update Rate                                                            |                                                                                                   |   |      | 12.21 |       | μs           |\n| V<sub>IN_SNS</sub> Input Characteristics    |                                                                        |                                                                                                   |   |      |       |       |              |\n| V<sub>IN_SNS</sub>                          | V<sub>IN_SNS</sub> Input Voltage Range                                 | (Note 9)                                                                                          | • | 0    |       | 15    | V            |\n| I<sub>VIN_SNS</sub>                         | V<sub>IN_SNS</sub> Input Current                                       | V<sub>VIN_SNS</sub> = 4.5V                                                                        | • | 80   | 140   | 200   | μA           |\n|                                             |                                                                        | V<sub>VIN_SNS</sub> = 12V                                                                         | • | 150  | 250   | 350   | μA           |\n|                                             |                                                                        | V<sub>VIN_SNS</sub> = 15V                                                                         | • | 180  | 300   | 420   | μA           |\n| TUE<sub>VIN_SNS</sub>                       | V<sub>IN_ON</sub>, V<sub>IN_OFF</sub> Threshold Total Unadjusted Error | 4.5V ≤ V<sub>VIN_SNS</sub> ≤ 8V                                                                   | • |      |       | ±2.0  | % of Reading |\n|                                             |                                                                        | V<sub>VIN_SNS</sub> > 8V                                                                          | • |      |       | ±1.0  | % of Reading |\n| TUE_VIN                                     | READ_VIN Total Unadjusted Error                                        | 4.5V ≤ V<sub>VIN_SNS</sub> ≤ 15V (Note 9)                                                         | • |      |       | ±0.5  | % of Reading |\n| DAC Soft-Connect Comparator Characteristics |                                                                        |                                                                                                   |   |      |       |       |              |\n| V<sub>OS_CMP</sub>                          | Offset Voltage                                                         | V<sub>DACP<i>n</i></sub> = 0.2V                                                                   | • |      | ±1    | ±18   | mV           |\n|                                             |                                                                        | V<sub>DACP<i>n</i></sub> = 1.3V                                                                   | • |      | ±2    | ±26   | mV           |\n|                                             |                                                                        | V<sub>DACP<i>n</i></sub> = 2.65V                                                                  | • |      | ±3    | ±52   | mV           |\n| Input Current Sense Characteristics         |                                                                        |                                                                                                   |   |      |       |       |              |\n| V<sub>IIN</sub>                             | Common Mode Input Range                                                | V<sub>IIN_SNSP</sub> = V<sub>IIN_SNSM</sub> (Note 9)                                              | • | 4.5  |       | 15    | V            |\n| I<sub>IIN</sub>                             | I<sub>IIN_SNSP</sub>, I<sub>IIN_SNSM</sub> Input Current               | V<sub>IIN_SNSP</sub> = V<sub>IIN_SNSM</sub> = V<sub>IIN_SNS</sub> (Note 2)                        | • |      | 0.5   | 2     | μA           |\n| FS_IIN                                      | Full-Scale Input Current Sense Voltage Range                           | Referred to (V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>) High Range                              | • | –100 |       | 100   | mV           |\n|                                             |                                                                        | Medium Range                                                                                      | • | –50  |       | 50    | mV           |\n|                                             |                                                                        | Low Range                                                                                         | • | –20  |       | 20    | mV           |\n| TUE_IIN                                     | Total Unadjusted Error                                                 | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 100mV, High Range                                  | • |      |       | ±0.6  | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 50mV, Medium Range                                 | • |      |       | ±0.65 | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 20mV, Low Range                                    | • |      |       | ±0.75 | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 20mV, High Range                                   | • |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 15mV, Medium Range                                 | • |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 10mV, Low Range                                    | • |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, High Range                                    | • |      |       | ±100  | μV           |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, Medium Range                                  | • |      |       | ±75   | μV           |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, Low Range                                     | • |      |       | ±50   | μV           |",
+    "new": "| C<sub>OUT</sub>                             | Output Capacitance                                                     | V<sub>DAC<i>n</i></sub> Hi-Z                                                                      |   |      | 10    |       | pF           |\n| t<sub>S_VDAC</sub>                          | DAC Output Update Rate                                                 | Fast Servo Mode                                                                                   |   |      | 500   |       | µs           |\n| Voltage Supervisor Characteristics          |                                                                        |                                                                                                   |   |      |       |       |              |\n| V<sub>IN_VS</sub>                           | Input Voltage Range (Programmable)                                     | V<sub>IN_VS</sub> = (V<sub>SENSEP<i>n</i></sub> – V<sub>SENSEM<i>n</i></sub>) Low Resolution Mode | ● | 0    |       | 6     | V            |\n|                                             |                                                                        | High Resolution Mode                                                                              | ● | 0    |       | 3.8   | V            |\n|                                             |                                                                        | Single-Ended Voltage: V<sub>SENSEM<i>n</i></sub>                                                  | ● | –0.1 |       | 0.1   | V            |\n| N_VS                                        | Voltage Sensing Resolution                                             | 0V to 3.8V Range: High Resolution Mode                                                            |   |      | 4     |       | mV/LSB       |\n|                                             |                                                                        | 0V to 6V Range: Low Resolution Mode                                                               |   |      | 8     |       | mV/LSB       |\n| TUE_VS                                      | Total Unadjusted Error                                                 | 2V ≤ V<sub>IN_VS</sub> ≤ 6V, Low Resolution Mode                                                  | ● |      |       | ±1.25 | % of Reading |\n|                                             |                                                                        | V<sub>IN_VS</sub> ≤ 2V, Low Resolution Mode                                                       |   |      |       | ±25   | mV           |\n|                                             |                                                                        | 1.5V < V<sub>IN_VS</sub> ≤ 3.8V, High Resolution Mode                                             | ● |      |       | ±1.0  | % of Reading |\n|                                             |                                                                        | 0.8V ≤ V<sub>IN_VS</sub> ≤ 1.5V, High Resolution Mode                                             | ● |      |       | ±1.5  | % of Reading |\n|                                             |                                                                        | V<sub>IN_VS</sub> ≤ 0.8V, High Resolution Mode                                                    |   |      |       | ±12   | mV           |\n| t<sub>S_VS</sub>                            | Update Rate                                                            |                                                                                                   |   |      | 12.21 |       | µs           |\n| V<sub>IN_SNS</sub> Input Characteristics    |                                                                        |                                                                                                   |   |      |       |       |              |\n| V<sub>IN_SNS</sub>                          | V<sub>IN_SNS</sub> Input Voltage Range                                 | (Note 9)                                                                                          | ● | 0    |       | 15    | V            |\n| I<sub>VIN_SNS</sub>                         | V<sub>IN_SNS</sub> Input Current                                       | V<sub>VIN_SNS</sub> = 4.5V                                                                        | ● | 80   | 140   | 200   | µA           |\n|                                             |                                                                        | V<sub>VIN_SNS</sub> = 12V                                                                         | ● | 150  | 250   | 350   | µA           |\n|                                             |                                                                        | V<sub>VIN_SNS</sub> = 15V                                                                         | ● | 180  | 300   | 420   | µA           |\n| TUE<sub>VIN_SNS</sub>                       | V<sub>IN_ON</sub>, V<sub>IN_OFF</sub> Threshold Total Unadjusted Error | 4.5V ≤ V<sub>VIN_SNS</sub> ≤ 8V                                                                   | ● |      |       | ±2.0  | % of Reading |\n|                                             |                                                                        | V<sub>VIN_SNS</sub> > 8V                                                                          | ● |      |       | ±1.0  | % of Reading |\n| TUE_VIN                                     | READ_VIN Total Unadjusted Error                                        | 4.5V ≤ V<sub>VIN_SNS</sub> ≤ 15V (Note 9)                                                         | ● |      |       | ±0.5  | % of Reading |\n| DAC Soft-Connect Comparator Characteristics |                                                                        |                                                                                                   |   |      |       |       |              |\n| V<sub>OS_CMP</sub>                          | Offset Voltage                                                         | V<sub>DACP<i>n</i></sub> = 0.2V                                                                   | ● |      | ±1    | ±18   | mV           |\n|                                             |                                                                        | V<sub>DACP<i>n</i></sub> = 1.3V                                                                   | ● |      | ±2    | ±26   | mV           |\n|                                             |                                                                        | V<sub>DACP<i>n</i></sub> = 2.65V                                                                  | ● |      | ±3    | ±52   | mV           |\n| Input Current Sense Characteristics         |                                                                        |                                                                                                   |   |      |       |       |              |\n| V<sub>IIN</sub>                             | Common Mode Input Range                                                | V<sub>IIN_SNSP</sub> = V<sub>IIN_SNSM</sub> (Note 9)                                              | ● | 4.5  |       | 15    | V            |\n| I<sub>IIN</sub>                             | I<sub>IIN_SNSP</sub>, I<sub>IIN_SNSM</sub> Input Current               | V<sub>IIN_SNSP</sub> = V<sub>IIN_SNSM</sub> = V<sub>IIN_SNS</sub> (Note 2)                        | ● |      | 0.5   | 2     | µA           |\n| FS_IIN                                      | Full-Scale Input Current Sense Voltage Range                           | Referred to (V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>) High Range                              | ● | –100 |       | 100   | mV           |\n|                                             |                                                                        | Medium Range                                                                                      | ● | –50  |       | 50    | mV           |\n|                                             |                                                                        | Low Range                                                                                         | ● | –20  |       | 20    | mV           |\n| TUE_IIN                                     | Total Unadjusted Error                                                 | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 100mV, High Range                                  | ● |      |       | ±0.6  | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 50mV, Medium Range                                 | ● |      |       | ±0.65 | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 20mV, Low Range                                    | ● |      |       | ±0.75 | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 20mV, High Range                                   | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 15mV, Medium Range                                 | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 10mV, Low Range                                    | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, High Range                                    | ● |      |       | ±100  | µV           |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, Medium Range                                  | ● |      |       | ±75   | µV           |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, Low Range                                     | ● |      |       | ±50   | µV           |",
+    "evidence": "PDF p7 table: the full-temperature-range marker is the same dot as on the other EC pages (written ● elsewhere and in the compact legend) and the unit is 'µs'/'µA'/'µV' with the micro sign U+00B5 (PyMuPDF); the conversion used '•' and Greek mu U+03BC on this page only. Normalized; no value or bullet position changed (each bullet checked against the PDF rows).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p7-vin-vs-merged-condition",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 7,
+    "old": "| V<sub>IN_VS</sub> = (V<sub>SENSEP<i>n</i></sub> – V<sub>SENSEM<i>n</i></sub>) Low Resolution Mode |",
+    "new": "| V<sub>IN_VS</sub> = (V<sub>SENSEP<i>n</i></sub> – V<sub>SENSEM<i>n</i></sub>), Low Resolution Mode |",
+    "evidence": "PDF p7 V_IN_VS Input Voltage Range (150 dpi crop): 'VIN_VS = (VSENSEPn – VSENSEMn)' is a merged condition cell spanning the Low and High Resolution Mode rows; the conversion gave it to the first row only. Repeated in both rows (comma-separated, as for V_FS_VDAC).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p7-vin-vs-merged-condition-row2",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 7,
+    "old": "|                                             |                                                                        | High Resolution Mode                                                                              | ● | 0    |       | 3.8   | V            |",
+    "new": "|                                             |                                                                        | V<sub>IN_VS</sub> = (V<sub>SENSEP<i>n</i></sub> – V<sub>SENSEM<i>n</i></sub>), High Resolution Mode                                                                              | ● | 0    |       | 3.8   | V            |",
+    "evidence": "See p7-vin-vs-merged-condition (High Resolution Mode row).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p7-fs-iin-merged-condition",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 7,
+    "old": "| Referred to (V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>) High Range",
+    "new": "| Referred to (V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>), High Range",
+    "evidence": "PDF p7 FS_IIN (150 dpi crop): 'Referred to (VIIN_SNSP – VIIN_SNSM)' is one merged condition cell for the High, Medium and Low Range rows; the conversion gave it only to High Range. Repeated in the three rows.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p7-fs-iin-merged-condition-medium",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 7,
+    "old": "\n|                                             |                                                                        | Medium Range                                                                                      |",
+    "new": "\n|                                             |                                                                        | Referred to (V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>), Medium Range                                                                                      |",
+    "evidence": "See p7-fs-iin-merged-condition (Medium Range row).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p7-fs-iin-merged-condition-low",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 7,
+    "old": "\n|                                             |                                                                        | Low Range                                                                                         |",
+    "new": "\n|                                             |                                                                        | Referred to (V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>), Low Range                                                                                         |",
+    "evidence": "See p7-fs-iin-merged-condition (Low Range row).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p7-tue-iin-abs-bars",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 7,
+    "old": "| TUE_IIN                                     | Total Unadjusted Error                                                 | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 100mV, High Range                                  | ● |      |       | ±0.6  | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 50mV, Medium Range                                 | ● |      |       | ±0.65 | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 20mV, Low Range                                    | ● |      |       | ±0.75 | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 20mV, High Range                                   | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 15mV, Medium Range                                 | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 10mV, Low Range                                    | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, High Range                                    | ● |      |       | ±100  | µV           |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, Medium Range                                  | ● |      |       | ±75   | µV           |\n|                                             |                                                                        | V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 0mV, Low Range                                     | ● |      |       | ±50   | µV           |",
+    "new": "| TUE_IIN                                     | Total Unadjusted Error                                                 | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 100mV, High Range                                  | ● |      |       | ±0.6  | % of Reading |\n|                                             |                                                                        | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 50mV, Medium Range                                 | ● |      |       | ±0.65 | % of Reading |\n|                                             |                                                                        | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 20mV, Low Range                                    | ● |      |       | ±0.75 | % of Reading |\n|                                             |                                                                        | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 20mV, High Range                                   | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 15mV, Medium Range                                 | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 10mV, Low Range                                    | ● |      |       | ±1    | % of Reading |\n|                                             |                                                                        | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 0mV, High Range                                    | ● |      |       | ±100  | µV           |\n|                                             |                                                                        | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 0mV, Medium Range                                  | ● |      |       | ±75   | µV           |\n|                                             |                                                                        | \\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 0mV, Low Range                                     | ● |      |       | ±50   | µV           |",
+    "evidence": "PDF p7 TUE_IIN: all nine conditions print '|VIIN_SNSP – VIIN_SNSM| = ...' with absolute-value bars (150 dpi crop); the conversion dropped them, leaving a double space.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
