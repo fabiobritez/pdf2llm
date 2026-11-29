@@ -528,6 +528,44 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. Table 7 positions 0-35 and complete fault-log example preamble/cyclical/reserved bytes 0-254 compared by page and column. Printed anomalies (p84 58/40 and 59/41, absent decimal 132, Read_in and Status_temperature2 labels) retained.",
       "fix_ids": []
+    },
+    {
+      "page": 88,
+      "status": "reviewed",
+      "findings": "Identification/scratchpad fields, supply and input-sense circuits (Figures 22-27), power/energy formulas and sequencing/servo operation checked. No data discrepancy; p93 On State Operation sentence joined across PDF column break. Figure 28 endpoint crop inspected at 240 dpi.",
+      "fix_ids": []
+    },
+    {
+      "page": 89,
+      "status": "reviewed",
+      "findings": "Identification/scratchpad fields, supply and input-sense circuits (Figures 22-27), power/energy formulas and sequencing/servo operation checked. No data discrepancy; p93 On State Operation sentence joined across PDF column break. Figure 28 endpoint crop inspected at 240 dpi.",
+      "fix_ids": []
+    },
+    {
+      "page": 90,
+      "status": "reviewed",
+      "findings": "Identification/scratchpad fields, supply and input-sense circuits (Figures 22-27), power/energy formulas and sequencing/servo operation checked. No data discrepancy; p93 On State Operation sentence joined across PDF column break. Figure 28 endpoint crop inspected at 240 dpi.",
+      "fix_ids": []
+    },
+    {
+      "page": 91,
+      "status": "reviewed",
+      "findings": "Identification/scratchpad fields, supply and input-sense circuits (Figures 22-27), power/energy formulas and sequencing/servo operation checked. No data discrepancy; p93 On State Operation sentence joined across PDF column break. Figure 28 endpoint crop inspected at 240 dpi.",
+      "fix_ids": []
+    },
+    {
+      "page": 92,
+      "status": "reviewed",
+      "findings": "Identification/scratchpad fields, supply and input-sense circuits (Figures 22-27), power/energy formulas and sequencing/servo operation checked. No data discrepancy; p93 On State Operation sentence joined across PDF column break. Figure 28 endpoint crop inspected at 240 dpi.",
+      "fix_ids": []
+    },
+    {
+      "page": 93,
+      "status": "reviewed",
+      "findings": "Identification/scratchpad fields, supply and input-sense circuits (Figures 22-27), power/energy formulas and sequencing/servo operation checked. No data discrepancy; p93 On State Operation sentence joined across PDF column break. Figure 28 endpoint crop inspected at 240 dpi.",
+      "fix_ids": [
+        "ltc2972-p93-second-pass-column-paragraph"
+      ]
     }
   ]
 }

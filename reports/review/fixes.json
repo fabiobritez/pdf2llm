@@ -37911,5 +37911,19 @@
       "PyMuPDF-word-coordinates"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p93-second-pass-column-paragraph",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 93,
+    "old": "output voltage to go to its nominal value,\n\n$V_{DCn(NOM)}$ . Refer to the MFR\\_CONFIG\\_LTC2972 command for details on how to configure the output voltage servo.",
+    "new": "output voltage to go to its nominal value, $V_{DCn(NOM)}$ . Refer to the MFR\\_CONFIG\\_LTC2972 command for details on how to configure the output voltage servo.",
+    "evidence": "PDF p93 On State Operation: the sentence ending at the bottom of the left column with nominal value, continues at the top of the right column with V_DCn(NOM). Refer to ... . The Markdown incorrectly inserted a paragraph break in that sentence. Join the column continuation, preserving every printed word/symbol. Figure 28 checked separately at 240 dpi.",
+    "sources": [
+      "Codex-second-pass",
+      "pdf-render-visual",
+      "PyMuPDF-word-coordinates"
+    ],
+    "severity": "low"
   }
 ]
