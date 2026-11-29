@@ -37729,5 +37729,89 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p105-dcr-paragraph-join",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 105,
+    "old": "the thermal resistance  $\\theta_{IS}$  from the inductor\n\ncore to the on-board temperature sensor",
+    "new": "the thermal resistance  $\\theta_{IS}$  from the inductor core to the on-board temperature sensor",
+    "evidence": "PDF p105: '... the thermal resistance θIS from the inductor core to the on-board temperature sensor ...' is one sentence continuing from the left to the right column; the conversion split the paragraph at the column break.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p105-fig44-ts-label",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 105,
+    "old": "and a 'Ts' (top surface) at 29.8 °C.",
+    "new": "and 'Ts' at 29.8 (the sensed temperature T_S point).",
+    "evidence": "PDF p105 Figure 44 thermal image labels read 'Switcher 35.9', 'Inductor 31.5', 'Ts 29.8' (T_S, the sensed temperature in the text); the AI description expanded Ts as 'top surface'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p106-summary-paragraph-join",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 106,
+    "old": "give us the thermal resistance\n\n$\\theta_{IS}$  and nominal DC resistance",
+    "new": "give us the thermal resistance  $\\theta_{IS}$  and nominal DC resistance",
+    "evidence": "PDF p106: 'The stable portions of the response give us the thermal resistance θIS and nominal DC resistance R0, ...' is one sentence continuing into the right column; the conversion split it into two paragraphs.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p107-fig45-screenshot-ocr-tables-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 107,
+    "old": "![Screenshot: LTpowerPlay v1.2.70.0.0 software interface showing U0:0 configuration and telemetry.](img/878f78989fd1f528ca10da28c53e18f5_img.jpg)\n\nThe screenshot displays the LTpowerPlay v1.2.70.0.0 software interface. On the left, the 'System' tree shows 'U0 (7h5C) - LTC2972' with sub-units 'U0.0' and 'U0.1'. The main window is 'Config: U0:0' with a 'Lookup' field and a table of 'General Configuration Registers'. The 'Fault Responses' section lists 'MFR\\_RETRY\\_COUNT\\_LTC' with retry times 1 through 5. The 'Telemetry' window shows 'U0:0' with a 'Telemetry: U0:0' table for input voltage, output voltage, input power, input energy, input current, and output current. A 'Dashboard --U0 (7h5C) - LTC29' window shows a schematic and a 'READ\\_VOUT' table. A 'Telemetry Plot' window shows a graph of 'READ\\_VOUT' for U0.0 and U0.1.\n\n**Config: U0:0**\n\n**Lookup:**\n\n| Register                 | Value                          |\n|--------------------------|--------------------------------|\n| MFR_COMMAND_PLUS_LTC2... | 0x0000                         |\n| MFR_DATA_PLUSU0_LTC2975  | 0x0000                         |\n| MFR_DATA_PLUS1_LTC2975   | 0x0000                         |\n| MFR_CONFIG_ALL_LTC2972   | 0x084B pwrg_off_uses_uv, vi... |\n\n**Fault Responses**\n\n| Register            | Value                                                                                                                            |\n|---------------------|----------------------------------------------------------------------------------------------------------------------------------|\n| MFR_RETRY_COUNT_LTC | (0x0) No Retry<br>(0x1) Retry 1 Time<br>(0x2) Retry 2 Times<br>(0x3) Retry 3 Times<br>(0x4) Retry 4 Times<br>(0x5) Retry 5 Times |\n\n**Telemetry: U0:0**\n\n| Parameter                  | Value                      |\n|----------------------------|----------------------------|\n| MFR_VIN_PEAK_LTC           | 11.9688 V                  |\n| READ_VIN                   | 11.9688 V                  |\n| MFR_VIN_MIN_LTC            | 11.9688 V                  |\n| MFR_VOUT_PEAK_LTC          | 1.0505 V                   |\n| MFR_VOUT_MIN_LTC           | 0.9493 V                   |\n| MFR_VOUT_PEAK_LTC_PERCENT  | +5.05 % above/below VOUT   |\n| READ_VOUT_PERCENT          | +0.02 % above/below VOUT   |\n| MFR_VOUT_MIN_LTC_PERCENT   | -5.07 % above/below VOUT   |\n| MFR_DAC_LIVE_LTC           | 0x0242                     |\n| MFR_DAC_LIVE_PERCENTFS_LTC | 12.891 %                   |\n| MFR_PIN_PEAK               | 0.698 W                    |\n| READ_PIN                   | 0.630 W                    |\n| MFR_PIN_MIN                | 0.566 W                    |\n| MFR_EIN                    | 260,802 J                  |\n| MFR_EIN_TIME               | 0 days,00h : 07m : 11,928s |\n| MFR_EIN_WATTS              | 0.823W                     |\n| MFR_IN_PEAK                | 0.0584 A                   |\n| READ_IN                    | 0.0526 A                   |\n| MFR_IN_MIN                 | 0.0473 A                   |\n\n**Telemetry Plot**\n\n**U0:0**\n\n**READ\\_VOUT**\n\nSimple Mode  \nAdvanced Mode\n\nGeneral Configuration Registers  \n(Select a Register)  \nPress F1 for more Information on this Register\n\nScreenshot: LTpowerPlay v1.2.70.0.0 software interface showing U0:0 configuration and telemetry.\n\n",
+    "new": "![Figure 45 screenshot of the LTpowerPlay GUI (description written from the PDF image; read the displayed register values from the image/PDF). Window panels: a System tree with U0 (7h5C) - LTC2972 and its pages U0:0 and U0:1 (Simple Mode / Advanced Mode buttons below); a Config: U0:0 panel with register tabs and groups (General Configuration Registers, Addressing and Write Protect, Input Voltage, Fault Responses — Input Voltage, Input Energy, Input Current Calibration, Fault Responses — All StatusFaults) and a help box 'General Configuration Registers (Select a Register) Press F1 for more Information on this Register'; a Telemetry: U0:0 panel grouping Input Voltage, Output Voltage (V), Output Voltage (%), DAC, Input Power, Input Energy and Input Current readings; an 'Idealized On/Off Waveforms' panel for U0:0; a Dashboard panel; a '[2 rails] READ_VOUT' table for U0:0 and U0:1; and a Telemetry Plot of READ_VOUT for U0:0 and U0:1 versus time. The window title reads LTpowerPlay v1.2.70.0.](img/878f78989fd1f528ca10da28c53e18f5_img.jpg)\n\nFigure 45 screenshot of the LTpowerPlay GUI (description written from the PDF image; read the displayed register values from the image/PDF). Window panels: a System tree with U0 (7h5C) - LTC2972 and its pages U0:0 and U0:1 (Simple Mode / Advanced Mode buttons below); a Config: U0:0 panel with register tabs and groups (General Configuration Registers, Addressing and Write Protect, Input Voltage, Fault Responses — Input Voltage, Input Energy, Input Current Calibration, Fault Responses — All StatusFaults) and a help box 'General Configuration Registers (Select a Register) Press F1 for more Information on this Register'; a Telemetry: U0:0 panel grouping Input Voltage, Output Voltage (V), Output Voltage (%), DAC, Input Power, Input Energy and Input Current readings; an 'Idealized On/Off Waveforms' panel for U0:0; a Dashboard panel; a '[2 rails] READ\\_VOUT' table for U0:0 and U0:1; and a Telemetry Plot of READ\\_VOUT for U0:0 and U0:1 versus time. The window title reads LTpowerPlay v1.2.70.0.\n\n",
+    "evidence": "PDF p107 Figure 45 is a raster screenshot (300 dpi crop): the conversion added tables of register names and values OCR'd from it with errors (READ_VOUT row missing, MFR_EIN_WATTS 0.623W read as 0.823W, MFR_IIN_* read as MFR_IN_*, 'MFR_DATA_PLUSU0', truncated names). The screenshot values are example readings, not specifications; tables removed and replaced by a description of the panels with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p108-fig46-screen-pattern-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 108,
+    "old": "![Schematic: QFN package layout with aperture design and ground plane.](img/b49477e8f148b5ef044a2fd5a43528f6_img.jpg)\n\nThe diagram illustrates the layout of a QFN package. The outermost rectangle is labeled \"QFN PACKAGE\". Inside it is a rectangle labeled \"APERATURE DESIGN 50% TO 80% REDUCTION\". Within this aperture design is a 3x4 grid of 12 squares, with the top-right square in the third row labeled \"GROUND PLANE\".\n\nQFN PACKAGE\n\nAPERATURE DESIGN 50% TO 80% REDUCTION\n\nGROUND PLANE\n\nSchematic: QFN package layout with aperture design and ground plane.\n\n",
+    "new": "![Figure 46 drawing (description written from the PDF drawing). An outer rectangle (arrow label 'QFN PACKAGE') contains the exposed-pad area (arrow label 'GROUND PLANE'), printed through an array of 12 square stencil apertures in 3 rows of 4 (arrow label 'APERATURE DESIGN 50% TO 80% REDUCTION', spelled as printed). Drawing label printed as 2972 F45.](img/b49477e8f148b5ef044a2fd5a43528f6_img.jpg)\n\nFigure 46 drawing (description written from the PDF drawing). An outer rectangle (arrow label 'QFN PACKAGE') contains the exposed-pad area (arrow label 'GROUND PLANE'), printed through an array of 12 square stencil apertures in 3 rows of 4 (arrow label 'APERATURE DESIGN 50% TO 80% REDUCTION', spelled as printed). Drawing label printed as 2972 F45.\n\nQFN PACKAGE\n\nAPERATURE DESIGN 50% TO 80% REDUCTION\n\nGROUND PLANE\n\n2972 F45\n\n",
+    "evidence": "PDF p108 Figure 46 (130 dpi render): the AI text said one of the 12 squares is labeled 'GROUND PLANE' (the arrow points to the pad area) and that the aperture-design label is a separate rectangle. Rewritten from the drawing; the printed label 2972 F45 kept as printed.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p108-fig47-unused-inputs-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 108,
+    "old": "![Circuit: Circuit schematic for LTC2972 with sense resistors and capacitors.](img/a9d8b675f495cc8141c6d214dc803cd4_img.jpg)\n\nThe diagram shows a circuit schematic for the LTC2972. The LTC2972 block is connected to two sense resistors, each 100k, and two capacitors. The sense resistors are connected to the  $V_{\\text{SENSEP}}$  and  $V_{\\text{SENSEM}}$  pins. The capacitors are connected to ground. The LTC2972 block is labeled \"2972 F4\".\n\n$V_{\\text{SENSEP}}$\n\n100k\n\nLTC2972\n\n$V_{\\text{SENSEM}}$\n\n100k\n\n2972 F4\n\nCircuit: Circuit schematic for LTC2972 with sense resistors and capacitors.\n\n",
+    "new": "![Figure 47 schematic (description written from the PDF drawing). Each unused sense line (to V_SENSEP and V_SENSEM of the LTC2972) has a 100k resistor to ground at its input end, ahead of a series filter resistor; at the LTC2972 side two filter capacitors are in series between the V_SENSEP and V_SENSEM lines with their midpoint grounded. Drawing label 2972 F47.](img/a9d8b675f495cc8141c6d214dc803cd4_img.jpg)\n\nFigure 47 schematic (description written from the PDF drawing). Each unused sense line (to V\\_SENSEP and V\\_SENSEM of the LTC2972) has a 100k resistor to ground at its input end, ahead of a series filter resistor; at the LTC2972 side two filter capacitors are in series between the V\\_SENSEP and V\\_SENSEM lines with their midpoint grounded. Drawing label 2972 F47.\n\n",
+    "evidence": "PDF p108 Figure 47 (130 dpi render): the AI text called the 100k resistors 'sense resistors' connected to the pins and read the label 2972 F47 as '2972 F4'. Rewritten from the drawing (100k to ground placed before the R-C filter).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
