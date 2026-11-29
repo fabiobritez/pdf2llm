@@ -37561,5 +37561,131 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p100-fig35-trim-pin-schematic-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 100,
+    "old": "![Circuit: LTC2972* power management IC circuit schematic with DC/DC converter.](img/d79de2dd022d74722a84f1b2ffce691c_img.jpg)\n\n4.5V < V<sub>IBUS</sub> < 15V\n\nV<sub>PWR</sub>  \nV<sub>IN\\_SNS</sub>  \nV<sub>DAC0</sub>  \nV<sub>DD33</sub>  \nV<sub>DD33</sub>  \nV<sub>DD25</sub>  \nLTC2972\\*  \nV<sub>SENSEP0</sub>  \nV<sub>SENSEM0</sub>  \nV<sub>OUT\\_EN0</sub>  \nGND\n\n0.1µF  \n0.1µF\n\nR30  \nLOAD\n\nV<sub>IN</sub>  \nV<sub>O+</sub>  \nTRIM  \nV<sub>SENSE+</sub>  \nV<sub>SENSE-</sub>  \nON/OFFB  \nV<sub>O-</sub>\n\nDC/DC  \nCONVERTER\n\n2972 F3S\n\n\\* SOME DETAILS OMITTED FOR CLARITY  \nONLY ONE OF TWO CHANNELS AND NO  \nINPUT CURRENT SENSE SHOWN\n\nThe diagram shows a circuit schematic for the LTC2972\\* power management IC. The IC is connected to a 4.5V < V<sub>IBUS</sub> < 15V bus. It has a power supply (V<sub>PWR</sub>) connected to the bus, and two 0.1µF capacitors connected to V<sub>DD33</sub> and V<sub>DD25</sub>, both grounded. The V<sub>IN\\_SNS</sub> pin is connected to the bus. The V<sub>DAC0</sub> pin is connected to a resistor R30 and the TRIM line of a DC/DC converter. The V<sub>SENSEP0</sub> pin is connected to a load. The V<sub>SENSEM0</sub> and V<sub>OUT\\_EN0</sub> pins are connected to the load, which is grounded. The V<sub>SENSE-</sub>, ON/OFFB, and V<sub>O-</sub> pins are connected to the DC/DC converter.\n\nCircuit: LTC2972\\* power management IC circuit schematic with DC/DC converter.\n\n",
+    "new": "![Figure 35 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V_IBUS < 15V' feeds V_PWR, V_IN_SNS and the V_IN of the DC/DC CONVERTER. The two V_DD33 pins are tied with a 0.1µF capacitor to ground and V_DD25 has a 0.1µF capacitor to ground; GND to ground. V_DAC0 drives the converter TRIM pin through R30. The converter V_O+ and V_SENSE+ connect to the top of the LOAD, where V_SENSEP0 senses; V_SENSE– and the bottom of the LOAD (ground) are sensed by V_SENSEM0; V_O– to ground. V_OUT_EN0 drives ON/OFFB. Drawing label 2972 F35.](img/d79de2dd022d74722a84f1b2ffce691c_img.jpg)\n\nFigure 35 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V\\_IBUS < 15V' feeds V\\_PWR, V\\_IN\\_SNS and the V\\_IN of the DC/DC CONVERTER. The two V\\_DD33 pins are tied with a 0.1µF capacitor to ground and V\\_DD25 has a 0.1µF capacitor to ground; GND to ground. V\\_DAC0 drives the converter TRIM pin through R30. The converter V\\_O+ and V\\_SENSE+ connect to the top of the LOAD, where V\\_SENSEP0 senses; V\\_SENSE– and the bottom of the LOAD (ground) are sensed by V\\_SENSEM0; V\\_O– to ground. V\\_OUT\\_EN0 drives ON/OFFB. Drawing label 2972 F35.\n\n4.5V < V<sub>IBUS</sub> < 15V\n\n\\* SOME DETAILS OMITTED FOR CLARITY  \nONLY ONE OF TWO CHANNELS AND NO  \nINPUT CURRENT SENSE SHOWN\n\n2972 F35\n\n",
+    "evidence": "PDF p100 Figure 35 (140 dpi render): the drawing label 2972 F35 was read as '2972 F3S', the converter pins V_O+/V_SENSE+/V_SENSE–/V_O– were written as subscripts 'O+', 'SENSE-', and the AI description was truncated. Rewritten from the drawing; printed note kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p100-fig36-sense-resistor-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 100,
+    "old": "![Circuit: LTC2972 current sense circuit with load and sense resistors.](img/4304a81342b40a72da20f26eb2cb2aa0_img.jpg)\n\nThe diagram shows a circuit for an LTC2972 current sense. A load  $L$  is connected in series with a sense resistor  $R_{SNS}$ . The output of the load is connected to the  $I_{SENSEM}$  input of the LTC2972. A sense resistor  $R_{CM}$  is connected between the load and the  $I_{SENSEP}$  input. Two  $C_{CM}$  capacitors are connected to ground, one between  $R_{CM}$  and the  $I_{SENSEP}$  input, and one between  $R_{CM}$  and the  $I_{SENSEM}$  input. The LTC2972 block is labeled \"LTC2972\" and \"2972 F3\".\n\n$R_{CM}$\n\n$C_{CM}$\n\n$I_{SENSEP}$\n\nLTC2972\n\n$R_{CM}$\n\n$C_{CM}$\n\n$I_{SENSEM}$\n\n$L$\n\n$R_{SNS}$\n\nLOAD CURRENT\n\n2972 F3\n\nCircuit: LTC2972 current sense circuit with load and sense resistors.\n\n",
+    "new": "![Figure 36 schematic (description written from the PDF drawing). The inductor L in series with R_SNS carries the LOAD CURRENT (arrow). An R_CM resistor connects the L/R_SNS junction to I_SENSEP of the LTC2972 and a second R_CM connects the far end of R_SNS to I_SENSEM; each input has a C_CM capacitor to ground (balanced filter). Drawing label 2972 F36.](img/4304a81342b40a72da20f26eb2cb2aa0_img.jpg)\n\nFigure 36 schematic (description written from the PDF drawing). The inductor L in series with R\\_SNS carries the LOAD CURRENT (arrow). An R\\_CM resistor connects the L/R\\_SNS junction to I\\_SENSEP of the LTC2972 and a second R\\_CM connects the far end of R\\_SNS to I\\_SENSEM; each input has a C\\_CM capacitor to ground (balanced filter). Drawing label 2972 F36.\n\n2972 F36\n\n",
+    "evidence": "PDF p100 Figure 36 (140 dpi render): the AI text called R_CM 'a sense resistor', connected the load output to I_SENSEM directly and read the label 2972 F36 as '2972 F3'. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p100-fig37-dcr-sense-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 100,
+    "old": "![Circuit: Circuit schematic of an LTC2972 sensor interface with SWX0.](img/15b850024c3070d6e2203487858c78d5_img.jpg)\n\nThe diagram shows a circuit schematic for an LTC2972 sensor. The LTC2972 block is connected to two sense pins,  $I_{\\text{SENSEP}}$  and  $I_{\\text{SENSEM}}$ . The  $I_{\\text{SENSEP}}$  pin is connected to a parallel  $R_{\\text{CM2}}$  and  $C_{\\text{CM2}}$  network. The  $I_{\\text{SENSEM}}$  pin is connected to a parallel  $R_{\\text{CM2}}$  and  $C_{\\text{CM2}}$  network. The  $R_{\\text{CM2}}$  resistors are tied together and connected to a node. This node is also connected to a parallel  $C_{\\text{CM1}}$  and  $C_{\\text{CM1}}$  network. A  $R_{\\text{CM1}}$  resistor is connected to the  $I_{\\text{SENSEM}}$  pin. A  $R_{\\text{CM1}}$  resistor is connected to the node between the  $C_{\\text{CM1}}$  capacitors. A  $L$  inductor and a  $DCR$  resistor are connected in series to the  $SWX0$  input.\n\n$R_{\\text{CM2}}$   \n $C_{\\text{CM2}}$   \n $I_{\\text{SENSEP}}$   \n $C_{\\text{CM1}}$   \n $C_{\\text{CM1}}$   \n $R_{\\text{CM2}}$   \n $C_{\\text{CM2}}$   \nLTC2972  \n $I_{\\text{SENSEM}}$   \n2972 F3  \n $R_{\\text{CM1}}$   \n $R_{\\text{CM1}}$   \n $L$   \n $DCR$   \n $SWX0$\n\nCircuit: Circuit schematic of an LTC2972 sensor interface with SWX0.\n\n",
+    "new": "![Figure 37 schematic (description written from the PDF drawing). The switch node SWX0 drives the inductor L in series with its DCR. A first R_CM1/C_CM1 stage on each side: one R_CM1 from SWX0 and one R_CM1 from the far end of the DCR, each to a node with C_CM1 to ground; a second stage R_CM2 from each of those nodes to I_SENSEP and I_SENSEM of the LTC2972, each input with C_CM2 to ground. Drawing label 2972 F37.](img/15b850024c3070d6e2203487858c78d5_img.jpg)\n\nFigure 37 schematic (description written from the PDF drawing). The switch node SWX0 drives the inductor L in series with its DCR. A first R\\_CM1/C\\_CM1 stage on each side: one R\\_CM1 from SWX0 and one R\\_CM1 from the far end of the DCR, each to a node with C\\_CM1 to ground; a second stage R\\_CM2 from each of those nodes to I\\_SENSEP and I\\_SENSEM of the LTC2972, each input with C\\_CM2 to ground. Drawing label 2972 F37.\n\n2972 F37\n\n",
+    "evidence": "PDF p100 Figure 37 (140 dpi render): the AI text described R_CM2/C_CM2 as parallel networks on the sense pins and read the label 2972 F37 as '2972 F3'. Rewritten from the drawing (two-stage R-C filter from SWX0 and the DCR end).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p100-ccm2-approx-symbol",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 100,
+    "old": "$$C_{CM2} \\approx \\frac{1}{2\\pi \\cdot 50kHz \\cdot 1k\\Omega} = 3.18nF$$",
+    "new": "$$C_{CM2} \\cong \\frac{1}{2\\pi \\cdot 50kHz \\cdot 1k\\Omega} = 3.18nF$$",
+    "evidence": "PDF p100 Single Phase Design Example prints 'CCM2 ≅ 1/(2π • 50kHz • 1kΩ) = 3.18nF' with the ≅ symbol (140 dpi render); the conversion wrote \\approx (≈).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p101-fig38-multiphase-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 101,
+    "old": "![Circuit: LTC2972 current sense circuit schematic with switch array and load.](img/235d1bc77e04effc9c7d98ef154009be_img.jpg)\n\nThe diagram shows a circuit schematic for an LTC2972 current sense. The LTC2972 block is connected to a switch array (SWX1, SWX2, SWX3) and a load. The circuit includes resistors ( $R_{CM1}$ ,  $R_{CM1/3}$ ), capacitors ( $C_{CM2}$ ,  $C_{CM1}$ ), inductors ( $L$ ), and a DC resistor ( $DCR$ ). The LTC2972 block has pins for  $I_{SENSEP}$  and  $I_{SENSEM}$ .\n\n**Components and Labels:**\n\n- SWX1: Switch at the top.\n- SWX2: Switch at the bottom left.\n- SWX3: Switch at the bottom right.\n- L: Inductor.\n- DCR: DC resistor.\n- TO LOAD: Connection to the load.\n- $R_{CM1}$ : Three resistors in parallel.\n- $R_{CM1/3}$ : Resistor in series with the load.\n- $R_{CM2}$ : Two resistors in series.\n- $C_{CM2}$ : Two capacitors to ground.\n- $C_{CM1}$ : Capacitor to ground.\n- LTC2972: Current sense block with pins  $I_{SENSEP}$  and  $I_{SENSEM}$ .\n\n2972 F\n\nCircuit: LTC2972 current sense circuit schematic with switch array and load.\n\n",
+    "new": "![Figure 38 schematic (description written from the PDF drawing). Three phases: switch nodes SWX1, SWX2 and SWX3 each drive an inductor L with its DCR to a common node labeled TO LOAD. Each switch node connects through its own R_CM1 to a common averaging node, which has C_CM2 to ground and continues through R_CM2 to I_SENSEP (with C_CM2 to ground at the pin). The TO LOAD node connects through R_CM1/3 to a node with C_CM1 to ground, then through R_CM2 to I_SENSEM (with C_CM2 to ground at the pin). Drawing label 2972 F38.](img/235d1bc77e04effc9c7d98ef154009be_img.jpg)\n\nFigure 38 schematic (description written from the PDF drawing). Three phases: switch nodes SWX1, SWX2 and SWX3 each drive an inductor L with its DCR to a common node labeled TO LOAD. Each switch node connects through its own R\\_CM1 to a common averaging node, which has C\\_CM2 to ground and continues through R\\_CM2 to I\\_SENSEP (with C\\_CM2 to ground at the pin). The TO LOAD node connects through R\\_CM1/3 to a node with C\\_CM1 to ground, then through R\\_CM2 to I\\_SENSEM (with C\\_CM2 to ground at the pin). Drawing label 2972 F38.\n\n2972 F38\n\n",
+    "evidence": "PDF p101 Figure 38 (160 dpi crop): the AI text called SWX1-3 a 'switch array', R_CM1/3 'a resistor in series with the load', described the R_CM1s as 'three resistors in parallel' feeding nothing specific and read the label 2972 F38 as '2972 F'. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p101-fig39-imon-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 101,
+    "old": "![Circuit: LTC2972 and LT3086 circuit schematic with configuration equations.](img/6d442ab678ed52045444b3ccd4c0ac9e_img.jpg)\n\nThe diagram shows a circuit schematic for an LTC2972 and an LT3086. The LTC2972 is on the left, and the LT3086 is on the right. The LTC2972 has pins for ISENSEP, ISENSEM, and IMON. The LT3086 has pins for VIN, IN, OUT, SHDN, SET, and GND. A capacitor C1 is connected between ISENSEP and ISENSEM. A resistor RIMON is connected between IMON and GND. The LT3086's IN pin is connected to the LT3086's VIN pin. The LT3086's OUT pin is connected to the LT3086's VOUT pin. The LT3086's SET pin is connected to a resistor RSET and then to ground.\n\nConfiguration parameters and equations:\n\n- $MFR\\_CONFIG\\_IMON\\_SEL = 1$\n- $IOUT\\_CAL\\_GAIN = \\frac{R_{IMON}}{1000}$\n- $I_{MON} = \\frac{I_{OUT}}{1000}$\n- $V_{IMON} = I_{MON} \\cdot R_{IMON}$\n\nComponent labels:\n\n- LTC2972\n- LT3086\n- VIN\n- OUT\n- VOUT\n- RSET\n- SHDN\n- SET\n- GND\n- IMON\n- ISENSEP\n- ISENSEM\n- C1\n- RIMON\n\n2972 F39\n\nCircuit: LTC2972 and LT3086 circuit schematic with configuration equations.\n\n",
+    "new": "![Figure 39 schematic (description written from the PDF drawing). LT3086: V_IN feeds IN and the SHDN pin (overbar), with a capacitor to ground; OUT is V_OUT with a capacitor to ground and R_SET from OUT to SET; GND to ground. The LT3086 IMON pin drives the V_IMON line to the LTC2972 I_SENSEP pin; R_IMON goes from V_IMON to the ground line, C1 connects I_SENSEP to I_SENSEM, and I_SENSEM is on the ground line. Printed settings: MFR_CONFIG_IMON_SEL = 1, IOUT_CAL_GAIN = R_IMON/1000, I_MON = I_OUT/1000, V_IMON = I_MON • R_IMON. Drawing label 2972 F39.](img/6d442ab678ed52045444b3ccd4c0ac9e_img.jpg)\n\nFigure 39 schematic (description written from the PDF drawing). LT3086: V\\_IN feeds IN and the SHDN pin (overbar), with a capacitor to ground; OUT is V\\_OUT with a capacitor to ground and R\\_SET from OUT to SET; GND to ground. The LT3086 IMON pin drives the V\\_IMON line to the LTC2972 I\\_SENSEP pin; R\\_IMON goes from V\\_IMON to the ground line, C1 connects I\\_SENSEP to I\\_SENSEM, and I\\_SENSEM is on the ground line. Printed settings: MFR\\_CONFIG\\_IMON\\_SEL = 1, IOUT\\_CAL\\_GAIN = R\\_IMON/1000, I\\_MON = I\\_OUT/1000, V\\_IMON = I\\_MON • R\\_IMON. Drawing label 2972 F39.\n\nMFR\\_CONFIG\\_IMON\\_SEL = 1  \nIOUT\\_CAL\\_GAIN = R<sub>IMON</sub>/1000  \nI<sub>MON</sub> = I<sub>OUT</sub>/1000  \nV<sub>IMON</sub> = I<sub>MON</sub> • R<sub>IMON</sub>\n\n2972 F39\n\n",
+    "evidence": "PDF p101 Figure 39 (160 dpi crop): the AI text gave the LTC2972 an IMON pin, put R_IMON between IMON and GND of the LTC2972, connected IN to 'VIN' and OUT to 'VOUT' as LT3086 pins and R_SET to ground. Rewritten from the drawing (LT3086 IMON drives the V_IMON line to I_SENSEP; R_SET from OUT to SET; IN tied to SHDN); printed equations kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p102-fig40-anti-aliasing-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 102,
+    "old": "![Circuit: LTC2972* power management IC circuit schematic with DC/DC converter.](img/c59200e0fd141cba63a0b0739c59c3d7_img.jpg)\n\n4.5V < V<sub>IBUS</sub> < 15V\n\nV<sub>IN</sub>\n\nV<sub>OUT</sub>\n\nV<sub>FB</sub>\n\nSGND\n\nRUN/SS\n\nGND\n\nV<sub>PWR</sub>\n\nV<sub>IN\\_SNS</sub>\n\nV<sub>DAC0</sub>\n\nV<sub>SENSEP0</sub>\n\nV<sub>DD33</sub>\n\nV<sub>DD33</sub>\n\nV<sub>DD25</sub>\n\nV<sub>SENSEM0</sub>\n\nV<sub>OUT\\_EN0</sub>\n\nLTC2972\\*\n\n0.1µF\n\n0.1µF\n\nC10\n\nC20\n\nR40\n\nR30\n\nR20\n\nR10\n\nR50\n\nLOAD\n\n\\*SOME DETAILS OMITTED FOR CLARITY  \nONLY ONE OF TWO CHANNELS SHOWN\n\nDC/DC  \nCONVERTER\n\n2972 F40\n\nCircuit: LTC2972\\* power management IC circuit schematic with DC/DC converter.\n\n",
+    "new": "![Figure 40 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V_IBUS < 15V' feeds V_PWR, V_IN_SNS and the V_IN of the DC/DC CONVERTER. The V_DD33 pins are tied with 0.1µF to ground; V_DD25 has 0.1µF to ground; GND to ground. V_SENSEP0 connects through R40 to the top of the LOAD (converter V_OUT) and V_SENSEM0 through R50 to the bottom of the LOAD (ground); C10 and C20 are in series between the V_SENSEP0 and V_SENSEM0 lines at the LTC2972 side. V_DAC0 drives the converter V_FB node through R30; that node is between R20 (from V_OUT) and R10 (to ground). V_OUT_EN0 drives RUN/SS; SGND and GND to ground. Drawing label 2972 F40.](img/c59200e0fd141cba63a0b0739c59c3d7_img.jpg)\n\nFigure 40 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V\\_IBUS < 15V' feeds V\\_PWR, V\\_IN\\_SNS and the V\\_IN of the DC/DC CONVERTER. The V\\_DD33 pins are tied with 0.1µF to ground; V\\_DD25 has 0.1µF to ground; GND to ground. V\\_SENSEP0 connects through R40 to the top of the LOAD (converter V\\_OUT) and V\\_SENSEM0 through R50 to the bottom of the LOAD (ground); C10 and C20 are in series between the V\\_SENSEP0 and V\\_SENSEM0 lines at the LTC2972 side. V\\_DAC0 drives the converter V\\_FB node through R30; that node is between R20 (from V\\_OUT) and R10 (to ground). V\\_OUT\\_EN0 drives RUN/SS; SGND and GND to ground. Drawing label 2972 F40.\n\n4.5V < V<sub>IBUS</sub> < 15V\n\n\\*SOME DETAILS OMITTED FOR CLARITY  \nONLY ONE OF TWO CHANNELS SHOWN\n\n2972 F40\n\n",
+    "evidence": "PDF p102 Figure 40 (140 dpi render): the conversion had only a list of labels and a generic alt text ('power management IC circuit schematic'). Description written from the drawing; printed note and label kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p102-fig41-negative-voltage-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 102,
+    "old": "![Circuit: LTC2972 PMBus interface circuit schematic with power and signal connections.](img/d3f0eb93239fde2cb96b2baf46d62d6c_img.jpg)\n\nThe diagram shows the LTC2972 PMBus interface circuit. The PMBus interface (SDA, SCL, ALERTB, CONTROL) is connected to the left side of the chip. The power supply  $V_{PWR}$  is connected to the  $V_{IN\\_SNS}$  pin. The  $V_{SENSEP1}$  and  $V_{SENSEM1}$  pins are connected to a  $1.23V$  TYP reference with a  $0.1\\mu F$  capacitor to ground, and a  $1\\mu A$  AT  $0.5V$  current source to a  $0.1\\mu F$  capacitor. A  $R1 = 4.99k$  resistor is connected to the  $V_{SENSEM1}$  pin, and a  $R2 = 120k$  resistor is connected to  $V_{EE} = -12V$ . The  $PWGRD$  pin is connected to the  $POWER\\_GOOD\\_ON = 0.5V$  for  $V_{EE}$ ,  $POWER\\_GOOD = -11.414V$  where  $V_{EE}$ ,  $POWER\\_GOOD = V_{REFP} - POWER\\_GOOD\\_ON (R2/R1 + 1) - 1\\mu A \\cdot R2$ . The  $WDI/RESETB$  pin is connected to ground. The  $ASEL0$  and  $ASEL1$  pins are tied together. The  $WDI/RESETB$  pin is also connected to the  $WDI/RESETB$  pin. The  $2972 F41$  part number is noted at the bottom.\n\n$4.5V < V_{IBUS} < 15V$\n\n$V_{PWR}$   $V_{IN\\_SNS}$\n\nLTC2972\n\n$1.23V$  TYP\n\nREFP  $0.1\\mu F$\n\nREFM\n\n$V_{SENSEP1}$   $1\\mu A$  AT  $0.5V$   $0.1\\mu F$   $R1 = 4.99k$\n\nSDA SCL ALERTB CONTROL  $V_{SENSEM1}$   $R2 = 120k$\n\nWDI/RESETB FAULTB SHARE\\_CLK  $V_{EE} = -12V$\n\nASEL0  $PWGRD$   $POWER\\_GOOD\\_ON = 0.5V$  FOR  $V_{EE}$   $POWER\\_GOOD = -11.414V$   \nWHERE  $V_{EE}$   $POWER\\_GOOD = V_{REFP} - POWER\\_GOOD\\_ON (R2/R1 + 1) - 1\\mu A \\cdot R2$\n\nASEL1  $WDI/RESETB$  ONLY ONE OF TWO CHANNELS SHOWN,  \nSOME DETAILS OMITTED FOR CLARITY\n\nWP GND 2972 F41\n\nCircuit: LTC2972 PMBus interface circuit schematic with power and signal connections.\n\n",
+    "new": "![Figure 41 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V_IBUS < 15V' feeds V_PWR and V_IN_SNS. REFP (1.23V TYP) has 0.1µF to REFM and is tied to V_SENSEP1; a 0.1µF capacitor connects V_SENSEP1 to V_SENSEM1, with the note '1µA AT 0.5V' on the V_SENSEM1 current. The divider R1 = 4.99k (from the REFP/V_SENSEP1 line) and R2 = 120k (to V_EE = –12V) has its midpoint on V_SENSEM1. SDA, SCL, ALERTB and CONTROL form the PMBus INTERFACE; WDI/RESETB, FAULTB and SHARE_CLK are inputs on the left; ASEL0 and ASEL1 are tied together; WP and GND to ground; PWRGD and WDI/RESETB on the right. Drawing label 2972 F41.](img/d3f0eb93239fde2cb96b2baf46d62d6c_img.jpg)\n\nFigure 41 schematic (description written from the PDF drawing; one of two channels). The bus '4.5V < V\\_IBUS < 15V' feeds V\\_PWR and V\\_IN\\_SNS. REFP (1.23V TYP) has 0.1µF to REFM and is tied to V\\_SENSEP1; a 0.1µF capacitor connects V\\_SENSEP1 to V\\_SENSEM1, with the note '1µA AT 0.5V' on the V\\_SENSEM1 current. The divider R1 = 4.99k (from the REFP/V\\_SENSEP1 line) and R2 = 120k (to V\\_EE = –12V) has its midpoint on V\\_SENSEM1. SDA, SCL, ALERTB and CONTROL form the PMBus INTERFACE; WDI/RESETB, FAULTB and SHARE\\_CLK are inputs on the left; ASEL0 and ASEL1 are tied together; WP and GND to ground; PWRGD and WDI/RESETB on the right. Drawing label 2972 F41.\n\nPOWER\\_GOOD\\_ON = 0.5V FOR V<sub>EE</sub> POWER\\_GOOD = –11.414V  \nWHERE V<sub>EE</sub> POWER\\_GOOD =  \nV<sub>REFP</sub> – POWER\\_GOOD\\_ON (R2/R1 + 1) – 1µA • R2\n\nONLY ONE OF TWO CHANNELS SHOWN,  \nSOME DETAILS OMITTED FOR CLARITY\n\n2972 F41\n\n",
+    "evidence": "PDF p102 Figure 41 (140 dpi render): the AI text said V_PWR connects to the V_IN_SNS pin and that V_SENSEP1/V_SENSEM1 connect to 'a 1.23V TYP reference with a 0.1µF capacitor to ground'; the printed label list read PWRGD as 'PWGRD' and mixed pin names into the note. Rewritten from the drawing; the printed POWER_GOOD_ON note transcribed line by line.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p102-fig40-caption-markup",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 102,
+    "old": "**Figure 40. Anti-Aliasing Filter on  $V_{SENSE}$  Lines**",
+    "new": "**Figure 40. Anti-Aliasing Filter on V<sub>SENSE</sub> Lines**",
+    "evidence": "PDF p102 Figure 40 caption 'Anti-Aliasing Filter on VSENSE Lines' (SENSE subscript) is bold throughout; LaTeX fragment with extra spaces in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
