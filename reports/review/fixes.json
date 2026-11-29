@@ -37925,5 +37925,19 @@
       "PyMuPDF-word-coordinates"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p99-second-pass-column-paragraph",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 99,
+    "old": "For this configuration,\n\nset the DAC polarity bit Mfr\\_config\\_dac\\_pol in MFR\\_CONFIG\\_LTC2972 to 1.",
+    "new": "For this configuration, set the DAC polarity bit Mfr\\_config\\_dac\\_pol in MFR\\_CONFIG\\_LTC2972 to 1.",
+    "evidence": "PDF p99 Trimming and Margining DC/DC Converters with a TRIM Pin: For this configuration, at the bottom of the left column continues set the DAC polarity bit ... to 1. at the top of the right column, within one paragraph. Remove the spurious Markdown paragraph break without changing words. Equations 1-11 independently compared with the page, including a 300 dpi crop confirming strict > in Eq3.",
+    "sources": [
+      "Codex-second-pass",
+      "pdf-render-visual",
+      "PyMuPDF-word-coordinates"
+    ],
+    "severity": "low"
   }
 ]

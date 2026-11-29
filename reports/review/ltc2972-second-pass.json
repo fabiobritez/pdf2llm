@@ -566,6 +566,44 @@
       "fix_ids": [
         "ltc2972-p93-second-pass-column-paragraph"
       ]
+    },
+    {
+      "page": 94,
+      "status": "reviewed",
+      "findings": "DAC modes, restart timing, fault management, Figures 29-34 connectivity/edges and all eleven resistor-selection equations checked. p99 TRIM configuration sentence joined across column break; Eq3 strict > confirmed at 300 dpi. Manufacturer four-channel note in Figure 30 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 95,
+      "status": "reviewed",
+      "findings": "DAC modes, restart timing, fault management, Figures 29-34 connectivity/edges and all eleven resistor-selection equations checked. p99 TRIM configuration sentence joined across column break; Eq3 strict > confirmed at 300 dpi. Manufacturer four-channel note in Figure 30 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 96,
+      "status": "reviewed",
+      "findings": "DAC modes, restart timing, fault management, Figures 29-34 connectivity/edges and all eleven resistor-selection equations checked. p99 TRIM configuration sentence joined across column break; Eq3 strict > confirmed at 300 dpi. Manufacturer four-channel note in Figure 30 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 97,
+      "status": "reviewed",
+      "findings": "DAC modes, restart timing, fault management, Figures 29-34 connectivity/edges and all eleven resistor-selection equations checked. p99 TRIM configuration sentence joined across column break; Eq3 strict > confirmed at 300 dpi. Manufacturer four-channel note in Figure 30 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 98,
+      "status": "reviewed",
+      "findings": "DAC modes, restart timing, fault management, Figures 29-34 connectivity/edges and all eleven resistor-selection equations checked. p99 TRIM configuration sentence joined across column break; Eq3 strict > confirmed at 300 dpi. Manufacturer four-channel note in Figure 30 retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 99,
+      "status": "reviewed",
+      "findings": "DAC modes, restart timing, fault management, Figures 29-34 connectivity/edges and all eleven resistor-selection equations checked. p99 TRIM configuration sentence joined across column break; Eq3 strict > confirmed at 300 dpi. Manufacturer four-channel note in Figure 30 retained.",
+      "fix_ids": [
+        "ltc2972-p99-second-pass-column-paragraph"
+      ]
     }
   ]
 }
