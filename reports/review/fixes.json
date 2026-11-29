@@ -36427,5 +36427,201 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p15-g28-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 15,
+    "old": "![Line chart: Input current versus voltage difference in voltage supervisor low resistance mode.](img/0a8d173734e4e46c344178e8d21bcbc3_img.jpg)\n\nVOLTAGE SUPERVISOR LOW RES MODE  \n $V_{\\text{SENSEMO}} = 0\\text{V}$\n\n$I_{\\text{VSENSEPO}}$\n\n$I_{\\text{VSENSEMO}}$\n\n2972 G28\n\nThe graph plots Input Current ( $\\mu\\text{A}$ ) on the y-axis (ranging from -12 to 15) against  $V_{\\text{SENSEPO}} - V_{\\text{SENSEMO}}$  (V) on the x-axis (ranging from 0 to 6). Two linear curves are shown:  $I_{\\text{VSENSEPO}}$  (dark red) starts at  $(0, 1)$  and increases with a positive slope;  $I_{\\text{VSENSEMO}}$  (dark blue) starts at  $(0, 0)$  and decreases with a negative slope.\n\n| $V_{\\text{SENSEPO}} - V_{\\text{SENSEMO}}$ (V) | $I_{\\text{VSENSEPO}}$ ($\\mu\\text{A}$) | $I_{\\text{VSENSEMO}}$ ($\\mu\\text{A}$) |\n|-----------------------------------------------|---------------------------------------|---------------------------------------|\n| 0                                             | 1                                     | 0                                     |\n| 1                                             | ~2.5                                  | -1.5                                  |\n| 2                                             | ~4                                    | -3                                    |\n| 3                                             | ~5.5                                  | -4.5                                  |\n| 4                                             | ~7                                    | -6                                    |\n| 5                                             | ~8.5                                  | -7.5                                  |\n| 6                                             | 12                                    | -11                                   |\n\nLine chart: Input current versus voltage difference in voltage supervisor low resistance mode.\n\n",
+    "new": "![Voltage Sense Input Currents vs Differential Input Voltage (description written from the PDF drawing; read values from the image/PDF). INPUT CURRENT (µA) from –12 to 15 versus V_SENSEP0 – V_SENSEM0 (V) from 0 to 6; two straight-line curves: I_VSENSEP0 starts slightly above zero and increases, I_VSENSEM0 starts at zero and decreases (negative) with the differential voltage.](img/0a8d173734e4e46c344178e8d21bcbc3)\n\nVOLTAGE SUPERVISOR LOW RES MODE  \nV<sub>SENSEM0</sub> = 0V  \nI<sub>VSENSEP0</sub>  \nI<sub>VSENSEM0</sub>\n\nVoltage Sense Input Currents vs Differential Input Voltage (description written from the PDF drawing; read values from the image/PDF). INPUT CURRENT (µA) from –12 to 15 versus V\\_SENSEP0 – V\\_SENSEM0 (V) from 0 to 6; two straight-line curves: I\\_VSENSEP0 starts slightly above zero and increases, I\\_VSENSEM0 starts at zero and decreases (negative) with the differential voltage.\n\n2972 G28\n\n",
+    "evidence": "PDF p15 'Voltage Sense Input Currents vs Differential Input Voltage' graph (2972 G28): the AI description called the mode 'low resistance' and added values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p15-g29-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 15,
+    "old": "![Line chart: Differential input current versus differential input voltage in low resistance mode.](img/1145fc59efdc7dacc8d3c715d7ff3248_img.jpg)\n\nVOLTAGE SUPERVISOR LOW RES MODE  \n $V_{\\text{SENSEMO}} = 0\\text{V}$\n\n2972 G29\n\nA line chart showing a linear relationship between Differential Input Current ( $\\mu\\text{A}$ ) on the y-axis and Differential Input Voltage (V) on the x-axis. The x-axis ranges from 0 to 6 V, and the y-axis ranges from 0 to 25  $\\mu\\text{A}$ . A single dark red line starts at (0, 1)  $\\mu\\text{A}$  and ends at (6, 22.5)  $\\mu\\text{A}$ , indicating a positive slope.\n\n| Differential Input Voltage (V) | Differential Input Current ($\\mu\\text{A}$) |\n|--------------------------------|--------------------------------------------|\n| 0                              | 1                                          |\n| 1                              | 4                                          |\n| 2                              | 7                                          |\n| 3                              | 10                                         |\n| 4                              | 13                                         |\n| 5                              | 16                                         |\n| 6                              | 19                                         |\n\nLine chart: Differential input current versus differential input voltage in low resistance mode.\n\n",
+    "new": "![Voltage Sense Differential Input Current vs Differential Input Voltage (description written from the PDF drawing; read values from the image/PDF). DIFFERENTIAL INPUT CURRENT (µA) from 0 to 25 versus DIFFERENTIAL INPUT VOLTAGE (V) from 0 to 6; one curve increasing nearly linearly from near zero.](img/1145fc59efdc7dacc8d3c715d7ff3248)\n\nVOLTAGE SUPERVISOR LOW RES MODE  \nV<sub>SENSEM0</sub> = 0V\n\nVoltage Sense Differential Input Current vs Differential Input Voltage (description written from the PDF drawing; read values from the image/PDF). DIFFERENTIAL INPUT CURRENT (µA) from 0 to 25 versus DIFFERENTIAL INPUT VOLTAGE (V) from 0 to 6; one curve increasing nearly linearly from near zero.\n\n2972 G29\n\n",
+    "evidence": "PDF p15 'Voltage Sense Differential Input Current vs Differential Input Voltage' graph (2972 G29): the AI description called the mode 'low resistance' and added values estimated from the curve. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p15-g30-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 15,
+    "old": "![Line chart: Input current versus common mode voltage for differential input voltage of 0V.](img/cc8bec39d25eb0aafb5382c05f0d5deb_img.jpg)\n\nDIFFERENTIAL INPUT VOLTAGE = 0V\n\nInput current ( $\\mu$ A)\n\nCommon mode voltage (V)\n\n$I_{VSENSEMO}$\n\n$I_{VSENSEPO}$\n\n2972 G30\n\nThe graph shows two curves,  $I_{VSENSEMO}$  (blue) and  $I_{VSENSEPO}$  (red), as a function of common mode voltage from 0 to 6 V. The  $I_{VSENSEMO}$  curve starts at approximately 0.23  $\\mu$ A at 0 V, dips to a minimum of about 0.20  $\\mu$ A at 1.5 V, and then rises to about 0.30  $\\mu$ A at 6 V. The  $I_{VSENSEPO}$  curve starts at about 0.08  $\\mu$ A at 0 V, remains relatively flat until 1.5 V, and then increases steadily to about 0.28  $\\mu$ A at 6 V.\n\n| Common Mode Voltage (V) | $I_{VSENSEMO}$ ($\\mu$A) | $I_{VSENSEPO}$ ($\\mu$A) |\n|-------------------------|-------------------------|-------------------------|\n| 0                       | 0.23                    | 0.08                    |\n| 1                       | 0.20                    | 0.07                    |\n| 1.5                     | 0.20                    | 0.07                    |\n| 2                       | 0.20                    | 0.09                    |\n| 3                       | 0.22                    | 0.14                    |\n| 4                       | 0.24                    | 0.18                    |\n| 5                       | 0.27                    | 0.22                    |\n| 6                       | 0.30                    | 0.28                    |\n\nLine chart: Input current versus common mode voltage for differential input voltage of 0V.\n\n",
+    "new": "![Current Sense Input Currents vs Common Mode Voltage (description written from the PDF drawing; read values from the image/PDF). INPUT CURRENT (µA) from 0 to 0.5 versus COMMON MODE VOLTAGE (V) from 0 to 6; two curves: I_VSENSEM0 dips slightly at low voltage and then rises, I_VSENSEP0 stays lower, flat at first and then rises; both increase toward 6V.](img/cc8bec39d25eb0aafb5382c05f0d5deb)\n\nDIFFERENTIAL INPUT VOLTAGE = 0V  \nI<sub>VSENSEM0</sub>  \nI<sub>VSENSEP0</sub>\n\nCurrent Sense Input Currents vs Common Mode Voltage (description written from the PDF drawing; read values from the image/PDF). INPUT CURRENT (µA) from 0 to 0.5 versus COMMON MODE VOLTAGE (V) from 0 to 6; two curves: I\\_VSENSEM0 dips slightly at low voltage and then rises, I\\_VSENSEP0 stays lower, flat at first and then rises; both increase toward 6V.\n\n2972 G30\n\n",
+    "evidence": "PDF p15 'Current Sense Input Currents vs Common Mode Voltage' graph (2972 G30): the AI description added values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p15-g31-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 15,
+    "old": "![Line chart: Differential input current versus differential input voltage.](img/28487ff44b62fdcb48c6f38153c35495_img.jpg)\n\nV<sub>ISENSEMO</sub> = 2.5V\n\n2972 G31\n\nA line chart showing the relationship between Differential Input Voltage (mV) on the x-axis and Differential Input Current ( $\\mu$ A) on the y-axis. The x-axis ranges from 0 to 175 mV, and the y-axis ranges from -0.20 to 0.20  $\\mu$ A. A single dark red line starts at approximately (0, -0.08)  $\\mu$ A and increases linearly to approximately (175, 0.08)  $\\mu$ A.\n\n| Differential Input Voltage (mV) | Differential Input Current ($\\mu$A) |\n|---------------------------------|-------------------------------------|\n| 0                               | -0.08                               |\n| 25                              | -0.06                               |\n| 50                              | -0.04                               |\n| 75                              | -0.02                               |\n| 100                             | 0.00                                |\n| 125                             | 0.02                                |\n| 150                             | 0.04                                |\n| 175                             | 0.08                                |\n\nLine chart: Differential input current versus differential input voltage.\n\n",
+    "new": "![Current Sense Differential Input Current vs Differential Input Voltage (description written from the PDF drawing; read values from the image/PDF). DIFFERENTIAL INPUT CURRENT (µA) from –0.20 to 0.20 versus DIFFERENTIAL INPUT VOLTAGE (mV) from 0 to 175; one curve increasing nearly linearly from a negative value through zero.](img/28487ff44b62fdcb48c6f38153c35495)\n\nV<sub>ISENSEM0</sub> = 2.5V\n\nCurrent Sense Differential Input Current vs Differential Input Voltage (description written from the PDF drawing; read values from the image/PDF). DIFFERENTIAL INPUT CURRENT (µA) from –0.20 to 0.20 versus DIFFERENTIAL INPUT VOLTAGE (mV) from 0 to 175; one curve increasing nearly linearly from a negative value through zero.\n\n2972 G31\n\n",
+    "evidence": "PDF p15 'Current Sense Differential Input Current vs Differential Input Voltage' graph (2972 G31): the AI description added values estimated from the curve. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p15-g32-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 15,
+    "old": "![Line chart: Input current versus voltage difference in IMON mode.](img/5c962f53272b4722e5d88f049e25084f_img.jpg)\n\nIMON MODE  \n $V_{ISENSEMO} = 0V$\n\n$I_{ISENSEPO}$\n\n$I_{ISENSEMO}$\n\n2972 632\n\nThe graph plots Input Current ( $\\mu A$ ) on the y-axis (ranging from -4 to 4) against  $V_{ISENSEPO} - V_{ISENSEMO}$  (V) on the x-axis (ranging from 0 to 6). Two lines are shown: a red line for  $I_{ISENSEPO}$  starting at 0 V and 0  $\\mu A$  and increasing linearly to 3  $\\mu A$  at 6 V; and a blue line for  $I_{ISENSEMO}$  starting at 0 V and 0.2  $\\mu A$  and decreasing linearly to -2.5  $\\mu A$  at 6 V.\n\n| $V_{ISENSEPO} - V_{ISENSEMO}$ (V) | $I_{ISENSEPO}$ ($\\mu A$) | $I_{ISENSEMO}$ ($\\mu A$) |\n|-----------------------------------|--------------------------|--------------------------|\n| 0                                 | 0                        | 0.2                      |\n| 1                                 | 0.5                      | -0.2                     |\n| 2                                 | 1.0                      | -0.6                     |\n| 3                                 | 1.5                      | -1.0                     |\n| 4                                 | 2.0                      | -1.4                     |\n| 5                                 | 2.5                      | -1.8                     |\n| 6                                 | 3.0                      | -2.2                     |\n\nLine chart: Input current versus voltage difference in IMON mode.\n\n",
+    "new": "![IMON Sense Input Currents vs Differential Input Voltage (description written from the PDF drawing; read values from the image/PDF). INPUT CURRENT (µA) from –4 to 4 versus V_ISENSEP0 – V_ISENSEM0 (V) from 0 to 6; two straight lines starting near zero: I_SENSEP0 increasing, I_SENSEM0 decreasing (negative).](img/5c962f53272b4722e5d88f049e25084f)\n\nIMON MODE  \nV<sub>ISENSEM0</sub> = 0V  \nI<sub>SENSEP0</sub>  \nI<sub>SENSEM0</sub>\n\nIMON Sense Input Currents vs Differential Input Voltage (description written from the PDF drawing; read values from the image/PDF). INPUT CURRENT (µA) from –4 to 4 versus V\\_ISENSEP0 – V\\_ISENSEM0 (V) from 0 to 6; two straight lines starting near zero: I\\_SENSEP0 increasing, I\\_SENSEM0 decreasing (negative).\n\n2972 G32\n\n",
+    "evidence": "PDF p15 'IMON Sense Input Currents vs Differential Input Voltage' graph (2972 G32): the AI description added values estimated from the curves and read the label 2972 G32 as '2972 632'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p15-g33-figure-description-rewritten",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 15,
+    "old": "![Line chart: VOUT_ENn voltage versus VDD33 voltage with pull-up to VDD33.](img/c260fa717b624233542a7116e022e771_img.jpg)\n\n2972 633\n\nVOUT\\_ENn WITH 10k PULL-UP TO VDD33\n\nThe graph plots VOUT\\_ENn (V) on the y-axis (0 to 1.0) against VDD33 VOLTAGE (V) on the x-axis (0 to 2). A solid blue line shows VOUT\\_ENn[1:0] rising linearly from 0 to 0.6 V at 0.7 VDD33, then dropping sharply to 0 V at 1.0 V. A dashed green line shows VDD33 rising linearly from 0 to 1.0 V.\n\n| VDD33 VOLTAGE (V) | VOUT_ENn[1:0] (V) | VDD33 (V) |\n|-------------------|-------------------|-----------|\n| 0                 | 0                 | 0         |\n| 0.5               | 0.5               | 0.5       |\n| 0.7               | 0.65              | 0.7       |\n| 1.0               | 0.03              | 1.0       |\n| 1.5               | 0.01              | 1.5       |\n| 2.0               | 0.01              | 2.0       |\n\nLine chart: VOUT\\_ENn voltage versus VDD33 voltage with pull-up to VDD33.\n\n",
+    "new": "![VOUT_EN[1:0] Output Voltage vs VDD33 (description written from the PDF drawing; read values from the image/PDF). V_OUT_ENn VOLTAGE (V) from 0 to 1.0 versus V_DD33 VOLTAGE (V) from 0 to 2; legend: V_OUT_EN[1:0] (dashed blue), V_DD33 (dashed green), V_OUT_ENn WITH 10k PULL–UP TO V_DD33. V_OUT_EN[1:0] follows V_DD33 up from zero, then falls sharply to near zero as V_DD33 keeps rising and stays low.](img/c260fa717b624233542a7116e022e771)\n\nV<sub>OUT\\_EN[1:0]</sub>  \nV<sub>DD33</sub>  \nV<sub>OUT\\_EN<i>n</i></sub> WITH 10k PULL–UP TO V<sub>DD33</sub>\n\nVOUT\\_EN[1:0] Output Voltage vs VDD33 (description written from the PDF drawing; read values from the image/PDF). V\\_OUT\\_ENn VOLTAGE (V) from 0 to 1.0 versus V\\_DD33 VOLTAGE (V) from 0 to 2; legend: V\\_OUT\\_EN[1:0] (dashed blue), V\\_DD33 (dashed green), V\\_OUT\\_ENn WITH 10k PULL–UP TO V\\_DD33. V\\_OUT\\_EN[1:0] follows V\\_DD33 up from zero, then falls sharply to near zero as V\\_DD33 keeps rising and stays low.\n\n2972 G33\n\n",
+    "evidence": "PDF p15 'VOUT_EN[1:0] Output Voltage vs VDD33' graph (2972 G33): the AI description read the label 2972 G33 as '2972 633' and described estimated values. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p15-g34-figure-histogram-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 15,
+    "old": "![Histogram: Histogram of error percentage for 80 parts soldered down.](img/88362167d90777ecb0aeb145832e78c2_img.jpg)\n\n80 PARTS SOLDERED DOWN  \n $V_{IN} = 1.0V$\n\nThe histogram shows the distribution of error percentages for 80 parts soldered down at  $V_{IN} = 1.0V$ . The x-axis represents the error percentage from -0.25% to 0.25%, and the y-axis represents the number of parts from 0 to 50. The data is centered around 0% error, with a peak of 40 parts between -0.05% and 0.05%.\n\n| Error Range (%)  | Number of Parts |\n|------------------|-----------------|\n| -0.075 to -0.050 | 1               |\n| -0.050 to -0.025 | 18              |\n| -0.025 to 0.000  | 40              |\n| 0.000 to 0.025   | 20              |\n| 0.025 to 0.050   | 1               |\n\n2979.634\n\nHistogram: Histogram of error percentage for 80 parts soldered down.\n\n",
+    "new": "![Closed-Loop Servo Error (description written from the PDF drawing; read values from the image/PDF). Histogram of NUMBER OF PARTS from 0 to 50 versus ERROR (%) from –0.25 to 0.25; 80 PARTS SOLDERED DOWN, V_IN = 1.0V; a narrow distribution of a few bins just below and around zero, with one dominant central bin.](img/88362167d90777ecb0aeb145832e78c2)\n\n80 PARTS SOLDERED DOWN  \nV<sub>IN</sub> = 1.0V\n\nClosed-Loop Servo Error (description written from the PDF drawing; read values from the image/PDF). Histogram of NUMBER OF PARTS from 0 to 50 versus ERROR (%) from –0.25 to 0.25; 80 PARTS SOLDERED DOWN, V\\_IN = 1.0V; a narrow distribution of a few bins just below and around zero, with one dominant central bin.\n\n2972 G34\n\n",
+    "evidence": "PDF p15 'Closed-Loop Servo Error' graph (2972 G34): the AI description added a table of part counts estimated from the bars and read the label 2972 G34 as '2979.634'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p16-pin-name-vsensep0-subscript",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 16,
+    "old": "| VSENSEP0           |",
+    "new": "| V<sub>SENSEP0</sub> |",
+    "evidence": "PDF p16 Pin Functions: the pin name is printed V with subscript SENSEP0 (150 dpi crop), like the other V_/T_ pin names in the table; the conversion wrote it full size.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p16-pin-name-vsensem0-subscript",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 16,
+    "old": "| VSENSEM0           |",
+    "new": "| V<sub>SENSEM0</sub> |",
+    "evidence": "PDF p16 Pin Functions: the pin name is printed V with subscript SENSEM0 (150 dpi crop), like the other V_/T_ pin names in the table; the conversion wrote it full size.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p16-pin-name-vout-en0-subscript",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 16,
+    "old": "| VOUT_EN0           |",
+    "new": "| V<sub>OUT_EN0</sub> |",
+    "evidence": "PDF p16 Pin Functions: the pin name is printed V with subscript OUT_EN0 (150 dpi crop), like the other V_/T_ pin names in the table; the conversion wrote it full size.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p16-pin-name-vout-en1-subscript",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 16,
+    "old": "| VOUT_EN1           |",
+    "new": "| V<sub>OUT_EN1</sub> |",
+    "evidence": "PDF p16 Pin Functions: the pin name is printed V with subscript OUT_EN1 (150 dpi crop), like the other V_/T_ pin names in the table; the conversion wrote it full size.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p17-refp-micro-sign",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 17,
+    "old": "Needs 0.1$\\mu$F Decoupling Capacitor to REFM",
+    "new": "Needs 0.1µF Decoupling Capacitor to REFM",
+    "evidence": "PDF p17 REFP/REFM descriptions print '0.1µF'; the conversion wrote a LaTeX '$\\mu$' fragment.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p17-refm-micro-sign",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 17,
+    "old": "Needs 0.1$\\mu$F Decoupling Capacitor to REFP",
+    "new": "Needs 0.1µF Decoupling Capacitor to REFP",
+    "evidence": "PDF p17 REFP/REFM descriptions print '0.1µF'; the conversion wrote a LaTeX '$\\mu$' fragment.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p17-pin-functions-en-dash",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 17,
+    "old": "| I<sub>SENSEP0</sub>    | 30*        | In       | DC/DC Converter Differential (+) Output Current-0 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| I<sub>SENSEM0</sub>    | 31*        | In       | DC/DC Converter Differential (−) Output Current-0 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| I<sub>SENSEP1</sub>    | 34*        | In       | DC/DC Converter Differential (+) Output Current-1 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| I<sub>SENSEM1</sub>    | 35*        | In       | DC/DC Converter Differential (−) Output Current-1 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| V<sub>IN_SNS_CAP</sub> | 1          | Out      | V<sub>IN_SNS</sub> Filter Capacitor Pin. Bypass to Ground with a 10nF Ceramic Capacitor                                                                                                                                                                                                                                                                                      |\n| GND                    | 2          | Ground   |                                                                                                                                                                                                                                                                                                                                                                              |\n| V<sub>DAC0</sub>       | 38         | Out      | DAC0 Output                                                                                                                                                                                                                                                                                                                                                                  |\n| V<sub>DAC1</sub>       | 39         | Out      | DAC1 Output                                                                                                                                                                                                                                                                                                                                                                  |\n| I<sub>IN_SNSP</sub>    | 43         | In       | DC/DC Converter Differential (+) Input Current Sensing Pin. If Unused, Connect to V<sub>IN_SNS</sub>                                                                                                                                                                                                                                                                         |\n| I<sub>IN_SNSM</sub>    | 44         | In       | DC/DC Converter Differential (−) Input Current Sensing Pin. If Unused, Connect to V<sub>IN_SNS</sub>                                                                                                                                                                                                                                                                         |\n| V<sub>SENSEP1</sub>    | 36*        | In       | DC/DC Converter Differential (+) Output Voltage-1 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| V<sub>SENSEM1</sub>    | 37*        | In       | DC/DC Converter Differential (−) Output Voltage-1 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n",
+    "new": "| I<sub>SENSEP0</sub>    | 30*        | In       | DC/DC Converter Differential (+) Output Current-0 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| I<sub>SENSEM0</sub>    | 31*        | In       | DC/DC Converter Differential (–) Output Current-0 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| I<sub>SENSEP1</sub>    | 34*        | In       | DC/DC Converter Differential (+) Output Current-1 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| I<sub>SENSEM1</sub>    | 35*        | In       | DC/DC Converter Differential (–) Output Current-1 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| V<sub>IN_SNS_CAP</sub> | 1          | Out      | V<sub>IN_SNS</sub> Filter Capacitor Pin. Bypass to Ground with a 10nF Ceramic Capacitor                                                                                                                                                                                                                                                                                      |\n| GND                    | 2          | Ground   |                                                                                                                                                                                                                                                                                                                                                                              |\n| V<sub>DAC0</sub>       | 38         | Out      | DAC0 Output                                                                                                                                                                                                                                                                                                                                                                  |\n| V<sub>DAC1</sub>       | 39         | Out      | DAC1 Output                                                                                                                                                                                                                                                                                                                                                                  |\n| I<sub>IN_SNSP</sub>    | 43         | In       | DC/DC Converter Differential (+) Input Current Sensing Pin. If Unused, Connect to V<sub>IN_SNS</sub>                                                                                                                                                                                                                                                                         |\n| I<sub>IN_SNSM</sub>    | 44         | In       | DC/DC Converter Differential (–) Input Current Sensing Pin. If Unused, Connect to V<sub>IN_SNS</sub>                                                                                                                                                                                                                                                                         |\n| V<sub>SENSEP1</sub>    | 36*        | In       | DC/DC Converter Differential (+) Output Voltage-1 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n| V<sub>SENSEM1</sub>    | 37*        | In       | DC/DC Converter Differential (–) Output Voltage-1 Sensing Pin                                                                                                                                                                                                                                                                                                                |\n",
+    "evidence": "PDF p17 Pin Functions: I_SENSEM0/1, I_IN_SNSM and V_SENSEM1 descriptions print '(–)' with an en dash, as on p16; the conversion used the minus sign U+2212.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
