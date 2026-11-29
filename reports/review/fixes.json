@@ -37813,5 +37813,47 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p110-package-title-rev-slashed-zero",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 110,
+    "old": "(Reference LTC DWG # 05-08-1501 Rev 0)",
+    "new": "(Reference LTC DWG # 05-08-1501 Rev Ø)",
+    "evidence": "PDF p110 package title prints 'Rev Ø' (slashed zero, as in the drawing number '(44UJF) QFN 0515 REV Ø'); the conversion wrote 'Rev 0'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p110-package-drawings-rewritten",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 110,
+    "old": "![Engineering drawing: Dimensioned top view of a package outline with internal and external lead spacing.](img/a5404b7275b06497eecf9b5883604753_img.jpg)\n\nThe diagram shows a top-down view of a rectangular package outline with a central square opening. The package dimensions are 7.50 ± 0.05 by 6.50 ± 0.05. The central opening is 4.50 ± 0.05 by 5.50 ± 0.05. The lead spacing is 0.25 ± 0.05. The lead pitch is 0.50 BSC. The lead length is 5.5 REF. The lead width is 4.50 REF. The lead height is 5.10 ± 0.05. The lead width is 6.10 ± 0.05.\n\nDimensions:\n\n- Package Length: 7.50 ± 0.05\n- Package Width: 6.50 ± 0.05\n- Central Opening Length: 5.50 ± 0.05\n- Central Opening Width: 4.50 ± 0.05\n- Lead Length: 5.5 REF\n- Lead Width: 4.50 REF\n- Lead Height: 5.10 ± 0.05\n- Lead Width: 6.10 ± 0.05\n- Lead Pitch: 0.50 BSC\n- Lead Spacing: 0.25 ± 0.05\n- Lead Height: 0.70 ± 0.05\n\nLabel: PACKAGE OUTLINE\n\nEngineering drawing: Dimensioned top view of a package outline with internal and external lead spacing.\n\nRECOMMENDED SOLDER PAD LAYOUT  \nAPPLY SOLDER MASK TO AREAS THAT ARE NOT SOLDERED\n\n![Engineering drawing: Top, side, and bottom views of an exposed pad component with dimensions.](img/1187dbd674a100960ed23efa54ccd6c1_img.jpg)\n\nThe engineering drawing shows three views of a component: a top view, a side view, and a bottom view of the exposed pad.\n\n**Top View:**\n\n- Dimensions: 6.00 ±0.10 width, 7.00 ±0.10 height.\n- Pin 1 Top Mark (See Note 6) is located in the top-left corner.\n\n**Side View:**\n\n- Dimensions: 0.75 ±0.05 width, 0.00 - 0.05 height.\n- 0.200 REF is indicated at the bottom.\n\n**Bottom View—Exposed Pad:**\n\nEngineering drawing: Top, side, and bottom views of an exposed pad component with dimensions.\n\n",
+    "new": "![Recommended solder pad layout (description written from the PDF drawing; dimensions in mm). Twelve pads along each long (horizontal) side and ten along each short side around a rectangular exposed pad, inside the dashed PACKAGE OUTLINE. Overall across the outer pad ends 7.50 ±0.05 (horizontal) by 6.50 ±0.05 (vertical); across the inner pad ends 6.10 ±0.05 by 5.10 ±0.05; pad row spans 5.5 REF and 4.50 REF. Exposed pad 5.50 ±0.05 by 4.50 ±0.05 with one chamfered corner (lower left). Pad length 0.70 ±0.05, pad width 0.25 ±0.05, pitch 0.50 BSC.](img/a5404b7275b06497eecf9b5883604753_img.jpg)\n\nRecommended solder pad layout (description written from the PDF drawing; dimensions in mm). Twelve pads along each long (horizontal) side and ten along each short side around a rectangular exposed pad, inside the dashed PACKAGE OUTLINE. Overall across the outer pad ends 7.50 ±0.05 (horizontal) by 6.50 ±0.05 (vertical); across the inner pad ends 6.10 ±0.05 by 5.10 ±0.05; pad row spans 5.5 REF and 4.50 REF. Exposed pad 5.50 ±0.05 by 4.50 ±0.05 with one chamfered corner (lower left). Pad length 0.70 ±0.05, pad width 0.25 ±0.05, pitch 0.50 BSC.\n\nRECOMMENDED SOLDER PAD LAYOUT  \nAPPLY SOLDER MASK TO AREAS THAT ARE NOT SOLDERED\n\n![UJF package drawing (description written from the PDF drawing; dimensions in mm). Top view 6.00 ±0.10 wide by 7.00 ±0.10 long, with 'PIN 1 TOP MARK (SEE NOTE 6)' in the shaded upper-left quadrant. Side view: height 0.75 ±0.05, standoff 0.00 – 0.05, terminal thickness 0.200 REF. BOTTOM VIEW—EXPOSED PAD: pins 1-12 down the right side, 13-22 along the bottom (right to left), 23-34 up the left side, 35-44 along the top (left to right), the upper-right quadrant shaded; exposed pad 4.50 ±0.10 by 5.50 ±0.10 with a 'PIN 1 NOTCH R = 0.30 TYP OR 0.35 × 45° CHAMFER' at its pin 1 corner; terminal spans 4.50 REF and 5.50 REF; terminal length 0.40 ±0.10, width 0.25 ±0.05, pitch 0.50 BSC, end radius R = 0.125 TYP. Drawing number (44UJF) QFN 0515 REV Ø.](img/1187dbd674a100960ed23efa54ccd6c1_img.jpg)\n\nUJF package drawing (description written from the PDF drawing; dimensions in mm). Top view 6.00 ±0.10 wide by 7.00 ±0.10 long, with 'PIN 1 TOP MARK (SEE NOTE 6)' in the shaded upper-left quadrant. Side view: height 0.75 ±0.05, standoff 0.00 – 0.05, terminal thickness 0.200 REF. BOTTOM VIEW—EXPOSED PAD: pins 1-12 down the right side, 13-22 along the bottom (right to left), 23-34 up the left side, 35-44 along the top (left to right), the upper-right quadrant shaded; exposed pad 4.50 ±0.10 by 5.50 ±0.10 with a 'PIN 1 NOTCH R = 0.30 TYP OR 0.35 × 45° CHAMFER' at its pin 1 corner; terminal spans 4.50 REF and 5.50 REF; terminal length 0.40 ±0.10, width 0.25 ±0.05, pitch 0.50 BSC, end radius R = 0.125 TYP. Drawing number (44UJF) QFN 0515 REV Ø.\n\n(44UJF) QFN 0515 REV Ø\n\n",
+    "evidence": "PDF p110 package drawings (200 dpi crops): the AI text described the footprint as a 'package outline with a central square opening', swapped and invented dimension names ('lead height 5.10', 'lead width 4.50 REF', '0.70 lead height'), and left the bottom view empty (no pin numbering, exposed pad 4.50 ±0.10 × 5.50 ±0.10, pin 1 notch, terminal 0.40 ±0.10). Both drawings rewritten from the PDF; drawing number (44UJF) QFN 0515 REV Ø added.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p111-disclaimer-paragraph",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 111,
+    "old": "|     |       | Updated ALERTB behavior described in MFR_COMMON section.                          | 73          |\n",
+    "new": "|     |       | Updated ALERTB behavior described in MFR_COMMON section.                          | 73          |\n\nInformation furnished by Analog Devices is believed to be accurate and reliable. However, no responsibility is assumed by Analog Devices for its use, nor for any infringements of patents or other rights of third parties that may result from its use. Specifications subject to change without notice. No license is granted by implication or otherwise under any patent or patent rights of Analog Devices.\n",
+    "evidence": "PDF p111 prints, once at the bottom of the Revision History page, the paragraph 'Information furnished by Analog Devices is believed to be accurate and reliable. ... patent rights of Analog Devices.' (not a running footer); the conversion omitted it.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
