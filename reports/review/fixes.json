@@ -37267,5 +37267,75 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p20-resetb-deglitch-micro-sign",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 20,
+    "old": "WDI/RESETB includes an internal 256 $\\mu$ s deglitch filter",
+    "new": "WDI/RESETB includes an internal 256µs deglitch filter",
+    "evidence": "PDF p20 RESETB section prints 'an internal 256µs deglitch filter'; the conversion wrote a LaTeX '$\\mu$' fragment.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p73-mfr-pads-asel0-zero",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 73,
+    "old": "| 11: Logic high detected on ASELO input pad.<br>10: ASELO input pad is floating.<br>01: Reserved.<br>00: Logic low detected on ASELO input pad.",
+    "new": "| 11: Logic high detected on ASEL0 input pad.<br>10: ASEL0 input pad is floating.<br>01: Reserved.<br>00: Logic low detected on ASEL0 input pad.",
+    "evidence": "PDF p73 MFR_PADS b[7:6] prints 'ASEL0' (digit zero, PyMuPDF) three times; the conversion read the letter O ('ASELO').",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p77-table5-micro-sign",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 77,
+    "old": "**Table 5. Comparison of Granularity Due to Numeric Format**\n\n| CURRENT RANGE                                        | READ_IOUT GRANULARITY | MFR_READ_IOUT GRANULARITY |\n|------------------------------------------------------|-----------------------|---------------------------|\n| $31.25\\text{mA} \\leq I_{\\text{OUT}} < 62.5\\text{mA}$ | 61$\\mu\\text{A}$       | 2.5mA                     |\n| $62.5\\text{mA} \\leq I_{\\text{OUT}} < 125\\text{mA}$   | 122$\\mu\\text{A}$      | 2.5mA                     |\n| $125\\text{mA} \\leq I_{\\text{OUT}} < 250\\text{mA}$    | 244$\\mu\\text{A}$      | 2.5mA                     |\n| $250\\text{mA} \\leq I_{\\text{OUT}} < 500\\text{mA}$    | 488$\\mu\\text{A}$      | 2.5mA                     |\n| $0.5\\text{A} \\leq I_{\\text{OUT}} < 1\\text{A}$        | 977$\\mu\\text{A}$      | 2.5mA                     |\n| $1\\text{A} \\leq I_{\\text{OUT}} < 2\\text{A}$          | 1.95mA                | 2.5mA                     |\n| $2\\text{A} \\leq I_{\\text{OUT}} < 4\\text{A}$          | 3.9mA                 | 2.5mA                     |\n| $4\\text{A} \\leq I_{\\text{OUT}} < 8\\text{A}$          | 7.8mA                 | 2.5mA                     |\n| $8\\text{A} \\leq I_{\\text{OUT}} < 16\\text{A}$         | 15.6mA                | 2.5mA                     |\n| $16\\text{A} \\leq I_{\\text{OUT}} < 32\\text{A}$        | 31.3mA                | 2.5mA                     |\n| $32\\text{A} \\leq I_{\\text{OUT}} < 64\\text{A}$        | 62.5mA                | 2.5mA                     |\n| $64\\text{A} \\leq I_{\\text{OUT}} < 82\\text{A}$        | 125mA                 | 2.5mA                     |\n| $82\\text{A} \\leq I_{\\text{OUT}} < 128\\text{A}$       | 125mA                 | ",
+    "new": "**Table 5. Comparison of Granularity Due to Numeric Format**\n\n| CURRENT RANGE                                        | READ_IOUT GRANULARITY | MFR_READ_IOUT GRANULARITY |\n|------------------------------------------------------|-----------------------|---------------------------|\n| $31.25\\text{mA} \\leq I_{\\text{OUT}} < 62.5\\text{mA}$ | 61µA            | 2.5mA                     |\n| $62.5\\text{mA} \\leq I_{\\text{OUT}} < 125\\text{mA}$   | 122µA           | 2.5mA                     |\n| $125\\text{mA} \\leq I_{\\text{OUT}} < 250\\text{mA}$    | 244µA           | 2.5mA                     |\n| $250\\text{mA} \\leq I_{\\text{OUT}} < 500\\text{mA}$    | 488µA           | 2.5mA                     |\n| $0.5\\text{A} \\leq I_{\\text{OUT}} < 1\\text{A}$        | 977µA           | 2.5mA                     |\n| $1\\text{A} \\leq I_{\\text{OUT}} < 2\\text{A}$          | 1.95mA                | 2.5mA                     |\n| $2\\text{A} \\leq I_{\\text{OUT}} < 4\\text{A}$          | 3.9mA                 | 2.5mA                     |\n| $4\\text{A} \\leq I_{\\text{OUT}} < 8\\text{A}$          | 7.8mA                 | 2.5mA                     |\n| $8\\text{A} \\leq I_{\\text{OUT}} < 16\\text{A}$         | 15.6mA                | 2.5mA                     |\n| $16\\text{A} \\leq I_{\\text{OUT}} < 32\\text{A}$        | 31.3mA                | 2.5mA                     |\n| $32\\text{A} \\leq I_{\\text{OUT}} < 64\\text{A}$        | 62.5mA                | 2.5mA                     |\n| $64\\text{A} \\leq I_{\\text{OUT}} < 82\\text{A}$        | 125mA                 | 2.5mA                     |\n| $82\\text{A} \\leq I_{\\text{OUT}} < 128\\text{A}$       | 125mA                 | ",
+    "evidence": "PDF p77 Table 5 READ_IOUT GRANULARITY prints 61µA, 122µA, 244µA, 488µA, 977µA; the conversion wrote '$\\mu\\text{A}$' LaTeX fragments.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p78-mfr-iout-sense-voltage-cell-markup",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 78,
+    "old": "| <p>Absolute value of raw voltage conversion measured between <math>I_{\\text{SENSEP}n}</math> and <math>I_{\\text{SENSEM}n}</math>.</p><p>Value = <math>Y \\cdot X \\cdot 2^{-13}</math> where Y = b[15:0] is an unsigned integer and X = 0.025 or 0.75 if mfr_config_imon_sel = 0 or 1 respectively, resulting in an LSB of 3.05<math>\\mu</math>V or 91.5<math>\\mu</math>V.</p><p>Example:</p><p>mfr_config_imon_sel = 0</p><p>MFR_IOUT_SENSE_VOLTAGE = 1.544mV</p><p>For b[15:0] = 0x1FA = 506</p><p>Value = <math>506 \\cdot 0.025 \\cdot 2^{-13} = 1.544\\text{mV}</math></p> |",
+    "new": "| Absolute value of raw voltage conversion measured between I<sub>SENSEP<i>n</i></sub> and I<sub>SENSEM<i>n</i></sub>.<br>Value = Y • X • 2<sup>–13</sup> where Y = b[15:0] is an unsigned integer and X = 0.025 or 0.75 if mfr_config_imon_sel = 0 or 1 respectively, resulting in an LSB of 3.05μV or 91.5μV.<br>Example:<br>mfr_config_imon_sel = 0<br>MFR_IOUT_SENSE_VOLTAGE = 1.544mV<br>For b[15:0] = 0x1FA = 506<br>Value = 506 • 0.025 • 2<sup>–13</sup> = 1.544mV |",
+    "evidence": "PDF p78 MFR_IOUT_SENSE_VOLTAGE Data Contents: the conversion wrote the operation cell with <p> and <math> (LaTeX) markup, unlike the other register tables; rewritten with <br>, <sub>/<sup> and the printed text ('Y • X • 2–13', 'LSB of 3.05μV or 91.5μV' with the Greek mu as in the PDF text layer, 'Value = 506 • 0.025 • 2–13 = 1.544mV'). Words and numbers unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p79-fig21-fault-logging-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 79,
+    "old": "![Flowchart: Data flow between RAM and EEPROM during fault transfer and read.](img/f88e403864388f59871586472847bbd0_img.jpg)\n\nThe diagram illustrates the data flow between RAM and EEPROM during a fault event.\n\n**RAM (255 BYTES):**\n\n- ADC READINGS CONTINUOUSLY FILL BUFFER\n- A vertical arrow points into the top of the RAM block.\n\n**EEPROM (255 BYTES):**\n\n- A horizontal arrow labeled \"TIME OF FAULT TRANSFER TO EEPROM AND LOCK\" points from the RAM block to the EEPROM block.\n- A vertical arrow points into the top of the EEPROM block.\n- A horizontal arrow labeled \"AFTER FAULT READ FROM EEPROM AND LOCK BUFFER\" points from the EEPROM block back to the RAM block.\n\n```\ngraph TD; RAM[\"RAM<br>255 BYTES\"] -->|\"TIME OF FAULT TRANSFER TO EEPROM AND LOCK\"| EEPROM[\"EEPROM<br>255 BYTES\"]; EEPROM -->|\"AFTER FAULT READ FROM EEPROM AND LOCK BUFFER\"| RAM;\n```\n\nA vertical arrow points into the top of the RAM block, indicating continuous ADC readings. A horizontal arrow labeled \"TIME OF FAULT TRANSFER TO EEPROM AND LOCK\" points from the RAM block to the EEPROM block. A vertical arrow points into the top of the EEPROM block. A horizontal arrow labeled \"AFTER FAULT READ FROM EEPROM AND LOCK BUFFER\" points from the EEPROM block back to the RAM block.\n\nFlowchart: Data flow between RAM and EEPROM during fault transfer and read.\n\n",
+    "new": "![Figure 21 diagram (description written from the PDF drawing). Left: a stack of buffer rows labeled RAM 255 BYTES, with an arrow entering its top and the note 'ADC READINGS CONTINUOUSLY FILL BUFFER'. Right: a stack labeled EEPROM 255 BYTES. An arrow from RAM to EEPROM is labeled 'TIME OF FAULT TRANSFER TO EEPROM AND LOCK'; an arrow from EEPROM back to RAM is labeled 'AFTER FAULT READ FROM EEPROM AND LOCK BUFFER'. Drawing label 2972 F21.](img/f88e403864388f59871586472847bbd0_img.jpg)\n\nFigure 21 diagram (description written from the PDF drawing). Left: a stack of buffer rows labeled RAM 255 BYTES, with an arrow entering its top and the note 'ADC READINGS CONTINUOUSLY FILL BUFFER'. Right: a stack labeled EEPROM 255 BYTES. An arrow from RAM to EEPROM is labeled 'TIME OF FAULT TRANSFER TO EEPROM AND LOCK'; an arrow from EEPROM back to RAM is labeled 'AFTER FAULT READ FROM EEPROM AND LOCK BUFFER'. Drawing label 2972 F21.\n\n",
+    "evidence": "PDF p79 Figure 21 (200 dpi crop): the AI text added a vertical arrow into the EEPROM block (only the RAM has one) and repeated the description three times including a mermaid graph. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
