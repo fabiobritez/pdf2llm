@@ -244,6 +244,38 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. OPERATION bit combinations, ON_OFF_CONFIG and per-channel configuration fields, Figure 14 cascade connectivity checked.",
       "fix_ids": []
+    },
+    {
+      "page": 41,
+      "status": "reviewed",
+      "findings": "Configuration fields, tracking equations/conditions and Figures 15-18 checked. Figure 15 AI descriptions corrected to distinguish TOFF_DELAY endpoints from subsequent POWERGOOD falls; other content matches.",
+      "fix_ids": [
+        "ltc2972-p41-second-pass-toff-delay-endpoints"
+      ]
+    },
+    {
+      "page": 42,
+      "status": "reviewed",
+      "findings": "Configuration fields, tracking equations/conditions and Figures 15-18 checked. Figure 15 AI descriptions corrected to distinguish TOFF_DELAY endpoints from subsequent POWERGOOD falls; other content matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 43,
+      "status": "reviewed",
+      "findings": "Configuration fields, tracking equations/conditions and Figures 15-18 checked. Figure 15 AI descriptions corrected to distinguish TOFF_DELAY endpoints from subsequent POWERGOOD falls; other content matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 44,
+      "status": "reviewed",
+      "findings": "Configuration fields, tracking equations/conditions and Figures 15-18 checked. Figure 15 AI descriptions corrected to distinguish TOFF_DELAY endpoints from subsequent POWERGOOD falls; other content matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 45,
+      "status": "reviewed",
+      "findings": "Configuration fields, tracking equations/conditions and Figures 15-18 checked. Figure 15 AI descriptions corrected to distinguish TOFF_DELAY endpoints from subsequent POWERGOOD falls; other content matches.",
+      "fix_ids": []
     }
   ]
 }

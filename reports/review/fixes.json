@@ -37897,5 +37897,19 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p41-second-pass-toff-delay-endpoints",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 41,
+    "old": "![Figure 15 timing diagram (description written from the PDF drawing). Bottom traces: CONTROL– FAULTB0, POWERGOOD0, POWERGOOD1; top: V_OUT0 and V_OUT1 ramps. CONTROL– FAULTB0 goes high, V_OUT0 ramps up and POWERGOOD0 goes high, then V_OUT1 ramps up and POWERGOOD1 goes high (cascade ON). When CONTROL– FAULTB0 goes low, two intervals start at that edge: TOFF_DELAY1 (shorter) ends when V_OUT1 ramps down and POWERGOOD1 goes low, and TOFF_DELAY0 (longer) ends when V_OUT0 ramps down and POWERGOOD0 goes low (time-based sequence OFF). Drawing label 2972 F15.](img/34b047489058d6400b412cd0ae2334ba_img.jpg)\n\nFigure 15 timing diagram (description written from the PDF drawing). Bottom traces: CONTROL– FAULTB0, POWERGOOD0, POWERGOOD1; top: V\\_OUT0 and V\\_OUT1 ramps. CONTROL– FAULTB0 goes high, V\\_OUT0 ramps up and POWERGOOD0 goes high, then V\\_OUT1 ramps up and POWERGOOD1 goes high (cascade ON). When CONTROL– FAULTB0 goes low, two intervals start at that edge: TOFF\\_DELAY1 (shorter) ends when V\\_OUT1 ramps down and POWERGOOD1 goes low, and TOFF\\_DELAY0 (longer) ends when V\\_OUT0 ramps down and POWERGOOD0 goes low (time-based sequence OFF). Drawing label 2972 F15.\n",
+    "new": "![Figure 15 timing diagram (description written from the PDF drawing). Bottom traces: CONTROL– FAULTB0, POWERGOOD0, POWERGOOD1; top: V_OUT0 and V_OUT1 ramps. CONTROL– FAULTB0 goes high, V_OUT0 ramps up and POWERGOOD0 goes high, then V_OUT1 ramps up and POWERGOOD1 goes high (cascade ON). When CONTROL– FAULTB0 goes low, two intervals start at that edge: TOFF_DELAY1 (shorter) ends at the start of the V_OUT1 falling ramp; POWERGOOD1 goes low later during that ramp, and TOFF_DELAY0 (longer) ends at the start of the V_OUT0 falling ramp; POWERGOOD0 goes low later during that ramp (time-based sequence OFF). Drawing label 2972 F15.](img/34b047489058d6400b412cd0ae2334ba_img.jpg)\n\nFigure 15 timing diagram (description written from the PDF drawing). Bottom traces: CONTROL– FAULTB0, POWERGOOD0, POWERGOOD1; top: V\\_OUT0 and V\\_OUT1 ramps. CONTROL– FAULTB0 goes high, V\\_OUT0 ramps up and POWERGOOD0 goes high, then V\\_OUT1 ramps up and POWERGOOD1 goes high (cascade ON). When CONTROL– FAULTB0 goes low, two intervals start at that edge: TOFF\\_DELAY1 (shorter) ends at the start of the V\\_OUT1 falling ramp; POWERGOOD1 goes low later during that ramp, and TOFF\\_DELAY0 (longer) ends at the start of the V\\_OUT0 falling ramp; POWERGOOD0 goes low later during that ramp (time-based sequence OFF). Drawing label 2972 F15.\n",
+    "evidence": "PDF p41 Figure 15, visually confirmed at 230 dpi: TOFF_DELAY1 and TOFF_DELAY0 arrows terminate at the START of the respective V_OUT1 and V_OUT0 falling ramps. POWERGOOD1 and POWERGOOD0 fall later, during their respective ramps. The previous AI description conflated the delay endpoints with the later POWERGOOD transitions. Correct both alt text and repeated description; no numeric timing inferred.",
+    "sources": [
+      "Codex-second-pass",
+      "pdf-render-visual",
+      "PyMuPDF-word-coordinates"
+    ],
+    "severity": "medium"
   }
 ]
