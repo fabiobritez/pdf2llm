@@ -636,6 +636,30 @@
       "status": "reviewed",
       "findings": "Sense-resistor/DCR/multiphase/IMON circuits and equations, negative-voltage sensing, and DC1613 power/ORing connections checked. Figure 41 description corrected: FAULTB/SHARE_CLK bidirectional, WDI/RESETB input (280 dpi arrow crop).",
       "fix_ids": []
+    },
+    {
+      "page": 105,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. DCR thermal calibration equations 1.1-1.6, printed Figure 44 temperatures, GUI screenshot description, bypass/layout prose and stencil/unused-input drawings checked; no estimated plot/screenshot value tables added.",
+      "fix_ids": []
+    },
+    {
+      "page": 106,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. DCR thermal calibration equations 1.1-1.6, printed Figure 44 temperatures, GUI screenshot description, bypass/layout prose and stencil/unused-input drawings checked; no estimated plot/screenshot value tables added.",
+      "fix_ids": []
+    },
+    {
+      "page": 107,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. DCR thermal calibration equations 1.1-1.6, printed Figure 44 temperatures, GUI screenshot description, bypass/layout prose and stencil/unused-input drawings checked; no estimated plot/screenshot value tables added.",
+      "fix_ids": []
+    },
+    {
+      "page": 108,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. DCR thermal calibration equations 1.1-1.6, printed Figure 44 temperatures, GUI screenshot description, bypass/layout prose and stencil/unused-input drawings checked; no estimated plot/screenshot value tables added.",
+      "fix_ids": []
     }
   ]
 }
