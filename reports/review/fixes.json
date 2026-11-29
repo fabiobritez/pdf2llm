@@ -36847,5 +36847,33 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p25-vin-off-track-en-n",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 25,
+    "old": "(See <code>Mfr_config_track_en/r</code>)",
+    "new": "(See Mfr_config_track_en<i>n</i>)",
+    "evidence": "PDF p25 VIN_OFF description prints '(See Mfr_config_track_enn)' with an italic n (300 dpi crop); the conversion read the italic n as '/r'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p30-mfr-iout-sense-voltage-summary-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 30,
+    "old": "| Absolute value of the voltage between $I_{\\text{SENSEPN}}$ and $I_{\\text{SENSEMN}}$. One LSB = 3.05$\\mu$V or 91.5$\\mu$V. | R Word   | Y     | CF          | 3.05$\\mu$V |",
+    "new": "| Absolute value of the voltage between I<sub>SENSEP<i>n</i></sub> and I<sub>SENSEM<i>n</i></sub>. One LSB = 3.05µV or 91.5µV. | R Word   | Y     | CF          | 3.05µV |",
+    "evidence": "PDF p30 summary row MFR_IOUT_SENSE_VOLTAGE (250 dpi crop) prints I with subscript SENSEPn / SENSEMn (italic lowercase n) and 'µV'; the conversion wrote uppercase N inside LaTeX \\text and '$\\mu$'.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
