@@ -37043,5 +37043,229 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p60-fig20-pg-block-diagram-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 60,
+    "old": "![Schematic: Block diagram of VOUT overvoltage and undervoltage fault response and output logic.](img/efbdfb3d9d5a7a7782ef29e131f9f280_img.jpg)\n\nThe diagram illustrates the VOUT overvoltage (OV) and undervoltage (UV) fault response and output logic.\n\n**Inputs:**\n\n- VOUT\\_OV\\_FAULT\\_LIMIT\n- VOUT\\_UV\\_FAULT\\_LIMIT\n- VSENSEPn - VSENSEMn\n\n**VOUT OV Path:**\n\n- VOUT\\_OV\\_FAULT\\_LIMIT is amplified and fed into a delay block (\"DELAY FROM 0µs TO 85.4µs (TYP)\").\n- VOUT\\_OV\\_FAULT\\_RESPONSE\\_DELAY (3) is applied to the delay block.\n- The output of the delay block is fed into a deglitch block (\"DEGLITCH FROM 0ms TO 100ms\").\n- MFR\\_PG\\_OV\\_UV\\_DEGLITCH (3) is applied to the deglitch block.\n\n**VOUT UV Path:**\n\n- VOUT\\_UV\\_FAULT\\_LIMIT is amplified and fed into a delay block (\"DELAY FROM 0µs TO 85.4µs (TYP)\").\n- VOUT\\_UV\\_FAULT\\_RESPONSE\\_DELAY (3) is applied to the delay block.\n- The output of the delay block is fed into a deglitch block (\"DEGLITCH FROM 0ms TO 100ms\").\n- MFR\\_PG\\_OV\\_UV\\_DEGLITCH (3) is applied to the deglitch block.\n\n**Output Logic:**\n\n- The outputs of the two deglitch blocks are fed into an OR gate.\n- The OR gate output is fed into the \"OUTPUT LOGIC\" block.\n- VOUT\\_EN, TON MAX, VIN OV, VIN UV, TEMP OT, and TEMP UT are also fed into the OR gate.\n- PGn is connected to the output of the OUTPUT LOGIC.\n- MFR\\_PG\\_GPO\\_FORCE (2) and MFR\\_PG\\_OPERATION are connected to the OUTPUT LOGIC.\n\n**Footnote:** 2972 F20\n\nSchematic: Block diagram of VOUT overvoltage and undervoltage fault response and output logic.\n\n",
+    "new": "![Figure 20 block diagram (description written from the PDF drawing; one of two channels). The input V_SENSEPn – V_SENSEMn feeds the + input of the V_OUT OV comparator (– input: VOUT_OV_FAULT_LIMIT) and the – input of the V_OUT UV comparator (+ input: VOUT_UV_FAULT_LIMIT). Each comparator output goes through a 'DELAY FROM 0µs TO 85.4µs (TYP)' block, set by the 3-bit VOUT_OV_FAULT_RESPONSE_DELAY or VOUT_UV_FAULT_RESPONSE_DELAY, and then a 'DEGLITCH FROM 0ms TO 100ms' block, set by the 3-bit MFR_PG_OV_UV_DEGLITCH. The two deglitched signals and the signals VOUT_EN (with overbar), TON MAX, VIN OV, VIN UV, TEMP OT and TEMP UT enter an OR gate whose output drives the OUTPUT LOGIC block; OUTPUT LOGIC also receives MFR_PG_GPO_FORCE and the 2-bit MFR_PG_OPERATION, and drives an open-drain transistor on the PGn pin. Drawing label 2972 F20.](img/efbdfb3d9d5a7a7782ef29e131f9f280_img.jpg)\n\nFigure 20 block diagram (description written from the PDF drawing; one of two channels). The input V\\_SENSEPn – V\\_SENSEMn feeds the + input of the V\\_OUT OV comparator (– input: VOUT\\_OV\\_FAULT\\_LIMIT) and the – input of the V\\_OUT UV comparator (+ input: VOUT\\_UV\\_FAULT\\_LIMIT). Each comparator output goes through a 'DELAY FROM 0µs TO 85.4µs (TYP)' block, set by the 3-bit VOUT\\_OV\\_FAULT\\_RESPONSE\\_DELAY or VOUT\\_UV\\_FAULT\\_RESPONSE\\_DELAY, and then a 'DEGLITCH FROM 0ms TO 100ms' block, set by the 3-bit MFR\\_PG\\_OV\\_UV\\_DEGLITCH. The two deglitched signals and the signals VOUT\\_EN (with overbar), TON MAX, VIN OV, VIN UV, TEMP OT and TEMP UT enter an OR gate whose output drives the OUTPUT LOGIC block; OUTPUT LOGIC also receives MFR\\_PG\\_GPO\\_FORCE and the 2-bit MFR\\_PG\\_OPERATION, and drives an open-drain transistor on the PGn pin. Drawing label 2972 F20.\n\n",
+    "evidence": "PDF p60 Figure 20 (150-200 dpi crops): the AI text fed VOUT_OV/UV_FAULT_LIMIT into the delay blocks as 'amplified', did not give the comparator inputs, dropped the overbar on VOUT_EN, put the 2-bit bus on MFR_PG_GPO_FORCE (it is on MFR_PG_OPERATION) and omitted the PGn open-drain output. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p61-micro-sign-line2659",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 61,
+    "old": "| b[4:2] | Mfr_pg_ov_uv_deglitch    | Additional deglitch value for assertion and de-assertion of overvoltage and undervoltage signals to PG:<br>111b: 100ms<br>110b: 50ms<br>101b: 20ms<br>100b: 10ms<br>011b: 5ms<br>010b: 1ms<br>001b: 200$\\mu$s<br>000b: There is no additional deglitch delay applied to the signal |",
+    "new": "| b[4:2] | Mfr_pg_ov_uv_deglitch    | Additional deglitch value for assertion and de-assertion of overvoltage and undervoltage signals to PG:<br>111b: 100ms<br>110b: 50ms<br>101b: 20ms<br>100b: 10ms<br>011b: 5ms<br>010b: 1ms<br>001b: 200μs<br>000b: There is no additional deglitch delay applied to the signal |",
+    "evidence": "PDF p61 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p62-micro-sign-line2693",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 62,
+    "old": "This command register allows the user to program the delay from when the internal power-good signal becomes valid until the PWRGD pin output is asserted. This delay is counted using SHARE\\_CLK if available, otherwise the internal oscillator is used. This delay is internally limited to 13.1 seconds, and rounded to the nearest 200 $\\mu$ s. The read value of this command always returns what was last written and does not reflect internal limiting.",
+    "new": "This command register allows the user to program the delay from when the internal power-good signal becomes valid until the PWRGD pin output is asserted. This delay is counted using SHARE\\_CLK if available, otherwise the internal oscillator is used. This delay is internally limited to 13.1 seconds, and rounded to the nearest 200µs. The read value of this command always returns what was last written and does not reflect internal limiting.",
+    "evidence": "PDF p62 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p63-micro-sign-line2709",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 63,
+    "old": "The MFR\\_WATCHDOG\\_T register allows the user to program watchdog timer intervals subsequent to the MFR\\_WATCHDOG\\_T\\_FIRST timing interval. Writing a value of 0ms to the MFR\\_WATCHDOG\\_T register disables the watchdog timer. This delay is internally limited to 655ms and rounded to the nearest 10 $\\mu$ s.",
+    "new": "The MFR\\_WATCHDOG\\_T register allows the user to program watchdog timer intervals subsequent to the MFR\\_WATCHDOG\\_T\\_FIRST timing interval. Writing a value of 0ms to the MFR\\_WATCHDOG\\_T register disables the watchdog timer. This delay is internally limited to 655ms and rounded to the nearest 10µs.",
+    "evidence": "PDF p63 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p64-micro-sign-line2750",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 64,
+    "old": "| b[2:0] | Vout_ov_fault_response_delay,<br>Vout_uv_fault_response_delay   | This sample count determines the amount of time a unit is to ignore a fault after it is first detected. Use this delay to deglitch fast faults.<br>000b: There is no additional deglitch delay applied to fault detection.<br>001b-111b: The fault is deglitched for deglitch period of b[2:0] samples at a sampling period of $t_{S\\_VS}$ (12.2$\\mu$s typical).                                                                                                                                                                                                                                                                                                                                 |",
+    "new": "| b[2:0] | Vout_ov_fault_response_delay,<br>Vout_uv_fault_response_delay   | This sample count determines the amount of time a unit is to ignore a fault after it is first detected. Use this delay to deglitch fast faults.<br>000b: There is no additional deglitch delay applied to fault detection.<br>001b-111b: The fault is deglitched for deglitch period of b[2:0] samples at a sampling period of $t_{S\\_VS}$ (12.2µs typical).                                                                                                                                                                                                                                                                                                                                 |",
+    "evidence": "PDF p64 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p66-micro-sign-line2798",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 66,
+    "old": "This command determines the retry interval when the LTC2972 is in retry mode in response to a fault condition. This delay is counted using SHARE\\_CLK only. This delay is internally limited to 13.1 seconds, and rounded to the nearest 200 $\\mu$ s. The read value of this command always returns what was last written and does not reflect internal limiting.",
+    "new": "This command determines the retry interval when the LTC2972 is in retry mode in response to a fault condition. This delay is counted using SHARE\\_CLK only. This delay is internally limited to 13.1 seconds, and rounded to the nearest 200µs. The read value of this command always returns what was last written and does not reflect internal limiting.",
+    "evidence": "PDF p66 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p68-micro-sign-line2861",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 68,
+    "old": "| b[1]   | Mfr_faultb0_response_chan1,<br>Mfr_faultb1_response_chan1 | Channel 1 response.<br>0: The channel continues operation without interruption<br>1: The channel shuts down if the corresponding FAULTB pin is still asserted after 10$\\mu$s. When the FAULTB pin subsequently de-asserts, the channel turns back on, honoring TON_DELAY and TON_RISE settings. |",
+    "new": "| b[1]   | Mfr_faultb0_response_chan1,<br>Mfr_faultb1_response_chan1 | Channel 1 response.<br>0: The channel continues operation without interruption<br>1: The channel shuts down if the corresponding FAULTB pin is still asserted after 10µs. When the FAULTB pin subsequently de-asserts, the channel turns back on, honoring TON_DELAY and TON_RISE settings. |",
+    "evidence": "PDF p68 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p68-micro-sign-line2862",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 68,
+    "old": "| b[0]   | Mfr_faultb0_response_chan0,<br>Mfr_faultb1_response_chan0 | Channel 0 response.<br>0: The channel continues operation without interruption<br>1: The channel shuts down if the corresponding FAULTB pin is still asserted after 10$\\mu$s. When the FAULTB pin subsequently de-asserts, the channel turns back on, honoring TON_DELAY and TON_RISE settings. |",
+    "new": "| b[0]   | Mfr_faultb0_response_chan0,<br>Mfr_faultb1_response_chan0 | Channel 0 response.<br>0: The channel continues operation without interruption<br>1: The channel shuts down if the corresponding FAULTB pin is still asserted after 10µs. When the FAULTB pin subsequently de-asserts, the channel turns back on, honoring TON_DELAY and TON_RISE settings. |",
+    "evidence": "PDF p68 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p74-micro-sign-line3118",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 74,
+    "old": "The MFR\\_FIRST\\_FAULT register contains a value that indicates the first observed fault by the LTC2972 that caused a channel to fault off. This value is stored in the fault log and is cleared to 0x0000 by sending either the CLEAR\\_FAULTS command or cycling a channel off then on. This register will capture the first observed fault regardless of whether fault logging is enabled. The LTC2972 will store an additional byte into the fault log, FirstFaultTime, that is a snapshot copy of the least significant 8 bits of the shared-timer value at the time the first fault was detected. Using the FirstFaultTime value a user can pinpoint a first fault occurrence to within 200 $\\mu$ s of all LTC2972 devices with connected SHARE\\_CLK pins. The FirstFaultTime value will be reset whenever the MFR\\_FIRST\\_FAULT is cleared.",
+    "new": "The MFR\\_FIRST\\_FAULT register contains a value that indicates the first observed fault by the LTC2972 that caused a channel to fault off. This value is stored in the fault log and is cleared to 0x0000 by sending either the CLEAR\\_FAULTS command or cycling a channel off then on. This register will capture the first observed fault regardless of whether fault logging is enabled. The LTC2972 will store an additional byte into the fault log, FirstFaultTime, that is a snapshot copy of the least significant 8 bits of the shared-timer value at the time the first fault was detected. Using the FirstFaultTime value a user can pinpoint a first fault occurrence to within 200µs of all LTC2972 devices with connected SHARE\\_CLK pins. The FirstFaultTime value will be reset whenever the MFR\\_FIRST\\_FAULT is cleared.",
+    "evidence": "PDF p74 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p75-micro-sign-line3149",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 75,
+    "old": "| MFR_IOUT_SENSE_VOLTAGE | 0xFA     | Absolute value of VISENSEP – VISENSEM. One LSB = 3.05$\\mu$V or 91.5$\\mu$V.                                                   | R Word | Y     | CF     | $\\mu$V |        | NA            | <a href=\"#\">78</a> |",
+    "new": "| MFR_IOUT_SENSE_VOLTAGE | 0xFA     | Absolute value of VISENSEP – VISENSEM. One LSB = 3.05µV or 91.5µV.                                                   | R Word | Y     | CF     | µV |        | NA            | <a href=\"#\">78</a> |",
+    "evidence": "PDF p75 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p81-micro-sign-line3395",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 81,
+    "old": "| SharedTime[7:0]             | 2     | 41-bit share-clock counter value when fault occurred. Counter LSB is in 200$\\mu$s increments. This counter is cleared at power-up or after the LTC2972 is reset. |",
+    "new": "| SharedTime[7:0]             | 2     | 41-bit share-clock counter value when fault occurred. Counter LSB is in 200μs increments. This counter is cleared at power-up or after the LTC2972 is reset. |",
+    "evidence": "PDF p81 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p83-micro-sign-line3532",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 83,
+    "old": "| 2                   | 02              |  | SharedTime[7:0]             | 41-bit share-clock counter value when fault occurred. Counter LSB is in 200$\\mu$s increments. |",
+    "new": "| 2                   | 02              |  | SharedTime[7:0]             | 41-bit share-clock counter value when fault occurred. Counter LSB is in 200µs increments. |",
+    "evidence": "PDF p83 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p91-micro-sign-line4053",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 91,
+    "old": "The input current sense path includes an internal, anti-aliasing low pass filter with typical 32dB rejection at 62.5kHz. To improve high frequency current sense common mode rejection, add a 0.01 $\\mu$ F capacitor,  $C_{IN}$ , to the  $V_{IN\\_SNS\\_CAP}$  pin.",
+    "new": "The input current sense path includes an internal, anti-aliasing low pass filter with typical 32dB rejection at 62.5kHz. To improve high frequency current sense common mode rejection, add a 0.01µF capacitor,  $C_{IN}$ , to the  $V_{IN\\_SNS\\_CAP}$  pin.",
+    "evidence": "PDF p91 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p95-micro-sign-line4296",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 95,
+    "old": "- A FAULTB pin can also be asserted low by an external driver in order to initiate an immediate off-sequence after a 10 $\\mu$ s deglitch delay.",
+    "new": "- A FAULTB pin can also be asserted low by an external driver in order to initiate an immediate off-sequence after a 10μs deglitch delay.",
+    "evidence": "PDF p95 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p104-micro-sign-line5042",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 104,
+    "old": "ISOLATED 3.3V FROM LTC CONTROLLER CAN BE BACK DRIVEN AND WILL ONLY DRAW <10 $\\mu$ A  ",
+    "new": "ISOLATED 3.3V FROM LTC CONTROLLER CAN BE BACK DRIVEN AND WILL ONLY DRAW <10µA  ",
+    "evidence": "PDF p104 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p108-micro-sign-line5191",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 108,
+    "old": "The LTC2972 requires 0.1 $\\mu$ F bypass capacitors between the  $V_{DD33}$  pins and GND, the  $V_{DD25}$  pin and GND, the REFP pin and REFM pin, and a 10nF capacitor between the  $V_{IN\\_SNS\\_CAP}$  pin and GND. If the chip is being powered from the  $V_{PWR}$  input, then that pin should also be bypassed to GND by a 0.1 $\\mu$ F capacitor. In order to be effective, these capacitors should be made of a high quality ceramic dielectric such as X5R or X7R and be placed as close to the chip as possible.",
+    "new": "The LTC2972 requires 0.1µF bypass capacitors between the  $V_{DD33}$  pins and GND, the  $V_{DD25}$  pin and GND, the REFP pin and REFM pin, and a 10nF capacitor between the  $V_{IN\\_SNS\\_CAP}$  pin and GND. If the chip is being powered from the  $V_{PWR}$  input, then that pin should also be bypassed to GND by a 0.1µF capacitor. In order to be effective, these capacitors should be made of a high quality ceramic dielectric such as X5R or X7R and be placed as close to the chip as possible.",
+    "evidence": "PDF p108 prints the micro sign glued to the number on this line (character as in the PDF text layer); the conversion wrote a LaTeX '$\\mu$' fragment with surrounding spaces.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
