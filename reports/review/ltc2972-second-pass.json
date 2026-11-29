@@ -220,6 +220,30 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. PAGE/global behavior, write-protect levels/WP table, mask and address fields, Command Plus bit ranges and peek/poke example words compared. Differing ON_OFF_CONFIG default on p36 (0x12 versus p25 0x1E) is printed and retained.",
       "fix_ids": []
+    },
+    {
+      "page": 37,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. OPERATION bit combinations, ON_OFF_CONFIG and per-channel configuration fields, Figure 14 cascade connectivity checked.",
+      "fix_ids": []
+    },
+    {
+      "page": 38,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. OPERATION bit combinations, ON_OFF_CONFIG and per-channel configuration fields, Figure 14 cascade connectivity checked.",
+      "fix_ids": []
+    },
+    {
+      "page": 39,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. OPERATION bit combinations, ON_OFF_CONFIG and per-channel configuration fields, Figure 14 cascade connectivity checked.",
+      "fix_ids": []
+    },
+    {
+      "page": 40,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. OPERATION bit combinations, ON_OFF_CONFIG and per-channel configuration fields, Figure 14 cascade connectivity checked.",
+      "fix_ids": []
     }
   ]
 }
