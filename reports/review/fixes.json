@@ -35769,5 +35769,271 @@
       "pymupdf-word-positions"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p8-ec-header-markup",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "## **ELECTRICAL CHARACTERISTICS** The ● **denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T**<sub>**J**</sub> = **25°C. V**<sub>**PWR**</sub> = **V**<sub>**IN\\_SNS**</sub> = **12V, V**<sub>**DD33**</sub> = **V**<sub>**DDIO**</sub>, **V**<sub>**DD33**</sub>, **V**<sub>**DD25**</sub>, **REFP and REFM pins floating, unless otherwise indicated. C**<sub>**VDD33**</sub> = **100nF, C**<sub>**VDD25**</sub> = **100nF, C**<sub>**VIN\\_SNS\\_CAP**</sub> = **10nF and C**<sub>**REF**</sub> = **100nF. (Note 2)**\n",
+    "new": "## ELECTRICAL CHARACTERISTICS\n\nThe ● denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T<sub>J</sub> = 25°C. V<sub>PWR</sub> = V<sub>IN\\_SNS</sub> = 12V, V<sub>DD33</sub> = V<sub>DDIO</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, REFP and REFM pins floating, unless otherwise indicated. C<sub>VDD33</sub> = 100nF, C<sub>VDD25</sub> = 100nF, C<sub>VIN\\_SNS\\_CAP</sub> = 10nF and C<sub>REF</sub> = 100nF. (Note 2)\n",
+    "evidence": "PDF p8 Electrical Characteristics (continued) heading: bold fragments split around subscripts; heading and conditions paragraph normalized, text unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p8-dc-cmrr-abs-bars",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "4.5V ≤ V<sub>IIN_SNSP</sub> = V<sub>IIN_SNS</sub> ≤ 15V<br> V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>  = 100mV<br>High Range",
+    "new": "4.5V ≤ V<sub>IIN_SNSP</sub> = V<sub>IIN_SNS</sub> ≤ 15V<br>\\|V<sub>IIN_SNSP</sub> – V<sub>IIN_SNSM</sub>\\| = 100mV<br>High Range",
+    "evidence": "PDF p8 CMRR_IIN DC CMRR condition prints '|VIIN_SNSP – VIIN_SNSM| = 100mV' with absolute-value bars (150 dpi crop); the conversion dropped them.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p8-internal-temp-spurious-separator",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "| TUE_TS2 | Total Unadjusted Error |  |  |  | ±1 |  | °C |\n|---------|------------------------|--|--|--|----|--|----|\n",
+    "new": "| TUE_TS2 | Total Unadjusted Error |  |  |  | ±1 |  | °C |\n",
+    "evidence": "PDF p8 TUE_TS2 is a single table row; the conversion added a second separator row after it.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p8-external-temp-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "\n### **External Temperature Sensor Characteristics (READ\\_TEMPERATURE\\_1)**\n\n|                         |                                      |                                                                |   |      |     |      |    |\n|-------------------------|--------------------------------------|----------------------------------------------------------------|---|------|-----|------|----|\n",
+    "new": "| <b>External Temperature Sensor Characteristics (READ_TEMPERATURE_1)</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p8: 'External Temperature Sensor Characteristics (READ_TEMPERATURE_1)' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p8-internal-temp-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "\n### **Internal Temperature Sensor Characteristics (READ\\_TEMPERATURE\\_2)**\n\n|         |                        |  |  |  |    |  |    |\n|---------|------------------------|--|--|--|----|--|----|\n",
+    "new": "| <b>Internal Temperature Sensor Characteristics (READ_TEMPERATURE_2)</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p8: 'Internal Temperature Sensor Characteristics (READ_TEMPERATURE_2)' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p8-vout-enable-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "\n### **V<sub>OUT</sub> Enable Output (V<sub>OUT\\_EN [1:0]</sub>) Characteristics**\n\n|                             |                                                                |                                                              |   |    |    |     |    |\n|-----------------------------|----------------------------------------------------------------|--------------------------------------------------------------|---|----|----|-----|----|\n",
+    "new": "| <b>V<sub>OUT</sub> Enable Output (V<sub>OUT_EN</sub> [1:0]) Characteristics</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p8: 'VOUT Enable Output (VOUT_EN [1:0]) Characteristics' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p8-auxfaultb-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "\n### **General Purpose Output (AUXFAULTB) Characteristics**\n\n|                       |                        |                                                        |   |   |   |     |    |\n|-----------------------|------------------------|--------------------------------------------------------|---|---|---|-----|----|\n",
+    "new": "| <b>General Purpose Output (AUXFAULTB) Characteristics</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p8: 'General Purpose Output (AUXFAULTB) Characteristics' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p8-energy-meter-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "\n### **Energy Meter Characteristics**\n\n|         |                                     |                                                                  |   |  |  |    |              |\n|---------|-------------------------------------|------------------------------------------------------------------|---|--|--|----|--------------|\n",
+    "new": "| <b>Energy Meter Characteristics</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p8: 'Energy Meter Characteristics' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p8-eeprom-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "\n### **EEPROM Characteristics**\n\n|                        |                                        |                                                                           |   |        |     |      |        |\n|------------------------|----------------------------------------|---------------------------------------------------------------------------|---|--------|-----|------|--------|\n",
+    "new": "| <b>EEPROM Characteristics</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p8: 'EEPROM Characteristics' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p8-digital-inputs-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 8,
+    "old": "\n### **Digital Inputs SCL, SDA, CONTROL0, CONTROL1, PG0, PG1, WDI/RESETB, FAULTB0, FAULTB1, WP**\n\n|                  |                              |                                                             |   |                         |    |                         |    |\n|------------------|------------------------------|-------------------------------------------------------------|---|-------------------------|----|-------------------------|----|\n",
+    "new": "| <b>Digital Inputs SCL, SDA, CONTROL0, CONTROL1, PG0, PG1, WDI/RESETB, FAULTB0, FAULTB1, WP</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p8: 'Digital Inputs SCL, SDA, CONTROL0, CONTROL1, PG0, PG1, WDI/RESETB, FAULTB0, FAULTB1, WP' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p9-ec-header-markup",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 9,
+    "old": "## ELECTRICAL CHARACTERISTICS **The** ● **denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T**<sub>**J**</sub> = **25°C. V**<sub>**PWR**</sub> = **V**<sub>**IN\\_SNS**</sub> = **12V, V**<sub>**DD33**</sub> = **V**<sub>**DDIO**</sub>, **V**<sub>**DD33**</sub>, **V**<sub>**DD25**</sub>, **REFP and REFM pins floating, unless otherwise indicated. C**<sub>**VDD33**</sub> = **100nF, C**<sub>**VDD25**</sub> = **100nF, C**<sub>**VIN\\_SNS\\_CAP**</sub> = **10nF and C**<sub>**REF**</sub> = **100nF. (Note 2)**\n",
+    "new": "## ELECTRICAL CHARACTERISTICS\n\nThe ● denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T<sub>J</sub> = 25°C. V<sub>PWR</sub> = V<sub>IN\\_SNS</sub> = 12V, V<sub>DD33</sub> = V<sub>DDIO</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, REFP and REFM pins floating, unless otherwise indicated. C<sub>VDD33</sub> = 100nF, C<sub>VDD25</sub> = 100nF, C<sub>VIN\\_SNS\\_CAP</sub> = 10nF and C<sub>REF</sub> = 100nF. (Note 2)\n",
+    "evidence": "PDF p9 Electrical Characteristics (continued) heading: the conditions paragraph was merged into the '##' heading with bold fragments; normalized, text unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p9-share-clk-input-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 9,
+    "old": "\n### Digital Input SHARE\\_CLK\n\n|                          |                                 |                                                              |   |       |    |      |     |\n|--------------------------|---------------------------------|--------------------------------------------------------------|---|-------|----|------|-----|\n",
+    "new": "| <b>Digital Input SHARE_CLK</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p9: 'Digital Input SHARE_CLK' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p9-digital-outputs-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 9,
+    "old": "\n### Digital Outputs SDA, ALERTB, SHARE\\_CLK, FAULTB0, FAULTB1, PWRGD, PG0, PG1\n\n|                           |                                  |                                    |   |    |     |     |     |\n|---------------------------|----------------------------------|------------------------------------|---|----|-----|-----|-----|\n",
+    "new": "| <b>Digital Outputs SDA, ALERTB, SHARE_CLK, FAULTB0, FAULTB1, PWRGD, PG0, PG1</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p9: 'Digital Outputs SDA, ALERTB, SHARE_CLK, FAULTB0, FAULTB1, PWRGD, PG0, PG1' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p9-asel-inputs-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 9,
+    "old": "\n### Digital Inputs ASEL0,ASEL1\n\n|                   |                              |                                 |   |                        |    |     |    |\n|-------------------|------------------------------|---------------------------------|---|------------------------|----|-----|----|\n",
+    "new": "| <b>Digital Inputs ASEL0,ASEL1</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p9: 'Digital Inputs ASEL0,ASEL1' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p9-serial-bus-timing-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 9,
+    "old": "\n### Serial Bus Timing Characteristics\n\n|                    |                                                      |  |   |     |  |     |     |\n|--------------------|------------------------------------------------------|--|---|-----|--|-----|-----|\n",
+    "new": "| <b>Serial Bus Timing Characteristics</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p9: 'Serial Bus Timing Characteristics' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row (no MIN/TYP/MAX names). Merged back as a section row, cell values unchanged.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p10-ec-header-vddio",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 10,
+    "old": "**ELECTRICAL CHARACTERISTICS** The ● **denotes the specifications which apply over the full operating temperature range, otherwise specifications are at**  $T_J = 25^\\circ\\text{C}$ .  $V_{PWR} = V_{IN\\_SNS} = 12\\text{V}$ ,  $V_{DD33} = V_{DD10}$ ,  $V_{DD33}$ ,  $V_{DD25}$ , **REFP and REFM pins floating, unless otherwise indicated.**  $C_{VDD33} = 100\\text{nF}$ ,  $C_{VDD25} = 100\\text{nF}$ ,  $C_{VIN\\_SNS\\_CAP} = 10\\text{nF}$  and  $C_{REF} = 100\\text{nF}$ . (Note 2)\n",
+    "new": "## ELECTRICAL CHARACTERISTICS\n\nThe ● denotes the specifications which apply over the full operating temperature range, otherwise specifications are at T<sub>J</sub> = 25°C. V<sub>PWR</sub> = V<sub>IN\\_SNS</sub> = 12V, V<sub>DD33</sub> = V<sub>DDIO</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, REFP and REFM pins floating, unless otherwise indicated. C<sub>VDD33</sub> = 100nF, C<sub>VDD25</sub> = 100nF, C<sub>VIN\\_SNS\\_CAP</sub> = 10nF and C<sub>REF</sub> = 100nF. (Note 2)\n",
+    "evidence": "PDF p10 Electrical Characteristics (continued) heading prints 'VDD33 = VDDIO' (PyMuPDF 'VDDIO'); the conversion read 'V_DD10' (digits one-zero) and dropped the heading level; normalized like the other EC pages.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p10-note13-vddio",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 10,
+    "old": "SCL and SDA external pull-up voltage,  $V_{DD10}$ , is  $1.35\\text{V} < V_{DD10} < 3.6\\text{V}$ .",
+    "new": "SCL and SDA external pull-up voltage, V<sub>DDIO</sub>, is 1.35V < V<sub>DDIO</sub> < 3.6V.",
+    "evidence": "PDF p10 Note 13 prints 'SCL and SDA external pull-up voltage, VDDIO, is 1.35V < VDDIO < 3.6V.'; the conversion read VDDIO as 'V_DD10' (twice).",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p10-additional-digital-timing-section-row",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 10,
+    "old": "\n### Additional Digital Timing Characteristics\n\n|                |                                  |  |  |  |     |  |    |\n|----------------|----------------------------------|--|--|--|-----|--|----|\n",
+    "new": "| <b>Additional Digital Timing Characteristics</b> |  |  |  |  |  |  |  |\n",
+    "evidence": "PDF p10: 'Additional Digital Timing Characteristics' is a section row inside the Electrical Characteristics table; the conversion split it off as a heading followed by a table with an empty header row. Merged back as a section row.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p10-toff-min-spurious-separator",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 10,
+    "old": "| $t_{OFF\\_MIN}$ | Minimum Off-Time for Any Channel |  |  |  | 100 |  | ms |\n|----------------|----------------------------------|--|--|--|-----|--|----|\n",
+    "new": "| $t_{OFF\\_MIN}$ | Minimum Off-Time for Any Channel |  |  |  | 100 |  | ms |\n",
+    "evidence": "PDF p10 t_OFF_MIN is the last table row; the conversion added a separator row after it.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
   }
 ]
