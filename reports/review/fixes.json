@@ -37687,5 +37687,47 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p103-fig42-controller-connections-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 103,
+    "old": "![Circuit: LTC2972* power system manager circuit schematic with I2C/SMBUS/PMBUS controller.](img/41af98c5f15e6022f8ddde55567cf56e_img.jpg)\n\nREPEAT OUTLINED CIRCUIT FOR EVERY LTC2972\n\n150k 49.9k 4.5V TO 15V\n\nNTS4173P\n\nV<sub>PWR</sub> 0.1µF\n\nLTC2972\\*\n\nISOLATED 3.3V\n\nV<sub>DD33</sub>\n\nSCL 0.1µF\n\nGND V<sub>DD33</sub>\n\n0.1µF\n\nSDA V<sub>DD25</sub>\n\nTO LTC USB TO I<sup>2</sup>C/SMBUS/PMBUS CONTROLLER\n\n10k 10k 5.49k\n\nSCL\n\nSDA\n\nSHARE\\_CLK\n\nWP GND\n\n2972 F42\n\n\\*PIN CONNECTIONS OMITTED FOR CLARITY\n\nTO/FROM OTHER LTC POWER SYSTEM MANAGERS\n\nThe diagram shows a circuit schematic for the LTC2972\\* power system manager. It includes a 5V power supply (4.5V TO 15V) with a 0.1µF capacitor to ground. A 150k resistor is connected to ground, and a 49.9k resistor is connected to the 5V line. A NTS4173P transistor is connected to the 5V line and the I2C/SMBUS/PMBUS controller's ISOLATED 3.3V line. The LTC2972\\* chip has pins for V<sub>PWR</sub>, V<sub>DD33</sub>, V<sub>DD25</sub>, SCL, SDA, SHARE\\_CLK, WP, and GND. The SCL, SDA, and SHARE\\_CLK lines are connected to the controller. Three 10k resistors and one 5.49k resistor are connected to the SCL, SDA, and SHARE\\_CLK lines respectively. A note indicates that pin connections are omitted for clarity.\n\nCircuit: LTC2972\\* power system manager circuit schematic with I2C/SMBUS/PMBUS controller.\n\n",
+    "new": "![Figure 42 schematic (description written from the PDF drawing). The '4.5V TO 15V' bus feeds the LTC2972* V_PWR pin (0.1µF to ground) and a 49.9k/150k divider (150k to ground) whose midpoint drives the gate of the NTS4173P P-channel MOSFET. The MOSFET connects the controller's ISOLATED 3.3V line to the V_DD33 node: the LTC2972* V_DD33 pins (with a 0.1µF capacitor to ground) and the 10k, 10k and 5.49k pull-up resistors on SCL, SDA and SHARE_CLK. V_DD25 has 0.1µF to ground; WP and GND to ground. The controller connector ('TO LTC USB TO I2C/SMBUS/PMBUS CONTROLLER') provides ISOLATED 3.3V, SCL, GND (grounded) and SDA; SCL and SDA go to the LTC2972* SCL and SDA pins. The pulled-up lines continue 'TO/FROM OTHER LTC POWER SYSTEM MANAGERS'. A dashed outline is labeled 'REPEAT OUTLINED CIRCUIT FOR EVERY LTC2972'; note '*PIN CONNECTIONS OMITTED FOR CLARITY'. Drawing label 2972 F42.](img/41af98c5f15e6022f8ddde55567cf56e_img.jpg)\n\nFigure 42 schematic (description written from the PDF drawing). The '4.5V TO 15V' bus feeds the LTC2972\\* V\\_PWR pin (0.1µF to ground) and a 49.9k/150k divider (150k to ground) whose midpoint drives the gate of the NTS4173P P-channel MOSFET. The MOSFET connects the controller's ISOLATED 3.3V line to the V\\_DD33 node: the LTC2972\\* V\\_DD33 pins (with a 0.1µF capacitor to ground) and the 10k, 10k and 5.49k pull-up resistors on SCL, SDA and SHARE\\_CLK. V\\_DD25 has 0.1µF to ground; WP and GND to ground. The controller connector ('TO LTC USB TO I2C/SMBUS/PMBUS CONTROLLER') provides ISOLATED 3.3V, SCL, GND (grounded) and SDA; SCL and SDA go to the LTC2972\\* SCL and SDA pins. The pulled-up lines continue 'TO/FROM OTHER LTC POWER SYSTEM MANAGERS'. A dashed outline is labeled 'REPEAT OUTLINED CIRCUIT FOR EVERY LTC2972'; note '\\*PIN CONNECTIONS OMITTED FOR CLARITY'. Drawing label 2972 F42.\n\nREPEAT OUTLINED CIRCUIT FOR EVERY LTC2972\n\nTO LTC USB TO I<sup>2</sup>C/SMBUS/PMBUS CONTROLLER\n\nTO/FROM OTHER LTC POWER SYSTEM MANAGERS\n\n\\*PIN CONNECTIONS OMITTED FOR CLARITY\n\n2972 F42\n\n",
+    "evidence": "PDF p103 Figure 42 (140 dpi render): the AI text called the bus 'a 5V power supply', connected the 150k to ground and the 49.9k 'to the 5V line' without the MOSFET gate, and was truncated; the label list scrambled pin names. Rewritten from the drawing; printed notes kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p103-fig42-caption-markup",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 103,
+    "old": "**Figure 42. ADI Controller Connections When**  $V_{PWR}$  **Is Used**",
+    "new": "**Figure 42. ADI Controller Connections When V<sub>PWR</sub> Is Used**",
+    "evidence": "PDF p103 Figure 42 caption is bold throughout with V_PWR subscript; LaTeX fragment splitting the bold in the conversion.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "ltc2972-p104-fig43-ideal-diode-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 104,
+    "old": "![Circuit: Circuit schematic connecting an LTC4412 ideal diode to an LTC2972* power regulator.](img/235e996e83e7d5198cf9d909f5713cdd_img.jpg)\n\nThe diagram illustrates a circuit schematic for an LTC2972\\* power regulator. The LTC4412 ideal diode is connected to the system 3.3V line and the NTS4173P switch to provide OR'D 3.3V. The LTC2972\\* is powered by V\\_PWR and V\\_DD33, with V\\_DD25 connected to ground. The LTC2972\\* has SCL, SDA, and SHARE\\_CLK pins connected to an isolated 3.3V line, SCL, SDA, and GND, respectively. The LTC2972\\* also has WP and GND pins connected to ground. The LTC2972\\* is connected to an LTC USB to I<sup>2</sup>C/SMBUS/PMBUS CONTROLLER.\n\nSYSTEM 3.3V\n\nNTS4173P\n\nOR'D 3.3V\n\nLTC4412\n\nV<sub>IN</sub> SENSE\n\nGND GATE\n\nCTL STAT\n\nIDEAL DIODE\n\n0.1µF\n\nV<sub>PWR</sub>\n\nV<sub>DD33</sub>\n\n0.1µF\n\nV<sub>DD33</sub>\n\nV<sub>DD25</sub>\n\nLTC2972\\*\n\nISOLATED 3.3V\n\nSCL\n\nGND\n\nSDA\n\nTO LTC USB TO I<sup>2</sup>C/SMBUS/PMBUS CONTROLLER\n\nSCL\n\nSDA\n\nSHARE\\_CLK\n\nWP GND\n\n2972 F40\n\n\\*PIN CONNECTIONS\n\nTO/FROM OTHER LTC POWER REGULATORS\n\nCircuit: Circuit schematic connecting an LTC4412 ideal diode to an LTC2972\\* power regulator.\n\n\\*PIN CONNECTIONS OMITTED FOR CLARITY\n\n",
+    "new": "![Figure 43 schematic (description written from the PDF drawing). SYSTEM 3.3V passes through the NTS4173P P-channel MOSFET to the OR'D 3.3V node; an LTC4412 IDEAL DIODE controller has V_IN on SYSTEM 3.3V, SENSE on OR'D 3.3V, GATE driving the MOSFET gate, GND and CTL to ground and STAT unconnected. OR'D 3.3V feeds the LTC2972* V_PWR and V_DD33 pins (tied, 0.1µF to ground), the controller's ISOLATED 3.3V line and three pull-up resistors on SCL, SDA and SHARE_CLK. V_DD25 has 0.1µF to ground; WP and GND to ground. The controller connector ('TO LTC USB TO I2C/SMBUS/PMBUS CONTROLLER') provides ISOLATED 3.3V, SCL, GND (grounded) and SDA; SCL and SDA go to the LTC2972* SCL and SDA. The lines continue 'TO/FROM OTHER LTC POWER SYSTEM MANAGERS'. Drawing label 2972 F43.](img/235e996e83e7d5198cf9d909f5713cdd_img.jpg)\n\nFigure 43 schematic (description written from the PDF drawing). SYSTEM 3.3V passes through the NTS4173P P-channel MOSFET to the OR'D 3.3V node; an LTC4412 IDEAL DIODE controller has V\\_IN on SYSTEM 3.3V, SENSE on OR'D 3.3V, GATE driving the MOSFET gate, GND and CTL to ground and STAT unconnected. OR'D 3.3V feeds the LTC2972\\* V\\_PWR and V\\_DD33 pins (tied, 0.1µF to ground), the controller's ISOLATED 3.3V line and three pull-up resistors on SCL, SDA and SHARE\\_CLK. V\\_DD25 has 0.1µF to ground; WP and GND to ground. The controller connector ('TO LTC USB TO I2C/SMBUS/PMBUS CONTROLLER') provides ISOLATED 3.3V, SCL, GND (grounded) and SDA; SCL and SDA go to the LTC2972\\* SCL and SDA. The lines continue 'TO/FROM OTHER LTC POWER SYSTEM MANAGERS'. Drawing label 2972 F43.\n\nTO LTC USB TO I<sup>2</sup>C/SMBUS/PMBUS CONTROLLER\n\nTO/FROM OTHER LTC POWER SYSTEM MANAGERS\n\n2972 F43\n\n\\*PIN CONNECTIONS OMITTED FOR CLARITY\n\n",
+    "evidence": "PDF p104 Figure 43 (170 dpi crop): the AI text said V_DD25 is connected to ground and the SCL/SDA/SHARE_CLK pins connect to 'isolated 3.3V, SCL, SDA and GND respectively', read the label 2972 F43 as '2972 F40' and the printed 'TO/FROM OTHER LTC POWER SYSTEM MANAGERS' as '... POWER REGULATORS'. Rewritten from the drawing; printed notes kept.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
