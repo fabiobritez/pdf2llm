@@ -1,0 +1,75 @@
+{
+  "datasheet": "ltc2972",
+  "reviewer": "Codex",
+  "date": "2026-11-29",
+  "base": "979324c",
+  "method": "Independent page-order visual review at 110 dpi (higher-resolution crops when needed), pdftotext -layout extraction (installed wrapper ignores -layout), PyMuPDF text and word coordinates, current Markdown comparison. Generated page images and text/word dumps kept in /tmp/ltc2972-second-pass during review.",
+  "pages": [
+    {
+      "page": 1,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Features/prose, TOC entries/page references, absolute ratings, pin mapping 1-45 and order codes compared with PDF; figure descriptions checked against drawings.",
+      "fix_ids": []
+    },
+    {
+      "page": 2,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Features/prose, TOC entries/page references, absolute ratings, pin mapping 1-45 and order codes compared with PDF; figure descriptions checked against drawings.",
+      "fix_ids": []
+    },
+    {
+      "page": 3,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Features/prose, TOC entries/page references, absolute ratings, pin mapping 1-45 and order codes compared with PDF; figure descriptions checked against drawings.",
+      "fix_ids": []
+    },
+    {
+      "page": 4,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Features/prose, TOC entries/page references, absolute ratings, pin mapping 1-45 and order codes compared with PDF; figure descriptions checked against drawings.",
+      "fix_ids": []
+    },
+    {
+      "page": 5,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EC values, MIN/TYP/MAX/units, full-temperature dots, conditions, notes 1-13 and PMBus timing labels checked; p8 enable-output crop inspected at 250 dpi. Manufacturer header wording retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 6,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EC values, MIN/TYP/MAX/units, full-temperature dots, conditions, notes 1-13 and PMBus timing labels checked; p8 enable-output crop inspected at 250 dpi. Manufacturer header wording retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 7,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EC values, MIN/TYP/MAX/units, full-temperature dots, conditions, notes 1-13 and PMBus timing labels checked; p8 enable-output crop inspected at 250 dpi. Manufacturer header wording retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 8,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EC values, MIN/TYP/MAX/units, full-temperature dots, conditions, notes 1-13 and PMBus timing labels checked; p8 enable-output crop inspected at 250 dpi. Manufacturer header wording retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 9,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EC values, MIN/TYP/MAX/units, full-temperature dots, conditions, notes 1-13 and PMBus timing labels checked; p8 enable-output crop inspected at 250 dpi. Manufacturer header wording retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 10,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EC values, MIN/TYP/MAX/units, full-temperature dots, conditions, notes 1-13 and PMBus timing labels checked; p8 enable-output crop inspected at 250 dpi. Manufacturer header wording retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 11,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EC values, MIN/TYP/MAX/units, full-temperature dots, conditions, notes 1-13 and PMBus timing labels checked; p8 enable-output crop inspected at 250 dpi. Manufacturer header wording retained.",
+      "fix_ids": []
+    }
+  ]
+}
