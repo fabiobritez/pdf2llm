@@ -36035,5 +36035,397 @@
       "pymupdf-word-positions"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc2972-p11-pmbus-timing-diagram-description",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 11,
+    "old": "![Timing diagram for the I2C bus showing SDA and SCL signals. It illustrates the timing for START CONDITION, REPEATED START CONDITION, STOP CONDITION, and START CONDITION. Key timing parameters include t_f (fall time), t_r (rise time), t_LOW, t_HIGH, t_SU(DAT), t_SU(STA), t_SU(STO), t_HD(STA), t_HD(DAT), t_SP, and t_BUF. A 2972 TD (2972 microseconds) is indicated at the end of the diagram.](img/e9314c83043183351ed74908e9bf2f90_img.jpg)\n\nThe diagram illustrates the timing for the I2C bus, showing the SDA and SCL signals. Key timing parameters include:\n\n- START CONDITION:**  $t_f$  (fall time),  $t_r$  (rise time),  $t_{LOW}$ ,  $t_{HD(STA)}$ ,  $t_{HD(DAT)}$ ,  $t_{HIGH}$ ,  $t_{SU(DAT)}$ ,  $t_f$ .\n- REPEATED START CONDITION:**  $t_{HD(STA)}$ ,  $t_{SU(STA)}$ .\n- STOP CONDITION:**  $t_{HD(STA)}$ ,  $t_{SU(STO)}$ ,  $t_{SP}$ ,  $t_r$ ,  $t_{BUF}$ .\n- START CONDITION:**  $t_f$ ,  $t_r$ .\n\nA 2972 TD (2972 microseconds) is indicated at the end of the diagram.\n\nTiming diagram for the I2C bus showing SDA and SCL signals. It illustrates the timing for START CONDITION, REPEATED START CONDITION, STOP CONDITION, and START CONDITION. Key timing parameters include t\\_f (fall time), t\\_r (rise time), t\\_LOW, t\\_HIGH, t\\_SU(DAT), t\\_SU(STA), t\\_SU(STO), t\\_HD(STA), t\\_HD(DAT), t\\_SP, and t\\_BUF. A 2972 TD (2972 microseconds) is indicated at the end of the diagram.\n\n",
+    "new": "![PMBus timing diagram (description written from the PDF drawing). Two waveforms, SDA (top) and SCL (bottom), with dashed boxes marking, left to right, START CONDITION, REPEATED START CONDITION, STOP CONDITION and START CONDITION. Labeled intervals: t_f (SDA fall at the first START and SCL fall after the data high pulse), t_LOW (SCL low), t_r (SCL rise, and SCL rise before STOP), t_HD(STA) (from the SDA fall of a START or REPEATED START to the following SCL fall), t_HD(DAT) (SCL fall to the SDA data transition), t_SU(DAT) (SDA data valid to the SCL rise), t_HIGH (SCL high), t_SU(STA) (SCL rise to the SDA fall of the REPEATED START), t_SP (a narrow spike on SDA and SCL that is suppressed), t_SU(STO) (SCL rise to the SDA rise of the STOP) and t_BUF (bus free time from STOP to the next START). Broken segments indicate omitted bits. Drawing label 2972 TD.](img/e9314c83043183351ed74908e9bf2f90_img.jpg)\n\nPMBus timing diagram (description written from the PDF drawing). Two waveforms, SDA (top) and SCL (bottom), with dashed boxes marking, left to right, START CONDITION, REPEATED START CONDITION, STOP CONDITION and START CONDITION. Labeled intervals: t\\_f (SDA fall at the first START and SCL fall after the data high pulse), t\\_LOW (SCL low), t\\_r (SCL rise, and SCL rise before STOP), t\\_HD(STA) (from the SDA fall of a START or REPEATED START to the following SCL fall), t\\_HD(DAT) (SCL fall to the SDA data transition), t\\_SU(DAT) (SDA data valid to the SCL rise), t\\_HIGH (SCL high), t\\_SU(STA) (SCL rise to the SDA fall of the REPEATED START), t\\_SP (a narrow spike on SDA and SCL that is suppressed), t\\_SU(STO) (SCL rise to the SDA rise of the STOP) and t\\_BUF (bus free time from STOP to the next START). Broken segments indicate omitted bits. Drawing label 2972 TD.\n\n",
+    "evidence": "PDF p11 PMBus Timing Diagram (180 dpi crop): the AI text read the drawing label '2972 TD' as '2972 microseconds', assigned t_HD(STA) to the STOP condition and t_f/t_r/t_LOW etc. to the START condition only, and repeated itself three times. Rewritten from the drawing with each printed interval and the four condition boxes.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g01-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Line chart: Reference output voltage versus temperature for three typical parts.](img/42ff8b598a0818ca8b6ef30850ad5f4e_img.jpg)\n\nTHREE TYPICAL PARTS\n\nREFERENCE OUTPUT VOLTAGE (V)\n\nTEMPERATURE (°C)\n\n2972G01\n\nThe graph shows three curves representing the reference output voltage (in Volts) as a function of temperature (in degrees Celsius) for three typical parts. The y-axis ranges from 1.2230 to 1.2270 V, and the x-axis ranges from -50 to 100 °C. The blue curve starts at approximately 1.2251 V at -40 °C, peaks at about 1.2259 V at 20 °C, and rises to about 1.2261 V at 100 °C. The red curve starts at about 1.2243 V at -40 °C, peaks at 1.2248 V at 20 °C, and rises to 1.2246 V at 100 °C. The green curve starts at 1.2236 V at -40 °C, peaks at 1.2239 V at 20 °C, and rises to 1.2238 V at 100 °C.\n\n| TEMPERATURE (°C) | Blue Curve (V) | Red Curve (V) | Green Curve (V) |\n|------------------|----------------|---------------|-----------------|\n| -40              | 1.2251         | 1.2243        | 1.2236          |\n| -25              | 1.2253         | 1.2245        | 1.2237          |\n| 0                | 1.2257         | 1.2247        | 1.2238          |\n| 20               | 1.2259         | 1.2248        | 1.2239          |\n| 25               | 1.2258         | 1.2247        | 1.2238          |\n| 50               | 1.2256         | 1.2245        | 1.2236          |\n| 75               | 1.2255         | 1.2242        | 1.2234          |\n| 100              | 1.2261         | 1.2246        | 1.2238          |\n\nLine chart: Reference output voltage versus temperature for three typical parts.\n\n",
+    "new": "![Reference Voltage vs Temperature (description written from the PDF drawing; read values from the image/PDF). REFERENCE OUTPUT VOLTAGE (V) from 1.2230 to 1.2270 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, offset from one another, each with a shallow hump near the middle of the range, a dip and a rise at the hot end.](img/42ff8b598a0818ca8b6ef30850ad5f4e_img.jpg)\n\nTHREE TYPICAL PARTS\n\nReference Voltage vs Temperature (description written from the PDF drawing; read values from the image/PDF). REFERENCE OUTPUT VOLTAGE (V) from 1.2230 to 1.2270 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, offset from one another, each with a shallow hump near the middle of the range, a dip and a rise at the hot end.\n\n2972 G01\n\n",
+    "evidence": "PDF p12 'Reference Voltage vs Temperature' graph (2972 G01): the AI description listed start/peak/end voltages for 'blue/red/green' curves and a table of voltages estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g02-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Line chart: Error percentage of reading versus temperature for three typical parts.](img/602ada2a012ff3cc38d91de2eec5b450_img.jpg)\n\nTHREE TYPICAL PARTS  \n $V_{IN} = 1.0V$\n\n2972 GO\n\nThe graph plots the error percentage of reading on the y-axis (ranging from -0.25 to 0.25) against temperature in degrees Celsius on the x-axis (ranging from -50 to 100). Three curves are shown: a green curve, a red curve, and a blue curve. All three curves start at approximately 0.03% error at -50°C, decrease to a minimum around 25°C (blue curve is lowest, red is middle, green is highest), and then rise to a peak around 75°C before decreasing.\n\n| TEMPERATURE (°C) | GREEN CURVE | RED CURVE | BLUE CURVE |\n|------------------|-------------|-----------|------------|\n| -50              | 0.03        | 0.03      | 0.04       |\n| -25              | 0.03        | 0.03      | 0.04       |\n| 0                | 0.02        | 0.02      | 0.02       |\n| 25               | 0.01        | 0.01      | 0.00       |\n| 50               | 0.06        | 0.05      | 0.04       |\n| 75               | 0.09        | 0.06      | 0.05       |\n| 100              | 0.04        | 0.03      | 0.04       |\n\nLine chart: Error percentage of reading versus temperature for three typical parts.\n\n",
+    "new": "![ADC READ_VOUT ADC Total Unadjusted Error vs Temperature (description written from the PDF drawing; read values from the image/PDF). ERROR (% OF READING) from –0.25 to 0.25 versus TEMPERATURE (°C) from –50 to 100; three nearly overlapping curves close to zero error, with a shallow dip near room temperature and a hump at higher temperature.](img/602ada2a012ff3cc38d91de2eec5b450_img.jpg)\n\nTHREE TYPICAL PARTS  \nV<sub>IN</sub> = 1.0V\n\nADC READ\\_VOUT ADC Total Unadjusted Error vs Temperature (description written from the PDF drawing; read values from the image/PDF). ERROR (% OF READING) from –0.25 to 0.25 versus TEMPERATURE (°C) from –50 to 100; three nearly overlapping curves close to zero error, with a shallow dip near room temperature and a hump at higher temperature.\n\n2972 G02\n\n",
+    "evidence": "PDF p12 'ADC READ_VOUT ADC Total Unadjusted Error vs Temperature' graph (2972 G02): the AI description added a table of error values estimated from the curves; the label 2972 G02 was read as '2972 GO'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g03-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Line chart: Offset versus temperature for three typical parts.](img/6279fafb3a874e174648eb907385c954_img.jpg)\n\nTHREE TYPICAL PARTS\n\nx: TEMPERATURE (°C), -50 to 100; y: OFFSET (µV), -10 to 10\n\n| TEMPERATURE (°C) | Blue line (µV) | Red line (µV) | Green line (µV) |\n|------------------|----------------|---------------|-----------------|\n| -30              | ~4.4           | ~-1.5         | ~0.0            |\n| -25              | ~4.0           | ~-1.2         | ~-0.1           |\n| 0                | ~3.0           | ~0.0          | ~-0.5           |\n| 25               | ~2.3           | ~0.6          | ~-0.6           |\n| 50               | ~2.0           | ~0.5          | ~-1.8           |\n| 75               | ~1.7           | ~0.2          | ~-3.2           |\n| 100              | ~1.6           | ~-0.7         | ~-4.1           |\n\n2972 G03\n\nA line graph showing the offset in microvolts (µV) as a function of temperature in degrees Celsius (°C) for three typical parts. The blue line starts at approximately 4.4 µV at -30°C and decreases to 1.6 µV at 100°C. The red line starts at -1.5 µV at -30°C, crosses zero at 0°C, peaks at 0.6 µV at 25°C, and then decreases to -0.7 µV at 100°C. The green line starts at 0.0 µV at -30°C, remains near zero until 25°C, then decreases steadily to -4.1 µV at 100°C.\n\nLine chart: Offset versus temperature for three typical parts.\n\n",
+    "new": "![ADC READ_IOUT Input Referred Offset Voltage vs Temperature (description written from the PDF drawing; read values from the image/PDF). OFFSET (µV) from –10 to 10 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS: one positive and decreasing with temperature, two near zero, one of which falls at higher temperature.](img/6279fafb3a874e174648eb907385c954_img.jpg)\n\nTHREE TYPICAL PARTS\n\nADC READ\\_IOUT Input Referred Offset Voltage vs Temperature (description written from the PDF drawing; read values from the image/PDF). OFFSET (µV) from –10 to 10 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS: one positive and decreasing with temperature, two near zero, one of which falls at higher temperature.\n\n2972 G03\n\n",
+    "evidence": "PDF p12 'ADC READ_IOUT Input Referred Offset Voltage vs Temperature' graph (2972 G03): the AI description added a table of offsets estimated from the curves and a paragraph of start/end values. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g04-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Line chart: Error percentage of reading versus input voltage at different temperatures.](img/83dedc2074a453d13ce74cc2e1ae4ff5_img.jpg)\n\nA line graph showing the error percentage of reading as a function of input voltage ( $V_{IN}$ ) for three temperatures:  $-40^{\\circ}\\text{C}$  (blue line),  $105^{\\circ}\\text{C}$  (red line), and  $25^{\\circ}\\text{C}$  (green line). The x-axis ranges from 0 to 6 V, and the y-axis ranges from -0.25 to 0.25. All three lines show a peak in error around 1 V, with the  $-40^{\\circ}\\text{C}$  line having the highest error and the  $25^{\\circ}\\text{C}$  line having the lowest.\n\n| $V_{IN}$ (V) | $-40^{\\circ}\\text{C}$ | $105^{\\circ}\\text{C}$ | $25^{\\circ}\\text{C}$ |\n|--------------|-----------------------|-----------------------|----------------------|\n| 0.5          | ~0.02                 | ~0.02                 | ~0.02                |\n| 1.0          | ~0.05                 | ~0.04                 | ~0.01                |\n| 2.0          | ~0.05                 | ~0.03                 | ~0.03                |\n| 3.0          | ~0.05                 | ~0.04                 | ~0.03                |\n| 4.0          | ~0.05                 | ~0.05                 | ~0.04                |\n| 5.0          | ~0.06                 | ~0.05                 | ~0.04                |\n| 6.0          | ~0.06                 | ~0.05                 | ~0.04                |\n\n0070.001\n\nLine chart: Error percentage of reading versus input voltage at different temperatures.\n\n",
+    "new": "![ADC READ_VOUT ADC Total Unadjusted Error vs Input Voltage (description written from the PDF drawing; read values from the image/PDF). ERROR (% OF READING) from –0.25 to 0.25 versus V_IN (V) from 0 to 6; three curves labeled –40°C, 25°C and 105°C, all close to zero and nearly flat across the input range, with a small excursion at the lowest input voltage.](img/83dedc2074a453d13ce74cc2e1ae4ff5_img.jpg)\n\n–40°C  \n105°C  \n25°C\n\nADC READ\\_VOUT ADC Total Unadjusted Error vs Input Voltage (description written from the PDF drawing; read values from the image/PDF). ERROR (% OF READING) from –0.25 to 0.25 versus V\\_IN (V) from 0 to 6; three curves labeled –40°C, 25°C and 105°C, all close to zero and nearly flat across the input range, with a small excursion at the lowest input voltage.\n\n2972 G04\n\n",
+    "evidence": "PDF p12 'ADC READ_VOUT ADC Total Unadjusted Error vs Input Voltage' graph (2972 G04): the AI description added a table of error values estimated from the curves and claimed an error peak at 1V; the label 2972 G04 was read as '0070.001'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g05-figure-histogram-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Histogram: Histogram of READ_VOUT code error in LSB.](img/c8cbc7250125f5d48395f1885ef248d9_img.jpg)\n\n122µV/LSB 1000 READINGS  \n $V_{IN} = 1.0V$\n\nHITS\n\nx 1000\n\n2022-09-20\n\nThe histogram shows the distribution of READ\\_VOUT code errors in LSB. The x-axis ranges from -7 to 3, and the y-axis ranges from 0 to 700. There are two main peaks: one at -3 LSB with approximately 540 hits and another at -2 LSB with approximately 450 hits. A very small peak is visible at -5 LSB with about 5 hits, and another at 0 LSB with about 5 hits.\n\n| READ_VOUT CODE ERROR (LSB) | HITS |\n|----------------------------|------|\n| -5                         | 5    |\n| -3                         | 540  |\n| -2                         | 450  |\n| 0                          | 5    |\n\nHistogram: Histogram of READ\\_VOUT code error in LSB.\n\n",
+    "new": "![ADC READ_VOUT Noise Histogram (description written from the PDF drawing; read values from the image/PDF). Histogram of HITS from 0 to 700 versus READ_VOUT CODE ERROR (LSB) from –7 to 3 (legend: HITS); nearly all readings fall in two adjacent bins below zero, with very small bars on either side.](img/c8cbc7250125f5d48395f1885ef248d9_img.jpg)\n\n122µV/LSB  \nV<sub>IN</sub> = 1.0V  \n1000 READINGS\n\nADC READ\\_VOUT Noise Histogram (description written from the PDF drawing; read values from the image/PDF). Histogram of HITS from 0 to 700 versus READ\\_VOUT CODE ERROR (LSB) from –7 to 3 (legend: HITS); nearly all readings fall in two adjacent bins below zero, with very small bars on either side.\n\n2972 G05\n\n",
+    "evidence": "PDF p12 'ADC READ_VOUT Noise Histogram' graph (2972 G05): the AI description added a table of hit counts estimated from the bars and invented labels 'x 1000' and '2022-09-20' (the label is 2972 G05). Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g06-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Scatter plot: Read_IOUT error versus read_IOUT current.](img/6c865810bad6a51ecc6afa635f9c3ca6_img.jpg)\n\nIOUT\\_CAL\\_GAIN = 2.1875m $\\Omega$\n\nThe plot shows READ\\_IOUT ERROR (mA) on the y-axis (ranging from -75 to 75) versus READ\\_IOUT (A) on the x-axis (log scale from 0.001 to 100). The data points are dense and show a significant increase in error as the current increases, particularly between 10 and 100 A.\n\n| READ_IOUT (A) | READ_IOUT ERROR (mA) |\n|---------------|----------------------|\n| 0.001         | ~5                   |\n| 0.01          | ~5                   |\n| 0.1           | ~5                   |\n| 1             | ~5                   |\n| 10            | ~10                  |\n| 100           | ~65                  |\n\nScatter plot: Read\\_IOUT error versus read\\_IOUT current.\n\n",
+    "new": "![ADC READ_IOUT Error vs READ_IOUT (description written from the PDF drawing; read values from the image/PDF). READ_IOUT ERROR (mA) from –75 to 75 versus READ_IOUT (A) on a log axis from 0.001 to 100; a dense trace near zero whose spread widens as the current increases and is largest at the highest currents.](img/6c865810bad6a51ecc6afa635f9c3ca6_img.jpg)\n\nIOUT\\_CAL\\_GAIN = 2.1875mΩ\n\nADC READ\\_IOUT Error vs READ\\_IOUT (description written from the PDF drawing; read values from the image/PDF). READ\\_IOUT ERROR (mA) from –75 to 75 versus READ\\_IOUT (A) on a log axis from 0.001 to 100; a dense trace near zero whose spread widens as the current increases and is largest at the highest currents.\n\n2972 G06\n\n",
+    "evidence": "PDF p12 'ADC READ_IOUT Error vs READ_IOUT' graph (2972 G06): the AI description added a table of error values estimated from the trace. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g07-figure-description-rewritten",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Line chart: Error percentage of reading versus input voltage at different temperatures.](img/9c2d934b3e757d887c4714eba96b6589_img.jpg)\n\nA line graph showing the error percentage of reading on the y-axis (ranging from -0.30 to 0.30) versus the input voltage  $V_{IN}$  (mV) on the x-axis (ranging from -175 to 175). Three data series are plotted for temperatures of -40°C (blue), 25°C (green), and 105°C (red). All series show a sharp negative dip in error around  $V_{IN} = -25$  mV, with the 105°C series reaching the lowest point at approximately -0.10%.\n\n-40°C  \n105°C  \n25°C\n\n2672 607\n\nLine chart: Error percentage of reading versus input voltage at different temperatures.\n\n",
+    "new": "![ADC MFR_READ_IOUT ADC Total Unadjusted Error vs Input Voltage (description written from the PDF drawing; read values from the image/PDF). ERROR (% OF READING) from –0.30 to 0.30 versus V_IN (mV) from –175 to 175; three curves labeled –40°C, 25°C and 105°C, nearly flat close to zero except for a sharp negative and positive excursion near zero input.](img/9c2d934b3e757d887c4714eba96b6589_img.jpg)\n\n–40°C  \n105°C  \n25°C\n\nADC MFR\\_READ\\_IOUT ADC Total Unadjusted Error vs Input Voltage (description written from the PDF drawing; read values from the image/PDF). ERROR (% OF READING) from –0.30 to 0.30 versus V\\_IN (mV) from –175 to 175; three curves labeled –40°C, 25°C and 105°C, nearly flat close to zero except for a sharp negative and positive excursion near zero input.\n\n2972 G07\n\n",
+    "evidence": "PDF p12 'ADC MFR_READ_IOUT ADC Total Unadjusted Error vs Input Voltage' graph (2972 G07): the AI description gave an estimated minimum ('approximately -0.10%' for 105°C) and the label 2972 G07 was read as '2672 607'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g08-figure-histogram-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Histogram: Histogram of MFR_READ_IOUT code error in LSB.](img/ca04e8493d8a27b6af29fd5dc47a8f27_img.jpg)\n\n1000 READINGS  \n5.46 $\\mu$ V/LSB  \n-V<sub>IN</sub> = 20mV  \nIOUT\\_CAL\\_GAIN = 2.1875m $\\Omega$\n\nHITS\n\nx: MFR\\_READ\\_IOUT CODE ERROR (LSB), -6 to 4; y: 0 to 400\n\n| MFR_READ_IOUT CODE ERROR (LSB) | HITS |\n|--------------------------------|------|\n| -3                             | ~58  |\n| -2                             | ~222 |\n| -1                             | ~244 |\n| 0                              | ~221 |\n| 1                              | ~212 |\n| 2                              | ~50  |\n\n2072 009\n\nHistogram: Histogram of MFR\\_READ\\_IOUT code error in LSB.\n\n",
+    "new": "![ADC MFR_READ_IOUT Noise Histogram (description written from the PDF drawing; read values from the image/PDF). Histogram of HITS from 0 to 400 versus MFR_READ_IOUT CODE ERROR (LSB) from –6 to 4 (legend: HITS); six adjacent bins from –3 to 2 are populated, the four middle ones much taller than the outer two.](img/ca04e8493d8a27b6af29fd5dc47a8f27_img.jpg)\n\n1000 READINGS  \nV<sub>IN</sub> = 20mV  \nIOUT\\_CAL\\_GAIN = 2.1875mΩ  \n5.46µV/LSB\n\nADC MFR\\_READ\\_IOUT Noise Histogram (description written from the PDF drawing; read values from the image/PDF). Histogram of HITS from 0 to 400 versus MFR\\_READ\\_IOUT CODE ERROR (LSB) from –6 to 4 (legend: HITS); six adjacent bins from –3 to 2 are populated, the four middle ones much taller than the outer two.\n\n2972 G08\n\n",
+    "evidence": "PDF p12 'ADC MFR_READ_IOUT Noise Histogram' graph (2972 G08): the AI description added a table of hit counts estimated from the bars, printed '-V_IN' (the PDF prints V_IN = 20mV) and read the label 2972 G08 as '2072 009'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p12-g09-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 12,
+    "old": "![Line chart: Error percentage versus temperature for five typical parts.](img/f7efb346f5ed1518aca05bc982329c1b_img.jpg)\n\nFIVE TYPICAL PARTS  \nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV<sub>IIN\\_SNS</sub> = 50mV  \nV<sub>VIN\\_SNS</sub> = 12V\n\n2022-009\n\nThe line chart shows the error percentage of five typical parts as a function of temperature. The x-axis represents temperature in degrees Celsius, ranging from -50 to 100. The y-axis represents error percentage, ranging from -2 to 2. Five data series are plotted: a blue line, a red line, a green line, a black line, and an orange line. All series show a slight increase in error as temperature increases, with the orange line showing the highest error and the black line showing the lowest.\n\n| TEMPERATURE (°C) | Blue Line | Red Line | Green Line | Black Line | Orange Line |\n|------------------|-----------|----------|------------|------------|-------------|\n| -40              | 0.15      | 0.05     | 0.05       | 0.05       | 0.15        |\n| -20              | 0.10      | 0.05     | 0.05       | 0.05       | 0.10        |\n| 0                | 0.05      | 0.05     | 0.05       | 0.05       | 0.15        |\n| 20               | 0.05      | 0.05     | 0.05       | 0.05       | 0.05        |\n| 40               | 0.10      | 0.05     | 0.05       | 0.05       | 0.10        |\n| 60               | 0.15      | 0.10     | 0.10       | 0.10       | 0.15        |\n| 80               | 0.15      | 0.15     | 0.15       | 0.15       | 0.15        |\n| 100              | 0.05      | 0.05     | 0.05       | 0.05       | 0.05        |\n\nLine chart: Error percentage versus temperature for five typical parts.\n\n",
+    "new": "![Power Measurement Error (description written from the PDF drawing; read values from the image/PDF). ERROR (%) from –2 to 2 versus TEMPERATURE (°C) from –50 to 100; five nearly overlapping curves labeled FIVE TYPICAL PARTS, all close to zero across the temperature range.](img/f7efb346f5ed1518aca05bc982329c1b_img.jpg)\n\nFIVE TYPICAL PARTS  \nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV<sub>IIN\\_SNS</sub> = 50mV  \nV<sub>VIN\\_SNS</sub> = 12V\n\nPower Measurement Error (description written from the PDF drawing; read values from the image/PDF). ERROR (%) from –2 to 2 versus TEMPERATURE (°C) from –50 to 100; five nearly overlapping curves labeled FIVE TYPICAL PARTS, all close to zero across the temperature range.\n\n2972 G09\n\n",
+    "evidence": "PDF p12 'Power Measurement Error' graph (2972 G09): the AI description added a table of error values estimated from five 'colored lines' and the label 2972 G09 was read as '2022-009'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g10-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**SHARE\\_CLK Output Frequency vs Temperature**![Line chart: Frequency versus temperature for three typical parts.](img/98ee20ceb85cd84e2415b20b1eda1bcf_img.jpg)\n\nTHREE TYPICAL PARTS\n\nFrequency (kHz) vs Temperature (°C)\n\nThe graph shows frequency (kHz) on the y-axis (ranging from 90 to 110) and temperature (°C) on the x-axis (ranging from -50 to 100). Three lines represent different parts: a red line, a green line, and a blue line. All three lines show a decreasing trend as temperature increases.\n\n| Temperature (°C) | Red Line (kHz) | Green Line (kHz) | Blue Line (kHz) |\n|------------------|----------------|------------------|-----------------|\n| -25              | 104.5          | 103.0            | 102.5           |\n| 0                | 103.5          | 102.0            | 101.5           |\n| 25               | 102.5          | 101.0            | 100.5           |\n| 50               | 101.5          | 100.0            | 99.5            |\n| 75               | 100.5          | 99.0             | 98.5            |\n| 100              | 100.0          | 98.5             | 98.0            |\n\n2972 G10\n\nLine chart: Frequency versus temperature for three typical parts.\n\n",
+    "new": "**SHARE\\_CLK Output Frequency vs Temperature**\n\n![SHARE_CLK Output Frequency vs Temperature (description written from the PDF drawing; read values from the image/PDF). FREQUENCY (kHz) from 90 to 110 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, all decreasing steadily as temperature increases.](img/98ee20ceb85cd84e2415b20b1eda1bcf_img.jpg)\n\nTHREE TYPICAL PARTS\n\nSHARE\\_CLK Output Frequency vs Temperature (description written from the PDF drawing; read values from the image/PDF). FREQUENCY (kHz) from 90 to 110 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, all decreasing steadily as temperature increases.\n\n2972 G10\n\n",
+    "evidence": "PDF p13 'SHARE_CLK Output Frequency vs Temperature' graph (2972 G10): the AI description added a table of frequencies estimated from the curves; the title was glued to the image line. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g11-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**V<sub>DDIO</sub> Input Resistance vs Temperature**![Line chart: Resistance versus temperature for three typical parts.](img/8791f79b259a7463279c1aeb14c31580_img.jpg)\n\nTHREE TYPICAL PARTS\n\nRESISTANCE (k $\\Omega$ )\n\nTEMPERATURE ( $^{\\circ}$ C)\n\n2972 G\n\nThe graph shows resistance (k $\\Omega$ ) on the y-axis (ranging from 62 to 78) and temperature ( $^{\\circ}$ C) on the x-axis (ranging from -50 to 100). Three curves (blue, red, and green) show a decreasing trend as temperature increases.\n\n| TEMPERATURE ($^{\\circ}$C) | Blue Line (k$\\Omega$) | Red Line (k$\\Omega$) | Green Line (k$\\Omega$) |\n|---------------------------|-----------------------|----------------------|------------------------|\n| -25                       | 73.8                  | 73.5                 | 73.2                   |\n| 0                         | 71.8                  | 71.2                 | 71.0                   |\n| 25                        | 69.8                  | 69.2                 | 69.0                   |\n| 50                        | 67.8                  | 67.2                 | 67.0                   |\n| 75                        | 65.8                  | 65.2                 | 65.0                   |\n| 100                       | 63.8                  | 63.2                 | 63.0                   |\n\nLine chart: Resistance versus temperature for three typical parts.\n\n",
+    "new": "**V<sub>DDIO</sub> Input Resistance vs Temperature**\n\n![VDDIO Input Resistance vs Temperature (description written from the PDF drawing; read values from the image/PDF). RESISTANCE (kΩ) from 62 to 78 versus TEMPERATURE (°C) from –50 to 100; three nearly overlapping curves labeled THREE TYPICAL PARTS, decreasing steadily as temperature increases.](img/8791f79b259a7463279c1aeb14c31580_img.jpg)\n\nTHREE TYPICAL PARTS\n\nVDDIO Input Resistance vs Temperature (description written from the PDF drawing; read values from the image/PDF). RESISTANCE (kΩ) from 62 to 78 versus TEMPERATURE (°C) from –50 to 100; three nearly overlapping curves labeled THREE TYPICAL PARTS, decreasing steadily as temperature increases.\n\n2972 G11\n\n",
+    "evidence": "PDF p13 'VDDIO Input Resistance vs Temperature' graph (2972 G11): the AI description added a table of resistances estimated from the curves; the label 2972 G11 was truncated to '2972 G'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g12-figure-description-rewritten",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**DAC Full-Scale Voltage vs Temperature, Gain Setting = 0**![Line chart: DAC output voltage versus temperature for three typical parts.](img/c222a9006d6d60a8d81e6ffbfc0e74ad_img.jpg)\n\nTHREE TYPICAL PARTS  \nGAIN SETTING = 0\n\nThe graph plots DAC output voltage (V) on the y-axis (ranging from 1.350 to 1.400) against temperature (°C) on the x-axis (ranging from -50 to 100). Three curves are shown: a green line, a red line, and a blue line. All three curves show a positive correlation between temperature and output voltage. The green line starts at approximately 1.370 V at -30°C and reaches about 1.391 V at 100°C. The red line starts at approximately 1.364 V at -30°C and reaches about 1.390 V at 100°C. The blue line starts at approximately 1.361 V at -30°C and reaches about 1.388 V at 100°C.\n\n2972 G12\n\nLine chart: DAC output voltage versus temperature for three typical parts.\n\n",
+    "new": "**DAC Full-Scale Voltage vs Temperature, Gain Setting = 0**\n\n![DAC Full-Scale Voltage vs Temperature, Gain Setting = 0 (description written from the PDF drawing; read values from the image/PDF). DAC OUTPUT VOLTAGE (V) from 1.350 to 1.400 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, GAIN SETTING = 0, all increasing with temperature.](img/c222a9006d6d60a8d81e6ffbfc0e74ad_img.jpg)\n\nTHREE TYPICAL PARTS  \nGAIN SETTING = 0\n\nDAC Full-Scale Voltage vs Temperature, Gain Setting = 0 (description written from the PDF drawing; read values from the image/PDF). DAC OUTPUT VOLTAGE (V) from 1.350 to 1.400 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, GAIN SETTING = 0, all increasing with temperature.\n\n2972 G12\n\n",
+    "evidence": "PDF p13 'DAC Full-Scale Voltage vs Temperature, Gain Setting = 0' graph (2972 G12): the AI description gave start/end voltages estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g13-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**DAC Full-Scale Voltage vs Temperature, Gain Setting = 1**![Line chart: DAC output voltage versus temperature for three typical parts.](img/9d1abc573e35610946ece87a18cbe862_img.jpg)\n\nTHREE TYPICAL PARTS  \nGAIN SETTING = 1\n\nDAC OUTPUT VOLTAGE (V)\n\nTEMPERATURE (°C)\n\n2972 G10\n\nThe graph shows three curves representing DAC output voltage (V) as a function of temperature (°C) for three typical parts. The y-axis ranges from 2.59 to 2.69 V, and the x-axis ranges from -50 to 100 °C. All three curves show an increasing trend with temperature. The green curve starts at approximately 2.63 V at -25 °C and reaches 2.67 V at 100 °C. The red curve starts at 2.615 V at -25 °C and reaches 2.665 V at 100 °C. The blue curve starts at 2.61 V at -25 °C and reaches 2.66 V at 100 °C.\n\n| TEMPERATURE (°C) | Green Curve (V) | Red Curve (V) | Blue Curve (V) |\n|------------------|-----------------|---------------|----------------|\n| -25              | 2.63            | 2.615         | 2.61           |\n| 0                | 2.645           | 2.635         | 2.63           |\n| 25               | 2.65            | 2.64          | 2.635          |\n| 50               | 2.655           | 2.65          | 2.645          |\n| 75               | 2.66            | 2.66          | 2.655          |\n| 100              | 2.67            | 2.665         | 2.66           |\n\nLine chart: DAC output voltage versus temperature for three typical parts.\n\n",
+    "new": "**DAC Full-Scale Voltage vs Temperature, Gain Setting = 1**\n\n![DAC Full-Scale Voltage vs Temperature, Gain Setting = 1 (description written from the PDF drawing; read values from the image/PDF). DAC OUTPUT VOLTAGE (V) from 2.59 to 2.69 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, GAIN SETTING = 1, all increasing with temperature.](img/9d1abc573e356109)\n\nTHREE TYPICAL PARTS  \nGAIN SETTING = 1\n\nDAC Full-Scale Voltage vs Temperature, Gain Setting = 1 (description written from the PDF drawing; read values from the image/PDF). DAC OUTPUT VOLTAGE (V) from 2.59 to 2.69 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, GAIN SETTING = 1, all increasing with temperature.\n\n2972 G13\n\n",
+    "evidence": "PDF p13 'DAC Full-Scale Voltage vs Temperature, Gain Setting = 1' graph (2972 G13): the AI description added values estimated from the curves and read the label 2972 G13 as '2972 G10'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g14-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**DAC Offset Voltage vs Temperature, Gain Setting = 0**![Line chart: DAC output voltage versus temperature for three typical parts with gain setting of 0.](img/3084f66c81a49b6225666f212179642c_img.jpg)\n\nTHREE TYPICAL PARTS  \nGAIN SETTING = 0\n\n2972 G1\n\nThe graph plots DAC output voltage (mV) on the y-axis (ranging from -2.5 to 2.5) against temperature (°C) on the x-axis (ranging from -50 to 100). Three curves are shown: a blue line, a green line, and a dark red line. All three curves show a slight increase in output voltage as temperature increases from -25°C to 100°C. The blue line is the highest, starting at approximately 0.3 mV and ending at 0.6 mV. The green line is around 0.2 mV, and the dark red line is around 0.0 mV.\n\n| TEMPERATURE (°C) | Blue Line (mV) | Green Line (mV) | Dark Red Line (mV) |\n|------------------|----------------|-----------------|--------------------|\n| -25              | 0.35           | 0.25            | -0.15              |\n| 0                | 0.45           | 0.25            | 0.0                |\n| 25               | 0.50           | 0.25            | -0.05              |\n| 50               | 0.52           | 0.25            | 0.0                |\n| 75               | 0.55           | 0.25            | 0.05               |\n| 100              | 0.65           | 0.25            | -0.15              |\n\nLine chart: DAC output voltage versus temperature for three typical parts with gain setting of 0.\n\n",
+    "new": "**DAC Offset Voltage vs Temperature, Gain Setting = 0**\n\n![DAC Offset Voltage vs Temperature, Gain Setting = 0 (description written from the PDF drawing; read values from the image/PDF). DAC OUTPUT VOLTAGE (mV) from –2.5 to 2.5 versus TEMPERATURE (°C) from –50 to 100; three nearly flat curves labeled THREE TYPICAL PARTS, GAIN SETTING = 0, close to zero.](img/DAC output voltage versus temperature for three typical parts with)\n\nTHREE TYPICAL PARTS  \nGAIN SETTING = 0\n\nDAC Offset Voltage vs Temperature, Gain Setting = 0 (description written from the PDF drawing; read values from the image/PDF). DAC OUTPUT VOLTAGE (mV) from –2.5 to 2.5 versus TEMPERATURE (°C) from –50 to 100; three nearly flat curves labeled THREE TYPICAL PARTS, GAIN SETTING = 0, close to zero.\n\n2972 G14\n\n",
+    "evidence": "PDF p13 'DAC Offset Voltage vs Temperature, Gain Setting = 0' graph (2972 G14): the AI description added values estimated from the curves; the label 2972 G14 was truncated to '2972 G1'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g15-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**DAC Offset Voltage vs Temperature, Gain Setting = 1**![Line chart: DAC output voltage versus temperature for three typical parts.](img/19dc4519f3a029516b99ee8b7ddab4f0_img.jpg)\n\nTHREE TYPICAL PARTS  \nGAIN SETTING = 1\n\nThe graph plots DAC output voltage (mV) on the y-axis (ranging from -5 to 5) against temperature (°C) on the x-axis (ranging from -50 to 100). Three data series are shown: a green line, a blue line, and a dark blue line. All three series remain relatively flat across the temperature range, with the green line at approximately 0.6 mV, the blue line at approximately 0.1 mV, and the dark blue line at approximately -0.8 mV.\n\n| TEMPERATURE (°C) | Green Line (mV) | Blue Line (mV) | Dark Blue Line (mV) |\n|------------------|-----------------|----------------|---------------------|\n| -30              | 0.6             | 0.1            | -0.8                |\n| 0                | 0.6             | 0.1            | -0.9                |\n| 25               | 0.6             | 0.1            | -0.8                |\n| 50               | 0.6             | 0.1            | -0.8                |\n| 75               | 0.6             | 0.1            | -0.8                |\n| 100              | 0.6             | 0.1            | -0.8                |\n\n2972 G15\n\nLine chart: DAC output voltage versus temperature for three typical parts.\n\n",
+    "new": "**DAC Offset Voltage vs Temperature, Gain Setting = 1**\n\n![DAC Offset Voltage vs Temperature, Gain Setting = 1 (description written from the PDF drawing; read values from the image/PDF). DAC OUTPUT VOLTAGE (mV) from –5 to 5 versus TEMPERATURE (°C) from –50 to 100; three nearly flat curves labeled THREE TYPICAL PARTS, GAIN SETTING = 1, close to zero.](img/19dc4519f3a029516b9)\n\nTHREE TYPICAL PARTS  \nGAIN SETTING = 1\n\nDAC Offset Voltage vs Temperature, Gain Setting = 1 (description written from the PDF drawing; read values from the image/PDF). DAC OUTPUT VOLTAGE (mV) from –5 to 5 versus TEMPERATURE (°C) from –50 to 100; three nearly flat curves labeled THREE TYPICAL PARTS, GAIN SETTING = 1, close to zero.\n\n2972 G15\n\n",
+    "evidence": "PDF p13 'DAC Offset Voltage vs Temperature, Gain Setting = 1' graph (2972 G15): the AI description added values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g16-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**V<sub>DD25</sub> Regulator Output Voltage vs Temperature**![Line chart: Output voltage versus temperature for three typical parts.](img/6726d769d592097fef88841c8c5211b5_img.jpg)\n\nTHREE TYPICAL PARTS\n\nOutput voltage (V) vs Temperature (°C)\n\nThe graph shows output voltage (V) on the y-axis (ranging from 2.534 to 2.554) and temperature (°C) on the x-axis (ranging from -50 to 100). Three curves are plotted: a blue line, a green line, and a red line. All three curves show an increase in output voltage as temperature increases from -50 °C to 100 °C. The blue line starts at approximately 2.543 V at -50 °C and ends at approximately 2.547 V at 100 °C. The green line starts at approximately 2.542 V at -50 °C and ends at approximately 2.548 V at 100 °C. The red line starts at approximately 2.542 V at -50 °C and ends at approximately 2.546 V at 100 °C.\n\n2972 61\n\nLine chart: Output voltage versus temperature for three typical parts.\n\n",
+    "new": "**V<sub>DD25</sub> Regulator Output Voltage vs Temperature**\n\n![VDD25 Regulator Output Voltage vs Temperature (description written from the PDF drawing; read values from the image/PDF). OUTPUT VOLTAGE (V) from 2.534 to 2.554 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, rising slightly at low temperature, nearly flat in the middle and rising again at the hot end.](img/6726d769d592097fef)\n\nTHREE TYPICAL PARTS\n\nVDD25 Regulator Output Voltage vs Temperature (description written from the PDF drawing; read values from the image/PDF). OUTPUT VOLTAGE (V) from 2.534 to 2.554 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, rising slightly at low temperature, nearly flat in the middle and rising again at the hot end.\n\n2972 G16\n\n",
+    "evidence": "PDF p13 'VDD25 Regulator Output Voltage vs Temperature' graph (2972 G16): the AI description added values estimated from the curves and read the label 2972 G16 as '2972 61'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g17-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**V<sub>DD33</sub> Regulator Output Voltage vs Temperature**![Line chart: Output voltage versus temperature for three typical parts.](img/446af90b23ab531b92ddf5dc3ceab2a6_img.jpg)\n\nTHREE TYPICAL PARTS\n\nOutput voltage (V) vs Temperature (°C)\n\nThe graph shows output voltage (V) on the y-axis (ranging from 3.240 to 3.330) and temperature (°C) on the x-axis (ranging from -50 to 100). Three curves are plotted: a dark red line, a green line, and a blue line. All three curves show an increasing trend as temperature increases, with the dark red line having the highest output voltage and the blue line having the lowest.\n\n| TEMPERATURE (°C) | Dark Red Line (V) | Green Line (V) | Blue Line (V) |\n|------------------|-------------------|----------------|---------------|\n| -50              | ~3.284            | ~3.283         | ~3.272        |\n| -25              | ~3.288            | ~3.286         | ~3.276        |\n| 0                | ~3.295            | ~3.293         | ~3.281        |\n| 25               | ~3.302            | ~3.298         | ~3.285        |\n| 50               | ~3.306            | ~3.303         | ~3.288        |\n| 75               | ~3.309            | ~3.306         | ~3.290        |\n| 100              | ~3.311            | ~3.307         | ~3.290        |\n\n2972 G1\n\nLine chart: Output voltage versus temperature for three typical parts.\n\n",
+    "new": "**V<sub>DD33</sub> Regulator Output Voltage vs Temperature**\n\n![VDD33 Regulator Output Voltage vs Temperature (description written from the PDF drawing; read values from the image/PDF). OUTPUT VOLTAGE (V) from 3.240 to 3.330 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, rising with temperature and flattening at the hot end.](img/446af90b23ab531b92)\n\nTHREE TYPICAL PARTS\n\nVDD33 Regulator Output Voltage vs Temperature (description written from the PDF drawing; read values from the image/PDF). OUTPUT VOLTAGE (V) from 3.240 to 3.330 versus TEMPERATURE (°C) from –50 to 100; three curves labeled THREE TYPICAL PARTS, rising with temperature and flattening at the hot end.\n\n2972 G17\n\n",
+    "evidence": "PDF p13 'VDD33 Regulator Output Voltage vs Temperature' graph (2972 G17): the AI description added values estimated from the curves; the label 2972 G17 was truncated to '2972 G1'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p13-g18-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 13,
+    "old": "**External Temperature READ\\_TEMPERATURE\\_1 Error vs Temperature**![Line chart: Error versus temperature for 16 parts soldered down with MMBT3906 diode connected BJTs.](img/59e9c0a8b1cc26e9d79773b47d286d65_img.jpg)\n\n16 PARTS SOLDERED DOWN  \nMMBT3906 DIODE CONNECTED BJTS  \nMFR\\_TEMP\\_1\\_GAIN = 0.984  \nMFR\\_TEMP\\_1\\_ADC\\_OFF = 0.5°C\n\nThe graph plots 'ERROR (°C)' on the y-axis (ranging from -2.5 to 3.5) against 'TEMPERATURE (°C)' on the x-axis (ranging from -50 to 100). Multiple colored curves represent different parts, all showing a U-shaped error profile. The minimum error occurs around 40°C to 50°C, with values ranging from approximately -1.7°C to -0.5°C. The error increases significantly at both lower and higher temperatures.\n\n2972 618\n\nLine chart: Error versus temperature for 16 parts soldered down with MMBT3906 diode connected BJTs.\n\n",
+    "new": "**External Temperature READ\\_TEMPERATURE\\_1 Error vs Temperature**\n\n![External Temperature READ_TEMPERATURE_1 Error vs Temperature (description written from the PDF drawing; read values from the image/PDF). ERROR (°C) from –2.5 to 3.5 versus TEMPERATURE (°C) from –50 to 100; a bundle of U-shaped curves (16 PARTS SOLDERED DOWN) with the minimum in the middle of the range, rising toward both ends.](img/Error versus temperature for 16 parts soldered down with)\n\n16 PARTS SOLDERED DOWN  \nMMBT3906 DIODE CONNECTED BJTS  \nMFR\\_TEMP\\_1\\_GAIN = 0.984  \nMFR\\_TEMP\\_1\\_ADC\\_OFF = 0.5°C\n\nExternal Temperature READ\\_TEMPERATURE\\_1 Error vs Temperature (description written from the PDF drawing; read values from the image/PDF). ERROR (°C) from –2.5 to 3.5 versus TEMPERATURE (°C) from –50 to 100; a bundle of U-shaped curves (16 PARTS SOLDERED DOWN) with the minimum in the middle of the range, rising toward both ends.\n\n2972 G18\n\n",
+    "evidence": "PDF p13 'External Temperature READ_TEMPERATURE_1 Error vs Temperature' graph (2972 G18): the AI description added values estimated from the curves and read the label 2972 G18 as '2972 618'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g19-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: Error versus temperature for 16 parts soldered down at Vpwr = 5.0V.](img/0332672e127cd13bb6d2fc8d1e27bfa2_img.jpg)\n\n16 PARTS SOLDERED DOWN  \n $V_{PWR} = 5.0V$\n\n2972 G19\n\nThe graph plots 'ERROR (°C)' on the y-axis (ranging from -0.25 to 2.25) against 'TEMPERATURE (°C)' on the x-axis (ranging from -50 to 100). Multiple colored curves (blue, green, red, purple, orange) show a U-shaped trend, with the lowest error occurring around 25°C. The curves are relatively flat between 0°C and 50°C and then increase sharply at higher temperatures.\n\n| TEMPERATURE (°C) | Blue  | Green | Red   | Purple | Orange |\n|------------------|-------|-------|-------|--------|--------|\n| -25              | ~1.25 | ~1.35 | ~1.15 | ~1.05  | ~0.95  |\n| 0                | ~0.85 | ~0.95 | ~0.65 | ~0.55  | ~0.45  |\n| 25               | ~0.65 | ~0.75 | ~0.45 | ~0.35  | ~0.25  |\n| 50               | ~0.85 | ~0.95 | ~0.65 | ~0.55  | ~0.45  |\n| 75               | ~1.25 | ~1.35 | ~1.15 | ~1.05  | ~0.95  |\n| 100              | ~1.95 | ~2.05 | ~1.85 | ~1.75  | ~1.65  |\n\nLine chart: Error versus temperature for 16 parts soldered down at Vpwr = 5.0V.\n\n",
+    "new": "![READ_TEMPERATURE_2 Error vs Temperature (description written from the PDF drawing; read values from the image/PDF). ERROR (°C) from –0.25 to 2.25 versus TEMPERATURE (°C) from –50 to 100; a bundle of U-shaped curves (16 PARTS SOLDERED DOWN), lowest near room temperature and rising toward both ends, more steeply at the hot end.](img/0332672e127cd13bb6d2fc8d1e27bfa2)\n\n16 PARTS SOLDERED DOWN  \nV<sub>PWR</sub> = 5.0V\n\nREAD\\_TEMPERATURE\\_2 Error vs Temperature (description written from the PDF drawing; read values from the image/PDF). ERROR (°C) from –0.25 to 2.25 versus TEMPERATURE (°C) from –50 to 100; a bundle of U-shaped curves (16 PARTS SOLDERED DOWN), lowest near room temperature and rising toward both ends, more steeply at the hot end.\n\n2972 G19\n\n",
+    "evidence": "PDF p14 'READ_TEMPERATURE_2 Error vs Temperature' graph (2972 G19): the AI description added values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g20-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: TUE_VIN versus VIN_SNS at different temperatures.](img/bafe3c344aef7f6f79dab49c9eca89a9_img.jpg)\n\nLine chart showing TUE\\_VIN (%) as a function of VIN\\_SNS (V) for three temperatures: 40°C, 105°C, and 25°C.\n\nThe x-axis ranges from 4.5 to 15 V with major ticks every 1 V. The y-axis ranges from -0.5 to 0.5 % with major ticks every 0.1 %.\n\nThe 40°C curve (blue) starts at approximately 0.03% at 4.5 V, decreases to about -0.03% at 10.5 V, and then slightly increases to about -0.02% at 15 V. The 105°C curve (dark red) starts at approximately -0.09% at 4.5 V, remains relatively flat, and ends at about -0.03% at 15 V. The 25°C curve (green) starts at approximately 0.02% at 4.5 V, decreases to about -0.08% at 10.5 V, and then slightly increases to about -0.04% at 15 V.\n\n2972 G20\n\n| VIN_SNS (V) | TUE_VIN (40°C) (%) | TUE_VIN (105°C) (%) | TUE_VIN (25°C) (%) |\n|-------------|--------------------|---------------------|--------------------|\n| 4.5         | 0.03               | -0.09               | 0.02               |\n| 6           | 0.01               | -0.07               | 0.01               |\n| 7.5         | -0.01              | -0.05               | -0.01              |\n| 9           | -0.03              | -0.04               | -0.03              |\n| 10.5        | -0.08              | -0.03               | -0.08              |\n| 12          | -0.07              | -0.02               | -0.07              |\n| 13.5        | -0.04              | -0.01               | -0.04              |\n| 15          | -0.02              | 0.00                | -0.04              |\n\nLine chart: TUE\\_VIN versus VIN\\_SNS at different temperatures.\n\n",
+    "new": "![TUE_VIN vs VIN_SNS (description written from the PDF drawing; read values from the image/PDF). TUE_VIN (%) from –0.5 to 0.5 versus VIN_SNS (V) from 4.5 to 15; three curves labeled –40°C, 25°C and 105°C, all close to zero; the –40°C and 25°C curves start slightly above zero and the 105°C curve slightly below.](img/bafe3c344aef7f6f79dab49c9eca89a9)\n\n–40°C  \n105°C  \n25°C\n\nTUE\\_VIN vs VIN\\_SNS (description written from the PDF drawing; read values from the image/PDF). TUE\\_VIN (%) from –0.5 to 0.5 versus VIN\\_SNS (V) from 4.5 to 15; three curves labeled –40°C, 25°C and 105°C, all close to zero; the –40°C and 25°C curves start slightly above zero and the 105°C curve slightly below.\n\n2972 G20\n\n",
+    "evidence": "PDF p14 'TUE_VIN vs VIN_SNS' graph (2972 G20): the AI description added a table of values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g21-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: TUE_IIN percentage of reading versus VIN_SNS for different temperatures.](img/89dcb02be40d2949bb93de93bbf213d5_img.jpg)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV\\_IIN\\_SNS = 50mV\n\n-40°C  \n25°C  \n105°C\n\n2972 G21\n\nThe graph plots TUE\\_IIN (% OF READING) on the y-axis (ranging from -0.6 to 0.6) against VIN\\_SNS (V) on the x-axis (ranging from 4.5 to 15). Three data series are shown for temperatures of -40°C (blue), 25°C (green), and 105°C (red). All series show a slight increase in TUE\\_IIN as VIN\\_SNS increases, with the 105°C series remaining the lowest and the -40°C series remaining the highest.\n\n| VIN_SNS (V) | -40°C | 25°C  | 105°C  |\n|-------------|-------|-------|--------|\n| 4.5         | ~0.05 | ~0.02 | ~0.01  |\n| 6           | ~0.08 | ~0.05 | ~-0.01 |\n| 7.5         | ~0.06 | ~0.04 | ~0.01  |\n| 9           | ~0.05 | ~0.03 | ~0.01  |\n| 10.5        | ~0.07 | ~0.04 | ~0.02  |\n| 12          | ~0.05 | ~0.03 | ~-0.01 |\n| 13.5        | ~0.02 | ~0.01 | ~-0.02 |\n| 15          | ~0.00 | ~0.00 | ~0.00  |\n\nLine chart: TUE\\_IIN percentage of reading versus VIN\\_SNS for different temperatures.\n\n",
+    "new": "![TUE_IIN vs VIN_SNS (description written from the PDF drawing; read values from the image/PDF). TUE_IIN (% OF READING) from –0.6 to 0.6 versus VIN_SNS (V) from 4.5 to 15; three curves labeled –40°C, 25°C and 105°C, all close to zero across the range.](img/89dcb02be40d2949bb93de93bbf213d5)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV<sub>IIN\\_SNS</sub> = 50mV  \n–40°C  \n25°C  \n105°C\n\nTUE\\_IIN vs VIN\\_SNS (description written from the PDF drawing; read values from the image/PDF). TUE\\_IIN (% OF READING) from –0.6 to 0.6 versus VIN\\_SNS (V) from 4.5 to 15; three curves labeled –40°C, 25°C and 105°C, all close to zero across the range.\n\n2972 G21\n\n",
+    "evidence": "PDF p14 'TUE_IIN vs VIN_SNS' graph (2972 G21): the AI description added a table of values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g22-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: TUE_PIN percentage of reading versus VIN_SNS voltage for different temperatures.](img/4a733b5a666b9bf467de78a5accdb1c8_img.jpg)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV\\_IIN\\_SNS = 50mV\n\n-40°C  \n25°C  \n105°C\n\n2972 G22\n\nThe line chart shows TUE\\_PIN (% OF READING) on the y-axis (ranging from -1.00 to 1.00) versus VIN\\_SNS (V) on the x-axis (ranging from 4.5 to 14.0). Three data series are plotted for -40°C (blue dashed line), 25°C (green solid line), and 105°C (red dashed line). All three series start at 0% at 4.5V and end at 0% at 14.0V. The 25°C series remains relatively flat around 0%, while the -40°C and 105°C series show more variation, with peaks around 7.5V and 12.0V.\n\n| VIN_SNS (V) | -40°C | 25°C  | 105°C |\n|-------------|-------|-------|-------|\n| 4.5         | ~0.15 | ~0.00 | ~0.00 |\n| 6.0         | ~0.05 | ~0.10 | ~0.00 |\n| 7.5         | ~0.10 | ~0.05 | ~0.00 |\n| 9.0         | ~0.05 | ~0.00 | ~0.00 |\n| 10.5        | ~0.10 | ~0.05 | ~0.10 |\n| 12.0        | ~0.15 | ~0.00 | ~0.00 |\n| 13.5        | ~0.05 | ~0.00 | ~0.00 |\n| 14.0        | ~0.00 | ~0.00 | ~0.00 |\n\nLine chart: TUE\\_PIN percentage of reading versus VIN\\_SNS voltage for different temperatures.\n\n",
+    "new": "![TUE_PIN vs VIN_SNS (description written from the PDF drawing; read values from the image/PDF). TUE_PIN (% OF READING) from –1.00 to 1.00 versus VIN_SNS (V) from 4.5 to 15 (the last tick is printed cut off as '1'); three curves labeled –40°C, 25°C and 105°C, all close to zero with small ripples.](img/4a733b5a666b9bf467de78a5accdb1c8)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV<sub>IIN\\_SNS</sub> = 50mV  \n–40°C  \n25°C  \n105°C\n\nTUE\\_PIN vs VIN\\_SNS (description written from the PDF drawing; read values from the image/PDF). TUE\\_PIN (% OF READING) from –1.00 to 1.00 versus VIN\\_SNS (V) from 4.5 to 15 (the last tick is printed cut off as '1'); three curves labeled –40°C, 25°C and 105°C, all close to zero with small ripples.\n\n2972 G22\n\n",
+    "evidence": "PDF p14 'TUE_PIN vs VIN_SNS' graph (2972 G22): the AI description added a table of values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g23-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: TUE_ETB percentage of reading versus VIN_SNS voltage for different temperatures.](img/35bae65e940db581c7559355e04dbb76_img.jpg)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \n $V_{IIN\\_SNS} = 50mV$\n\n25°C  \n-40°C  \n105°C\n\nTUE\\_ETB (% OF READING)\n\nVIN\\_SNS (V)\n\n2972 G23\n\nA line graph showing TUE\\_ETB (% OF READING) on the y-axis (ranging from -1.00 to 1.00) versus VIN\\_SNS (V) on the x-axis (ranging from 4.5 to 15). Three data series are plotted for 25°C (green), -40°C (blue), and 105°C (red). All series remain very close to 0% across the voltage range, with slight negative deviations at higher voltages.\n\n| VIN_SNS (V) | 25°C | -40°C | 105°C |\n|-------------|------|-------|-------|\n| 4.5         | ~0.0 | ~0.0  | ~-0.1 |\n| 6           | ~0.0 | ~0.0  | ~-0.1 |\n| 7.5         | ~0.0 | ~0.0  | ~-0.1 |\n| 9           | ~0.0 | ~0.0  | ~-0.1 |\n| 10.5        | ~0.0 | ~0.0  | ~-0.1 |\n| 12          | ~0.0 | ~0.0  | ~-0.1 |\n| 13.5        | ~0.0 | ~0.0  | ~-0.1 |\n| 15          | ~0.0 | ~0.0  | ~-0.1 |\n\nLine chart: TUE\\_ETB percentage of reading versus VIN\\_SNS voltage for different temperatures.\n\n",
+    "new": "![TUE_ETB vs VIN_SNS (description written from the PDF drawing; read values from the image/PDF). TUE_ETB (% OF READING) from –1.00 to 1.00 versus VIN_SNS (V) from 4.5 to 15; three nearly flat curves labeled –40°C, 25°C and 105°C: –40°C and 25°C on zero, 105°C slightly below zero.](img/35bae65e940db581c7559355e04dbb76)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV<sub>IIN\\_SNS</sub> = 50mV  \n25°C  \n–40°C  \n105°C\n\nTUE\\_ETB vs VIN\\_SNS (description written from the PDF drawing; read values from the image/PDF). TUE\\_ETB (% OF READING) from –1.00 to 1.00 versus VIN\\_SNS (V) from 4.5 to 15; three nearly flat curves labeled –40°C, 25°C and 105°C: –40°C and 25°C on zero, 105°C slightly below zero.\n\n2972 G23\n\n",
+    "evidence": "PDF p14 'TUE_ETB vs VIN_SNS' graph (2972 G23): the AI description added a table of values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g24-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: TUE_EIN percentage of reading versus VIN_SNS voltage at different temperatures.](img/eb5834a9eafc9eba7a2b597b13afbbed_img.jpg)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV\\_IIN\\_SNS = 50mV\n\n-40°C 25°C  \n105°C\n\n2972 G24\n\nThe line chart shows TUE\\_EIN (% OF READING) on the y-axis (ranging from -2.0 to 2.0) versus VIN\\_SNS (V) on the x-axis (ranging from 4.5 to 15). Three data series are shown for temperatures of -40°C (blue), 25°C (green), and 105°C (dark red). All series remain relatively stable, with values close to 0% for -40°C and 25°C, and slightly negative values for 105°C.\n\n| VIN_SNS (V) | -40°C | 25°C  | 105°C  |\n|-------------|-------|-------|--------|\n| 4.5         | ~0.05 | ~0.05 | ~-0.15 |\n| 6           | ~0.05 | ~0.05 | ~-0.15 |\n| 7.5         | ~0.08 | ~0.05 | ~-0.15 |\n| 9           | ~0.08 | ~0.05 | ~-0.15 |\n| 10.5        | ~0.05 | ~0.05 | ~-0.15 |\n| 12          | ~0.05 | ~0.05 | ~-0.15 |\n| 13.5        | ~0.02 | ~0.02 | ~-0.18 |\n| 15          | ~0.0  | ~0.0  | ~-0.20 |\n\nLine chart: TUE\\_EIN percentage of reading versus VIN\\_SNS voltage at different temperatures.\n\n",
+    "new": "![TUE_EIN vs VIN_SNS (description written from the PDF drawing; read values from the image/PDF). TUE_EIN (% OF READING) from –2.0 to 2.0 versus VIN_SNS (V) from 4.5 to 15; three nearly flat curves labeled –40°C, 25°C and 105°C: –40°C and 25°C just above zero, 105°C slightly below zero.](img/eb5834a9eafc9eba7a2b597b13afbbed)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV<sub>IIN\\_SNS</sub> = 50mV  \n–40°C  \n25°C  \n105°C\n\nTUE\\_EIN vs VIN\\_SNS (description written from the PDF drawing; read values from the image/PDF). TUE\\_EIN (% OF READING) from –2.0 to 2.0 versus VIN\\_SNS (V) from 4.5 to 15; three nearly flat curves labeled –40°C, 25°C and 105°C: –40°C and 25°C just above zero, 105°C slightly below zero.\n\n2972 G24\n\n",
+    "evidence": "PDF p14 'TUE_EIN vs VIN_SNS' graph (2972 G24): the AI description added a table of values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g25-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: AC CMRR versus frequency at different temperatures.](img/dd5f112e43b10f7bfa5f641824a7e872_img.jpg)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \n $V_{IIN\\_SNS} = 50\\text{mV}$   \n $V_{VIN\\_SNS} = 12\\text{V} \\pm 100\\text{mV}$\n\n105°C  \n25°C  \n-40°C\n\n2972 G25\n\nThe graph plots AC CMRR (dB) on the y-axis (ranging from 0 to -100) against frequency (kHz) on the x-axis (ranging from 62.5 to 625). Three data series are shown for 25°C, -40°C, and 105°C. All series show a slight increase in AC CMRR as frequency increases, with the 105°C series showing the highest values and the 25°C series showing the lowest values.\n\n| FREQUENCY (kHz) | 25°C (dB) | -40°C (dB) | 105°C (dB) |\n|-----------------|-----------|------------|------------|\n| 62.5            | -90       | -88        | -86        |\n| 625             | -87       | -85        | -83        |\n| 6250            | -84       | -82        | -80        |\n\nLine chart: AC CMRR versus frequency at different temperatures.\n\n",
+    "new": "![READ_IIN Common Mode Gain vs Frequency (description written from the PDF drawing; read values from the image/PDF). AC CMRR (dB) from –100 to 0 versus FREQUENCY (kHz) on a log axis from 62.5 to 6250; three nearly flat curves labeled –40°C, 25°C and 105°C, all near the bottom of the scale.](img/dd5f112e43b10f7bfa5f641824a7e872)\n\nMFR\\_EIN\\_CONFIG\\_IIN\\_RANGE = MEDIUM  \nV<sub>IIN\\_SNS</sub> = 50mV  \nV<sub>VIN\\_SNS</sub> = 12V ±100mV  \n105°C  \n25°C  \n–40°C\n\nREAD\\_IIN Common Mode Gain vs Frequency (description written from the PDF drawing; read values from the image/PDF). AC CMRR (dB) from –100 to 0 versus FREQUENCY (kHz) on a log axis from 62.5 to 6250; three nearly flat curves labeled –40°C, 25°C and 105°C, all near the bottom of the scale.\n\n2972 G25\n\n",
+    "evidence": "PDF p14 'READ_IIN Common Mode Gain vs Frequency' graph (2972 G25): the AI description added values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g26-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: Output voltage versus current sourcing at different temperatures.](img/4dcc93b17b35365c6519f2d26eb30353_img.jpg)\n\nOutput voltage (V) vs. current sourcing ( $\\mu$ A) for 2972 G26.\n\nThe graph shows output voltage (V) on the y-axis (ranging from 9 to 14) and current sourcing ( $\\mu$ A) on the x-axis (ranging from 0 to 7). Three curves are plotted for temperatures of 105°C (red), 25°C (green), and -40°C (blue). All curves show a sharp drop in output voltage as current sourcing increases, with the drop occurring at approximately 6  $\\mu$ A.\n\n| Current Sourcing ($\\mu$A) | 105°C (V) | 25°C (V) | -40°C (V) |\n|---------------------------|-----------|----------|-----------|\n| 0                         | 13.4      | 13.1     | 12.7      |\n| 1                         | 13.3      | 13.0     | 12.7      |\n| 2                         | 13.2      | 12.9     | 12.6      |\n| 3                         | 13.1      | 12.8     | 12.5      |\n| 4                         | 13.0      | 12.7     | 12.4      |\n| 5                         | 12.9      | 12.6     | 12.3      |\n| 6                         | 12.2      | 12.1     | 12.1      |\n| 6.2                       | 9.0       | 9.0      | 9.0       |\n\n2972 G26\n\nLine chart: Output voltage versus current sourcing at different temperatures.\n\n",
+    "new": "![VOUT_EN[0:1] and AUXFAULTB Output High Voltage vs Load Current (description written from the PDF drawing; read values from the image/PDF). OUTPUT VOLTAGE (V) from 9 to 14 versus CURRENT SOURCING (µA) from 0 to 7; three curves labeled –40°C, 25°C and 105°C, slowly decreasing with current and then dropping steeply near the right end of the current range; 105°C is highest, –40°C lowest.](img/4dcc93b17b35365c6519f2d26eb30353)\n\n105°C  \n–40°C  \n25°C\n\nVOUT\\_EN[0:1] and AUXFAULTB Output High Voltage vs Load Current (description written from the PDF drawing; read values from the image/PDF). OUTPUT VOLTAGE (V) from 9 to 14 versus CURRENT SOURCING (µA) from 0 to 7; three curves labeled –40°C, 25°C and 105°C, slowly decreasing with current and then dropping steeply near the right end of the current range; 105°C is highest, –40°C lowest.\n\n2972 G26\n\n",
+    "evidence": "PDF p14 'VOUT_EN[0:1] and AUXFAULTB Output High Voltage vs Load Current' graph (2972 G26): the AI description added a table of values estimated from the curves. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "ltc2972-p14-g27-figure-curve-table-removed",
+    "file": "output/ltc2972/ltc2972.md",
+    "page": 14,
+    "old": "![Line chart: Voltage drop versus current sourcing at different temperatures.](img/d7aa591460c27dffd800ef38ba4686ba_img.jpg)\n\nA line graph showing the relationship between voltage drop ( $V_{OL}$  in Volts) and current sourcing ( $\\mu A$ ) for three different temperatures: 105°C (dashed red line), 25°C (solid green line), and -40°C (dashed blue line). All lines start at the origin (0, 0) and show a linear increase. The 105°C line has the steepest slope, followed by 25°C, and the -40°C line has the shallowest slope.\n\n105°C\n\n25°C\n\n-40°C\n\nCURRENT SOURCING ( $\\mu A$ )\n\n2972 627\n\n| CURRENT SOURCING ($\\mu A$) | 105°C (V) | 25°C (V) | -40°C (V) |\n|----------------------------|-----------|----------|-----------|\n| 0                          | 0         | 0        | 0         |\n| 2                          | ~0.2      | ~0.15    | ~0.12     |\n| 4                          | ~0.4      | ~0.3     | ~0.24     |\n| 6                          | ~0.6      | ~0.45    | ~0.36     |\n| 8                          | ~0.8      | ~0.6     | ~0.48     |\n| 10                         | ~1.0      | ~0.75    | ~0.6      |\n| 12                         | ~1.2      | ~1.0     | ~0.8      |\n\nLine chart: Voltage drop versus current sourcing at different temperatures.\n\n",
+    "new": "![VOUT_EN[0:1] and AUXFAULTB VOL vs Load Current (description written from the PDF drawing; read values from the image/PDF). V_OL (V) from 0 to 1.4 versus CURRENT SOURCING (µA) from 0 to 12; three straight lines from the origin labeled –40°C, 25°C and 105°C, 105°C steepest and –40°C shallowest.](img/d7aa591460c27dffd800ef38ba4686ba)\n\n105°C  \n25°C  \n–40°C\n\nVOUT\\_EN[0:1] and AUXFAULTB VOL vs Load Current (description written from the PDF drawing; read values from the image/PDF). V\\_OL (V) from 0 to 1.4 versus CURRENT SOURCING (µA) from 0 to 12; three straight lines from the origin labeled –40°C, 25°C and 105°C, 105°C steepest and –40°C shallowest.\n\n2972 G27\n\n",
+    "evidence": "PDF p14 'VOUT_EN[0:1] and AUXFAULTB VOL vs Load Current' graph (2972 G27): the AI description (called 'voltage drop') added values estimated from the lines and read the label 2972 G27 as '2972 627'. Replaced by the printed axes, curve labels and conditions with a note to read values from the image/PDF.",
+    "sources": [
+      "pdf-image",
+      "pdftotext",
+      "pymupdf-word-positions"
+    ],
+    "severity": "medium"
   }
 ]
