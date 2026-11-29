@@ -118,6 +118,36 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. Pin-function table rows and footnote, block-diagram connectivity/pin numbers and operation bullets compared with PDF.",
       "fix_ids": []
+    },
+    {
+      "page": 20,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM acceleration-factor exponent and constants, serial interface prose, busy delays, address table and protocol fields/widths/ACK and barred NACK checked against images and word positions.",
+      "fix_ids": []
+    },
+    {
+      "page": 21,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM acceleration-factor exponent and constants, serial interface prose, busy delays, address table and protocol fields/widths/ACK and barred NACK checked against images and word positions.",
+      "fix_ids": []
+    },
+    {
+      "page": 22,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM acceleration-factor exponent and constants, serial interface prose, busy delays, address table and protocol fields/widths/ACK and barred NACK checked against images and word positions.",
+      "fix_ids": []
+    },
+    {
+      "page": 23,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM acceleration-factor exponent and constants, serial interface prose, busy delays, address table and protocol fields/widths/ACK and barred NACK checked against images and word positions.",
+      "fix_ids": []
+    },
+    {
+      "page": 24,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. EEPROM acceleration-factor exponent and constants, serial interface prose, busy delays, address table and protocol fields/widths/ACK and barred NACK checked against images and word positions.",
+      "fix_ids": []
     }
   ]
 }
