@@ -126,3 +126,7 @@ Drafted during the first page-by-page review (2026-11-28). Independently checked
 ## ads7953
 
 Drafted during the first page-by-page review (2026-11-28). Independently checked by Codex during the second pass: all 16 feature/operation bullets (9 features, 7 operation) checked claim by claim against the full md and PDF, with no correction required. Numeric ranges, grade-specific limits, timing, channel/bit mappings, alarm programming and power-supply conditions verified. Claim page references are in `reports/review/ads7953-second-pass.json`. Compact output regenerated with `tools/llm_compact.py ads7953`.
+
+## ltc2972
+
+Drafted during the first page-by-page review (2026-11-29). Independently checked by Codex during the second pass: all 15 feature/operation bullets (9 features, 6 operation) checked claim by claim against the full md and PDF. Three clarifications: added the printed High-Range/100mV DC CMRR and Medium-Range/50mV energy-error conditions; restricted optional fault deglitching to output OV/UV responses; qualified automatic EEPROM logging by enabled/unlocked state and latch-off trigger, excluding discharge events. Claim references and exact summary edits are in `reports/review/ltc2972-second-pass.json` (`summary_review`). Compact output regenerated with `tools/llm_compact.py ltc2972`.

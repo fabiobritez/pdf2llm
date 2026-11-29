@@ -685,5 +685,196 @@
       "findings": "No confirmed discrepancy. Complete design checklist, recommended solder-pad geometry and package dimensions/orientation/pin counts/notes, revision history/disclaimer, Figure 48 pin/component connections and related-part table checked. p110 note-1 crop at 350 dpi confirms printed M0-220; retained.",
       "fix_ids": []
     }
-  ]
+  ],
+  "summary_review": {
+    "status": "checked claim by claim against full Markdown and PDF",
+    "feature_bullets": 9,
+    "operation_bullets": 6,
+    "changes": [
+      {
+        "old": "DC CMRR 85dB min; V_IN_SNS input 0V to 15V with READ_VIN TUE ±0.5% of Reading max (4.5V ≤ V_VIN_SNS ≤ 15V); input power, energy (TUE_EIN ±2% of Reading max) and output power are calculated.",
+        "new": "DC CMRR 85dB min at 100mV in High Range; V_IN_SNS input 0V to 15V with READ_VIN TUE ±0.5% of Reading max (4.5V ≤ V_VIN_SNS ≤ 15V); input power, energy (TUE_EIN ±2% of Reading max at 50mV in Medium Range) and output power are calculated."
+      },
+      {
+        "old": "Faults (OV/UV, overtemperature/undertemperature, input voltage, TON_MAX) can be ignored, latch off after a deglitch, latch off immediately or sequence off after TOFF_DELAY, with 0 to 6 or infinite retries;",
+        "new": "Faults (OV/UV, overtemperature/undertemperature, input voltage, TON_MAX) can be ignored or disable the converter immediately or after TOFF_DELAY, with 0 to 6 or infinite retries; output OV/UV fault responses can add a deglitch period;"
+      },
+      {
+        "old": "On a fault that turns a channel off, the fault log (a continuously updated RAM buffer of telemetry) is written to EEPROM; configuration is stored with STORE_USER_ALL and restored at power-up, allowing autonomous operation. [p1, p19, p79]",
+        "new": "When fault logging is enabled and the EEPROM log is unlocked, a fault that latches off a channel transfers the fault log (a continuously updated RAM buffer of telemetry) to EEPROM; discharge-fault events do not initiate transfers. Configuration is stored with STORE_USER_ALL and restored at power-up, allowing autonomous operation. [p1, p19, p79, p80]"
+      }
+    ],
+    "claims": [
+      {
+        "section": "Key features",
+        "bullet": 1,
+        "pages": [
+          1
+        ],
+        "checked": "Two-channel functions, 0.25% trim/margin target and PG outputs."
+      },
+      {
+        "section": "Key features",
+        "bullet": 2,
+        "pages": [
+          5,
+          90
+        ],
+        "checked": "Both supply configurations, operating ranges and typical/maximum currents."
+      },
+      {
+        "section": "Key features",
+        "bullet": 3,
+        "pages": [
+          5
+        ],
+        "checked": "Output-voltage range/resolution and both error regimes."
+      },
+      {
+        "section": "Key features",
+        "bullet": 4,
+        "pages": [
+          5,
+          6,
+          101
+        ],
+        "checked": "DCR versus IMON input ranges and reading/offset error regimes."
+      },
+      {
+        "section": "Key features",
+        "bullet": 5,
+        "pages": [
+          6,
+          7
+        ],
+        "checked": "DAC resolution/full-scale settings, fast-servo period and supervisor range/update rate."
+      },
+      {
+        "section": "Key features",
+        "bullet": 6,
+        "pages": [
+          1,
+          7,
+          8
+        ],
+        "checked": "Three input-current ranges; error and CMRR conditions, VIN/energy errors and calculated powers. Conditions clarified."
+      },
+      {
+        "section": "Key features",
+        "bullet": 7,
+        "pages": [
+          8
+        ],
+        "checked": "External/internal temperature typical errors, ideal-diode condition."
+      },
+      {
+        "section": "Key features",
+        "bullet": 8,
+        "pages": [
+          1,
+          5,
+          9,
+          21,
+          23
+        ],
+        "checked": "Digital supply/clock limits, ternary offsets and factory base address."
+      },
+      {
+        "section": "Key features",
+        "bullet": 9,
+        "pages": [
+          1,
+          4,
+          8
+        ],
+        "checked": "EEPROM endurance/retention conditions, package and operating junction grades."
+      },
+      {
+        "section": "General operation",
+        "bullet": 1,
+        "pages": [
+          1,
+          19,
+          20
+        ],
+        "checked": "ADC quantities, PMBus readings and minimum/maximum tracking."
+      },
+      {
+        "section": "General operation",
+        "bullet": 2,
+        "pages": [
+          19,
+          40,
+          42,
+          58,
+          59
+        ],
+        "checked": "Enable/CONTROL/PMBus timing and cascade/tracking modes; shared clock."
+      },
+      {
+        "section": "General operation",
+        "bullet": 3,
+        "pages": [
+          19,
+          53,
+          58,
+          93
+        ],
+        "checked": "Soft-connect/servo/margin behavior, typical step size and direct DAC modes."
+      },
+      {
+        "section": "General operation",
+        "bullet": 4,
+        "pages": [
+          19,
+          64,
+          65,
+          66,
+          67,
+          95,
+          96,
+          97
+        ],
+        "checked": "Fault actions, deglitch limited to output OV/UV responses, retry counts and fault-pin/crowbar behavior. Wording clarified."
+      },
+      {
+        "section": "General operation",
+        "bullet": 5,
+        "pages": [
+          19,
+          60,
+          61,
+          62,
+          63
+        ],
+        "checked": "PWRGD mapping, PG GPIO/power-good behavior and watchdog."
+      },
+      {
+        "section": "General operation",
+        "bullet": 6,
+        "pages": [
+          1,
+          19,
+          46,
+          79,
+          80
+        ],
+        "checked": "EEPROM fault log needs enabled/unlocked state, latch-off trigger and excludes discharge faults; configuration store and power-up restore. Conditions clarified."
+      }
+    ]
+  },
+  "artifacts_sha256": {
+    "ltc2972.pdf": "dab64dd7381ece9e410c5c962ab7e92da7bff3669f956314c677f73f69574af0",
+    "output/ltc2972/ltc2972.md": "e63e1303de2c4620ccbae550aa3374d53f05110145d48ec9870304cf1cdd8a98",
+    "reports/llm/summaries/ltc2972.md": "d5cf932e2e009fba606dcb478866b79413cb144ff1c6214af98b8bc15bacaf49",
+    "output/ltc2972/ltc2972.llm.md": "bcce0234a41e3d3acc6514e9c28d62988a4bbc6158ce04753d23246ebae33500"
+  },
+  "checks": {
+    "replay_fixes": "20 files, 2913 fixes, 0 differences",
+    "llm_fidelity": "20/20 pass; ltc2972 30 tables, 477 rows, 3475 cells, 0 failures; numeric subset true",
+    "struct_tables": "ltc2972 80 tables, 514 rows: 431 ok, 83 loose, 0 missing/unpaired",
+    "images": "88 images, 88 Markdown references, OK",
+    "unittest": "64 tests, OK",
+    "compact_reproducibility": "exact generated bytes match compact(source, summary)"
+  }
 }
