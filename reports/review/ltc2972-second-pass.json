@@ -348,6 +348,42 @@
       "status": "reviewed",
       "findings": "No confirmed discrepancy. Output-voltage/current and external-temperature commands, DAC fields and calibration/thermal equations checked. Printed p56 positive 2^14 versus negative example exponent and p57 tau_INV naming inconsistency retained; Figure 19 parallel RC verified.",
       "fix_ids": []
+    },
+    {
+      "page": 58,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Timing limits/rounding, restart and SHARE_CLK behavior, PG block diagram (comparator polarity, barred VOUT_EN, 3-bit delays and 2-bit operation), PG/PWRGD fields, watchdog limits and response summary checked. Printed p61 b14 overvoltage wording and p63 retry default/reference retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 59,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Timing limits/rounding, restart and SHARE_CLK behavior, PG block diagram (comparator polarity, barred VOUT_EN, 3-bit delays and 2-bit operation), PG/PWRGD fields, watchdog limits and response summary checked. Printed p61 b14 overvoltage wording and p63 retry default/reference retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 60,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Timing limits/rounding, restart and SHARE_CLK behavior, PG block diagram (comparator polarity, barred VOUT_EN, 3-bit delays and 2-bit operation), PG/PWRGD fields, watchdog limits and response summary checked. Printed p61 b14 overvoltage wording and p63 retry default/reference retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 61,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Timing limits/rounding, restart and SHARE_CLK behavior, PG block diagram (comparator polarity, barred VOUT_EN, 3-bit delays and 2-bit operation), PG/PWRGD fields, watchdog limits and response summary checked. Printed p61 b14 overvoltage wording and p63 retry default/reference retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 62,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Timing limits/rounding, restart and SHARE_CLK behavior, PG block diagram (comparator polarity, barred VOUT_EN, 3-bit delays and 2-bit operation), PG/PWRGD fields, watchdog limits and response summary checked. Printed p61 b14 overvoltage wording and p63 retry default/reference retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 63,
+      "status": "reviewed",
+      "findings": "No confirmed discrepancy. Timing limits/rounding, restart and SHARE_CLK behavior, PG block diagram (comparator polarity, barred VOUT_EN, 3-bit delays and 2-bit operation), PG/PWRGD fields, watchdog limits and response summary checked. Printed p61 b14 overvoltage wording and p63 retry default/reference retained.",
+      "fix_ids": []
     }
   ]
 }
