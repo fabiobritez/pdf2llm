@@ -39032,5 +39032,525 @@
       "pymupdf-text"
     ],
     "severity": "low"
+  },
+  {
+    "id": "emc2305-p41-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 41,
+    "old": "hese registers are software locked (see [\\*\\*Section 4.8 “Spin Up Routine”\\*\\*](#)",
+    "new": "hese registers are software locked (see [**Section 4.8 “Spin Up Routine”**](#)",
+    "evidence": "PDF p41: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p41-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 41,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\n- bit 7-6 **DFCx[1:0]:** Drive Fail Count, where “x” is 1 to 5, depending on device features. Determines when an aging fan has been detected.  ",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\n- bit 7-6 **DFCx[1:0]:** Drive Fail Count, where “x” is 1 to 5, depending on device features. Determines when an aging fan has been detected.  ",
+    "evidence": "PDF p41 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p42-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 42,
+    "old": "tep size for the ramp rate control (see [\\*\\*Section 4.3.3.3 “Fan Drive Max Step”\\*\\*](#)",
+    "new": "tep size for the ramp rate control (see [**Section 4.3.3.3 “Fan Drive Max Step”**](#)",
+    "evidence": "PDF p42: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p42-link-markup-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 42,
+    "old": " and [\\*\\*Section 4.10 “Ramp Rate Control”\\*\\*](#)",
+    "new": " and [**Section 4.10 “Ramp Rate Control”**](#)",
+    "evidence": "PDF p42: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p42-link-markup-3",
+    "file": "output/emc2305/emc2305.md",
+    "page": 42,
+    "old": "The Fan Minimum Drive Register (see [\\*\\*Section 4.3.3.4 “Minimum Drive Setting”\\*\\*](#)",
+    "new": "The Fan Minimum Drive Register (see [**Section 4.3.3.4 “Minimum Drive Setting”**](#)",
+    "evidence": "PDF p42: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p42-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 42,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-6 Unimplemented bits, read as '0'.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-6 Unimplemented bits, read as ‘0’.",
+    "evidence": "PDF p42 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p42-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 42,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-0 **FxMS[7:0]**: Fan Drive Min Step size, where “x” represents 1 through 5 based on device features.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-0 **FxMS[7:0]**: Fan Drive Min Step size, where “x” represents 1 through 5 based on device features.",
+    "evidence": "PDF p42 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p42-min-drive-column-break-joined",
+    "file": "output/emc2305/emc2305.md",
+    "page": 42,
+    "old": "stores the minimum drive setting for each RPM-based Fan Speed Control\n\nalgorithm. The contents",
+    "new": "stores the minimum drive setting for each RPM-based Fan Speed Control algorithm. The contents",
+    "evidence": "PDF p42 Section 6.19: the paragraph continues from the left column ('...Fan Speed Control') to the right column ('algorithm. The contents...'); the conversion split it into two paragraphs.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p43-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 43,
+    "old": "that each fan is spinning properly (see [\\*\\*Section 4.4.2 “Valid\\*\\*](#)",
+    "new": "that each fan is spinning properly (see [**Section 4.4.2 “Valid**](#)",
+    "evidence": "PDF p43: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p43-link-markup-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 43,
+    "old": "[\\*\\*Tachometer Readings”\\*\\*](#)",
+    "new": "[**Tachometer Readings”**](#)",
+    "evidence": "PDF p43: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p43-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 43,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\n|         |                                                                                                         |",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\n|         |                                                                                                         |",
+    "evidence": "PDF p43 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p43-valid-tach-link-split-joined",
+    "file": "output/emc2305/emc2305.md",
+    "page": 43,
+    "old": "(see [**Section 4.4.2 “Valid**](#)\n\n[**Tachometer Readings”**](#)). The contents",
+    "new": "(see [**Section 4.4.2 “Valid Tachometer Readings”**](#)). The contents",
+    "evidence": "PDF p43 Section 6.20: the cross-reference 'Section 4.4.2 “Valid Tachometer Readings”' wraps from the left to the right column; the conversion split it into two links in two paragraphs.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p44-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 44,
+    "old": " be set and an interrupt generated (see [\\*\\*Section 4.4.4 “Aging Fan or Invalid Drive Detection”\\*\\*](#)",
+    "new": " be set and an interrupt generated (see [**Section 4.4.4 “Aging Fan or Invalid Drive Detection”**](#)",
+    "evidence": "PDF p44: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p44-drive-fail-column-break-joined",
+    "file": "output/emc2305/emc2305.md",
+    "page": 44,
+    "old": "If the measured fan speed does\n\nnot exceed the target fan speed",
+    "new": "If the measured fan speed does not exceed the target fan speed",
+    "evidence": "PDF p44 Section 6.21: the sentence continues from the left column ('If the measured fan speed does') to the right column ('not exceed the target fan speed...'); the conversion split the paragraph.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p45-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 45,
+    "old": "ll be used as the next Tach target (see [\\*\\*Section 4.4 “Tachometer Measurement”\\*\\*](#)",
+    "new": "ll be used as the next Tach target (see [**Section 4.4 “Tachometer Measurement”**](#)",
+    "evidence": "PDF p45: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p46-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 46,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\n|         |                                                                                                            |",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\n|         |                                                                                                            |",
+    "evidence": "PDF p46 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p46-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 46,
+    "old": "| bit 2-0 | Unimplemented bits, read as '0'.                                                                           |",
+    "new": "| bit 2-0 | Unimplemented bits, read as ‘0’.                                                                           |",
+    "evidence": "PDF p46 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p47-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 47,
+    "old": "meter reading for each of the fans (see [\\*\\*Section 4.4 “Tachometer Measurement”\\*\\*](#)",
+    "new": "meter reading for each of the fans (see [**Section 4.4 “Tachometer Measurement”**](#)",
+    "evidence": "PDF p47: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p47-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 47,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\nbit 7-0 **FxTR[12:5]:** Fan Drive Tach Reading Counts, where “x” represents 1 through 5 based on device features.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\nbit 7-0 **FxTR[12:5]:** Fan Drive Tach Reading Counts, where “x” represents 1 through 5 based on device features.",
+    "evidence": "PDF p47 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p47-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 47,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\nbit 7-3 **FxTR[12:5]:** Fan Drive Tach Reading Counts, where “x” represents 1 through 5 based on device features.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\nbit 7-3 **FxTR[12:5]:** Fan Drive Tach Reading Counts, where “x” represents 1 through 5 based on device features.",
+    "evidence": "PDF p47 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p47-curly-quotes-3",
+    "file": "output/emc2305/emc2305.md",
+    "page": 47,
+    "old": "| bit 2-0 | Unimplemented bit, read as '0'. |",
+    "new": "| bit 2-0 | Unimplemented bit, read as ‘0’. |",
+    "evidence": "PDF p47 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p47-tach-reading-column-break-joined",
+    "file": "output/emc2305/emc2305.md",
+    "page": 47,
+    "old": "(see [**Section 4.4 “Tachometer Measurement”**](#)). The con-\n\ntents of [Register 6-24]",
+    "new": "(see [**Section 4.4 “Tachometer Measurement”**](#)). The contents of [Register 6-24]",
+    "evidence": "PDF p47 Section 6.23: 'con-' is hyphenated at the bottom of the left column and continues as 'tents of Register 6-24' in the right column; the conversion split the word and the paragraph. The cross-references 'Register 6-24 and Register 6-25' are kept as printed (the TACH Reading registers are 6-23 and 6-24).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p48-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 48,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-1 Unimplemented bit, read as '0'.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-1 Unimplemented bit, read as ‘0’.",
+    "evidence": "PDF p48 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p48-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 48,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-6 Unimplemented bit, read as '0'.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-6 Unimplemented bit, read as ‘0’.",
+    "evidence": "PDF p48 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p49-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 49,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\nbit 7-2 **PID[7:2]:** Product Identification Register. Hard coded fixed value of 0011\\_01b.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\nbit 7-2 **PID[7:2]:** Product Identification Register. Hard coded fixed value of 0011\\_01b.",
+    "evidence": "PDF p49 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p49-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 49,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\nbit 7-0 **MID[7:0]:** Manufacturer Identification Register. Hard coded fixed value of 5Dh.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\nbit 7-0 **MID[7:0]:** Manufacturer Identification Register. Hard coded fixed value of 5Dh.",
+    "evidence": "PDF p49 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p49-curly-quotes-3",
+    "file": "output/emc2305/emc2305.md",
+    "page": 49,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\nbit 7-0 **REV[7:0]:** Silicon Revision set to 80h.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\nbit 7-0 **REV[7:0]:** Silicon Revision set to 80h.",
+    "evidence": "PDF p49 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p50-msop8-marking-descriptions-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 50,
+    "old": "**MSOP-8  \n(EMC2301)**\n\n**Front**\n\nExample\n\n![Schematic: Schematic symbol of an 8-pin integrated circuit with two 8-bit registers.](img/552328a9daaf3bc0069424b500025880_img.jpg)\n\nA schematic symbol of an 8-pin integrated circuit. The top and bottom edges have four pins each. The body of the IC is a rectangle with a rounded top-left corner. Inside the body, there are two rows of 'X' marks, each row containing eight 'X's. In the bottom-left corner of the body, there is a solid black circle.\n\nSchematic: Schematic symbol of an 8-pin integrated circuit with two 8-bit registers.\n\n![Schematic: Schematic symbol of an integrated circuit package with pin numbers and part number.](img/fd76efce549d3713543bb5ed9b023c2e_img.jpg)\n\n2301  \n12TW  \ne3\n\nA schematic symbol of an 8-pin surface-mount integrated circuit. The package is labeled '2301' and '12TW'. A solid black circle is on the left, and a circle containing 'e3' is on the right.\n\nSchematic: Schematic symbol of an integrated circuit package with pin numbers and part number.\n\n**Back**\n\nPin 1\n\n![Schematic: Schematic symbol of a 16-pin DIP integrated circuit with text labels.](img/042af54276c75e7b7b48a3af1f0a84e5_img.jpg)\n\nA schematic symbol of a 16-pin DIP (Dual In-line Package) integrated circuit. The top 4 pins are labeled with a diagonal line. The main body of the chip contains the text:  \nYYWW  \nYWW  \nNNNA\n\nSchematic: Schematic symbol of a 16-pin DIP integrated circuit with text labels.\n\nPin 1\n\n![Schematic: Schematic symbol of an integrated circuit package with pin numbers.](img/981668c6be5792b778cccb1af38477e2_img.jpg)\n\n2104  \n104  \n256A\n\nA schematic symbol of a 10-pin integrated circuit package. The top five pins are labeled 2104, 104, and 256A. The bottom five pins are unlabelled.\n\nSchematic: Schematic symbol of an integrated circuit package with pin numbers.\n\n",
+    "new": "**MSOP-8  \n(EMC2301)**\n\n**Front**\n\n![MSOP-8 package marking template, front (description written from the drawing): top view of an 8-lead MSOP (4 leads on each long side) marked with two lines 'XXXXXXX' / 'XXXXXXX' and a pin 1 dot at the lower left.](img/552328a9daaf3bc0069424b500025880_img.jpg)\n\nMSOP-8 package marking template, front (description written from the drawing): top view of an 8-lead MSOP (4 leads on each long side) marked with two lines 'XXXXXXX' / 'XXXXXXX' and a pin 1 dot at the lower left.\n\nExample\n\n![MSOP-8 package marking example, front (description written from the drawing): lines '2301' and '12TW', with the pin 1 dot and the circled 'e3' Pb-free designator on the third line.](img/fd76efce549d3713543bb5ed9b023c2e_img.jpg)\n\nMSOP-8 package marking example, front (description written from the drawing): lines '2301' and '12TW', with the pin 1 dot and the circled 'e3' Pb-free designator on the third line.\n\n**Back**\n\n![MSOP-8 package marking template, back (description written from the drawing): lines 'YYWW', 'YWW' and 'NNNA'; a 'Pin 1' label points to the upper-left lead.](img/042af54276c75e7b7b48a3af1f0a84e5_img.jpg)\n\nMSOP-8 package marking template, back (description written from the drawing): lines 'YYWW', 'YWW' and 'NNNA'; a 'Pin 1' label points to the upper-left lead.\n\n![MSOP-8 package marking example, back (description written from the drawing): lines '2104', '104' and '256A'; a 'Pin 1' label points to the upper-left lead.](img/981668c6be5792b778cccb1af38477e2_img.jpg)\n\nMSOP-8 package marking example, back (description written from the drawing): lines '2104', '104' and '256A'; a 'Pin 1' label points to the upper-left lead.\n\n",
+    "evidence": "PDF p50 Package Marking (MSOP-8, EMC2301): the AI descriptions called the drawings 'two 8-bit registers' with eight X per line (printed 'XXXXXXX', seven), a '16-pin DIP' and a '10-pin' package with labeled pins; all four drawings are the same 8-lead MSOP. Rewritten from the drawing with the printed lines (XXXXXXX/XXXXXXX; 2301/12TW/e3; YYWW/YWW/NNNA; 2104/104/256A) and the Pin 1 labels.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p50-legend-week-curly-quotes",
+    "file": "output/emc2305/emc2305.md",
+    "page": 50,
+    "old": "Week code (week of January 1 is week '01')",
+    "new": "Week code (week of January 1 is week ‘01’)",
+    "evidence": "PDF p50 marking legend text layer: week ‘01’ with curly quotes.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p51-msop10-qfn-marking-descriptions-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 51,
+    "old": "**MSOP-10  \n(EMC2302)**\n\n**Front**\n\nExample\n\n![Schematic: Schematic symbol of an 8-pin integrated circuit with two 8-bit registers.](img/036c200da9b64c3eb5aae2d67bb53e1f_img.jpg)\n\nA schematic symbol of an 8-pin integrated circuit. The pinout consists of four pins on the top and four pins on the bottom. Inside the package, there are two rows of 'X' marks, each representing an 8-bit register. A solid black circle is located in the bottom-left corner of the package.\n\nSchematic: Schematic symbol of an 8-pin integrated circuit with two 8-bit registers.\n\n![Schematic: Schematic symbol of a 2302 22TW electronic component with eight pins.](img/753e6cc5dcad1a478caa2c7ec3a6c0a3_img.jpg)\n\n2302  \n22TW  \ne3\n\nA schematic symbol of a surface-mount electronic component. It has a rectangular body with a notched top and bottom, and eight vertical pins extending from the top and bottom edges. Inside the body, the text \"2302\" is at the top, \"22TW\" is in the middle, and a solid black circle is next to a circle containing \"e3\" at the bottom left.\n\nSchematic: Schematic symbol of a 2302 22TW electronic component with eight pins.\n\n**Back**\n\nPin 1\n\n![Schematic: Schematic symbol of an 8-pin integrated circuit with text labels.](img/2aa94b70ba3fadcba8420d9e3128253a_img.jpg)\n\nYYWW  \nYWW  \nNNNA\n\nA schematic symbol of an 8-pin integrated circuit. The pinout is 4 on top and 4 on the bottom. The text inside the package is \"YYWW\", \"YWW\", and \"NNNA\".\n\nSchematic: Schematic symbol of an 8-pin integrated circuit with text labels.\n\nPin 1\n\n![Schematic: Schematic symbol of an integrated circuit package with pin numbers.](img/5c65cabec7c5062117fb0d578916cf8b_img.jpg)\n\n2104  \n104  \n256A\n\nA schematic symbol of a 5-pin integrated circuit package. The text inside the package is: 2104, 104, and 256A.\n\nSchematic: Schematic symbol of an integrated circuit package with pin numbers.\n\n**QFN-12 (EMC2303)  \nQFN-16 (EMC2305)**\n\n![A diagram of a circuit board with a 4x4 grid of test points. The SMSC logo and the text 'e3' are in the center. The test points are labeled with 'X' and 'Y' coordinates.](img/fdc47b9a20953c3611add6122f6831bf_img.jpg)\n\nSMSC\n\nXXXXXXXXX\n\nYWWNNNX\n\nXXXXXXXXX\n\ne3\n\nA diagram of a circuit board with a 4x4 grid of test points. The SMSC logo and the text 'e3' are in the center. The test points are labeled with 'X' and 'Y' coordinates.\n\nExample\n\n![SMSC 2305-1 107256A 2TW component with e3 marking](img/85c4282df510941b5d97b3cf36b11e2a_img.jpg)\n\n**SMSC**  \n2305-1  \n107256A  \n2TW\n\n● (e3)\n\nA rectangular component with a black border and a grid of small squares along its edges. The text is centered within the border.\n\nSMSC 2305-1 107256A 2TW component with e3 marking\n\n",
+    "new": "**MSOP-10  \n(EMC2302)**\n\n**Front**\n\n![MSOP-10 package marking template, front (description written from the drawing): top view of a 10-lead MSOP (5 leads on each long side) marked with two lines 'XXXXXXX' / 'XXXXXXX' and a pin 1 dot at the lower left.](img/036c200da9b64c3eb5aae2d67bb53e1f_img.jpg)\n\nMSOP-10 package marking template, front (description written from the drawing): top view of a 10-lead MSOP (5 leads on each long side) marked with two lines 'XXXXXXX' / 'XXXXXXX' and a pin 1 dot at the lower left.\n\nExample\n\n![MSOP-10 package marking example, front (description written from the drawing): lines '2302' and '22TW', with the pin 1 dot and the circled 'e3' Pb-free designator on the third line.](img/753e6cc5dcad1a478caa2c7ec3a6c0a3_img.jpg)\n\nMSOP-10 package marking example, front (description written from the drawing): lines '2302' and '22TW', with the pin 1 dot and the circled 'e3' Pb-free designator on the third line.\n\n**Back**\n\n![MSOP-10 package marking template, back (description written from the drawing): lines 'YYWW', 'YWW' and 'NNNA'; a 'Pin 1' label points to the upper-left lead.](img/2aa94b70ba3fadcba8420d9e3128253a_img.jpg)\n\nMSOP-10 package marking template, back (description written from the drawing): lines 'YYWW', 'YWW' and 'NNNA'; a 'Pin 1' label points to the upper-left lead.\n\n![MSOP-10 package marking example, back (description written from the drawing): lines '2104', '104' and '256A'; a 'Pin 1' label points to the upper-left lead.](img/5c65cabec7c5062117fb0d578916cf8b_img.jpg)\n\nMSOP-10 package marking example, back (description written from the drawing): lines '2104', '104' and '256A'; a 'Pin 1' label points to the upper-left lead.\n\n**QFN-12 (EMC2303)  \nQFN-16 (EMC2305)**\n\n![QFN-12/QFN-16 package marking template (description written from the drawing): square QFN outline with terminals drawn on all four sides, marked with the 'smsc' logo and the lines 'XXXXXXXX', 'YWWNNNX', 'XXXXXXXX', followed by the pin 1 dot and the circled 'e3' Pb-free designator.](img/fdc47b9a20953c3611add6122f6831bf_img.jpg)\n\nQFN-12/QFN-16 package marking template (description written from the drawing): square QFN outline with terminals drawn on all four sides, marked with the 'smsc' logo and the lines 'XXXXXXXX', 'YWWNNNX', 'XXXXXXXX', followed by the pin 1 dot and the circled 'e3' Pb-free designator.\n\nExample\n\n![QFN package marking example (description written from the drawing): square QFN outline marked with the 'smsc' logo and the lines '2305-1', '107256A', '2TW', followed by the pin 1 dot and the circled 'e3' Pb-free designator.](img/85c4282df510941b5d97b3cf36b11e2a_img.jpg)\n\nQFN package marking example (description written from the drawing): square QFN outline marked with the 'smsc' logo and the lines '2305-1', '107256A', '2TW', followed by the pin 1 dot and the circled 'e3' Pb-free designator.\n\n\n",
+    "evidence": "PDF p51 Package Marking (MSOP-10 EMC2302, QFN-12/16 EMC2303/5): the AI descriptions called the 10-lead MSOP an 8-pin or 5-pin part with '8-bit registers', described the QFN as 'a circuit board with a 4x4 grid of test points' and transcribed the template lines as 'XXXXXXXXX' (printed 'XXXXXXXX', eight X); rewritten from the drawings with the printed marking lines.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p52-msop8-outline-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 52,
+    "old": "![Engineering drawing: Top, side, and end views of a mechanical component with dimensions.](img/40a8c30f7ea5ecea4912e040c97c5b9c_img.jpg)\n\nThe engineering drawing shows three views of a mechanical part:\n\n- TOP VIEW:** A square component with a hatched lower-left quadrant. Dimensions include D, D/2, E1, E1/2, E, E/2, and 2X. A note indicates 'NOTE 1' for the hatched area. Pin locations are labeled 1, 2, and N/2. A tolerance callout 0.20 H is shown for the top surface. A tolerance callout 0.25 C is shown for the bottom surface. A tolerance callout 0.13(M) is shown for the bottom surface.\n- SIDE VIEW:** A side profile of the component showing the seating plane. Dimensions A, A1, A2, and C are indicated. A tolerance callout 0.10 C is shown for the seating plane.\n- END VIEW:** A view of the component's end, showing a curved feature. A tolerance callout H is shown for the end surface. A note indicates 'SEE DETAIL C' for the curved feature.\n\n**Dimensions and Tolerances:**\n\n- D\n- D/2\n- 2X\n- 0.20 H\n- 0.25 C\n- 0.13(M)\n- 0.10 C\n- E1\n- E1/2\n- E\n- E/2\n- A\n- B\n- e\n- N\n- N/2\n- 1\n- 2\n- N/2\n- SEATING PLANE\n- C\n- H\n\n**Notes:**\n\n- NOTE 1 - points to the hatched area in the top view.\n- SEE DETAIL C - points to the curved feature in the end view.\n\nEngineering drawing: Top, side, and end views of a mechanical component with dimensions.\n\n",
+    "new": "![8-lead MSOP (UA) package outline, sheet 1 of 2 (description written from the drawing). TOP VIEW: body width D (D/2 from the center line, datum D on the lead-tip line), lead span E (E/2), body length E1 (E1/2); four leads on each side, pins 1, 2 ... N/2 on the bottom row and N at the top left, pin 1 index area hatched (NOTE 1); lead pitch e, lead width NX b with position tolerance ⊕ 0.13 Ⓜ C A-B D; datums A and B on the lead center lines; profile tolerances 2X ⌓ 0.20 H and ⌓ 0.25 C. SIDE VIEW: overall height A, body thickness A2, standoff A1, ⌓ 0.10 C to the SEATING PLANE (datum C). END VIEW: datum H on the body, dashed box 'SEE DETAIL C'. Labels: TOP VIEW, SIDE VIEW, END VIEW.](img/40a8c30f7ea5ecea4912e040c97c5b9c_img.jpg)\n\n8-lead MSOP (UA) package outline, sheet 1 of 2 (description written from the drawing). TOP VIEW: body width D (D/2 from the center line, datum D on the lead-tip line), lead span E (E/2), body length E1 (E1/2); four leads on each side, pins 1, 2 ... N/2 on the bottom row and N at the top left, pin 1 index area hatched (NOTE 1); lead pitch e, lead width NX b with position tolerance ⊕ 0.13 Ⓜ C A-B D; datums A and B on the lead center lines; profile tolerances 2X ⌓ 0.20 H and ⌓ 0.25 C. SIDE VIEW: overall height A, body thickness A2, standoff A1, ⌓ 0.10 C to the SEATING PLANE (datum C). END VIEW: datum H on the body, dashed box 'SEE DETAIL C'. Labels: TOP VIEW, SIDE VIEW, END VIEW.\n\nMicrochip Technology Drawing C04-111C Sheet 1 of 2\n\n\n",
+    "evidence": "PDF p52 package outline drawing (vector, labels not in the text layer; checked on the rendered page): the AI description called the part 'a square component', put 0.13(M) on the bottom surface, listed 'B' as a dimension and a loose label list, and omitted the drawing number; rewritten from the drawing and 'Microchip Technology Drawing C04-111C Sheet 1 of 2' added.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p53-msop8-detail-c-description",
+    "file": "output/emc2305/emc2305.md",
+    "page": 53,
+    "old": "![Engineering drawing: Dimensional drawing of a component with a gauge plane and seating plane, alongside a 3D isometric view.](img/a0e8fe7862a6d7341faf5dac275277cc_img.jpg)\n\nThe diagram shows a technical drawing of a component with a curved neck. On the left, a cross-sectional view indicates the **SEATING PLANE** and the **GAUGE PLANE**. Dimensions **L**, **(L1)**, **c**, and  **$\\varphi$**  are shown. A callout **C** points to the seating plane. On the right, a 3D isometric view of the component is shown, featuring five leads.\n\nEngineering drawing: Dimensional drawing of a component with a gauge plane and seating plane, alongside a 3D isometric view.\n\n",
+    "new": "![DETAIL C of the 8-lead MSOP (UA) (description written from the drawing): lead cross-section showing the SEATING PLANE (datum C) and the dashed GAUGE PLANE, foot length L, footprint (L1), lead thickness c and foot angle φ; on the right, an isometric view of the package with a round pin 1 mark and gull-wing leads.](img/a0e8fe7862a6d7341faf5dac275277cc_img.jpg)\n\nDETAIL C of the 8-lead MSOP (UA) (description written from the drawing): lead cross-section showing the SEATING PLANE (datum C) and the dashed GAUGE PLANE, foot length L, footprint (L1), lead thickness c and foot angle φ; on the right, an isometric view of the package with a round pin 1 mark and gull-wing leads.\n\n",
+    "evidence": "PDF p53 DETAIL C drawing: AI description said the isometric view shows 'five leads' (an 8-lead MSOP, four leads visible per side); rewritten from the drawing. Dimension table checked against the rendered page (all values match).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p54-msop8-land-pattern-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 54,
+    "old": "![Engineering drawing: Dimensional layout of a silk screen with a central square and side slots.](img/0a73b03fba21af142d619a9a662e6490_img.jpg)\n\nThe diagram illustrates a top-down layout of a silk screen. A central square is positioned with a small black triangle at its bottom-left corner. Four vertical rectangular slots are arranged in two groups of two, one above and one below the central square. Dimension lines indicate the following measurements:\n\n- X: Width of the top slot group.\n- Y: Height of the top slot group.\n- Z: Total height of the entire assembly.\n- C: Height of the central square.\n- G1: Height of the bottom slot group.\n- E: Width of the bottom slot group.\n- GX: Width of the bottom slot group.\n\nA label points to the central square with the text \"SILK SCREEN\".\n\nEngineering drawing: Dimensional layout of a silk screen with a central square and side slots.\n\nRECOMMENDED LAND PATTERN\n\n| Units                   |    | MILLIMETERS |      |      |\n|-------------------------|----|-------------|------|------|\n| Dimension Limits        |    | MIN         | NOM  | MAX  |\n| Contact Pitch           | E  | 0.65 BSC    |      |      |\n| Contact Pad Spacing     | C  |             | 4.40 |      |\n| Overall Width           | Z  |             |      | 5.85 |\n| Contact Pad Width (X8)  | X1 |             |      | 0.45 |\n| Contact Pad Length (X8) | Y1 |             |      | 1.45 |\n| Distance Between Pads   | G1 | 2.95        |      |      |\n| Distance Between Pads   | GX | 0.20        |      |      |\n\n",
+    "new": "![8-lead MSOP (UA) recommended land pattern (description written from the drawing)](img/0a73b03fba21af142d619a9a662e6490_img.jpg)\n\nRECOMMENDED LAND PATTERN: two rows of four rectangular pads above and below the package outline (SILK SCREEN square with a filled triangle at its lower-left corner) and a round pin 1 marker left of the bottom row. Dimensions: X pad width, Y pad length, E contact pitch, GX gap between adjacent pads, G1 gap between the two pad rows, C pad-row center spacing, Z overall width over the pads. (Description written from the drawing.)\n\n",
+    "evidence": "PDF p54 land pattern drawing: the AI description had 'two groups of two' slots (two rows of four pads), and wrong meanings for X/Y/Z/C/G1/E/GX ('width of the top slot group', 'height of the central square'); rewritten from the drawing. Table values checked against the rendered page (all match).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p55-msop10-top-view-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 55,
+    "old": "![Engineering drawing: Dimensioned mechanical drawing of a square component with pins and tolerances.](img/9e8ebf03cae78f4f81b697548c2d7250_img.jpg)\n\nThe diagram shows a top-down view of a square component with a hatched bottom-left quadrant. It has eight pins arranged in a 2x4 grid. Dimension lines and labels include:\n\n- Top:** Dimension **D**, sub-dimension  $\\frac{D}{2}$ , and a radius tolerance  $0.20 \\text{ H}$ .\n- Left:** Dimension **E1**, sub-dimension  $\\frac{E1}{2}$ , and a radius tolerance  $0.20 \\text{ H}$ .\n- Right:** Dimension **E**, sub-dimension  $\\frac{E}{2}$ , and a radius tolerance  $0.25 \\text{ C}$ .\n- Bottom:** Dimension **8X b**, sub-dimension **B**, and a circular tolerance  $0.13 \\text{ (M)}$  with letters **C, A, B**.\n- Pin labels: **A**, **N**, **1**, **2**, **e**.\n\nDetailed description: The drawing is a top-down view of a square part. It has a hatched bottom-left quadrant. Eight pins are arranged in a 2x4 grid. Dimension lines are used to specify the overall size and tolerances. The top dimension is **D**, with a sub-dimension  $\\frac{D}{2}$ . The left dimension is **E1**, with a sub-dimension  $\\frac{E1}{2}$ . The right dimension is **E**, with a sub-dimension  $\\frac{E}{2}$ . The bottom dimension is **8X b**. Tolerance boxes are provided for the top-left, bottom, and right edges. Pin labels **A**, **N**, **1**, **2**, and **e** are indicated.\n\nEngineering drawing: Dimensioned mechanical drawing of a square component with pins and tolerances.\n\nTOP VIEW\n\n",
+    "new": "![10-lead MSOP (MS) package outline, top view (description written from the drawing)](img/9e8ebf03cae78f4f81b697548c2d7250_img.jpg)\n\nTOP VIEW: five leads on each long side, pins 1 and 2 at the bottom left and N at the top left; pin 1 index area hatched. Body width D (D/2 from the center line, datum A), lead span E (E/2), body length E1 (E1/2); lead pitch e, lead width 8X b with position tolerance ⊕ 0.13 Ⓜ C A B; datum B on a lead center line; profile tolerances ⌓ 0.20 H (top right and left) and ⌓ 0.25 C. (Description written from the drawing.)\n\nTOP VIEW\n\n",
+    "evidence": "PDF p55 top view: the AI description said 'eight pins arranged in a 2x4 grid' (ten leads, five per side), called the profile tolerances 'radius tolerances' and repeated itself; rewritten from the drawing (printed labels incl. '8X b' kept as printed).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p55-msop10-side-view-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 55,
+    "old": "![Engineering drawing: Cross-sectional engineering drawing of a seating plane with dimensions and tolerances.](img/18e519d1f91133e080347562f681dfb5_img.jpg)\n\nThe diagram shows a cross-section of a seating plane. A horizontal line represents the 'SEATING PLANE'. A vertical dimension 'A' is shown from the plane to a component labeled 'C'. A vertical dimension 'A1' is shown from the plane to a component labeled 'A'. A component with a grid pattern is shown above the plane. A tolerance callout '8X 0.10 C' is shown with a semi-circular symbol. Vertical arrows indicate forces or directions acting on the components.\n\nSEATING  \nPLANE\n\nC\n\nA\n\nA1\n\n8X 0.10 C\n\nA\n\nEngineering drawing: Cross-sectional engineering drawing of a seating plane with dimensions and tolerances.\n\nSIDE VIEW\n\n",
+    "new": "![10-lead MSOP (MS) package outline, side view (description written from the drawing)](img/18e519d1f91133e080347562f681dfb5_img.jpg)\n\nSIDE VIEW: package on the SEATING PLANE (datum C) with overall height A, body thickness A2 and standoff A1; lead coplanarity 8X ⌓ 0.10 C. (Description written from the drawing.)\n\nSIDE VIEW\n\n",
+    "evidence": "PDF p55 side view: the AI description invented components 'labeled C/A' and 'forces' and omitted A2; rewritten from the drawing; loose label list dropped.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p55-msop10-end-view-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 55,
+    "old": "![Engineering drawing: Cross-sectional engineering drawing of a mechanical component with a callout.](img/3e2dcee303cecdd31b7f9ec0d8942fed_img.jpg)\n\nThe diagram shows a horizontal cylindrical component with a central shaft. A label 'H' is positioned to the left of the component, connected to it by a line with a triangular arrow. The component has two protruding ends. A dashed line on the right side of the component is indicated by a callout line pointing to the text 'SEE DETAIL A'.\n\nH\n\nSEE DETAIL A\n\nEngineering drawing: Cross-sectional engineering drawing of a mechanical component with a callout.\n\nEND VIEW\n\n",
+    "new": "![10-lead MSOP (MS) package outline, end view (description written from the drawing)](img/3e2dcee303cecdd31b7f9ec0d8942fed_img.jpg)\n\nEND VIEW: package end with gull-wing leads, datum H on the body, and a dashed box around the lead marked 'SEE DETAIL A'. (Description written from the drawing.)\n\nEND VIEW\n\nMicrochip Technology Drawing C04-021D Sheet 1 of 2\n\n",
+    "evidence": "PDF p55 end view: AI description called it 'a horizontal cylindrical component with a central shaft'; rewritten. The drawing number 'Microchip Technology Drawing C04-021D Sheet 1 of 2' printed on the page was missing and is added.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p56-msop10-detail-a-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 56,
+    "old": "![Engineering drawing: Cross-sectional engineering drawing of a seating plane and structural component with dimensions.](img/2cf3896394a2342a2b46c504ab9a8830_img.jpg)\n\nThe diagram shows a cross-section of a structure relative to a horizontal line labeled \"SEATING PLANE\". A hatched rectangular block is positioned on the left side of the plane. A vertical line passes through the block, and a horizontal line extends to the right. Dimensions are indicated:  $4X \\Theta 1$  at the top and bottom of the vertical line;  $c$  is the vertical distance from the seating plane to the top of the structure;  $L$  is the horizontal distance from the seating plane to the right edge of the structure;  $\\Theta$  is the angle of the right edge; and  $(L1)$  is the horizontal distance from the seating plane to the center of the structure. A label \"C\" is placed to the left of the seating plane.\n\nEngineering drawing: Cross-sectional engineering drawing of a seating plane and structural component with dimensions.\n\nDETAIL A\n\n",
+    "new": "![10-lead MSOP (MS) DETAIL A (description written from the drawing)](img/2cf3896394a2342a2b46c504ab9a8830_img.jpg)\n\nDETAIL A: cross-section of the package body edge (hatched) and one gull-wing lead resting on the SEATING PLANE (datum C). Labels: 4X Θ1 (mold draft angles at the top and bottom of the body edge), lead thickness c, foot angle Θ, foot length L and footprint (L1). (Description written from the drawing.)\n\nDETAIL A\n\n",
+    "evidence": "PDF p56 DETAIL A: the AI description gave c as the distance from the seating plane to the top of the structure and L/(L1) as distances from the seating plane; rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p56-msop10-isometric-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 56,
+    "old": "![Line drawing of a 12-pin DIP package with a central hole.](img/debf76905d5d6bebacf4a3d3a4982fb9_img.jpg)\n\nA line drawing of a 12-pin DIP package with a central hole. The package is rectangular with a flat top and a hole in the center. Twelve pins are arranged in two rows of six, extending from the bottom edge. The pins are flat at the top and have a curved, wavy shape at the bottom.\n\nLine drawing of a 12-pin DIP package with a central hole.\n\n| Units                    |            | MILLIMETERS |      |      |\n|--------------------------|------------|-------------|------|------|\n| Dimension Limits         |            | MIN         | NOM  | MAX  |\n| Number of Pins           | N          | 10          |      |      |\n| Pitch                    | e          | 0.50 BSC    |      |      |\n| Overall Height           | A          | -           | -    | 1.10 |\n| Molded Package Thickness | A2         | 0.75        | 0.85 | 0.95 |\n| Standoff                 | A1         | 0.00        | -    | 0.15 |\n| Overall Width            | E          | 4.90 BSC    |      |      |\n| Molded Package Width     | E1         | 3.00 BSC    |      |      |\n| Overall Length           | D          | 3.00 BSC    |      |      |\n| Foot Length              | L          | 0.40        | 0.60 | 0.80 |\n| Footprint                | L1         | 0.95 REF    |      |      |\n| Mold Draft Angle         | $\\Theta$   | 0°          | -    | 8°   |\n| Foot Angle               | $\\Theta 1$ | 5°          | -    | 15°  |\n| Lead Thickness           | c          | 0.08        | -    | 0.23 |\n| Lead Width               | b          | 0.15        | -    | 0.33 |\n\n",
+    "new": "![10-lead MSOP (MS) isometric view (description written from the drawing)](img/debf76905d5d6bebacf4a3d3a4982fb9_img.jpg)\n\nIsometric view of the 10-lead MSOP with a round pin 1 mark on the top surface and gull-wing leads (five visible on the near side). (Description written from the drawing.)\n\n",
+    "evidence": "PDF p56 isometric view: the AI description called it 'a 12-pin DIP package with a central hole' with twelve pins in two rows of six; rewritten from the drawing. Dimension table checked against the rendered page (all values match).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p56-msop10-drawing-number-added",
+    "file": "output/emc2305/emc2305.md",
+    "page": 56,
+    "old": "REF: Reference Dimension, usually without tolerance, for information purposes only.\n\n{56}---",
+    "new": "REF: Reference Dimension, usually without tolerance, for information purposes only.\n\nMicrochip Technology Drawing C04-021D Sheet 2 of 2\n\n{56}---",
+    "evidence": "PDF p56 bottom right prints 'Microchip Technology Drawing C04-021D Sheet 2 of 2'; missing from the conversion.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p57-msop10-land-pattern-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 57,
+    "old": "![Engineering drawing: Dimensional layout of a square component with surrounding vertical bars and silk screen.](img/7ed5d5770331f31ade15439a21c31425_img.jpg)\n\nThe diagram shows a central square component with a small black triangle at the bottom-left corner. It is surrounded by two rows of five vertical bars each. A label \"SILK SCREEN\" points to the top row of bars. Dimension lines indicate the following measurements:\n\n- Z**: Vertical distance from the bottom of the central square to the bottom of the bars.\n- C**: Vertical distance from the bottom of the central square to the top of the bars.\n- G**: Horizontal distance between the two rows of bars.\n- G1**: Vertical distance from the top of the central square to the top of the bars.\n- Y1**: Vertical distance from the top of the bars to the bottom of the bars.\n- X1**: Horizontal distance between the two rows of bars.\n- E**: A box labeled 'E' with a line pointing to the left side of the central square.\n\nEngineering drawing: Dimensional layout of a square component with surrounding vertical bars and silk screen.\n\n",
+    "new": "![10-lead MSOP (MS) recommended land pattern (description written from the drawing)](img/7ed5d5770331f31ade15439a21c31425_img.jpg)\n\nRECOMMENDED LAND PATTERN: two rows of five rectangular pads above and below the package outline (SILK SCREEN square with a filled triangle at its lower-left corner) and a round pin 1 marker left of the bottom row. Dimensions: G gap between adjacent pads, X1 pad width, Y1 pad length, E contact pitch, G1 gap between the two pad rows, C pad-row center spacing, Z overall width over the pads. (Description written from the drawing.)\n\n",
+    "evidence": "PDF p57 land pattern drawing: the AI description gave wrong meanings for the dimensions (G and X1 'horizontal distance between the two rows', Z/C/G1 measured from the central square, E 'a box pointing to the square'); rewritten from the drawing. Table values checked against the rendered page (all match).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
   }
 ]
