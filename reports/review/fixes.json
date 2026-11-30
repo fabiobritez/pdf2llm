@@ -38421,5 +38421,122 @@
       "pymupdf-text"
     ],
     "severity": "low"
+  },
+  {
+    "id": "emc2305-p21-fig5-1-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 21,
+    "old": "![Timing diagram for SMCLK and SMDATA signals during S-Start and P-Stop conditions.](img/79e1709a7317ead45379cbb8ff3ba802_img.jpg)\n\nThe diagram illustrates the timing for SMCLK and SMDATA signals. The SMCLK signal is a square wave with high and low states. The SMDATA signal is a pulse train. Key timing parameters are labeled:  $T_{LOW}$ ,  $T_{HIGH}$ ,  $T_{HD:STA}$ ,  $T_{SU:STO}$ ,  $T_{RISE}$ ,  $T_{FALL}$ ,  $T_{HD:STA}$ ,  $T_{HD:DAT}$ ,  $T_{SU:DAT}$ ,  $T_{SU:STA}$ , and  $T_{BUF}$ . The diagram shows two main sections: 'S - Start Condition' and 'P - Stop Condition'. In the 'S - Start Condition', the SMCLK signal is high, and the SMDATA signal is low. In the 'P - Stop Condition', the SMCLK signal is low, and the SMDATA signal is high.\n\n**SMCLK**\n\n**SMDATA**\n\n$T_{LOW}$   $T_{HIGH}$   $T_{HD:STA}$   $T_{SU:STO}$\n\n$T_{RISE}$   $T_{FALL}$\n\n$T_{HD:STA}$   $T_{HD:DAT}$   $T_{SU:DAT}$   $T_{SU:STA}$\n\n$T_{BUF}$\n\nP S S - Start Condition S P - Stop Condition P\n\nTiming diagram for SMCLK and SMDATA signals during S-Start and P-Stop conditions.\n\n",
+    "new": "![SMBus timing diagram, same drawing as Figure 1-1 (description written from the PDF drawing): SMCLK (top) and SMDATA (bottom) waveforms with dashed boxes marking, from left to right, P, S, S and P (legend 'S - Start Condition', 'P - Stop Condition'). T_BUF is marked on SMDATA between the P and the following S. After the start, T_HD:STA is measured from the SMDATA falling edge to the SMCLK falling edge. On SMCLK: T_LOW (low period), T_HIGH (high period), T_RISE and T_FALL (edge times). T_HD:DAT and T_SU:DAT mark SMDATA transitions relative to the SMCLK falling and rising edges. At the repeated start S, T_SU:STA is from the SMCLK rising edge to the SMDATA falling edge and T_HD:STA follows it; at the final P, T_SU:STO is from the SMCLK rising edge to the SMDATA rising edge. Dashed segments indicate continuing bus traffic.](img/79e1709a7317ead45379cbb8ff3ba802_img.jpg)\n\nSMBus timing diagram, same drawing as Figure 1-1 (description written from the PDF drawing): SMCLK (top) and SMDATA (bottom) waveforms with dashed boxes marking, from left to right, P, S, S and P (legend 'S - Start Condition', 'P - Stop Condition'). T\\_BUF is marked on SMDATA between the P and the following S. After the start, T\\_HD:STA is measured from the SMDATA falling edge to the SMCLK falling edge. On SMCLK: T\\_LOW (low period), T\\_HIGH (high period), T\\_RISE and T\\_FALL (edge times). T\\_HD:DAT and T\\_SU:DAT mark SMDATA transitions relative to the SMCLK falling and rising edges. At the repeated start S, T\\_SU:STA is from the SMCLK rising edge to the SMDATA falling edge and T\\_HD:STA follows it; at the final P, T\\_SU:STO is from the SMCLK rising edge to the SMDATA rising edge. Dashed segments indicate continuing bus traffic.\n\n",
+    "evidence": "PDF p21 Figure 5-1 is the same SMBus timing drawing as Figure 1-1; the AI description claimed SMCLK high/SMDATA low during the start condition and the opposite during the stop condition, and a loose label list repeated T_HD:STA; replaced by the description written from the drawing for Figure 1-1.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p21-fig5-1-caption-markup",
+    "file": "output/emc2305/emc2305.md",
+    "page": 21,
+    "old": "***FIGURE 5-1:** SMBus Timing Diagram.*",
+    "new": "***FIGURE 5-1:*** *SMBus Timing Diagram.*",
+    "evidence": "PDF p21 caption 'FIGURE 5-1: SMBus Timing Diagram.' formatted like the other captions (bold italic label, italic title).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p21-rd-wr-overbar-heading",
+    "file": "output/emc2305/emc2305.md",
+    "page": 21,
+    "old": "### 5.2 SMBus Address and RD/WR Bit",
+    "new": "### 5.2 SMBus Address and RD/$\\overline{\\text{WR}}$ Bit",
+    "evidence": "PDF p21 heading 5.2 prints RD/WR with an overbar on WR (300 dpi crop).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p21-rd-wr-overbar-text",
+    "file": "output/emc2305/emc2305.md",
+    "page": 21,
+    "old": "followed by an RD/WR indicator bit. If this RD/WR bit is a logic ‘0’, then the SMBus Host is writing data to the client device. If this RD/WR bit is a logic ‘1’",
+    "new": "followed by an RD/$\\overline{\\text{WR}}$ indicator bit. If this RD/$\\overline{\\text{WR}}$ bit is a logic ‘0’, then the SMBus Host is writing data to the client device. If this RD/$\\overline{\\text{WR}}$ bit is a logic ‘1’",
+    "evidence": "PDF p21 Section 5.2 text: WR printed with an overbar in all three RD/WR occurrences (300 dpi crop).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p21-table5-1-merged-function-cell",
+    "file": "output/emc2305/emc2305.md",
+    "page": 21,
+    "old": "| 4.7 kΩ ± 5%      | 0101_110(r/w) | None - CLK pin used as clock input or output.                                                                                                                   |\n| 6.8 kΩ ± 5%      | 0101_111(r/w) |                                                                                                                                                                 |\n| 10 kΩ ± 5%       | 0101_100(r/w) |                                                                                                                                                                 |\n| 15 kΩ ± 5%       | 0101_101(r/w) |                                                                                                                                                                 |\n| 22 kΩ ± 5%       | 1001_100(r/w) |                                                                                                                                                                 |",
+    "new": "| 4.7 kΩ ± 5%      | 0101_110(r/w) | None - CLK pin used as clock input or output.                                                                                                                   |\n| 6.8 kΩ ± 5%      | 0101_111(r/w) | None - CLK pin used as clock input or output. |\n| 10 kΩ ± 5%       | 0101_100(r/w) | None - CLK pin used as clock input or output. |\n| 15 kΩ ± 5%       | 0101_101(r/w) | None - CLK pin used as clock input or output. |\n| 22 kΩ ± 5%       | 1001_100(r/w) | None - CLK pin used as clock input or output. |",
+    "evidence": "PDF p21 Table 5-1: the Additional Functions cell 'None - CLK pin used as clock input or output.' is merged over the 4.7k, 6.8k, 10k, 15k and 22k rows; repeated on the four rows that were empty.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p22-ack-alert-overbar",
+    "file": "output/emc2305/emc2305.md",
+    "page": 22,
+    "old": "and the ARA address if the ALERT pin is asserted). This is done",
+    "new": "and the ARA address if the $\\overline{\\text{ALERT}}$ pin is asserted). This is done",
+    "evidence": "PDF p22 Section 5.4: ALERT printed with an overbar; the conversion dropped it.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p22-stop-bit-curly-quotes",
+    "file": "output/emc2305/emc2305.md",
+    "page": 22,
+    "old": "Data line from a logic '0' state to a logic '1' state while the SMBus clock line is in a logic '1' state.",
+    "new": "Data line from a logic ‘0’ state to a logic ‘1’ state while the SMBus clock line is in a logic ‘1’ state.",
+    "evidence": "PDF p22 Section 5.5 text layer: logic ‘0’ / ‘1’ with curly quotes, as in Section 5.1; the conversion used straight quotes here only.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p28-shadow-curly-quotes",
+    "file": "output/emc2305/emc2305.md",
+    "page": 28,
+    "old": "copied into an internal 'shadow' register.",
+    "new": "copied into an internal ‘shadow’ register.",
+    "evidence": "PDF p28 Section 6.1 text layer: ‘shadow’ with curly quotes.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p28-lock-column-sentence-markup",
+    "file": "output/emc2305/emc2305.md",
+    "page": 28,
+    "old": "The Lock column in [\\*\\*Table 6-1\\*\\*](#) describes the locking mechanism, if any, used for individual **registers.** All SWL **registers** are Software Locked and therefore made read-only when the **LOCK** bit is set.",
+    "new": "The Lock column in [Table 6-1](#) describes the locking mechanism, if any, used for individual registers. All SWL registers are Software Locked and therefore made read-only when the LOCK bit is set.",
+    "evidence": "PDF p28 Section 6.1 last paragraph: plain text with a plain blue 'Table 6-1' link; the conversion added bold to 'registers.', 'registers' and 'LOCK' and escaped asterisks inside the link.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
   }
 ]
