@@ -38538,5 +38538,499 @@
       "pymupdf-text"
     ],
     "severity": "low"
+  },
+  {
+    "id": "emc2305-p29-mask-bit-alert-overbars",
+    "file": "output/emc2305/emc2305.md",
+    "page": 29,
+    "old": "- bit 7 **MASK:** Blocks the ALERT pin from being asserted  \n1 = The ALERT pin is masked and will not be asserted.  \n0 = The ALERT pin is unmasked. If any bit in the status registers is set, the ALERT pin will be asserted",
+    "new": "- bit 7 **MASK:** Blocks the $\\overline{\\text{ALERT}}$ pin from being asserted  \n1 = The $\\overline{\\text{ALERT}}$ pin is masked and will not be asserted.  \n0 = The $\\overline{\\text{ALERT}}$ pin is unmasked. If any bit in the status registers is set, the $\\overline{\\text{ALERT}}$ pin will be asserted",
+    "evidence": "PDF p29 Register 6-1 bit 7 MASK: all four ALERT occurrences printed with an overbar.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p29-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 29,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\n- bit 7 **MASK:** Blocks the $\\overline{\\text{ALERT}}$ pin from being asserted  ",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\n- bit 7 **MASK:** Blocks the $\\overline{\\text{ALERT}}$ pin from being asserted  ",
+    "evidence": "PDF p29 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p29-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 29,
+    "old": "- bit 4-2 Unimplemented bits, read as '0'.",
+    "new": "- bit 4-2 Unimplemented bits, read as ‘0’.",
+    "evidence": "PDF p29 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p30-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 30,
+    "old": "hat the Watchdog Timer has expired (see [\\*\\*Section 4.11 “Watchdog Timer”\\*\\*](#)",
+    "new": "hat the Watchdog Timer has expired (see [**Section 4.11 “Watchdog Timer”**](#)",
+    "evidence": "PDF p30: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p30-link-markup-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 30,
+    "old": "r has detected a stalled condition (see [\\*\\*Section 4.4.3 “Stalled Fan”\\*\\*](#)",
+    "new": "r has detected a stalled condition (see [**Section 4.4.3 “Stalled Fan”**](#)",
+    "evidence": "PDF p30: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p31-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 31,
+    "old": "h fan driver has failed to spin-up (see [\\*\\*Section 4.8 “Spin Up Routine”\\*\\*](#)",
+    "new": "h fan driver has failed to spin-up (see [**Section 4.8 “Spin Up Routine”**](#)",
+    "evidence": "PDF p31: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p31-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 31,
+    "old": "| RC = Read-then-clear bit | W = Writable bit | U = Unimplemented bit, read as '0' |                    |",
+    "new": "| RC = Read-then-clear bit | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |",
+    "evidence": "PDF p31 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p31-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 31,
+    "old": "| -n = Value at POR        | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |",
+    "new": "| -n = Value at POR        | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |",
+    "evidence": "PDF p31 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p31-curly-quotes-3",
+    "file": "output/emc2305/emc2305.md",
+    "page": 31,
+    "old": "| bit 7-5 | Unimplemented bits, read as '0'.                                                                                                   |",
+    "new": "| bit 7-5 | Unimplemented bits, read as ‘0’.                                                                                                   |",
+    "evidence": "PDF p31 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p31-bit-table-list-prefix",
+    "file": "output/emc2305/emc2305.md",
+    "page": 31,
+    "old": "- |       |                                                                                                                                                                   |",
+    "new": "|       |                                                                                                                                                                   |",
+    "evidence": "PDF p31: bit description block; the conversion prefixed the Markdown table header with '- ', which breaks the table.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p31-bit-table-list-prefix-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 31,
+    "old": "- |         |                                                                                                                                    |",
+    "new": "|         |                                                                                                                                    |",
+    "evidence": "PDF p31: bit description block; the conversion prefixed the Markdown table header with '- ', which breaks the table.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p32-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 32,
+    "old": "mmed speed even at 100% duty cycle (see [\\*\\*Section 4.4.4 “Aging Fan or Invalid Drive Detection”\\*\\*](#)",
+    "new": "mmed speed even at 100% duty cycle (see [**Section 4.4.4 “Aging Fan or Invalid Drive Detection”**](#)",
+    "evidence": "PDF p32: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p32-bit-table-list-prefix",
+    "file": "output/emc2305/emc2305.md",
+    "page": 32,
+    "old": "- |         |                                                                                                                                                              |",
+    "new": "|         |                                                                                                                                                              |",
+    "evidence": "PDF p32: bit description block; the conversion prefixed the Markdown table header with '- ', which breaks the table.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p33-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 33,
+    "old": "- '1' - An Error condition (Stall, Spin Up, Drive Fail) on fan X will cause the  $\\overline{\\text{ALERT}}$  pin to be asserted.",
+    "new": "- ‘1’ - An Error condition (Stall, Spin Up, Drive Fail) on fan X will cause the  $\\overline{\\text{ALERT}}$  pin to be asserted.",
+    "evidence": "PDF p33 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p33-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 33,
+    "old": "- '0' (default) - An Error condition on fan X will not cause the  $\\overline{\\text{ALERT}}$  pin to be asserted; however, the status registers will be updated normally.",
+    "new": "- ‘0’ (default) - An Error condition on fan X will not cause the  $\\overline{\\text{ALERT}}$  pin to be asserted; however, the status registers will be updated normally.",
+    "evidence": "PDF p33 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p33-curly-quotes-3",
+    "file": "output/emc2305/emc2305.md",
+    "page": 33,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\n- |         |                                                                                                                                                                                                                 |",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\n- |         |                                                                                                                                                                                                                 |",
+    "evidence": "PDF p33 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p33-curly-quotes-4",
+    "file": "output/emc2305/emc2305.md",
+    "page": 33,
+    "old": "| bit 7-5 | Unimplemented bits, read as '0'.                                                                                                                                                                                |",
+    "new": "| bit 7-5 | Unimplemented bits, read as ‘0’.                                                                                                                                                                                |",
+    "evidence": "PDF p33 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p33-bit-table-list-prefix",
+    "file": "output/emc2305/emc2305.md",
+    "page": 33,
+    "old": "- |         |                                                                                                                                                                                                                 |",
+    "new": "|         |                                                                                                                                                                                                                 |",
+    "evidence": "PDF p33: bit description block; the conversion prefixed the Markdown table header with '- ', which breaks the table.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p34-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 34,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\n- bit 7-5 Unimplemented bits, read as '0'.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\n- bit 7-5 Unimplemented bits, read as ‘0’.",
+    "evidence": "PDF p34 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p25-plrty-cell-wrap",
+    "file": "output/emc2305/emc2305.md",
+    "page": 25,
+    "old": "| PLRTY 5 | PLRTY 4 | PLRTY 3 | PLRTY 2 | PLRTY 1 |",
+    "new": "| PLRTY5 | PLRTY4 | PLRTY3 | PLRTY2 | PLRTY1 |",
+    "evidence": "PDF p25 Table 6-1 PWM Polarity Config row: the bit names 'PLRTY5'...'PLRTY1' are wrapped inside narrow cells (PLRTY / 5); the conversion joined them with a space. Spelling PLRTY (vs PLRITY in Register 6-7) kept as printed.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p35-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 35,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\n- |         |                                                                                                                     |",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\n- |         |                                                                                                                     |",
+    "evidence": "PDF p35 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p35-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 35,
+    "old": "| bit 7-5 | Unimplemented bits, read as '0'.                                                                                    |",
+    "new": "| bit 7-5 | Unimplemented bits, read as ‘0’.                                                                                    |",
+    "evidence": "PDF p35 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p35-bit-table-list-prefix",
+    "file": "output/emc2305/emc2305.md",
+    "page": 35,
+    "old": "- |         |                                                                                                                     |",
+    "new": "|         |                                                                                                                     |",
+    "evidence": "PDF p35: bit description block; the conversion prefixed the Markdown table header with '- ', which breaks the table.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p36-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 36,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0'      |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared x = Bit is unknown |\n\n- |         |                                                                                                                                                                                    |\n|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| bit 7-4 | Unimplemented bits, read as '0'.                                                                                                                                                   |",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’      |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared x = Bit is unknown |\n\n- |         |                                                                                                                                                                                    |\n|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| bit 7-4 | Unimplemented bits, read as ‘0’.                                                                                                                                                   |",
+    "evidence": "PDF p36 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p36-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 36,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0'      |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared x = Bit is unknown |\n\n- |         |                                                                                                                                                                                    |\n|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| bit 7-6 | Unimplemented bits, read as '0'.                                                                                                                                                   |",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’      |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared x = Bit is unknown |\n\n- |         |                                                                                                                                                                                    |\n|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| bit 7-6 | Unimplemented bits, read as ‘0’.                                                                                                                                                   |",
+    "evidence": "PDF p36 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p36-bit-table-list-prefix",
+    "file": "output/emc2305/emc2305.md",
+    "page": 36,
+    "old": "- |         |                                                                                                                                                                                    |\n|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| bit 7-4 | Unimplemented bits, read as ‘0’.                                                                                                                                                   |",
+    "new": "|         |                                                                                                                                                                                    |\n|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| bit 7-4 | Unimplemented bits, read as ‘0’.                                                                                                                                                   |",
+    "evidence": "PDF p36: bit description block; the conversion prefixed the Markdown table header with '- ', which breaks the table.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p36-bit-table-list-prefix-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 36,
+    "old": "- |         |                                                                                                                                                                                    |\n|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| bit 7-6 | Unimplemented bits, read as ‘0’.                                                                                                                                                   |",
+    "new": "|         |                                                                                                                                                                                    |\n|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| bit 7-6 | Unimplemented bits, read as ‘0’.                                                                                                                                                   |",
+    "evidence": "PDF p36: bit description block; the conversion prefixed the Markdown table header with '- ', which breaks the table.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p37-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 37,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |                    |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               | x = Bit is unknown |\n\nbit 7-0 **FxSP[7:0]:** Fan Speed Setting, where \"x\" represents PWM1 through 5 based on device features. PWM duty cycle is calculated in [Equation 4-1](#).",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |                    |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               | x = Bit is unknown |\n\nbit 7-0 **FxSP[7:0]:** Fan Speed Setting, where \"x\" represents PWM1 through 5 based on device features. PWM duty cycle is calculated in [Equation 4-1](#).",
+    "evidence": "PDF p37 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p37-fxsp-bracket-and-quotes-as-printed",
+    "file": "output/emc2305/emc2305.md",
+    "page": 37,
+    "old": "bit 7-0 **FxSP[7:0]:** Fan Speed Setting, where \"x\" represents",
+    "new": "bit 7-0 **FxSP]7:0]:** Fan Speed Setting, where “x” represents",
+    "evidence": "PDF p37 Register 6-11 bit description prints 'FxSP]7:0]:' (manufacturer typo, the register drawing above has FxSP[7:0]) and “x” with curly quotes; the conversion corrected the bracket silently. Kept as printed.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p38-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 38,
+    "old": "used for the respective Fan Driver (see [\\*\\*Section 4.3 “RPM-Based Fan Speed Control Algorithm”\\*\\*](#)",
+    "new": "used for the respective Fan Driver (see [**Section 4.3 “RPM-Based Fan Speed Control Algorithm”**](#)",
+    "evidence": "PDF p38: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p38-link-markup-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 38,
+    "old": "e is placed in Direct Setting mode (see [\\*\\*Section 4.1 “Fan Control Modes of Operation”\\*\\*](#)",
+    "new": "e is placed in Direct Setting mode (see [**Section 4.1 “Fan Control Modes of Operation”**](#)",
+    "evidence": "PDF p38: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p38-curly-quotes-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 38,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-0 **PWMxD[7:0]:** PWM Frequency Divide value, where “x” represents PWM1 through 5 based on device features.",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7-0 **PWMxD[7:0]:** PWM Frequency Divide value, where “x” represents PWM1 through 5 based on device features.",
+    "evidence": "PDF p38 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p38-curly-quotes-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 38,
+    "old": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as '0' |\n| -n = Value at POR | '1' = Bit is set | '0' = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7 **ENAGx:** Enable Closed Loop algorithm, where “x” is 1 to 5, depending on device features  ",
+    "new": "| R = Readable bit  | W = Writable bit | U = Unimplemented bit, read as ‘0’ |\n| -n = Value at POR | ‘1’ = Bit is set | ‘0’ = Bit is cleared               |\n|                   |                  | x = Bit is unknown                 |\n\nbit 7 **ENAGx:** Enable Closed Loop algorithm, where “x” is 1 to 5, depending on device features  ",
+    "evidence": "PDF p38 text layer prints ‘0’/‘1’ with curly quotes (legend and 'read as ‘0’' lines); the conversion used straight quotes here.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p38-pwmxd-bracket-as-printed",
+    "file": "output/emc2305/emc2305.md",
+    "page": 38,
+    "old": "bit 7-0 **PWMxD[7:0]:** PWM Frequency Divide value",
+    "new": "bit 7-0 **PWMxD]7:0]:** PWM Frequency Divide value",
+    "evidence": "PDF p38 Register 6-12 bit description prints 'PWMxD]7:0]:' (manufacturer typo; the register drawing has PWMxD[7:0]); the conversion corrected it silently. Kept as printed.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p39-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 39,
+    "old": "-based Fan Speed Control algorithm (see [\\*\\*Section 4.3 “RPM-Based Fan Speed Control Algorithm”\\*\\*](#)",
+    "new": "-based Fan Speed Control algorithm (see [**Section 4.3 “RPM-Based Fan Speed Control Algorithm”**](#)",
+    "evidence": "PDF p39: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p40-link-markup-1",
+    "file": "output/emc2305/emc2305.md",
+    "page": 40,
+    "old": " the Fan Speed Setting calculation (see [\\*\\*Section 4.3.3.1 “Selecting the Derivative Options”\\*\\*](#)",
+    "new": " the Fan Speed Setting calculation (see [**Section 4.3.3.1 “Selecting the Derivative Options”**](#)",
+    "evidence": "PDF p40: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p40-link-markup-2",
+    "file": "output/emc2305/emc2305.md",
+    "page": 40,
+    "old": "however, these changes are ignored (see [\\*\\*Section 4.3.1 “Error Window”\\*\\*](#)",
+    "new": "however, these changes are ignored (see [**Section 4.3.1 “Error Window”**](#)",
+    "evidence": "PDF p40: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p40-link-markup-3",
+    "file": "output/emc2305/emc2305.md",
+    "page": 40,
+    "old": "See [\\*\\*Section 4.3.3.2 “Setting the PID Gains”\\*\\*](#)",
+    "new": "See [**Section 4.3.3.2 “Setting the PID Gains”**](#)",
+    "evidence": "PDF p40: cross-reference printed in bold blue; the conversion escaped the bold markers inside the link ('\\\\*\\\\*'), shown as literal asterisks.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
   }
 ]
