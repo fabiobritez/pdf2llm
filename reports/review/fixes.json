@@ -39812,5 +39812,291 @@
       "pymupdf-word-coordinates"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "si5351-p1-features-flat-bullets",
+    "file": "output/si5351/si5351.md",
+    "page": 1,
+    "old": "- Separate voltage supply pins provide level translation:\n  - Core VDD: 2.5 or 3.3 V\n  - Output VDDO: 1.8, 2.5, or 3.3 V\n",
+    "new": "- Separate voltage supply pins provide level translation:\n- Core VDD: 2.5 or 3.3 V\n- Output VDDO: 1.8, 2.5, or 3.3 V\n",
+    "evidence": "PDF p1 Features: 'Core VDD' and 'Output VDDO' have the same square bullet at the same indent as the other feature items (not sub-bullets).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p1-features-flat-bullets-packages",
+    "file": "output/si5351/si5351.md",
+    "page": 1,
+    "old": "- Available in three packages types:\n  - 10-MSOP: 3 outputs\n  - 16-QFN (3x3 mm): 4 outputs\n  - 20-QFN (4x4 mm): 8 outputs\n",
+    "new": "- Available in three packages types:\n- 10-MSOP: 3 outputs\n- 16-QFN (3x3 mm): 4 outputs\n- 20-QFN (4x4 mm): 8 outputs\n",
+    "evidence": "PDF p1 Features: the three package items have the same square bullet at the same indent as the other feature items.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p1-package-photos-description",
+    "file": "output/si5351/si5351.md",
+    "page": 1,
+    "old": "![A black Si5351 integrated circuit chip with a gold-colored pin array on the bottom and a logo on the top surface.](img/8740e63f5546e4004e600f24d883acba_img.jpg)\n\nThe image shows a black Si5351 integrated circuit chip. It has a gold-colored pin array on the bottom and a logo on the top surface. The logo consists of a stylized 'X' shape with a small circle in the center. Below the logo, the text 'Si5351' is printed in white.\n\nA black Si5351 integrated circuit chip with a gold-colored pin array on the bottom and a logo on the top surface.\n",
+    "new": "![Photo of the 10-MSOP package: black body marked with the Skyworks logo and 'Si5351', with silver gull-wing leads (five per side).](img/8740e63f5546e4004e600f24d883acba_img.jpg)\n\nPhoto of the 10-MSOP package: black body marked with the Skyworks logo and 'Si5351', with silver gull-wing leads (five per side).\n",
+    "evidence": "PDF p1: the 10-MSOP photo shows silver gull-wing leads on two sides, not a gold pin array on the bottom; the extra AI paragraph (logo 'X with a small circle') was removed and the alt/paragraph pair rewritten from the photo.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p1-qfn-photos-description",
+    "file": "output/si5351/si5351.md",
+    "page": 1,
+    "old": "![A black Si5351 integrated circuit chip with a white logo and the text 'Si5351' on its surface.](img/5a36d88d3904f3f2d386c7cf63fa5053_img.jpg)\n\nA black Si5351 integrated circuit chip with a white logo and the text 'Si5351' on its surface.\n\n**20-QFN**\n\n![A black Si5351 integrated circuit chip with gold-colored edges and the Si5351 logo on its top surface.](img/4b6451a59338bba97433c43461a5c372_img.jpg)\n\nA black Si5351 integrated circuit chip with gold-colored edges and the Si5351 logo on its top surface.\n",
+    "new": "![Photo of the 16-QFN package: small black square body marked with the Skyworks logo and 'Si5351', with gold terminal pads along the edges.](img/5a36d88d3904f3f2d386c7cf63fa5053_img.jpg)\n\nPhoto of the 16-QFN package: small black square body marked with the Skyworks logo and 'Si5351', with gold terminal pads along the edges.\n\n**20-QFN**\n\n![Photo of the 20-QFN package: larger black square body marked with the Skyworks logo and 'Si5351', with gold terminal pads along the edges.](img/4b6451a59338bba97433c43461a5c372_img.jpg)\n\nPhoto of the 20-QFN package: larger black square body marked with the Skyworks logo and 'Si5351', with gold terminal pads along the edges.\n",
+    "evidence": "PDF p1: QFN package photos show the Skyworks logo and 'Si5351' marking and gold edge pads; descriptions rewritten as photos of the 16-QFN and 20-QFN packages.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p2-block-diagram-10msop-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 2,
+    "old": "![Schematic: Block diagram of the Si5351A (10-MSOP) integrated circuit.](img/aa9e46d6f962be5cebcbb5c654c9b13e_img.jpg)\n\nThe diagram shows the internal architecture of the Si5351A (10-MSOP) chip. It includes an OSC, two PLLs (PLL A and PLL B), three MultiSynth blocks (MultiSynth 0, 1, and 2), three R blocks (R0, R1, R2), and three inverters. The OSC and PLLs are connected to the I<sup>2</sup>C interface (SDA, SCL). The MultiSynth blocks are connected to the PLLs and the R blocks, which then connect to the CLK0, CLK1, and CLK2 outputs. The VDDO pin is connected to the inverters.\n\n**Si5351A (10-MSOP)**\n\n**VDDO**\n\n**Inputs:**\n\n- XA\n- XB\n- SDA\n- SCL\n\n**Internal Blocks:**\n\n- OSC\n- PLL A\n- PLL B\n- MultiSynth 0\n- MultiSynth 1\n- MultiSynth 2\n- R0\n- R1\n- R2\n- Inverters\n\n**Outputs:**\n\n- CLK0\n- CLK1\n- CLK2\n\nSchematic: Block diagram of the Si5351A (10-MSOP) integrated circuit.\n\n",
+    "new": "![Block diagram of the Si5351A (10-MSOP): XA and XB connect to the OSC block, whose output feeds both PLL A and PLL B. The two PLL outputs enter a crosspoint switch that feeds MultiSynth 0, MultiSynth 1 and MultiSynth 2. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0, CLK1, CLK2); the three output buffers are supplied from the VDDO pin. SDA and SCL connect to the I2C block.](img/aa9e46d6f962be5cebcbb5c654c9b13e_img.jpg)\n\nBlock diagram of the Si5351A (10-MSOP): XA and XB connect to the OSC block, whose output feeds both PLL A and PLL B. The two PLL outputs enter a crosspoint switch that feeds MultiSynth 0, MultiSynth 1 and MultiSynth 2. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0, CLK1, CLK2); the three output buffers are supplied from the VDDO pin. SDA and SCL connect to the I<sup>2</sup>C block.\n\n",
+    "evidence": "PDF p2 Si5351A (10-MSOP) block diagram: OSC feeds PLL A and PLL B, crosspoint to MultiSynth 0-2, R0-R2 and buffers (not inverters) supplied from VDDO; the I2C block is not connected to OSC/PLLs. Replaced the AI description and the OCR label lists (which listed SDA/SCL as inputs to internal blocks) by a description of the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p2-block-diagram-si5351a-20qfn-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 2,
+    "old": "![Schematic: Block diagram of the Si5351A (20-QFN) signal processing architecture.](img/164d1b48231be457522b31965610ea3b_img.jpg)\n\nThe diagram illustrates the internal architecture of the Si5351A (20-QFN) chip. It features a central bus connecting to the following components:\n\n- OSC**: Oscillator connected to inputs XA and XB.\n- PLL A**: Phase-Locked Loop connected to the OSC.\n- PLL B**: Phase-Locked Loop connected to the OSC.\n- I<sup>2</sup>C**: Interface connected to A0, SDA, and SCL.\n- Control Logic**: Connected to OEB and SSEN.\n\nThe PLLs feed into a multiplexer, which then routes signals to eight **MultiSynth** blocks (0 to 7). Each MultiSynth is followed by a register (R0 to R7) and a buffer/inverter stage. The outputs of these stages are connected to a bus that provides signals to the following external pins:\n\n- VDDOA, CLK0\n- VDDOB, CLK1\n- VDDOC, CLK2\n- VDDOD, CLK3\n- VDDOC, CLK4\n- VDDOD, CLK5\n- VDDOD, CLK6\n- VDDOD, CLK7\n\nThe bus also provides power (VDDOA, VDDOB, VDDOC, VDDOD) and clock signals (CLK0-CLK7) to the external world.\n\nSchematic: Block diagram of the Si5351A (20-QFN) signal processing architecture.\n\n",
+    "new": "![Block diagram of the Si5351A (20-QFN): XA and XB connect to the OSC block, whose output feeds both PLL A and PLL B. The two PLL outputs enter a crosspoint switch that feeds MultiSynth 0 to MultiSynth 7. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK7). The output buffers are supplied in pairs: VDDOA for CLK0 and CLK1, VDDOB for CLK2 and CLK3, VDDOC for CLK4 and CLK5, VDDOD for CLK6 and CLK7. A0, SDA and SCL connect to the I2C block; OEB and SSEN connect to the Control Logic block.](img/164d1b48231be457522b31965610ea3b_img.jpg)\n\nBlock diagram of the Si5351A (20-QFN): XA and XB connect to the OSC block, whose output feeds both PLL A and PLL B. The two PLL outputs enter a crosspoint switch that feeds MultiSynth 0 to MultiSynth 7. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK7). The output buffers are supplied in pairs: VDDOA for CLK0 and CLK1, VDDOB for CLK2 and CLK3, VDDOC for CLK4 and CLK5, VDDOD for CLK6 and CLK7. A0, SDA and SCL connect to the I<sup>2</sup>C block; OEB and SSEN connect to the Control Logic block.\n\n",
+    "evidence": "PDF p2 Si5351A (20-QFN) block diagram: VDDOA/B/C/D each supply two output buffers (CLK0/1, CLK2/3, CLK4/5, CLK6/7); the AI text listed 'VDDOC, CLK4', 'VDDOD, CLK5..CLK7', a 'register' R and broken '**' markup. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p2-block-diagram-si5351b-20qfn-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 2,
+    "old": "![Schematic: Block diagram of the Si5351B (20-QFN) signal processing architecture.](img/6d6670b8e65d3ff8126e5ab9aeaffbd8_img.jpg)\n\nThe diagram illustrates the internal architecture of the Si5351B (20-QFN) chip. On the left, a bus connects to the following components:\n\n- XA**: Input to an **OSC** (Oscillator) block.\n- XB**: Input to an **OSC** block.\n- VC**: Input to a **VCXO** (Voltage-Controlled Oscillator) block.\n- SDA**: Input to an **I<sup>2</sup>C** block.\n- SCL**: Input to an **I<sup>2</sup>C** block.\n- OEB**: Input to **Control Logic**.\n- SSEN**: Input to **Control Logic**.\n\nThe **OSC** and **VCXO** blocks feed into a **PLL** (Phase-Locked Loop) and a **VCXO** block, respectively. The outputs of the PLL and VCXO are routed through a multiplexer to eight **MultiSynth** blocks (0 to 7). Each **MultiSynth** block is connected to a **R** register (R0 to R7) and a buffer/inverter stage. The outputs of these stages are connected to the following external pins:\n\n- VDDOA**, **CLK0**\n- VDDOB**, **CLK1**\n- VDDOC**, **CLK2**\n- VDDOD**, **CLK3**\n- VDDOC**, **CLK4**\n- VDDOD**, **CLK5**\n- VDDOD**, **CLK6**\n- VDDOD**, **CLK7**\n\nThe **I<sup>2</sup>C** and **Control Logic** blocks are also connected to the bus.\n\nSchematic: Block diagram of the Si5351B (20-QFN) signal processing architecture.\n",
+    "new": "![Block diagram of the Si5351B (20-QFN): XA and XB connect to the OSC block, which feeds a single PLL. The VC pin feeds the VCXO block. The PLL and VCXO outputs enter a crosspoint switch that feeds MultiSynth 0 to MultiSynth 7. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK7). The output buffers are supplied in pairs: VDDOA for CLK0 and CLK1, VDDOB for CLK2 and CLK3, VDDOC for CLK4 and CLK5, VDDOD for CLK6 and CLK7. SDA and SCL connect to the I2C block; OEB and SSEN connect to the Control Logic block.](img/6d6670b8e65d3ff8126e5ab9aeaffbd8_img.jpg)\n\nBlock diagram of the Si5351B (20-QFN): XA and XB connect to the OSC block, which feeds a single PLL. The VC pin feeds the VCXO block. The PLL and VCXO outputs enter a crosspoint switch that feeds MultiSynth 0 to MultiSynth 7. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK7). The output buffers are supplied in pairs: VDDOA for CLK0 and CLK1, VDDOB for CLK2 and CLK3, VDDOC for CLK4 and CLK5, VDDOD for CLK6 and CLK7. SDA and SCL connect to the I<sup>2</sup>C block; OEB and SSEN connect to the Control Logic block.\n",
+    "evidence": "PDF p2 Si5351B (20-QFN) block diagram: OSC feeds one PLL, VC feeds the VCXO; both go to the crosspoint; VDDOA-D supply output pairs. The AI text had XA/XB/VC as separate OSC inputs, the OSC feeding a VCXO, wrong VDDO/CLK pairs and broken '**' markup. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p3-block-diagram-si5351c-20qfn-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 3,
+    "old": "![Schematic: Block diagram of a microcontroller architecture with PLLs, multi-synths, and I2C interface.](img/7055f51feb10ea4ea48b27c36f085286_img.jpg)\n\nThe diagram illustrates a microcontroller architecture. On the left, the I/O pins (XA, XB, CLKIN, SDA, SCL, INTR, OEB) are connected to internal blocks: an OSC, two PLLs (PLL A and PLL B), an I<sup>2</sup>C block, and Control Logic. The PLLs feed into a multiplexer, which then connects to a multiplexed bus. This bus connects to eight 'MultiSynth' blocks (0 to 7), each with an associated register (R0 to R7) and an inverter. The outputs of the inverters connect to the external I/O pins: VDDOA, CLK0, CLK1, VDDOB, CLK2, CLK3, VDDOC, CLK4, CLK5, VDDOD, CLK6, and CLK7.\n\n**Internal Blocks:**\n\n- OSC\n- PLL A\n- PLL B\n- I<sup>2</sup>C\n- Control Logic\n\n**MultiSynth Blocks:**\n\n- MultiSynth 0 (R0)\n- MultiSynth 1 (R1)\n- MultiSynth 2 (R2)\n- MultiSynth 3 (R3)\n- MultiSynth 4 (R4)\n- MultiSynth 5 (R5)\n- MultiSynth 6 (R6)\n- MultiSynth 7 (R7)\n\n**External I/O Pins:**\n\n- XA, XB\n- CLKIN\n- SDA, SCL, INTR, OEB\n- VDDOA, CLK0, CLK1, VDDOB, CLK2, CLK3, VDDOC, CLK4, CLK5, VDDOD, CLK6, CLK7\n\nSchematic: Block diagram of a microcontroller architecture with PLLs, multi-synths, and I2C interface.\n",
+    "new": "![Block diagram of the Si5351C (20-QFN): XA and XB connect to the OSC block. The OSC output and the CLKIN pin enter an input crosspoint switch that feeds PLL A and PLL B. The two PLL outputs enter a second crosspoint switch that feeds MultiSynth 0 to MultiSynth 7. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK7). The output buffers are supplied in pairs: VDDOA for CLK0 and CLK1, VDDOB for CLK2 and CLK3, VDDOC for CLK4 and CLK5, VDDOD for CLK6 and CLK7. SDA, SCL and INTR connect to the I2C block; OEB connects to the Control Logic block.](img/7055f51feb10ea4ea48b27c36f085286_img.jpg)\n\nBlock diagram of the Si5351C (20-QFN): XA and XB connect to the OSC block. The OSC output and the CLKIN pin enter an input crosspoint switch that feeds PLL A and PLL B. The two PLL outputs enter a second crosspoint switch that feeds MultiSynth 0 to MultiSynth 7. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK7). The output buffers are supplied in pairs: VDDOA for CLK0 and CLK1, VDDOB for CLK2 and CLK3, VDDOC for CLK4 and CLK5, VDDOD for CLK6 and CLK7. SDA, SCL and INTR connect to the I<sup>2</sup>C block; OEB connects to the Control Logic block.\n",
+    "evidence": "PDF p3 Si5351C (20-QFN) block diagram: OSC and CLKIN go through an input crosspoint to PLL A/PLL B, then a crosspoint to MultiSynth 0-7, R0-R7 and buffers supplied in pairs by VDDOA-D; SDA/SCL/INTR to I2C, OEB to Control Logic. The AI text called it a 'microcontroller architecture' with R 'registers' and inverters, and added OCR label lists; rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p3-block-diagram-si5351a-16qfn-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 3,
+    "old": "![Schematic: Block diagram of a microcontroller architecture with PLLs, MultiSynths, and I2C.](img/163688ca8da9787f5d48edd68d8cc75b_img.jpg)\n\nThe diagram illustrates a microcontroller system architecture. On the left, a bus connects to the following components:\n\n- OSC** (Oscillator)\n- I<sup>2</sup>C** (I2C interface)\n- Control Logic**\n\nThe bus also connects to the following pins:\n\n- XA\n- XB\n- A0\n- SDA\n- SCL\n- OEB\n\nThe OSC and I2C blocks feed into two PLLs:\n\n- PLL A**\n- PLL B**\n\nThe PLLs are connected to a multiplexer, which then feeds into four **MultiSynth** blocks:\n\n- MultiSynth 0**\n- MultiSynth 1**\n- MultiSynth 2**\n- MultiSynth 3**\n\nEach MultiSynth is connected to a register (R0, R1, R2, R3) and an output buffer. The outputs are connected to the following pins on the right:\n\n- VDDOA, CLK0\n- VDDOB, CLK1\n- VDDOC, CLK2\n- VDDOD, CLK3\n\nSchematic: Block diagram of a microcontroller architecture with PLLs, MultiSynths, and I2C.\n",
+    "new": "![Block diagram of the Si5351A (16-QFN): XA and XB connect to the OSC block, whose output feeds both PLL A and PLL B. The two PLL outputs enter a crosspoint switch that feeds MultiSynth 0 to MultiSynth 3. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK3); each output buffer has its own supply pin: VDDOA for CLK0, VDDOB for CLK1, VDDOC for CLK2, VDDOD for CLK3. A0, SDA and SCL connect to the I2C block; OEB connects to the Control Logic block.](img/163688ca8da9787f5d48edd68d8cc75b_img.jpg)\n\nBlock diagram of the Si5351A (16-QFN): XA and XB connect to the OSC block, whose output feeds both PLL A and PLL B. The two PLL outputs enter a crosspoint switch that feeds MultiSynth 0 to MultiSynth 3. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK3); each output buffer has its own supply pin: VDDOA for CLK0, VDDOB for CLK1, VDDOC for CLK2, VDDOD for CLK3. A0, SDA and SCL connect to the I<sup>2</sup>C block; OEB connects to the Control Logic block.\n",
+    "evidence": "PDF p3 Si5351A (16-QFN) block diagram: OSC feeds PLL A and PLL B (the I2C block does not feed the PLLs), crosspoint to MultiSynth 0-3, R0-R3, one VDDOx per output. AI text with broken '**' markup rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p3-block-diagram-si5351b-16qfn-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 3,
+    "old": "![Schematic: Block diagram of a microcontroller architecture with PLL, multi-synths, and I2C interface.](img/2df09d249c38abee55dbf0526dd6da0a_img.jpg)\n\nThe diagram illustrates a microcontroller system architecture. On the left, a bus connects to the following components:\n\n- OSC**: Oscillator connected to the **PLLA** (PLL A).\n- vcxo**: Voltage-Controlled Oscillator connected to the **vcxo** block.\n- I<sup>2</sup>C**: Interface connected to the **Control Logic**.\n- Control Logic**: Connected to the **OEB** pin.\n\nThe **PLLA** and **vcxo** blocks feed into a multiplexer, which then connects to four **MultiSynth** blocks:\n\n- MultiSynth 0**: Connected to **R0** and the **VDDOA**, **CLK0** pins.\n- MultiSynth 1**: Connected to **R1** and the **VDDOB**, **CLK1** pins.\n- MultiSynth 2**: Connected to **R2** and the **VDDOC**, **CLK2** pins.\n- MultiSynth 3**: Connected to **R3** and the **VDDOD**, **CLK3** pins.\n\nThe **R0**, **R1**, **R2**, and **R3** blocks each have an inverter that outputs to the corresponding clock and power pins.\n\n```\ngraph LR; subgraph Bus; OEB[OEB]; SCL[SCL]; SDA[SDA]; VC[VC]; XB[XB]; XA[XA]; end; Bus --> OSC[OSC]; Bus --> vcxo[vcxo]; Bus --> I2C[I2C]; Bus --> CL[Control Logic]; OSC --> PLLA[PLLA A]; vcxo --> vcxo_block[vcxo]; PLLA --> MUX[Multiplexer]; vcxo_block --> MUX; MUX --> MS0[MultiSynth 0]; MUX --> MS1[MultiSynth 1]; MUX --> MS2[MultiSynth 2]; MUX --> MS3[MultiSynth 3]; MS0 --> R0[R0]; MS1 --> R1[R1]; MS2 --> R2[R2]; MS3 --> R3[R3]; R0 --> INV0[Inverter]; R1 --> INV1[Inverter]; R2 --> INV2[Inverter]; R3 --> INV3[Inverter]; INV0 --> VDDOA[VDDOA]; CLK0[CLK0]; INV1 --> VDDOB[VDDOB]; CLK1[CLK1]; INV2 --> VDDOC[VDDOC]; CLK2[CLK2]; INV3 --> VDDOD[VDDOD]; CLK3[CLK3];\n```\n\nSchematic: Block diagram of a microcontroller architecture with PLL, multi-synths, and I2C interface.\n",
+    "new": "![Block diagram of the Si5351B (16-QFN): XA and XB connect to the OSC block, which feeds PLL A. The VC pin feeds the block labeled 'vcxo'. The PLL A and vcxo outputs enter a crosspoint switch that feeds MultiSynth 0 to MultiSynth 3. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK3); each output buffer has its own supply pin: VDDOA for CLK0, VDDOB for CLK1, VDDOC for CLK2, VDDOD for CLK3. SDA and SCL connect to the I2C block; OEB connects to the Control Logic block.](img/2df09d249c38abee55dbf0526dd6da0a_img.jpg)\n\nBlock diagram of the Si5351B (16-QFN): XA and XB connect to the OSC block, which feeds PLL A. The VC pin feeds the block labeled 'vcxo'. The PLL A and vcxo outputs enter a crosspoint switch that feeds MultiSynth 0 to MultiSynth 3. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK3); each output buffer has its own supply pin: VDDOA for CLK0, VDDOB for CLK1, VDDOC for CLK2, VDDOD for CLK3. SDA and SCL connect to the I<sup>2</sup>C block; OEB connects to the Control Logic block.\n",
+    "evidence": "PDF p3 Si5351B (16-QFN) block diagram: OSC feeds PLL A, VC feeds the 'vcxo' block, crosspoint to MultiSynth 0-3. The AI text omitted VC, had a vcxo feeding itself and added an invented mermaid graph with inverters; rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p3-block-diagram-si5351c-16qfn-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 3,
+    "old": "![Schematic: Block diagram of a microcontroller architecture with PLLs, multi-synths, and I2C.](img/b612b838f94982799a69461ffb078a73_img.jpg)\n\nThe diagram illustrates a microcontroller architecture. On the left, a bus connects to the following components:\n\n- XA**: connected to the **OSC** (Oscillator) block.\n- XB**: connected to the **OSC** block.\n- CLKIN**: connected to the **PLL A** and **PLL B** blocks.\n- SDA** and **SCL**: connected to the **I<sup>2</sup>C** block.\n- OEB**: connected to the **Control Logic** block.\n\nThe **OSC** block outputs to a multiplexer, which then feeds into **PLL A** and **PLL B**. The outputs of **PLL A** and **PLL B** are also fed into a multiplexer. The multiplexers then connect to four **MultiSynth** blocks (0, 1, 2, 3), each followed by a **R** block (R0, R1, R2, R3) and a buffer. The final outputs are connected to the following pins:\n\n- VDDOA**, **CLK0** (from MultiSynth 0, R0)\n- VDDOB**, **CLK1** (from MultiSynth 1, R1)\n- VDDOC**, **CLK2** (from MultiSynth 2, R2)\n- VDDOD**, **CLK3** (from MultiSynth 3, R3)\n\nSchematic: Block diagram of a microcontroller architecture with PLLs, multi-synths, and I2C.\n",
+    "new": "![Block diagram of the Si5351C (16-QFN): XA and XB connect to the OSC block. The OSC output and the CLKIN pin enter an input crosspoint switch that feeds PLL A and PLL B. The two PLL outputs enter a second crosspoint switch that feeds MultiSynth 0 to MultiSynth 3. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK3); each output buffer has its own supply pin: VDDOA for CLK0, VDDOB for CLK1, VDDOC for CLK2, VDDOD for CLK3. SDA and SCL connect to the I2C block; OEB connects to the Control Logic block.](img/b612b838f94982799a69461ffb078a73_img.jpg)\n\nBlock diagram of the Si5351C (16-QFN): XA and XB connect to the OSC block. The OSC output and the CLKIN pin enter an input crosspoint switch that feeds PLL A and PLL B. The two PLL outputs enter a second crosspoint switch that feeds MultiSynth 0 to MultiSynth 3. Each MultiSynth n drives an R divider Rn and then an output buffer to pin CLKn (CLK0 to CLK3); each output buffer has its own supply pin: VDDOA for CLK0, VDDOB for CLK1, VDDOC for CLK2, VDDOD for CLK3. SDA and SCL connect to the I<sup>2</sup>C block; OEB connects to the Control Logic block.\n",
+    "evidence": "PDF p3 Si5351C (16-QFN) block diagram: OSC and CLKIN through an input crosspoint to PLL A/B, crosspoint to MultiSynth 0-3, one VDDOx per output. AI text (CLKIN wired directly to both PLLs, '**' markup) rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p4-running-header-removed",
+    "file": "output/si5351/si5351.md",
+    "page": 4,
+    "old": "### Si5351A/B/C-B\n\n## 1. Ordering Guide",
+    "new": "## 1. Ordering Guide",
+    "evidence": "PDF p4: 'Si5351A/B/C-B' at the top is the running page header (printed on every page), not a section heading; running headers are omitted elsewhere in the md.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p8-table3-ta-en-dash",
+    "file": "output/si5351/si5351.md",
+    "page": 8,
+    "old": "| Ambient Temperature                                                                                                                                                                                                                                                                                                                                                                                                       | T<sub>A</sub>    |                | −40  | 25  | 85   | °C   |",
+    "new": "| Ambient Temperature                                                                                                                                                                                                                                                                                                                                                                                                       | T<sub>A</sub>    |                | –40  | 25  | 85   | °C   |",
+    "evidence": "PDF p8 Table 3 Ambient Temperature Min is printed '–40' with an en dash (U+2013 in the text layer); the conversion used U+2212 minus.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p8-table4-condition-en-dash",
+    "file": "output/si5351/si5351.md",
+    "page": 8,
+    "old": "T<sub>A</sub> = −40 to 85 °C)",
+    "new": "T<sub>A</sub> = –40 to 85 °C)",
+    "evidence": "PDF p8 Table 4 condition line prints '–40' with an en dash (U+2013 in the text layer); the conversion used U+2212 minus.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-table5-condition-line",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "**Table 5. AC Characteristics**\n\n( $V_{DD} = 2.5\\text{ V} \\pm 10\\%$ , or  $3.3\\text{ V} \\pm 10\\%$ ,  $T_A = -40$  to  $85\\text{ }^\\circ\\text{C}$ )",
+    "new": "**Table 5. AC Characteristics**\n\n(V<sub>DD</sub> = 2.5 V ±10%, or 3.3 V ±10%, T<sub>A</sub> = –40 to 85 °C)",
+    "evidence": "PDF p9 Table 5 condition line: '–40' is printed with an en dash (U+2013), not a minus; written in the same plain form as the Table 4 line on p8.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-table6-condition-line",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "**Table 6. Input Clock Characteristics**\n\n( $V_{DD} = 2.5\\text{ V} \\pm 10\\%$ , or  $3.3\\text{ V} \\pm 10\\%$ ,  $T_A = -40$  to  $85\\text{ }^\\circ\\text{C}$ )",
+    "new": "**Table 6. Input Clock Characteristics**\n\n(V<sub>DD</sub> = 2.5 V ±10%, or 3.3 V ±10%, T<sub>A</sub> = –40 to 85 °C)",
+    "evidence": "PDF p9 Table 6 condition line: '–40' is printed with an en dash (U+2013), not a minus; written in the same plain form as the Table 4 line on p8.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-ssdev-en-dash",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "| Spread Spectrum Frequency Deviation                                | $SS_{DEV}$ | Down spread. Selectable in 0.1% steps.                                                          | −0.1 | —          | −2.5     | %             |",
+    "new": "| Spread Spectrum Frequency Deviation                                | $SS_{DEV}$ | Down spread. Selectable in 0.1% steps.                                                          | –0.1 | —          | –2.5     | %             |",
+    "evidence": "PDF p9 Table 5 SS_DEV down spread: '–0.1' and '–2.5' printed with en dashes (U+2013), the conversion used U+2212.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-vc-symbol-not-subscript",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "| VCXO Control Voltage Range                                         | $V_c$      |                                                                                                 | 0    | $V_{DD}/2$ | $V_{DD}$ | V             |",
+    "new": "| VCXO Control Voltage Range                                         | Vc         |                                                                                                 | 0    | $V_{DD}/2$ | $V_{DD}$ | V             |",
+    "evidence": "PDF p9 Table 5: the symbol is printed 'Vc' with c at full size (PyMuPDF span 'Vc' 10.0 pt), not V subscript c.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-kv-symbol-not-subscript",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "| VCXO Gain (configurable)                                           | $K_v$      | $V_c = 10\\text{--}90\\%$ of $V_{DD}$, $V_{DD} = 3.3\\text{ V}$                                    | 18   | —          | 150      | ppm/V         |",
+    "new": "| VCXO Gain (configurable)                                           | Kv         | Vc = 10–90% of V<sub>DD</sub>, V<sub>DD</sub> = 3.3 V                                    | 18   | —          | 150      | ppm/V         |",
+    "evidence": "PDF p9 Table 5 VCXO Gain: symbol 'Kv' and condition 'Vc = 10–90% of VDD' are printed with v and c at full size (single 10 pt spans); only DD is subscript.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-kvl-symbol-en-dash",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "| VCXO Control Voltage Linearity                                     | $K_{VL}$   | $V_c = 10\\text{--}90\\%$ of $V_{DD}$                                                             | −5   | —          | +5       | %             |",
+    "new": "| VCXO Control Voltage Linearity                                     | KVL        | Vc = 10–90% of V<sub>DD</sub>                                                             | –5   | —          | +5       | %             |",
+    "evidence": "PDF p9 Table 5 KVL row: symbol 'KVL' and 'Vc' printed at full size (10 pt spans), Min '–5' with an en dash (U+2013).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-vil-en-dash-x",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "| CLKIN Input Low Voltage  | $V_{IL}$    |                | −0.1                | —   | $0.3 \\times V_{DD}$ | V    |",
+    "new": "| CLKIN Input Low Voltage  | $V_{IL}$    |                | –0.1                | —   | 0.3 x V<sub>DD</sub> | V    |",
+    "evidence": "PDF p9 Table 6 V_IL: Min '–0.1' with an en dash and Max printed '0.3 x VDD' with a letter x (text layer), not '×'.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-vih-x",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "| CLKIN Input High Voltage | $V_{IH}$    |                | $0.7 \\times V_{DD}$ | —   | 3.60                | V    |",
+    "new": "| CLKIN Input High Voltage | $V_{IH}$    |                | 0.7 x V<sub>DD</sub> | —   | 3.60                | V    |",
+    "evidence": "PDF p9 Table 6 V_IH Min printed '0.7 x VDD' with a letter x (text layer), not '×'.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
   }
 ]
