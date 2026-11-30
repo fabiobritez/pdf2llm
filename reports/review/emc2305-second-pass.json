@@ -258,6 +258,174 @@
       "status": "reviewed",
       "findings": "Maximum Step and Minimum Drive layouts/prose match; printed FxMS[7:0] and Min Step wording retained.",
       "fix_ids": []
+    },
+    {
+      "page": 43,
+      "status": "reviewed",
+      "findings": "Valid TACH layout and all eight count weights match.",
+      "fix_ids": []
+    },
+    {
+      "page": 44,
+      "status": "reviewed",
+      "findings": "Drive Fail Band high/low layouts, prose and count weights match; low-byte FxDF[5:0] description retained as printed.",
+      "fix_ids": []
+    },
+    {
+      "page": 45,
+      "status": "reviewed",
+      "findings": "Target high-byte layout, count weights and prose match, including absent register number and incomplete Register reference.",
+      "fix_ids": []
+    },
+    {
+      "page": 46,
+      "status": "reviewed",
+      "findings": "Target low-byte layout, count weights and unimplemented bits match.",
+      "fix_ids": []
+    },
+    {
+      "page": 47,
+      "status": "reviewed",
+      "findings": "TACH Reading layouts/weights match; RW/U access row and FxTR[12:5] low-byte description retained as printed.",
+      "fix_ids": []
+    },
+    {
+      "page": 48,
+      "status": "reviewed",
+      "findings": "Software lock and Product Features layouts, address and default-speed decode values match.",
+      "fix_ids": []
+    },
+    {
+      "page": 49,
+      "status": "reviewed",
+      "findings": "Product/Manufacturer/Revision IDs and layouts match; manufacturer reset-pattern inconsistencies retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 50,
+      "status": "reviewed",
+      "findings": "MSOP-8 front/back marking characters, example, pin 1 locations, legend and note match.",
+      "fix_ids": []
+    },
+    {
+      "page": 51,
+      "status": "reviewed",
+      "findings": "MSOP-10 and QFN marking templates/examples, character counts and pin 1 locations match.",
+      "fix_ids": []
+    },
+    {
+      "page": 52,
+      "status": "reviewed",
+      "findings": "MSOP-8 outline views, dimensions/datums/tolerances and drawing number match.",
+      "fix_ids": []
+    },
+    {
+      "page": 53,
+      "status": "reviewed",
+      "findings": "MSOP-8 Detail C and dimension table checked cell by cell; MIN/NOM/MAX, dashes, BSC/REF and notes match.",
+      "fix_ids": []
+    },
+    {
+      "page": 54,
+      "status": "reviewed",
+      "findings": "MSOP-8 land-pattern geometry, pad symbols and every dimension/column match.",
+      "fix_ids": []
+    },
+    {
+      "page": 55,
+      "status": "reviewed",
+      "findings": "MSOP-10 outline views, dimensions/datums/tolerances and drawing number match; printed 8X labels retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 56,
+      "status": "reviewed",
+      "findings": "MSOP-10 Detail A/isometric and table checked cell by cell; angle-symbol crop at 250 dpi confirms ordinary baseline Theta1, printed labels/ranges and dashes retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 57,
+      "status": "reviewed",
+      "findings": "MSOP-10 land-pattern geometry and every dimension/column match.",
+      "fix_ids": []
+    },
+    {
+      "page": 58,
+      "status": "reviewed",
+      "findings": "12-lead VQFN outline views, pad geometry, datums, tolerances and drawing number match.",
+      "fix_ids": []
+    },
+    {
+      "page": 59,
+      "status": "reviewed",
+      "findings": "12-lead VQFN isometrics and every dimensional cell/column, merged BSC/REF, notes and drawing number match.",
+      "fix_ids": []
+    },
+    {
+      "page": 60,
+      "status": "reviewed",
+      "findings": "12-lead land pattern, via geometry and every table cell/column match; printed 20 label retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 61,
+      "status": "reviewed",
+      "findings": "16-lead VQFN outline views, e/2 offset, pad geometry/datums/tolerances and drawing number match.",
+      "fix_ids": []
+    },
+    {
+      "page": 62,
+      "status": "reviewed",
+      "findings": "16-lead VQFN isometric views (250 dpi crop confirms four terminals per side) and every dimensional cell/column match.",
+      "fix_ids": []
+    },
+    {
+      "page": 63,
+      "status": "reviewed",
+      "findings": "16-lead land pattern, via geometry, G1/G2 and every dimension/column match.",
+      "fix_ids": []
+    },
+    {
+      "page": 64,
+      "status": "reviewed",
+      "findings": "Blank body page matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 65,
+      "status": "reviewed",
+      "findings": "Revision history, replaced document titles/revisions/dates and terminology note match.",
+      "fix_ids": []
+    },
+    {
+      "page": 66,
+      "status": "reviewed",
+      "findings": "NOTES page matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 67,
+      "status": "reviewed",
+      "findings": "Order-code fields, package names, examples and Note 1 match; SMbus and nto retained as printed.",
+      "fix_ids": []
+    },
+    {
+      "page": 68,
+      "status": "reviewed",
+      "findings": "NOTES page matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 69,
+      "status": "reviewed",
+      "findings": "Code-protection notice, legal text, trademark lists, ISBN and quality URL match.",
+      "fix_ids": []
+    },
+    {
+      "page": 70,
+      "status": "reviewed",
+      "findings": "All four sales-office columns and telephone/fax numbers match; running footer/date code omitted by existing convention.",
+      "fix_ids": []
     }
   ]
 }
