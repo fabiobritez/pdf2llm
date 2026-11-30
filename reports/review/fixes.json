@@ -40800,5 +40800,226 @@
       "pymupdf-text"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "si5351-p41-fig29-package-drawing-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 41,
+    "old": "![Engineering drawing: Pinout and mechanical detail views of a component with dimensions and callouts.](img/c99bf3a0530a3e58f5f2d2790ba7441b_img.jpg)\n\nThe engineering drawing shows a top view of a component with a 10-pin grid. The top row of pins is labeled 10, 9, 8, 7, 6, and the bottom row is labeled 1, 2, 3, 4, 5. Pin 1 is identified as 'PIN 1 I.D.'. Dimensions include '2X' for the top and bottom rows, 'D' for the width, 'E1' for the height, and 'E' for the total height. Pin 10 is labeled '2X aaa C'. Pin 1 is labeled '2X 5 TIPS bbb C'. Pin 10 is labeled '10X b'. Pin 1 is labeled 'dddd (M) C A-B D'.\n\nDetail A shows a side view of the component with a 'SEATING PLANE' and a 'GAUGE PLANE'. Dimensions include 'L' (length), 'L2' (height to gauge plane), and 'theta' (angle).\n\nA bottom view shows the component with dimensions 'A', 'A2', 'A1', and 'e'. Pin 10 is labeled '10X ccc C'. Pin 1 is labeled 'C'.\n\nA side view shows the component with a 'SEATING PLANE' and a 'GAUGE PLANE'. Dimensions include 'L' (length), 'C' (height), and 'H' (height to gauge plane). A note says 'SEE DETAIL A'.\n\nEngineering drawing: Pinout and mechanical detail views of a component with dimensions and callouts.\n",
+    "new": "![Package drawing of the 10-pin MSOP. Top view: body width D (datum A on the centerline) and body length E1, overall length over the leads E (datum D); pins 1 to 5 along the bottom edge and 10 to 6 along the top, a 'PIN 1 I.D.' circle near pin 1; lead width '10X b' with position frame 'ddd(M) C A-B D', datum B, frames '2X aaa C' (on D), '2X aaa C D' (on E1) and 'bbb C 2X 5 TIPS' (on E). Front view: overall height A, body thickness A2, standoff A1, lead pitch e, '10X ccc C' coplanarity frame and seating plane C. End view: lead thickness c, datum H, with the lead area marked 'SEE DETAIL A'. DETAIL A: lead foot on the SEATING PLANE C with foot length L, gauge plane at distance L2 and foot angle θ.](img/c99bf3a0530a3e58f5f2d2790ba7441b_img.jpg)\n\nPackage drawing of the 10-pin MSOP. Top view: body width D (datum A on the centerline) and body length E1, overall length over the leads E (datum D); pins 1 to 5 along the bottom edge and 10 to 6 along the top, a 'PIN 1 I.D.' circle near pin 1; lead width '10X b' with position frame 'ddd(M) C A-B D', datum B, frames '2X aaa C' (on D), '2X aaa C D' (on E1) and 'bbb C 2X 5 TIPS' (on E). Front view: overall height A, body thickness A2, standoff A1, lead pitch e, '10X ccc C' coplanarity frame and seating plane C. End view: lead thickness c, datum H, with the lead area marked 'SEE DETAIL A'. DETAIL A: lead foot on the SEATING PLANE C with foot length L, gauge plane at distance L2 and foot angle θ.\n",
+    "evidence": "PDF p41 Figure 29: the AI text called the front view a 'bottom view', read 'ddd' as 'dddd', took c (lead thickness) and H (datum) as heights and described a '10-pin grid'. Rewritten from the drawing; values are in Table 25.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p42-table25-bsc-under-nom",
+    "file": "output/si5351/si5351.md",
+    "page": 42,
+    "old": "**Table 25. 10-MSOP Package Dimensions**\n\n| Dimension                                                                                                                                                                                                                                                                                                                                                                                                   | Min      | Nom  | Max  |\n|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|------|------|\n| A                                                                                                                                                                                                                                                                                                                                                                                                           | —        | —    | 1.10 |\n| A1                                                                                                                                                                                                                                                                                                                                                                                                          | 0.00     | —    | 0.15 |\n| A2                                                                                                                                                                                                                                                                                                                                                                                                          | 0.75     | 0.85 | 0.95 |\n| b                                                                                                                                                                                                                                                                                                                                                                                                           | 0.17     | —    | 0.33 |\n| c                                                                                                                                                                                                                                                                                                                                                                                                           | 0.08     | —    | 0.23 |\n| D                                                                                                                                                                                                                                                                                                                                                                                                           | 3.00 BSC |      |      |\n| E                                                                                                                                                                                                                                                                                                                                                                                                           | 4.90 BSC |      |      |\n| E1                                                                                                                                                                                                                                                                                                                                                                                                          | 3.00 BSC |      |      |\n| e                                                                                                                                                                                                                                                                                                                                                                                                           | 0.50 BSC |      |      |\n| L                                                                                                                                                                                                                                                                                                                                                                                                           | 0.40     | 0.60 | 0.80 |\n| L2                                                                                                                                                                                                                                                                                                                                                                                                          | 0.25 BSC |      |      |\n| q                                                                                                                                                                                                                                                                                                                                                                                                           | 0        | —    | 8    |\n| aaa                                                                                                                                                                                                                                                                                                                                                                                                         | —        | —    | 0.20 |\n| bbb                                                                                                                                                                                                                                                                                                                                                                                                         | —        | —    | 0.25 |\n| ccc                                                                                                                                                                                                                                                                                                                                                                                                         | —        | —    | 0.10 |\n| ddd                                                                                                                                                                                                                                                                                                                                                                                                         | —        | —    | 0.08 |\n| ",
+    "new": "**Table 25. 10-MSOP Package Dimensions**\n\n| Dimension                                                                                                                                                                                                                                                                                                                                                                                                   | Min      | Nom  | Max  |\n|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|------|------|\n| A                                                                                                                                                                                                                                                                                                                                                                                                           | —        | —    | 1.10 |\n| A1                                                                                                                                                                                                                                                                                                                                                                                                          | 0.00     | —    | 0.15 |\n| A2                                                                                                                                                                                                                                                                                                                                                                                                          | 0.75     | 0.85 | 0.95 |\n| b                                                                                                                                                                                                                                                                                                                                                                                                           | 0.17     | —    | 0.33 |\n| c                                                                                                                                                                                                                                                                                                                                                                                                           | 0.08     | —    | 0.23 |\n| D                                                                                                                                                                                                                                                                                                                                                                                                           |          | 3.00 BSC |      |\n| E                                                                                                                                                                                                                                                                                                                                                                                                           |          | 4.90 BSC |      |\n| E1                                                                                                                                                                                                                                                                                                                                                                                                          |          | 3.00 BSC |      |\n| e                                                                                                                                                                                                                                                                                                                                                                                                           |          | 0.50 BSC |      |\n| L                                                                                                                                                                                                                                                                                                                                                                                                           | 0.40     | 0.60 | 0.80 |\n| L2                                                                                                                                                                                                                                                                                                                                                                                                          |          | 0.25 BSC |      |\n| q                                                                                                                                                                                                                                                                                                                                                                                                           | 0        | —    | 8    |\n| aaa                                                                                                                                                                                                                                                                                                                                                                                                         | —        | —    | 0.20 |\n| bbb                                                                                                                                                                                                                                                                                                                                                                                                         | —        | —    | 0.25 |\n| ccc                                                                                                                                                                                                                                                                                                                                                                                                         | —        | —    | 0.10 |\n| ddd                                                                                                                                                                                                                                                                                                                                                                                                         | —        | —    | 0.08 |\n| ",
+    "evidence": "PDF p42 Table 25: D, E, E1, e and L2 'x.xx BSC' values are merged cells spanning Min-Max, centered under Nom (x=339 vs Nom header 349); moved from Min to Nom as in Tables 21 and 23.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p43-fig30-land-pattern-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 43,
+    "old": "![Engineering drawing: Dimensional schematic of a two-terminal component with positive and negative terminals.](img/8269648391c59363ea61243864a2adf7_img.jpg)\n\nThe diagram shows a component with two vertical stacks of rectangular elements. The left stack has a negative terminal labeled '-' and a positive terminal labeled '+'. The right stack has a positive terminal labeled '+'. A plus sign is between the stacks. Dimensions are labeled: Z1 is the total height, C1 is the distance between the top terminals, G1 is the distance between the middle terminals, E is the distance from the left terminal to the bottom, Y1 is the width of the left stack, and X1 is the width of the right stack.\n\nEngineering drawing: Dimensional schematic of a two-terminal component with positive and negative terminals.\n",
+    "new": "![Land pattern drawing for the 10-pin MSOP: two columns of five horizontal rectangular pads (left and right), with a '+' marking the pattern center and pad centers. Z1 is the overall distance between the outer pad ends, C1 the center-to-center distance between the two pad columns, G1 the gap between the inner pad ends. E is the pad pitch, Y1 the pad length and X1 the pad width.](img/8269648391c59363ea61243864a2adf7_img.jpg)\n\nLand pattern drawing for the 10-pin MSOP: two columns of five horizontal rectangular pads (left and right), with a '+' marking the pattern center and pad centers. Z1 is the overall distance between the outer pad ends, C1 the center-to-center distance between the two pad columns, G1 the gap between the inner pad ends. E is the pad pitch, Y1 the pad length and X1 the pad width.\n",
+    "evidence": "PDF p43 Figure 30: the AI text described a 'two-terminal component with positive and negative terminals' (the '+' marks are pad/pattern centers) and gave wrong dimension meanings (Z1 'total height', Y1/X1 stack widths); rewritten from the drawing (values in Table 26).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p44-fig31-top-marking-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 44,
+    "old": "![Illustration: Grid of characters and letters including S, i, 5, 3, 5, 1, T, Y, W, and a solid black circle.](img/0e15b493e5acc6fa1d411bea5cae7164_img.jpg)\n\nA grid of six rows. The first row contains the characters 'S', 'i', '5', '3', '5', '1'. The second row contains six 'T' characters. The third row contains a solid black circle followed by four 'Y' characters. The fourth row contains four 'W' characters. The fifth and sixth rows are empty.\n\nIllustration: Grid of characters and letters including S, i, 5, 3, 5, 1, T, Y, W, and a solid black circle.\n",
+    "new": "![Top marking drawing for the 20-pin QFN, three lines of character cells: line 1 'Si5351', line 2 'TTTTTT', line 3 a filled pin-1 circle at the left followed by 'YYWW'.](img/0e15b493e5acc6fa1d411bea5cae7164_img.jpg)\n\nTop marking drawing for the 20-pin QFN, three lines of character cells: line 1 'Si5351', line 2 'TTTTTT', line 3 a filled pin-1 circle at the left followed by 'YYWW'.\n",
+    "evidence": "PDF p44 Figure 31: the marking has three lines, 'Si5351', 'TTTTTT' and pin-1 circle + 'YYWW'; the AI text described six rows with 'four Y characters' and a separate row of four W. Rewritten from the drawing (matches the 13.2 explanation table).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p45-fig32-top-marking-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 45,
+    "old": "![Illustration: Grid of boxed characters and numbers with a solid black circle.](img/092c0be7569b3376073f1b06f8a5601f_img.jpg)\n\n5351  \nTTTT  \nYWW\n\nA 3x4 grid of boxes containing characters: the top row has '5351', the middle row has 'TTTT', and the bottom row has 'YWW'. A solid black circle is located in the bottom-left corner.\n\nIllustration: Grid of boxed characters and numbers with a solid black circle.\n",
+    "new": "![Top marking drawing for the 16-pin QFN, three lines of character cells: line 1 '5351', line 2 'TTTT', line 3 a filled pin-1 circle at the left followed by 'YWW'.](img/092c0be7569b3376073f1b06f8a5601f_img.jpg)\n\nTop marking drawing for the 16-pin QFN, three lines of character cells: line 1 '5351', line 2 'TTTT', line 3 a filled pin-1 circle at the left followed by 'YWW'.\n",
+    "evidence": "PDF p45 Figure 32: AI alt/description and OCR lines replaced by the same form used for Figures 31 and 33 (content unchanged: '5351', 'TTTT', pin-1 circle + 'YWW').",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p46-fig33-top-marking-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 46,
+    "old": "![A diagram of a calculator screen showing the number 5351 in the top row, four T's in the middle row, and a circle followed by Y, W, W in the bottom row.](img/640118899584f24b3d6373431a6c7722_img.jpg)\n\nThe image shows a calculator screen with three rows of four cells each. The top row contains the numbers 5, 3, 5, and 1. The middle row contains four T's. The bottom row contains a circle followed by the letters Y, W, and W.\n\n|   |   |   |   |\n|---|---|---|---|\n| 5 | 3 | 5 | 1 |\n| T | T | T | T |\n| ○ | Y | W | W |\n\nA diagram of a calculator screen showing the number 5351 in the top row, four T's in the middle row, and a circle followed by Y, W, W in the bottom row.\n",
+    "new": "![Top marking drawing for the 10-pin MSOP (package outline with rounded corners), three lines of character cells: line 1 '5351', line 2 'TTTT', line 3 an open pin-1 circle (mold dimple) at the left followed by 'YWW'.](img/640118899584f24b3d6373431a6c7722_img.jpg)\n\nTop marking drawing for the 10-pin MSOP (package outline with rounded corners), three lines of character cells: line 1 '5351', line 2 'TTTT', line 3 an open pin-1 circle (mold dimple) at the left followed by 'YWW'.\n",
+    "evidence": "PDF p46 Figure 33 is the MSOP top marking drawing ('5351', 'TTTT', open circle + 'YWW'); the AI alt/description called it 'a calculator screen'. Rewritten; the OCR grid of the drawing (not in the text layer) removed since the description gives the same characters.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p47-revision-table4-curly-quotes",
+    "file": "output/si5351/si5351.md",
+    "page": 47,
+    "old": "- Updated Table 4, \"DC Characteristics,\" on page 8",
+    "new": "- Updated Table 4, “DC Characteristics,” on page 8",
+    "evidence": "PDF p47 Revision 1.3 item prints curly quotes around “DC Characteristics,” (text layer); the other items use straight quotes as printed.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p47-revision-figure24-curly-quotes",
+    "file": "output/si5351/si5351.md",
+    "page": 47,
+    "old": "- Updated Figure 24, \"Device Part Numbers,\" on page 34.",
+    "new": "- Updated Figure 24, “Device Part Numbers,” on page 34.",
+    "evidence": "PDF p47 Revision 1.3 item prints curly quotes around “Device Part Numbers,” (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p47-revision-1-1-subitem",
+    "file": "output/si5351/si5351.md",
+    "page": 47,
+    "old": " - Changed \"Blank = Bulk\" to \"Blank = Coil Tape\" in Figure 24.",
+    "new": "  - Changed “Blank = Bulk” to “Blank = Coil Tape” in Figure 24.",
+    "evidence": "PDF p47 Revision 1.1: the round-bullet sub-item under 'Updated \"11. Ordering Information\"' prints curly quotes (text layer); indented two spaces so it renders as a nested item.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p48-logo-description",
+    "file": "output/si5351/si5351.md",
+    "page": 48,
+    "old": "![Skyworks logo: a stylized white 'S' made of four connected squares with lines extending outwards, followed by the word 'SKYWORKS' in white capital letters.](img/f84c6e4e2ec8782735f0f8254c9598e8_img.jpg)\n\nSkyworks logo: a stylized white 'S' made of four connected squares with lines extending outwards, followed by the word 'SKYWORKS' in white capital letters.\n",
+    "new": "![Skyworks logo: a white star-like mark of crossing lines above the word 'SKYWORKS' in white capital letters, on the dark blue back-cover panel.](img/f84c6e4e2ec8782735f0f8254c9598e8_img.jpg)\n\nSkyworks logo: a white star-like mark of crossing lines above the word 'SKYWORKS' in white capital letters, on the dark blue back-cover panel.\n",
+    "evidence": "PDF p48: the Skyworks logo mark is a burst of crossing lines (as on p1), not 'a stylized white S made of four connected squares'; description rewritten.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p48-photo-description",
+    "file": "output/si5351/si5351.md",
+    "page": 48,
+    "old": "![A man in a blue shirt is working at a desk with a laptop and a monitor. The background shows a modern office environment with large windows.](img/015a4afa77810a7cfad7dc795369bf3f_img.jpg)\n\nA man with dark hair and a beard, wearing a blue button-down shirt, is sitting at a desk in a modern office. He is looking intently at a laptop screen while typing on the keyboard. In front of him is a large computer monitor with a phone and some papers on the desk. The background is a blurred view of other people working in the office. The image is framed by a dark blue graphic on the left side with a white 'S' logo and some abstract lines.\n\nA man in a blue shirt is working at a desk with a laptop and a monitor. The background shows a modern office environment with large windows.\n",
+    "new": "![Photo: a man in a blue shirt types on a laptop at a desk in an office, with a large monitor and a desk phone in front of him; the left part of the panel is dark blue and carries the Skyworks logo and the ClockBuilder Pro text.](img/015a4afa77810a7cfad7dc795369bf3f_img.jpg)\n\nPhoto: a man in a blue shirt types on a laptop at a desk in an office, with a large monitor and a desk phone in front of him; the left part of the panel is dark blue and carries the Skyworks logo and the ClockBuilder Pro text.\n",
+    "evidence": "PDF p48 back-cover photo: the AI text had an extra paragraph (beard, papers, a white 'S' logo); rewritten as one short alt/paragraph pair.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p48-skyworks-curly-quotes",
+    "file": "output/si5351/si5351.md",
+    "page": 48,
+    "old": "Skyworks Solutions, Inc. (\"Skyworks\") products",
+    "new": "Skyworks Solutions, Inc. (“Skyworks”) products",
+    "evidence": "PDF p48 legal text prints curly quotes around “Skyworks” (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p48-terms-apostrophe",
+    "file": "output/si5351/si5351.md",
+    "page": 48,
+    "old": "except as may be provided in Skyworks' Terms",
+    "new": "except as may be provided in Skyworks’ Terms",
+    "evidence": "PDF p48 prints 'Skyworks’ Terms' with a right single quotation mark (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p48-as-is-curly-quotes",
+    "file": "output/si5351/si5351.md",
+    "page": 48,
+    "old": "PROVIDED \"AS IS\" WITHOUT",
+    "new": "PROVIDED “AS IS” WITHOUT",
+    "evidence": "PDF p48 prints curly quotes around “AS IS” (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p48-published-apostrophe",
+    "file": "output/si5351/si5351.md",
+    "page": 48,
+    "old": "outside of Skyworks' published",
+    "new": "outside of Skyworks’ published",
+    "evidence": "PDF p48 prints 'Skyworks’ published' with a right single quotation mark (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p48-isomodem-trademark",
+    "file": "output/si5351/si5351.md",
+    "page": 48,
+    "old": "ISOModem®",
+    "new": "ISOmodem®",
+    "evidence": "PDF p48 trademark list prints 'ISOmodem®' (lowercase m, text layer and image); the conversion had 'ISOModem®'.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p48-contact-information-added",
+    "file": "output/si5351/si5351.md",
+    "page": 48,
+    "old": "posted at [www.skyworksinc.com](http://www.skyworksinc.com), are incorporated by reference.",
+    "new": "posted at [www.skyworksinc.com](http://www.skyworksinc.com), are incorporated by reference.\n\nSkyworks Solutions, Inc. \\| Nasdaq: SWKS \\| sales@skyworksinc.com \\| www.skyworksinc.com\n\nUSA: 781-376-3000 \\| Asia: 886-2-2735 0399 \\| Europe: 33 (0)1 43548540 \\|",
+    "evidence": "PDF p48 ends with the back-cover contact block ('Skyworks Solutions, Inc. | Nasdaq: SWKS | sales@... | www...' and 'USA: 781-376-3000 | Asia: 886-2-2735 0399 | Europe: 33 (0)1 43548540 |' followed by social-media icons); it is the 'Contact Information' listed in the TOC (p7) and was missing. Pipes escaped so they do not form a table.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
   }
 ]
