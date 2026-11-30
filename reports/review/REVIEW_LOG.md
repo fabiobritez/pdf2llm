@@ -1033,3 +1033,15 @@ Not changed / open:
 - The Duty Cycle condition 'F_CLK ≤ 160 MHz' is '<' in the text layer but drawn as ≤ (underlined) in the image; kept as ≤.
 - Conventions kept from the conversion: Datalab heading levels, LaTeX for symbols in prose and in Table 5/7 cells, notes as the last table row, link targets, running headers/footers not transcribed, empty alt text on the back-cover icons. Shading in the I2C frame figures (master/slave) is described in words.
 - Figure descriptions are written text (all drawings checked or rewritten); read values from the image/PDF.
+
+#### second pass (2026-11-30, Codex)
+
+Independent review against `si5351.pdf`, starting from the current transcription rather than the previous findings. Base confirmed as Datalab commit `1ecb649`. All pages rendered at 110 dpi; per-page `pdftotext -layout` extraction and PyMuPDF word coordinates saved outside the repository in `/tmp/si5351-review/`. This installed pdftotext does not preserve layout, so images and word coordinates determine columns.
+
+| Pages | Second-pass checks and findings |
+|---|---|
+| 1–7 | Features, applications, package photos, all seven block diagrams, ordering table and both TOC pages compared with the rendered pages. No confirmed correction. |
+| 8–13 | Tables 3–13 checked against images and word positions: MIN/TYP/MAX, both I2C speed groups, shared conditions, superscripts, units, jitter notes and thermal package rows. No confirmed correction; printed ESR unit W and the unusual spread limits preserved. |
+| 14–16 | Functional text and Figures 1–3 checked, including crosspoints, divider routing, external/internal capacitors and VCXO links. No confirmed correction. |
+
+Review in progress; remaining pages and final checks follow below.
