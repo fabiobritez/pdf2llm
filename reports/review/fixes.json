@@ -40098,5 +40098,330 @@
       "pymupdf-text"
     ],
     "severity": "low"
+  },
+  {
+    "id": "si5351-p10-table7-condition-line",
+    "file": "output/si5351/si5351.md",
+    "page": 10,
+    "old": "**Table 7. Output Clock Characteristics**\n\n( $V_{DD} = 2.5\\text{ V} \\pm 10\\%$ , or  $3.3\\text{ V} \\pm 10\\%$ ,  $T_A = -40$  to  $85\\text{ }^\\circ\\text{C}$ )",
+    "new": "**Table 7. Output Clock Characteristics**\n\n(V<sub>DD</sub> = 2.5 V ±10%, or 3.3 V ±10%, T<sub>A</sub> = –40 to 85 °C)",
+    "evidence": "PDF p10 Table 7 condition line: '–40' is printed with an en dash (U+2013), not a minus.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p10-rise-fall-condition-both-rows",
+    "file": "output/si5351/si5351.md",
+    "page": 10,
+    "old": "| Rise/Fall Time                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | $t_r$           | 20%–80%, $C_L = 5\\text{ pF}$, Default high drive strength | —              | 1   | 1.5 | ns        |\n|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | $t_f$           |                                                           | —              | 1   | 1.5 | ns        |",
+    "new": "| Rise/Fall Time                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | $t_r$           | 20%–80%, $C_L = 5\\text{ pF}$, Default high drive strength | —              | 1   | 1.5 | ns        |\n|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | $t_f$           | 20%–80%, $C_L = 5\\text{ pF}$, Default high drive strength | —              | 1   | 1.5 | ns        |",
+    "evidence": "PDF p10 Table 7: the Rise/Fall Time test condition '20%–80%, CL = 5 pF, Default high drive strength' is one merged cell spanning the t_r and t_f rows; the conversion gave it to t_r only.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p10-voh-vol-condition-en-dash",
+    "file": "output/si5351/si5351.md",
+    "page": 10,
+    "old": "| Output High Voltage                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | $V_{OH}$        | $C_L = 5\\text{ pF}$                                       | $V_{DD} - 0.6$ | —   | —   | V         |\n| Output Low Voltage                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | $V_{OL}$        |                                                           | —              | —   | 0.6 | V         |",
+    "new": "| Output High Voltage                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | $V_{OH}$        | $C_L = 5\\text{ pF}$                                       | V<sub>DD</sub> – 0.6 | —   | —   | V         |\n| Output Low Voltage                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | $V_{OL}$        | $C_L = 5\\text{ pF}$                                       | —              | —   | 0.6 | V         |",
+    "evidence": "PDF p10 Table 7: 'CL = 5 pF' is one merged cell spanning the V_OH and V_OL rows (conversion gave it to V_OH only); V_OH Min printed 'VDD – 0.6' with an en dash (U+2013).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p10-notes-numbering",
+    "file": "output/si5351/si5351.md",
+    "page": 10,
+    "old": "<li>Only two unique frequencies above 112.5 MHz can be simultaneously output.</li><li>Measured over 10K cycles. Jitter is only specified at the default high drive strength (<math>50\\text{ }\\Omega</math> output impedance).</li><li>Jitter",
+    "new": "<li>1. Only two unique frequencies above 112.5 MHz can be simultaneously output.</li><li>2. Measured over 10K cycles. Jitter is only specified at the default high drive strength (50 Ω output impedance).</li><li>3. Jitter",
+    "evidence": "PDF p10 Table 7 notes are numbered 1., 2., 3. (referenced by the superscripts 1 and 2,3); the conversion dropped the numbers in an unstyled list. '50 Ω' written as printed.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-toe-micro-sign",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "| Output Enable Time                                                 | $T_{OE}$   | From OEB pulled low to valid clock output, $C_L = 5\\text{ pF}$, $f_{CLKn} > 1\\text{ MHz}$       | —    | —          | 10       | $\\mu\\text{s}$ |",
+    "new": "| Output Enable Time                                                 | $T_{OE}$   | From OEB pulled low to valid clock output, $C_L = 5\\text{ pF}$, $f_{CLKn} > 1\\text{ MHz}$       | —    | —          | 10       | µs |",
+    "evidence": "PDF p9 Table 5 unit is 'µs' with U+00B5 MICRO SIGN in the text layer (LaTeX \\mu in the conversion).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p9-tfreq-micro-sign",
+    "file": "output/si5351/si5351.md",
+    "page": 9,
+    "old": "| Output Frequency Transition Time                                   | $T_{FREQ}$ | $f_{CLKn} > 1\\text{ MHz}$                                                                       | —    | —          | 10       | $\\mu\\text{s}$ |",
+    "new": "| Output Frequency Transition Time                                   | $T_{FREQ}$ | $f_{CLKn} > 1\\text{ MHz}$                                                                       | —    | —          | 10       | µs |",
+    "evidence": "PDF p9 Table 5 unit is 'µs' with U+00B5 MICRO SIGN in the text layer (LaTeX \\mu in the conversion).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p11-table8-micro-sign",
+    "file": "output/si5351/si5351.md",
+    "page": 11,
+    "old": "| Crystal Max Drive Level                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | d<sub>L</sub>    | 100 | —   | —   | μW   |",
+    "new": "| Crystal Max Drive Level                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | d<sub>L</sub>    | 100 | —   | —   | µW   |",
+    "evidence": "PDF p11 Table 8 unit 'µW' uses U+00B5 MICRO SIGN (text layer), not Greek mu U+03BC.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p11-table8-notes-quotes",
+    "file": "output/si5351/si5351.md",
+    "page": 11,
+    "old": "should use the device's internal",
+    "new": "should use the device’s internal",
+    "evidence": "PDF p11 Table 8 note 1 prints 'device’s' with a right single quotation mark (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p11-table8-note2-quotes",
+    "file": "output/si5351/si5351.md",
+    "page": 11,
+    "old": "Refer to \"AN551: Crystal Selection Guide\" for",
+    "new": "Refer to “AN551: Crystal Selection Guide” for",
+    "evidence": "PDF p11 Table 8 note 2 prints curly double quotes around the application note title (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p11-table9-vil-en-dash",
+    "file": "output/si5351/si5351.md",
+    "page": 11,
+    "old": "| LOW Level Input Voltage                                                                                                                                                                                                                        | V<sub>ILI2C</sub>             |                                            | −0.5                      | 0.3 x V<sub>DDI2C</sub> | −0.5                                | 0.3 x V<sub>DDI2C</sub><sup>2</sup> | V    |",
+    "new": "| LOW Level Input Voltage                                                                                                                                                                                                                        | V<sub>ILI2C</sub>             |                                            | –0.5                      | 0.3 x V<sub>DDI2C</sub> | –0.5                                | 0.3 x V<sub>DDI2C</sub><sup>2</sup> | V    |",
+    "evidence": "PDF p11 Table 9: Min '–0.5' (both modes) printed with an en dash (U+2013, text layer); the conversion used U+2212.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p11-table9-input-current-en-dash-micro",
+    "file": "output/si5351/si5351.md",
+    "page": 11,
+    "old": "| Input Current                                                                                                                                                                                                                                  | I<sub>II2C</sub>              |                                            | −10                       | 10                      | −10                                 | 10                                  | μA   |",
+    "new": "| Input Current                                                                                                                                                                                                                                  | I<sub>II2C</sub>              |                                            | –10                       | 10                      | –10                                 | 10                                  | µA   |",
+    "evidence": "PDF p11 Table 9: Min '–10' (both modes) and unit 'µA' (U+00B5) printed with an en dash (U+2013, text layer); the conversion used U+2212.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p11-table9-cin-en-dash",
+    "file": "output/si5351/si5351.md",
+    "page": 11,
+    "old": "| Capacitance for Each I/O Pin                                                                                                                                                                                                                   | C<sub>II2C</sub>              | V<sub>IN</sub> = −0.1 to V<sub>DDI2C</sub> | —                         | 4                       | —                                   | 4                                   | pF   |",
+    "new": "| Capacitance for Each I/O Pin                                                                                                                                                                                                                   | C<sub>II2C</sub>              | V<sub>IN</sub> = –0.1 to V<sub>DDI2C</sub> | —                         | 4                       | —                                   | 4                                   | pF   |",
+    "evidence": "PDF p11 Table 9: condition 'VIN = –0.1 to VDDI2C' printed with an en dash (U+2013, text layer); the conversion used U+2212.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p11-table9-note1-quote",
+    "file": "output/si5351/si5351.md",
+    "page": 11,
+    "old": "Refer to NXP's UM10204",
+    "new": "Refer to NXP’s UM10204",
+    "evidence": "PDF p11 Table 9 note 1 prints 'NXP’s' with a right single quotation mark (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p13-table13-en-dashes",
+    "file": "output/si5351/si5351.md",
+    "page": 13,
+    "old": "| DC Supply Voltage                                                                                                                                                                                                                                                                                                                                                                   | $V_{DD\\_max}$   |                 | −0.5 to 3.8       | V    |\n| Input Voltage                                                                                                                                                                                                                                                                                                                                                                       | $V_{IN\\_CLKIN}$ | CLKIN, SCL, SDA | −0.5 to 3.8       | V    |\n|                                                                                                                                                                                                                                                                                                                                                                                     | $V_{IN\\_VC}$    | VC              | −0.5 to (VDD+0.3) | V    |\n|                                                                                                                                                                                                                                                                                                                                                                                     | $V_{IN\\_XA/B}$  | Pins XA, XB     | −0.5 to 1.3 V     | V    |\n| Junction Temperature                                                                                                                                                                                                                                                                                                                                                                | $T_J$           |                 | −55 to 150        | °C   |",
+    "new": "| DC Supply Voltage                                                                                                                                                                                                                                                                                                                                                                   | $V_{DD\\_max}$   |                 | –0.5 to 3.8       | V    |\n| Input Voltage                                                                                                                                                                                                                                                                                                                                                                       | $V_{IN\\_CLKIN}$ | CLKIN, SCL, SDA | –0.5 to 3.8       | V    |\n|                                                                                                                                                                                                                                                                                                                                                                                     | $V_{IN\\_VC}$    | VC              | –0.5 to (VDD+0.3) | V    |\n|                                                                                                                                                                                                                                                                                                                                                                                     | $V_{IN\\_XA/B}$  | Pins XA, XB     | –0.5 to 1.3 V     | V    |\n| Junction Temperature                                                                                                                                                                                                                                                                                                                                                                | $T_J$           |                 | –55 to 150        | °C   |",
+    "evidence": "PDF p13 Table 13: the ranges '–0.5 to 3.8', '–0.5 to (VDD+0.3)', '–0.5 to 1.3 V' and '–55 to 150' are printed with en dashes (U+2013, text layer); the conversion used U+2212.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p14-fig1-block-diagram-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 14,
+    "old": "![Schematic: Block diagram of a digital clock generator architecture with synthesis stages.](img/a26e142d3df5bef41a84a9dd099d7825_img.jpg)\n\nThe diagram illustrates a digital clock generator architecture divided into four main stages: Input Stage, Synthesis Stage 1, Synthesis Stage 2, and Output Stage.\n\n**Input Stage:**\n\n- CLKIN:** Connected to a **Div** block.\n- XTAL:** Connected to an **OSC** block.\n- XA:** Connected to the **OSC** block.\n- XB:** Connected to the **OSC** block.\n- VC:** Connected to a **VCXO** block.\n\n**Synthesis Stage 1:**\n\n- A crossbar switch receives inputs from the **Div** and **OSC** blocks.\n- It is connected to **PLL A (SSC)** and **PLL B (VCXO)**.\n\n**Synthesis Stage 2:**\n\n- A large crossbar switch receives inputs from **PLL A (SSC)** and **PLL B (VCXO)**.\n- It is connected to **Multi Synth 0** through **Multi Synth 7**.\n\n**Output Stage:**\n\n- R0** through **R7** are connected to the **Multi Synth** blocks.\n- Each **R** block is connected to an inverter, producing the following outputs:\n  - CLK0** (from **R0**)\n  - CLK1** (from **R1**)\n  - VDDOB** (from **R2**)\n  - CLK2** (from **R3**)\n  - CLK3** (from **R3**)\n  - VDDOC** (from **R4**)\n  - CLK4** (from **R4**)\n  - CLK5** (from **R5**)\n  - VDDOD** (from **R6**)\n  - CLK6** (from **R6**)\n  - CLK7** (from **R7**)\n\n**VDDOA:** Connected to the inverter for **R0**.\n\nSchematic: Block diagram of a digital clock generator architecture with synthesis stages.\n",
+    "new": "![Block diagram in four stages. Input Stage: CLKIN goes through a 'Div' block; a crystal (XTAL) between XA and XB drives the OSC block; VC drives the VCXO block (a dotted arrow goes from OSC to VCXO). Synthesis Stage 1: the Div and OSC outputs enter a crosspoint switch that feeds 'PLL A (SSC)' and 'PLL B (VCXO)'. Synthesis Stage 2: the PLL A, PLL B and VCXO outputs enter a second crosspoint switch that feeds Multi Synth 0 to Multi Synth 7. Output Stage: each Multi Synth n drives an R divider Rn and an output buffer to CLKn (CLK0 to CLK7); the buffers are supplied in pairs by VDDOA (CLK0, CLK1), VDDOB (CLK2, CLK3), VDDOC (CLK4, CLK5) and VDDOD (CLK6, CLK7).](img/a26e142d3df5bef41a84a9dd099d7825_img.jpg)\n\nBlock diagram in four stages. Input Stage: CLKIN goes through a 'Div' block; a crystal (XTAL) between XA and XB drives the OSC block; VC drives the VCXO block (a dotted arrow goes from OSC to VCXO). Synthesis Stage 1: the Div and OSC outputs enter a crosspoint switch that feeds 'PLL A (SSC)' and 'PLL B (VCXO)'. Synthesis Stage 2: the PLL A, PLL B and VCXO outputs enter a second crosspoint switch that feeds Multi Synth 0 to Multi Synth 7. Output Stage: each Multi Synth n drives an R divider Rn and an output buffer to CLKn (CLK0 to CLK7); the buffers are supplied in pairs by VDDOA (CLK0, CLK1), VDDOB (CLK2, CLK3), VDDOC (CLK4, CLK5) and VDDOD (CLK6, CLK7).\n",
+    "evidence": "PDF p14 Figure 1: the VCXO output goes directly to the Stage 2 crosspoint (not PLL B), XA/XB are the crystal terminals of the OSC, the R blocks drive buffers whose supplies VDDOA-D serve output pairs. The AI text listed 'VDDOB (from R2)', 'CLK2 (from R3)', an inverter per R block and broken '**' markup; rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p15-fig2-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 15,
+    "old": "![Circuit: Circuit schematic showing optional external and internal load capacitance.](img/9b6b5924b48bf2fd5f347f88f06f45b3_img.jpg)\n\nThe diagram illustrates a circuit with two terminals, **XA** and **XB**, connected to a load. The load consists of two parallel branches, each with a capacitor and a switch.\n\n**External Load Capacitance:**\n\n- Optional additional external load capacitance ( $\\leq 2$  pF)\n\n**Internal Load Capacitance:**\n\n- Optional internal load capacitance (0, 6, 8, 10 pF)\n\nThe circuit shows two parallel branches. Each branch has a capacitor connected to a switch. The switches are connected to the terminals XA and XB. The internal capacitance is shown as optional values (0, 6, 8, 10 pF).\n\nCircuit: Circuit schematic showing optional external and internal load capacitance.\n",
+    "new": "![Circuit: a crystal is connected between the XA and XB pins outside the device. Each pin also has an optional external capacitor to ground (dotted connection), labeled 'Optional additional external load capacitance (≤ 2 pF)'. Inside the device each of XA and XB connects through a switch to an internal capacitor to ground, labeled 'Optional internal load capacitance 0, 6, 8,10 pF'.](img/9b6b5924b48bf2fd5f347f88f06f45b3_img.jpg)\n\nCircuit: a crystal is connected between the XA and XB pins outside the device. Each pin also has an optional external capacitor to ground (dotted connection), labeled 'Optional additional external load capacitance (≤ 2 pF)'. Inside the device each of XA and XB connects through a switch to an internal capacitor to ground, labeled 'Optional internal load capacitance 0, 6, 8,10 pF'.\n",
+    "evidence": "PDF p15 Figure 2: crystal between XA and XB, optional external capacitors to ground on each pin, and switched internal capacitors to ground inside the device. The AI text described 'a load with two parallel branches' with switches connected to the terminals and omitted the crystal; rewritten from the drawing with the printed labels.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p16-output-s-apostrophe",
+    "file": "output/si5351/si5351.md",
+    "page": 16,
+    "old": "synthesizes the VCXO output's center frequency",
+    "new": "synthesizes the VCXO output’s center frequency",
+    "evidence": "PDF p16 prints 'output’s' with a right single quotation mark (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p16-fig3-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 16,
+    "old": "![Schematic: Block diagram of a clock generation circuit with VCXO and multi-synths.](img/41a438d7e4adc17c3a4005e7c9500091_img.jpg)\n\nThe diagram illustrates a clock generation circuit. A Fixed Frequency Crystal (non-pullable) is connected to terminals XA and XB. The crystal is connected to an OSC (Oscillator) and a VCXO (Voltage-Controlled Crystal Oscillator). The VCXO is controlled by a Control Voltage (VC) input. The output of the VCXO is split into three paths, each leading to a Multi Synth (Synth 0, Synth 1, Synth 2). Each Multi Synth is connected to a resistor (R0, R1, R2) and a buffer. The outputs of the buffers are combined and fed into a final buffer to produce three clock outputs: CLK0, CLK1, and CLK2. A feedback loop from the final buffer is connected to the crystal.\n\nThe clock frequency generated from CLK0 is controlled by the VC input.\n\nAdditional MultiSynths can be \"linked\" to the VCXO to generate additional clock frequencies.\n\nSchematic: Block diagram of a clock generation circuit with VCXO and multi-synths.\n",
+    "new": "![Diagram: a 'Fixed Frequency Crystal (non-pullable)' is connected between XA and XB, which drive the OSC block; the OSC block connects to the VCXO block, which is driven by the VC pin ('Control Voltage'). The VCXO output is routed to Multi Synth 0 and, drawn dashed, to Multi Synth 1 and Multi Synth 2 (dots below indicate more). Each Multi Synth n drives an R divider Rn and a buffer to output CLKn (CLK0, CLK1, CLK2).\n\nAnnotations: 'The clock frequency generated from CLK0 is controlled by the VC input' (next to CLK0); 'Additional MultiSynths can be “linked” to the VCXO to generate additional clock frequencies' (bracketing CLK1 and CLK2).](img/41a438d7e4adc17c3a4005e7c9500091_img.jpg)\n\nDiagram: a 'Fixed Frequency Crystal (non-pullable)' is connected between XA and XB, which drive the OSC block; the OSC block connects to the VCXO block, which is driven by the VC pin ('Control Voltage'). The VCXO output is routed to Multi Synth 0 and, drawn dashed, to Multi Synth 1 and Multi Synth 2 (dots below indicate more). Each Multi Synth n drives an R divider Rn and a buffer to output CLKn (CLK0, CLK1, CLK2).\n\nAnnotations: 'The clock frequency generated from CLK0 is controlled by the VC input' (next to CLK0); 'Additional MultiSynths can be “linked” to the VCXO to generate additional clock frequencies' (bracketing CLK1 and CLK2).\n",
+    "evidence": "PDF p16 Figure 3: the crystal drives the OSC (not the VCXO directly), the VCXO feeds Multi Synth 0-2 (1 and 2 dashed), each with R divider and buffer to its own CLK output; the AI text invented outputs 'combined into a final buffer', a feedback loop to the crystal and called R0-R2 resistors. Rewritten from the drawing; the two printed annotations kept verbatim (curly quotes as printed).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p17-ssen-pin-name-4-4",
+    "file": "output/si5351/si5351.md",
+    "page": 17,
+    "old": "variants also have a SSSEN control pin. See \"4.5.2. Spread Spectrum Enable (SSSEN)—Si5351A",
+    "new": "variants also have a SSEN control pin. See \"4.5.2. Spread Spectrum Enable (SSEN)—Si5351A",
+    "evidence": "PDF p17 4.4 prints 'a SSEN control pin' and '(SSEN)' (pin name SSEN, as in the TOC, block diagrams and pin tables); the conversion read 'SSSEN'.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p17-ssen-heading-4-5",
+    "file": "output/si5351/si5351.md",
+    "page": 17,
+    "old": "### 4.5. Control Pins (OEB, SSSEN)",
+    "new": "### 4.5. Control Pins (OEB, SSEN)",
+    "evidence": "PDF p17 heading 4.5 is 'Control Pins (OEB, SSEN)' (also in the TOC); conversion read 'SSSEN'.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p17-ssen-section-4-5-2",
+    "file": "output/si5351/si5351.md",
+    "page": 17,
+    "old": "#### 4.5.2. Spread Spectrum Enable (SSSEN)—Si5351A and Si5351B Only\n\nThis control pin allows disabling the spread spectrum feature for all outputs that were configured with spread spectrum enabled. Hold SSSEN low to disable spread spectrum. The SSSEN pin",
+    "new": "#### 4.5.2. Spread Spectrum Enable (SSEN)—Si5351A and Si5351B Only\n\nThis control pin allows disabling the spread spectrum feature for all outputs that were configured with spread spectrum enabled. Hold SSEN low to disable spread spectrum. The SSEN pin",
+    "evidence": "PDF p17 4.5.2 heading and text print 'SSEN' (three times); conversion read 'SSSEN'.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p17-fig4-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 17,
+    "old": "![Technical illustration: Comparison of frequency spectrum shapes with no spread, center spread, and down spread.](img/36117e9cb27c58484cd8d3e5f9dc7ac3_img.jpg)\n\nThe diagram illustrates three frequency spectrum shapes centered at  $f_c$ :\n\n- No Spread:** A sharp, narrow peak labeled \"Center Frequency Amplitude\".\n- Center Spread:** A wider, lower peak labeled \"Reduced Amplitude and EMI\".\n- Down Spread:** A peak with a lower amplitude and wider bandwidth, also labeled \"Reduced Amplitude and EMI\".\n\nThe x-axis is labeled  $f_c$  and the y-axis is labeled \"Center Frequency Amplitude\".\n\n**No Spread**\n\n**Center Spread**\n\n**Down Spread**\n\nTechnical illustration: Comparison of frequency spectrum shapes with no spread, center spread, and down spread.\n",
+    "new": "![Three spectrum sketches, each a narrow peak centered at f_c on a frequency axis. 'No Spread Spectrum': only the narrow peak, its height labeled 'Center Frequency Amplitude'. 'Center Spread': a dashed flat-topped spectrum of lower height extends symmetrically on both sides of f_c, with the height drop labeled 'Reduced Amplitude and EMI' and a double arrow showing its width. 'Down Spread': the dashed lower spectrum extends only below f_c (its upper edge at f_c), also labeled 'Reduced Amplitude and EMI'.](img/36117e9cb27c58484cd8d3e5f9dc7ac3_img.jpg)\n\nThree spectrum sketches, each a narrow peak centered at f<sub>c</sub> on a frequency axis. 'No Spread Spectrum': only the narrow peak, its height labeled 'Center Frequency Amplitude'. 'Center Spread': a dashed flat-topped spectrum of lower height extends symmetrically on both sides of f<sub>c</sub>, with the height drop labeled 'Reduced Amplitude and EMI' and a double arrow showing its width. 'Down Spread': the dashed lower spectrum extends only below f<sub>c</sub> (its upper edge at f<sub>c</sub>), also labeled 'Reduced Amplitude and EMI'.\n",
+    "evidence": "PDF p17 Figure 4: the AI text said the x-axis is labeled f_c and the y-axis 'Center Frequency Amplitude', and described center/down spread as single wider peaks; the drawing shows the original peak with a dashed lower spread spectrum (symmetric for center spread, below f_c for down spread). Panel label is 'No Spread Spectrum'. Rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p18-read-status-indicators-not-heading",
+    "file": "output/si5351/si5351.md",
+    "page": 18,
+    "old": "## Read Status Indicators\n",
+    "new": "Read Status Indicators\n",
+    "evidence": "PDF p18: 'Read Status Indicators' is a plain body-text line introducing the three round-bullet items (same font as the paragraph), not a section heading.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p18-fig5-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 18,
+    "old": "![Circuit: I2C bus connection diagram for an SI5351 chip.](img/77464a47f104d0d647b2414591137b64_img.jpg)\n\nThe diagram illustrates the I2C bus connection for an SI5351 chip. The bus consists of SCL, SDA, and INTR lines. The SCL line is connected to VDD through a  $\\geq 1\\text{k}$  resistor. The SDA line is connected to ground through a  $4.7\\text{ k}$  resistor. The INTR line is connected to ground. The A0 line is used for I2C Address Select: Pull-up to VDD (A0 = 1) or Pull-down to GND (A0 = 0).\n\nVDD\n\n$\\geq 1\\text{k}$\n\n$\\geq 1\\text{k}$\n\nSI5351\n\nI2C Bus\n\nSCL\n\nSDA\n\n$4.7\\text{ k}$\n\nINTR\n\nI2C Address Select:  \nPull-up to VDD (A0 = 1)  \nPull-down to GND (A0 = 0)\n\nA0\n\nCircuit: I2C bus connection diagram for an SI5351 chip.\n",
+    "new": "![Circuit: the I2C Bus lines SCL (input arrow into the Si5351) and SDA (bidirectional) connect to the Si5351 SCL and SDA pins; each has a pull-up resistor labeled '≥1k' to VDD. The INTR pin is an output to the left with a '4.7 k' pull-up resistor to VDD. The A0 pin is an input labeled 'I2C Address Select: Pull-up to VDD (A0 = 1) Pull-down to GND (A0 = 0)'.](img/77464a47f104d0d647b2414591137b64_img.jpg)\n\nCircuit: the I<sup>2</sup>C Bus lines SCL (input arrow into the Si5351) and SDA (bidirectional) connect to the Si5351 SCL and SDA pins; each has a pull-up resistor labeled '≥1k' to VDD. The INTR pin is an output to the left with a '4.7 k' pull-up resistor to VDD. The A0 pin is an input labeled 'I<sup>2</sup>C Address Select: Pull-up to VDD (A0 = 1) Pull-down to GND (A0 = 0)'.\n",
+    "evidence": "PDF p18 Figure 5: SCL and SDA each have a ≥1k pull-up to VDD and INTR a 4.7 k pull-up to VDD (both resistor columns hang from the VDD rail). The AI text had SDA tied to ground through 4.7 k and INTR connected to ground, plus OCR label lists; rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p18-fig6-slave-address-table",
+    "file": "output/si5351/si5351.md",
+    "page": 18,
+    "old": "![Technical illustration: 8-bit slave address format with bit positions and example values.](img/124c6108c63173818afb8ed49521e22d_img.jpg)\n\n**Slave Address**\n\n|   |   |   |   |   |   |     |   |\n|---|---|---|---|---|---|-----|---|\n|   | 6 | 5 | 4 | 3 | 2 | 1   | 0 |\n| 1 | 1 | 0 | 0 | 0 | 0 | 0/1 |   |\n\nA line points from the 0/1 bit to the label A0.\n\nTechnical illustration: 8-bit slave address format with bit positions and example values.\n",
+    "new": "![Slave address field: bits 6 to 0 hold 1, 1, 0, 0, 0, 0 and '0/1'; bit 0 (0/1) is marked A0.](img/124c6108c63173818afb8ed49521e22d_img.jpg)\n\n**Slave Address**\n\n| 6 | 5 | 4 | 3 | 2 | 1 | 0   |\n|---|---|---|---|---|---|-----|\n| 1 | 1 | 0 | 0 | 0 | 0 | 0/1 |\n\nA0 (bit 0)\n",
+    "evidence": "PDF p18 Figure 6: seven bit boxes 6..0 holding 1 1 0 0 0 0 0/1 with A0 pointing at bit 0. The conversion's table had an empty first column, shifting the values one bit left (bit 6 = 1 under an empty header and an empty bit 0), and an '8-bit' AI description.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
   }
 ]
