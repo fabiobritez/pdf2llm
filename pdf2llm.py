@@ -46,6 +46,11 @@ def convert_pdf(source: Path, destination: Path) -> Path:
     destination.mkdir(parents=True, exist_ok=True)
 
     # Datalab acepta varios formatos separados por comas en un único trabajo.
+    # Do not pass extras="chart_understanding": that paid add-on turns graphs
+    # into invented data tables, which this project forbids. Captions stay on
+    # (disable_image_captions=False) so the qualitative figure description is
+    # kept; tools/strip_chart_tables.py then removes any curve-data tables that
+    # the caption still appends.
     options = ConvertOptions(
         output_format=OUTPUT_FORMATS,
         mode="accurate",

@@ -45,7 +45,8 @@ for ST in $STAGES; do
       rm -f output/$NAME/$NAME.html output/$NAME/$NAME.json output/$NAME/$NAME.chunks.json
       git add "output/$NAME"   # images must be tracked so relocate_images.py can `git mv` them into img/
       "$PY" tools/relocate_images.py "$NAME" > /dev/null
-      git add "$NAME.pdf" "output/$NAME" && git commit -qm "$NAME: Datalab first-pass conversion (base for fixes.json)"
+      "$PY" tools/strip_chart_tables.py "$NAME"
+      git add "$NAME.pdf" "output/$NAME" && git commit -qm "$NAME: Datalab first-pass conversion (base for fixes.json; chart-data tables stripped)"
       BASE=$(git rev-parse --short HEAD)
       "$PY" - "$NAME" "$BASE" <<'PYEOF'
 import json, sys
@@ -65,7 +66,7 @@ PYEOF
   sed "s/__NAME__/$NAME/g" "$T" > "$P"
   if [ "$ST" != convert ]; then cat >> "$P" <<NOTE
 
-Nota: la base de $NAME es el commit de reports/review/bases.json (conversión Datalab o transcripción inicial de agente, no necesariamente el 6439792). Si la base es Datalab: sus descripciones de figuras (alt y párrafo siguiente) son texto generado por IA y suelen traer tablas de valores estimados leídas de curvas, histogramas o capturas de osciloscopio; eliminalas y reemplazalas por una descripción de forma/orden de curvas y una nota de que los valores se leen de la imagen/PDF (patrón de los fixes *-figure-curve-table-removed); verificá además cada descripción de diagrama, pinout y circuito contra el dibujo. Las correcciones van igual en reports/review/fixes.json y tools/replay_fixes.py debe seguir reproduciendo todos los .md.
+Nota: la base de $NAME es el commit de reports/review/bases.json (conversión Datalab o transcripción inicial de agente, no necesariamente el 6439792). Si la base es Datalab: sus descripciones de figuras (alt y párrafo siguiente) son texto generado por IA. tools/strip_chart_tables.py ya reemplazó las tablas de valores estimados leídas de curvas/histogramas por la nota estándar (*-figure-curve-table-removed); no reconstruyas esas tablas, solo confirmá que no quedó ninguna y que la descripción de forma/orden de curvas está bien, con la nota de que los valores se leen de la imagen/PDF. Verificá además cada descripción de diagrama, pinout y circuito contra el dibujo. Las correcciones van igual en reports/review/fixes.json y tools/replay_fixes.py debe seguir reproduciendo todos los .md.
 NOTE
   fi
   [ "$ST" = cross ] && cat >> "$P" <<NOTE
