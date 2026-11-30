@@ -40325,7 +40325,7 @@
     "file": "output/si5351/si5351.md",
     "page": 16,
     "old": "![Schematic: Block diagram of a clock generation circuit with VCXO and multi-synths.](img/41a438d7e4adc17c3a4005e7c9500091_img.jpg)\n\nThe diagram illustrates a clock generation circuit. A Fixed Frequency Crystal (non-pullable) is connected to terminals XA and XB. The crystal is connected to an OSC (Oscillator) and a VCXO (Voltage-Controlled Crystal Oscillator). The VCXO is controlled by a Control Voltage (VC) input. The output of the VCXO is split into three paths, each leading to a Multi Synth (Synth 0, Synth 1, Synth 2). Each Multi Synth is connected to a resistor (R0, R1, R2) and a buffer. The outputs of the buffers are combined and fed into a final buffer to produce three clock outputs: CLK0, CLK1, and CLK2. A feedback loop from the final buffer is connected to the crystal.\n\nThe clock frequency generated from CLK0 is controlled by the VC input.\n\nAdditional MultiSynths can be \"linked\" to the VCXO to generate additional clock frequencies.\n\nSchematic: Block diagram of a clock generation circuit with VCXO and multi-synths.\n",
-    "new": "![Diagram: a 'Fixed Frequency Crystal (non-pullable)' is connected between XA and XB, which drive the OSC block; the OSC block connects to the VCXO block, which is driven by the VC pin ('Control Voltage'). The VCXO output is routed to Multi Synth 0 and, drawn dashed, to Multi Synth 1 and Multi Synth 2 (dots below indicate more). Each Multi Synth n drives an R divider Rn and a buffer to output CLKn (CLK0, CLK1, CLK2).\n\nAnnotations: 'The clock frequency generated from CLK0 is controlled by the VC input' (next to CLK0); 'Additional MultiSynths can be “linked” to the VCXO to generate additional clock frequencies' (bracketing CLK1 and CLK2).](img/41a438d7e4adc17c3a4005e7c9500091_img.jpg)\n\nDiagram: a 'Fixed Frequency Crystal (non-pullable)' is connected between XA and XB, which drive the OSC block; the OSC block connects to the VCXO block, which is driven by the VC pin ('Control Voltage'). The VCXO output is routed to Multi Synth 0 and, drawn dashed, to Multi Synth 1 and Multi Synth 2 (dots below indicate more). Each Multi Synth n drives an R divider Rn and a buffer to output CLKn (CLK0, CLK1, CLK2).\n\nAnnotations: 'The clock frequency generated from CLK0 is controlled by the VC input' (next to CLK0); 'Additional MultiSynths can be “linked” to the VCXO to generate additional clock frequencies' (bracketing CLK1 and CLK2).\n",
+    "new": "![Diagram: a 'Fixed Frequency Crystal (non-pullable)' is connected between XA and XB, which drive the OSC block; the OSC block connects to the VCXO block, which is driven by the VC pin ('Control Voltage'). The VCXO output is routed to Multi Synth 0 and, drawn dashed, to Multi Synth 1 and Multi Synth 2 (dots below indicate more). Each Multi Synth n drives an R divider Rn and a buffer to output CLKn (CLK0, CLK1, CLK2).](img/41a438d7e4adc17c3a4005e7c9500091_img.jpg)\n\nDiagram: a 'Fixed Frequency Crystal (non-pullable)' is connected between XA and XB, which drive the OSC block; the OSC block connects to the VCXO block, which is driven by the VC pin ('Control Voltage'). The VCXO output is routed to Multi Synth 0 and, drawn dashed, to Multi Synth 1 and Multi Synth 2 (dots below indicate more). Each Multi Synth n drives an R divider Rn and a buffer to output CLKn (CLK0, CLK1, CLK2).\n\nAnnotations: 'The clock frequency generated from CLK0 is controlled by the VC input' (next to CLK0); 'Additional MultiSynths can be “linked” to the VCXO to generate additional clock frequencies' (bracketing CLK1 and CLK2).\n",
     "evidence": "PDF p16 Figure 3: the crystal drives the OSC (not the VCXO directly), the VCXO feeds Multi Synth 0-2 (1 and 2 dashed), each with R divider and buffer to its own CLK output; the AI text invented outputs 'combined into a final buffer', a feedback loop to the crystal and called R0-R2 resistors. Rewritten from the drawing; the two printed annotations kept verbatim (curly quotes as printed).",
     "sources": [
       "pdf-image",
@@ -40418,6 +40418,175 @@
     "old": "![Technical illustration: 8-bit slave address format with bit positions and example values.](img/124c6108c63173818afb8ed49521e22d_img.jpg)\n\n**Slave Address**\n\n|   |   |   |   |   |   |     |   |\n|---|---|---|---|---|---|-----|---|\n|   | 6 | 5 | 4 | 3 | 2 | 1   | 0 |\n| 1 | 1 | 0 | 0 | 0 | 0 | 0/1 |   |\n\nA line points from the 0/1 bit to the label A0.\n\nTechnical illustration: 8-bit slave address format with bit positions and example values.\n",
     "new": "![Slave address field: bits 6 to 0 hold 1, 1, 0, 0, 0, 0 and '0/1'; bit 0 (0/1) is marked A0.](img/124c6108c63173818afb8ed49521e22d_img.jpg)\n\n**Slave Address**\n\n| 6 | 5 | 4 | 3 | 2 | 1 | 0   |\n|---|---|---|---|---|---|-----|\n| 1 | 1 | 0 | 0 | 0 | 0 | 0/1 |\n\nA0 (bit 0)\n",
     "evidence": "PDF p18 Figure 6: seven bit boxes 6..0 holding 1 1 0 0 0 0 0/1 with A0 pointing at bit 0. The conversion's table had an empty first column, shifting the values one bit left (bit 6 = 1 under an empty header and an empty bit 0), and an '8-bit' AI description.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p19-fig7-write-frames",
+    "file": "output/si5351/si5351.md",
+    "page": 19,
+    "old": "![Technical illustration: I2C write operation burst single byte protocol sequence and bit field definitions.](img/2b3a967f6ce4f23649be995a353e39f8_img.jpg)\n\n**Write Operation – Single Byte**\n\n|   |                |   |   |                |   |            |   |   |\n|---|----------------|---|---|----------------|---|------------|---|---|\n| S | Slv Addr [6:0] | 0 | A | Reg Addr [7:0] | A | Data [7:0] | A | P |\n|---|----------------|---|---|----------------|---|------------|---|---|\n\n**Write Operation - Burst (Auto Address Increment)**\n\n|   |                |   |   |                |   |            |   |            |   |   |\n|---|----------------|---|---|----------------|---|------------|---|------------|---|---|\n| S | Slv Addr [6:0] | 0 | A | Reg Addr [7:0] | A | Data [7:0] | A | Data [7:0] | A | P |\n|---|----------------|---|---|----------------|---|------------|---|------------|---|---|\n\nReg Addr +1\n\n☐ From slave to master\n\n☐ From master to slave\n\n1 – Read  \n0 – Write  \nA – Acknowledge (SDA LOW)  \nN – Not Acknowledge (SDA HIGH)  \nS – START condition  \nP – STOP condition\n\nTechnical illustration: I2C write operation burst single byte protocol sequence and bit field definitions.\n",
+    "new": "![I2C write frames. Single byte: S, Slv Addr [6:0], 0, A, Reg Addr [7:0], A, Data [7:0], A, P. Burst: S, Slv Addr [6:0], 0, A, Reg Addr [7:0], A, Data [7:0], A, Data [7:0], A, P, with the second Data [7:0] bracketed 'Reg Addr +1'. Fields sent from master to slave (S, address, 0, register address, data, P) are shaded; the A fields from slave to master are white.](img/2b3a967f6ce4f23649be995a353e39f8_img.jpg)\n\nI<sup>2</sup>C write frames. Single byte: S, Slv Addr [6:0], 0, A, Reg Addr [7:0], A, Data [7:0], A, P. Burst: S, Slv Addr [6:0], 0, A, Reg Addr [7:0], A, Data [7:0], A, Data [7:0], A, P, with the second Data [7:0] bracketed 'Reg Addr +1'. Fields sent from master to slave (S, address, 0, register address, data, P) are shaded; the A fields from slave to master are white.\n\n**Write Operation – Single Byte**\n\n| S | Slv Addr [6:0] | 0 | A | Reg Addr [7:0] | A | Data [7:0] | A | P |\n|---|----------------|---|---|----------------|---|------------|---|---|\n\n**Write Operation - Burst (Auto Address Increment)**\n\n| S | Slv Addr [6:0] | 0 | A | Reg Addr [7:0] | A | Data [7:0] | A | Data [7:0] | A | P |\n|---|----------------|---|---|----------------|---|------------|---|------------|---|---|\n\nReg Addr +1\n\n☐ From slave to master\n\n☐ From master to slave\n\n1 – Read  \n0 – Write  \nA – Acknowledge (SDA LOW)  \nN – Not Acknowledge (SDA HIGH)  \nS – START condition  \nP – STOP condition\n",
+    "evidence": "PDF p19 Figure 7: the frame tables had an empty header row and a second '|---|' separator line rendered as a data row; rewritten as one row per frame (fields unchanged) and the AI caption replaced by a description of the frames including which fields are master-driven (shaded) and slave-driven (white).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p19-fig8-read-frames",
+    "file": "output/si5351/si5351.md",
+    "page": 19,
+    "old": "![Technical illustration: I2C read operation single byte and burst modes with bit fields.](img/898fb89a50d9ec1dfb4e425c816976a7_img.jpg)\n\n**Read Operation – Single Byte**\n\n|   |                |   |   |                |   |   |\n|---|----------------|---|---|----------------|---|---|\n| S | Slv Addr [6:0] | 0 | A | Reg Addr [7:0] | A | P |\n| S | Slv Addr [6:0] | 1 | A | Data [7:0]     | N | P |\n\n**Read Operation - Burst (Auto Address Increment)**\n\n|   |                |   |   |                |   |            |   |\n|---|----------------|---|---|----------------|---|------------|---|\n| S | Slv Addr [6:0] | 0 | A | Reg Addr [7:0] | A | P          |   |\n| S | Slv Addr [6:0] | 1 | A | Data [7:0]     | A | Data [7:0] |   |\n|   |                |   |   |                |   | N          | P |\n\nReg Addr +1\n\n☐ From slave to master\n\n☐ From master to slave\n\n1 – Read  \n0 – Write  \nA – Acknowledge (SDA LOW)  \nN – Not Acknowledge (SDA HIGH)  \nS – START condition  \nP – STOP condition\n\nTechnical illustration: I2C read operation single byte and burst modes with bit fields.\n",
+    "new": "![I2C read frames. Single byte: a write frame S, Slv Addr [6:0], 0, A, Reg Addr [7:0], A, P sets the register address, then a read frame S, Slv Addr [6:0], 1, A, Data [7:0], N, P. Burst: the same address-setting write frame, then S, Slv Addr [6:0], 1, A, Data [7:0], A, Data [7:0], N, P, with the second Data [7:0] bracketed 'Reg Addr +1'. Fields from the slave (A after the address bytes and the Data bytes) are white; fields from the master (S, address, R/W bit, register address, the A after a data byte, N, P) are shaded.](img/898fb89a50d9ec1dfb4e425c816976a7_img.jpg)\n\nI<sup>2</sup>C read frames. Single byte: a write frame S, Slv Addr [6:0], 0, A, Reg Addr [7:0], A, P sets the register address, then a read frame S, Slv Addr [6:0], 1, A, Data [7:0], N, P. Burst: the same address-setting write frame, then S, Slv Addr [6:0], 1, A, Data [7:0], A, Data [7:0], N, P, with the second Data [7:0] bracketed 'Reg Addr +1'. Fields from the slave (A after the address bytes and the Data bytes) are white; fields from the master (S, address, R/W bit, register address, the A after a data byte, N, P) are shaded.\n\n**Read Operation – Single Byte**\n\n| S | Slv Addr [6:0] | 0 | A | Reg Addr [7:0] | A | P |\n|---|----------------|---|---|----------------|---|---|\n\n| S | Slv Addr [6:0] | 1 | A | Data [7:0] | N | P |\n|---|----------------|---|---|------------|---|---|\n\n**Read Operation - Burst (Auto Address Increment)**\n\n| S | Slv Addr [6:0] | 0 | A | Reg Addr [7:0] | A | P |\n|---|----------------|---|---|----------------|---|---|\n\n| S | Slv Addr [6:0] | 1 | A | Data [7:0] | A | Data [7:0] | N | P |\n|---|----------------|---|---|------------|---|------------|---|---|\n\nReg Addr +1\n\n☐ From slave to master\n\n☐ From master to slave\n\n1 – Read  \n0 – Write  \nA – Acknowledge (SDA LOW)  \nN – Not Acknowledge (SDA HIGH)  \nS – START condition  \nP – STOP condition\n",
+    "evidence": "PDF p19 Figure 8: the burst read frame is 'S | Slv Addr [6:0] | 1 | A | Data [7:0] | A | Data [7:0] | N | P' on one line; the conversion put the address-setting P under the Data column of a merged table and moved N and P to a third row. Frames rewritten one per table as drawn; AI caption replaced by a description of the frames and shading.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p20-device-s-apostrophe",
+    "file": "output/si5351/si5351.md",
+    "page": 20,
+    "old": "interface. The device's default configuration",
+    "new": "interface. The device’s default configuration",
+    "evidence": "PDF p20 prints 'device’s' with a right single quotation mark (text layer).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p20-fig9-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 20,
+    "old": "![Schematic: Block diagram of a microcontroller showing NVM, RAM, and I2C interface.](img/81a4cbf0b3c4cbc065efdf8f800dadde_img.jpg)\n\nA block diagram of a microcontroller. The top of the block is labeled \"Power-Up\" with a curved arrow pointing down to the \"NVM (OTP) Default Config\" section. The block is divided into two sections: \"NVM (OTP) Default Config\" on the left and \"RAM\" on the right. Below the block is a double-headed arrow labeled \"I<sup>2</sup>C\".\n\n```\ngraph TD; PowerUp[Power-Up] --> NVM[NVM (OTP) Default Config]; subgraph Chip [ ]; NVM; RAM[RAM]; end; Chip <--> I2C[I2C];\n```\n\n**NVM (OTP)**  \nDefault Config\n\n**RAM**\n\nI<sup>2</sup>C\n\nSchematic: Block diagram of a microcontroller showing NVM, RAM, and I2C interface.\n",
+    "new": "![Diagram: two adjacent blocks, 'NVM (OTP) Default Config' on the left and 'RAM' on the right. A curved arrow labeled 'Power-Up' goes from the NVM block to the RAM block (contents copied at power-up). A double-headed arrow labeled 'I2C' connects to the bottom of the RAM block.](img/81a4cbf0b3c4cbc065efdf8f800dadde_img.jpg)\n\nDiagram: two adjacent blocks, 'NVM (OTP) Default Config' on the left and 'RAM' on the right. A curved arrow labeled 'Power-Up' goes from the NVM block to the RAM block (contents copied at power-up). A double-headed arrow labeled 'I<sup>2</sup>C' connects to the bottom of the RAM block.\n",
+    "evidence": "PDF p20 Figure 9: the Power-Up arrow goes from NVM to RAM and I2C connects to the RAM block only. The AI text called it a microcontroller, had the arrow pointing down to the NVM, an invented mermaid graph and OCR label lists; rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p21-fig10-flowchart-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 21,
+    "old": "![Flowchart: Flowchart of output driver configuration and enable steps.](img/812e188283162af0b54fb3e30ffee51b_img.jpg)\n\nTo download ClockBuilder Pro , go to:  \n<https://www.skyworksinc.com/en/application-pages/clockbuilder-pro-software>\n\n```\ngraph TD; A[\"Disable Outputs<br>Set CLKx_DIS high; Reg. 3 = 0xFF\"] --> B[\"Power-down all output drivers<br>Reg. 16, 17, 18, 19, 20, 21, 22, 23 = 0x80\"]; B --> C[\"Set interrupt masks<br>(see register 2 description)\"]; C --> D[\"Write new configuration to device using the contents of the register map generated by ClockBuilder Pro. This step also powers up the output drivers. (Registers 15-92 and 149-170)\"]; D --> E[\"Apply PLLA and PLLB soft reset<br>Reg. 177 = 0xAC\"]; E --> F[\"Enable desired outputs<br>(see Register 3)\"];\n```\n\nRegister Map\n\n```\ngraph TD; RM[Register Map] --> D\n```\n\nThe flowchart illustrates a six-step process for configuring and enabling output drivers. It starts with disabling outputs and setting the CLKx\\_DIS register to 0xFF. It then proceeds to power down all output drivers, set interrupt masks, write a new configuration using a register map, apply PLLA and PLLB soft resets, and finally enable the desired outputs. A 'Register Map' is indicated as a resource for the configuration step.\n\nFlowchart: Flowchart of output driver configuration and enable steps.\n",
+    "new": "![Flowchart of six boxes connected top to bottom by arrows; a 'Register Map' data symbol on the left points into the fourth box.](img/812e188283162af0b54fb3e30ffee51b_img.jpg)\n\nFlowchart of six boxes connected top to bottom by arrows; a 'Register Map' data symbol on the left points into the fourth box.\n\n1. Disable Outputs<br>Set CLKx\\_DIS high; Reg. 3 = 0xFF\n2. Power-down all output drivers<br>Reg. 16, 17, 18, 19, 20, 21, 22, 23 = 0x80\n3. Set interrupt masks<br>(see register 2 description)\n4. Write new configuration to device using the contents of the register map generated by ClockBuilder Pro. This step also powers up the output drivers. (Registers 15-92 and 149-170) ← Register Map\n5. Apply PLLA and PLLB soft reset<br>Reg. 177 = 0xAC\n6. Enable desired outputs<br>(see Register 3)\n\nTo download ClockBuilder Pro , go to:  \n<https://www.skyworksinc.com/en/application-pages/clockbuilder-pro-software>\n",
+    "evidence": "PDF p21 Figure 10: six boxes in sequence with the 'Register Map' input into the 'Write new configuration' box; the box texts are kept verbatim. The conversion had two mermaid graphs (one only 'Register Map --> D') and an AI summary saying the CLKx_DIS register is set to 0xFF; replaced by the box texts in order. The download note is placed after the flowchart as printed (left of box 4).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p22-fig11-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 22,
+    "old": "![Schematic: Clock distribution schematic for the Si5351A chip.](img/7d3d5fb5d09c0cd35a9d637be241651e_img.jpg)\n\nThe diagram illustrates the clock distribution for the Si5351A. A 27 MHz crystal is connected to the XA and XB pins of the Si5351A. The chip's internal oscillator (OSC) and phase-lock loop (PLL) generate seven clock outputs: CLK0 through CLK7. These clocks are distributed to various components: CLK0 (125 MHz) to Ethernet PHY, CLK1 (48 MHz) to USB Controller, CLK2 (28.322 MHz) to HDMI Port, CLK3 (74.25 MHz) to Video/Audio Processor, CLK4 (74.25/1.001 MHz) to Video/Audio Processor, CLK5 (24.576 MHz) to Video/Audio Processor, CLK6 (22.5792 MHz) to Video/Audio Processor, and CLK7 (33.3333 MHz) to CPU.\n\n**Si5351A**\n\n27 MHz\n\nXA\n\nXB\n\nOSC\n\nPLL\n\nMulti Synth 0\n\nMulti Synth 1\n\nMulti Synth 2\n\nMulti Synth 3\n\nMulti Synth 4\n\nMulti Synth 5\n\nMulti Synth 6\n\nMulti Synth 7\n\nCLK0 125 MHz\n\nCLK1 48 MHz\n\nCLK2 28.322 MHz\n\nCLK3 74.25 MHz\n\nCLK4 74.25/1.001 MHz\n\nCLK5 24.576 MHz\n\nCLK6 22.5792 MHz\n\nCLK7 33.3333 MHz\n\nEthernet PHY\n\nUSB Controller\n\nHDMI Port\n\nVideo/Audio Processor\n\nCPU\n\nSchematic: Clock distribution schematic for the Si5351A chip.\n",
+    "new": "![Application diagram: a 27 MHz crystal on XA and XB drives the OSC, which feeds the PLL; the PLL feeds Multi Synth 0 to Multi Synth 7 inside the Si5351A, each driving one output. Outputs and loads: CLK0 125 MHz to the Ethernet PHY, CLK1 48 MHz to the USB Controller, CLK2 28.322 MHz to the HDMI Port, CLK3 74.25 MHz, CLK4 74.25/1.001 MHz, CLK5 24.576 MHz and CLK6 22.5792 MHz to the Video/Audio Processor, CLK7 33.3333 MHz to the CPU. Connector icons are drawn next to the Ethernet, USB and HDMI blocks.](img/7d3d5fb5d09c0cd35a9d637be241651e_img.jpg)\n\nApplication diagram: a 27 MHz crystal on XA and XB drives the OSC, which feeds the PLL; the PLL feeds Multi Synth 0 to Multi Synth 7 inside the Si5351A, each driving one output. Outputs and loads: CLK0 125 MHz to the Ethernet PHY, CLK1 48 MHz to the USB Controller, CLK2 28.322 MHz to the HDMI Port, CLK3 74.25 MHz, CLK4 74.25/1.001 MHz, CLK5 24.576 MHz and CLK6 22.5792 MHz to the Video/Audio Processor, CLK7 33.3333 MHz to the CPU. Connector icons are drawn next to the Ethernet, USB and HDMI blocks.\n",
+    "evidence": "PDF p22 Figure 11: eight outputs CLK0-CLK7 (the AI text said 'seven clock outputs') from Multi Synth 0-7 fed by one PLL; AI text and OCR label list replaced by a description of the drawing with the printed frequencies and loads.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p22-fig12-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 22,
+    "old": "![Schematic: Block diagram of the Si5351B clock generator and its clock outputs.](img/04dc3838022e96d8d5548bb1b777b38c_img.jpg)\n\nThe diagram illustrates the internal architecture of the Si5351B clock generator and its connections to various peripherals.\n\n**Inputs:**\n\n- XA: 27 MHz crystal oscillator input.\n- XB: 27 MHz crystal oscillator input.\n- VC: Voltage control input connected to a resistor and capacitor.\n\n**Internal Blocks:**\n\n- OSC:** Oscillator.\n- PLL:** Phase-Locked Loop.\n- Multi Synth 0:** Multiplier.\n- Multi Synth 1:** Multiplier.\n- Multi Synth 2:** Multiplier.\n- VCXO:** Voltage-Controlled Oscillator.\n- Multi Synth 3:** Multiplier.\n- Multi Synth 4:** Multiplier.\n- Multi Synth 5:** Multiplier.\n\n**Free-running Clocks:**\n\n- CLK0:** 125 MHz, connected to the Ethernet PHY.\n- CLK1:** 48 MHz, connected to the USB Controller.\n- CLK2:** 28.322 MHz, connected to the HDMI Port.\n- CLK3:** 74.25 MHz, connected to the Video/Audio Processor.\n- CLK4:** 74.25/1.001 MHz, connected to the Video/Audio Processor.\n- CLK5:** 24.576 MHz, connected to the Video/Audio Processor.\n\n**VCXO Clock Outputs:**\n\nThe Si5351B is shown as a central block with its internal components (OSC, PLL, Multi Synths, VCXO) and its external clock outputs (CLK0-CLK5) connected to various hardware blocks.\n\nSchematic: Block diagram of the Si5351B clock generator and its clock outputs.\n",
+    "new": "![Application diagram: a 27 MHz crystal on XA and XB drives the OSC, which feeds the PLL; the PLL feeds Multi Synth 0, 1 and 2, giving the 'Free-running Clocks' CLK0 125 MHz to the Ethernet PHY, CLK1 48 MHz to the USB Controller and CLK2 28.322 MHz to the HDMI Port. The VC pin drives the VCXO, which feeds Multi Synth 3, 4 and 5, giving the 'VCXO Clock Outputs' CLK3 74.25 MHz, CLK4 74.25/1.001 MHz and CLK5 24.576 MHz to the Video/Audio Processor. A line from the Video/Audio Processor returns through a series resistor, with a capacitor to ground, to the VC pin (control loop).](img/04dc3838022e96d8d5548bb1b777b38c_img.jpg)\n\nApplication diagram: a 27 MHz crystal on XA and XB drives the OSC, which feeds the PLL; the PLL feeds Multi Synth 0, 1 and 2, giving the 'Free-running Clocks' CLK0 125 MHz to the Ethernet PHY, CLK1 48 MHz to the USB Controller and CLK2 28.322 MHz to the HDMI Port. The VC pin drives the VCXO, which feeds Multi Synth 3, 4 and 5, giving the 'VCXO Clock Outputs' CLK3 74.25 MHz, CLK4 74.25/1.001 MHz and CLK5 24.576 MHz to the Video/Audio Processor. A line from the Video/Audio Processor returns through a series resistor, with a capacitor to ground, to the VC pin (control loop).\n",
+    "evidence": "PDF p22 Figure 12: the VC pin is driven from the Video/Audio Processor through an RC filter (series resistor, capacitor to ground), the VCXO feeds Multi Synth 3-5 (CLK3-CLK5 = 'VCXO Clock Outputs') and the PLL feeds Multi Synth 0-2 ('Free-running Clocks'). The AI text called the MultiSynths 'Multipliers', XA/XB 'crystal oscillator inputs', and left 'VCXO Clock Outputs' empty; rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p22-fig12-note-bold",
+    "file": "output/si5351/si5351.md",
+    "page": 22,
+    "old": "Note:  $F_{BW} = 10 \\text{ kHz}$",
+    "new": "**Note:** F<sub>BW</sub> = 10 kHz",
+    "evidence": "PDF p22 Figure 12 note: 'Note:' is bold (as in the Figure 11 note) followed by 'FBW = 10 kHz' with BW subscript.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p23-fig13-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 23,
+    "old": "![Schematic: Clock distribution architecture of the Si5351C chip.](img/eb03559a4d92ea9ebd63ea9be663c50a_img.jpg)\n\nThe diagram illustrates the clock distribution architecture of the Si5351C. On the left, a 25 MHz clock (XA) and a 54 MHz clock (XB) are input into the chip. Inside the Si5351C, an oscillator (OSC) and a PLL generate multiple clock outputs. The top PLL generates Multi Synth 0, 1, and 2, which produce CLK0 (125 MHz), CLK1 (48 MHz), and CLK2 (28.322 MHz) respectively. These clocks are connected to an Ethernet PHY, a USB Controller, and an HDMI Port. The bottom PLL generates Multi Synth 3, 4, and 5, which produce CLK3 (74.25 MHz), CLK4 (74.25/1.001 MHz), and CLK5 (24.576 MHz) respectively. These clocks are connected to a Video/Audio Processor. Clocks are categorized as 'Free-running Clocks' (CLK0-CLK2) and 'Synchronous Clocks' (CLK3-CLK5).\n\n25 MHz\n\nXA\n\nXB\n\nOSC\n\nPLL\n\nMulti Synth 0\n\nMulti Synth 1\n\nMulti Synth 2\n\nCLK0\n\n125 MHz\n\nEthernet PHY\n\nCLK1\n\n48 MHz\n\nUSB Controller\n\nCLK2\n\n28.322 MHz\n\nHDMI Port\n\n54 MHz\n\nCLKIN\n\nPLL\n\nMulti Synth 3\n\nMulti Synth 4\n\nMulti Synth 5\n\nCLK3\n\n74.25 MHz\n\nCLK4\n\n74.25/1.001 MHz\n\nVideo/Audio Processor\n\nCLK5\n\n24.576 MHz\n\nSi5351C\n\nFree-running Clocks\n\nSynchronous Clocks\n\nSchematic: Clock distribution architecture of the Si5351C chip.\n",
+    "new": "![Application diagram: a 25 MHz crystal on XA and XB drives the OSC, which feeds one PLL; that PLL feeds Multi Synth 0, 1 and 2, giving the 'Free-running Clocks' CLK0 125 MHz to the Ethernet PHY, CLK1 48 MHz to the USB Controller and CLK2 28.322 MHz to the HDMI Port. A 54 MHz clock on the CLKIN pin feeds a second PLL, which feeds Multi Synth 3, 4 and 5, giving the 'Synchronous Clocks' CLK3 74.25 MHz, CLK4 74.25/1.001 MHz and CLK5 24.576 MHz to the Video/Audio Processor.](img/eb03559a4d92ea9ebd63ea9be663c50a_img.jpg)\n\nApplication diagram: a 25 MHz crystal on XA and XB drives the OSC, which feeds one PLL; that PLL feeds Multi Synth 0, 1 and 2, giving the 'Free-running Clocks' CLK0 125 MHz to the Ethernet PHY, CLK1 48 MHz to the USB Controller and CLK2 28.322 MHz to the HDMI Port. A 54 MHz clock on the CLKIN pin feeds a second PLL, which feeds Multi Synth 3, 4 and 5, giving the 'Synchronous Clocks' CLK3 74.25 MHz, CLK4 74.25/1.001 MHz and CLK5 24.576 MHz to the Video/Audio Processor.\n",
+    "evidence": "PDF p23 Figure 13: 54 MHz is applied to CLKIN (the AI text said a 54 MHz clock on XB and a 25 MHz 'clock' on XA; 25 MHz is a crystal across XA/XB). OCR label list removed; rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p23-fig14-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 23,
+    "old": "![Schematic: Block diagram of an oscillator and PLL circuit with multiple multi-synths.](img/86b4670fc1a5a694821ee92b99c1209a_img.jpg)\n\n$V_{IN} = 1 V_{PP}$   \n25/27 MHz\n\nXA\n\n0.1  $\\mu F$\n\nXB\n\nOSC\n\nPLLA\n\nPLLB\n\nMulti Synth 0\n\nMulti Synth 1\n\nMulti Synth N\n\nNote: Float the XB input while driving the XA input with a clock\n\n```\ngraph LR; XA -->|0.1 µF| OSC; OSC --> PLLA; OSC --> PLLB; PLLA --> MUX; PLLB --> MUX; MUX --> MS0[Multi Synth 0]; MUX --> MS1[Multi Synth 1]; MUX --> MSN[Multi Synth N]; MS0 --> OUT0[ ]; MS1 --> OUT1[ ]; MSN --> OUTN[ ]\n```\n\nThe schematic shows an input signal with  $V_{IN} = 1 V_{PP}$  and 25/27 MHz connected to the XA input through a 0.1  $\\mu F$  capacitor. The XA input is labeled 'XA' and the XB input is labeled 'XB'. Inside a shaded box, the OSC block feeds into PLLA and PLLB blocks. The outputs of PLLA and PLLB are combined by a multiplexer (represented by a box with crossing lines) and then distributed to multiple Multi Synth blocks: Multi Synth 0, Multi Synth 1, and Multi Synth N. The outputs of these multi-synths are shown as lines exiting the right side of the shaded box. A note at the bottom left states: 'Note: Float the XB input while driving the XA input with a clock'.\n\nSchematic: Block diagram of an oscillator and PLL circuit with multiple multi-synths.\n",
+    "new": "![Diagram: a clock source 'VIN = 1 VPP 25/27 MHz' is AC-coupled through a 0.1 µF capacitor to the XA pin; XB is left unconnected. Inside the Si5351 the OSC feeds PLLA and PLLB, whose outputs enter a crosspoint switch feeding Multi Synth 0, Multi Synth 1, ... Multi Synth N, each with an output arrow.](img/86b4670fc1a5a694821ee92b99c1209a_img.jpg)\n\nDiagram: a clock source 'V<sub>IN</sub> = 1 V<sub>PP</sub> 25/27 MHz' is AC-coupled through a 0.1 µF capacitor to the XA pin; XB is left unconnected. Inside the Si5351 the OSC feeds PLLA and PLLB, whose outputs enter a crosspoint switch feeding Multi Synth 0, Multi Synth 1, ... Multi Synth N, each with an output arrow.\n\n**Note:** Float the XB input while driving the XA input with a clock\n",
+    "evidence": "PDF p23 Figure 14: AI caption, OCR label list and mermaid graph (with blank output nodes) replaced by a description of the drawing; printed note kept verbatim.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p24-fig15-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 24,
+    "old": "![Schematic: Block diagram of clock generation circuit for HCSL CLKIN.](img/4b87467ad9642943235f48f7d4b59449_img.jpg)\n\nThe diagram illustrates a clock generation circuit. On the left, an OSC (Oscillator) is connected to PLLA and PLLB. These are then fed into a crossbar switch that connects to a series of Multi Synths (Multi Synth 0, Multi Synth 1, ..., Multi Synth N). The outputs of the Multi Synths are routed through a 50-ohm source impedance ( $Z_o = 50\\ \\Omega$ ) and a 511-ohm resistor ( $R_1$ ) to the HCSL CLKIN block. A 240-ohm resistor ( $R_2$ ) is connected to the line between the two Multi Synths to provide a complementary -180 degree out of phase output clock.\n\n**Note: The complementary -180 degree out of phase output clock is generated using the INV function**\n\nSchematic: Block diagram of clock generation circuit for HCSL CLKIN.\n",
+    "new": "![Circuit: inside the Si5351 the OSC feeds PLLA and PLLB, which enter a crosspoint switch feeding Multi Synth 0, Multi Synth 1, ... Multi Synth N. The outputs of Multi Synth 0 and Multi Synth 1 each go through a 0 Ω series resistor, a transmission line Z_O = 50 Ω and a series resistor R1 = 511 Ω to the HCSL CLKIN receiver; at the receiver end each line has a shunt resistor R2 = 240 Ω to ground.](img/4b87467ad9642943235f48f7d4b59449_img.jpg)\n\nCircuit: inside the Si5351 the OSC feeds PLLA and PLLB, which enter a crosspoint switch feeding Multi Synth 0, Multi Synth 1, ... Multi Synth N. The outputs of Multi Synth 0 and Multi Synth 1 each go through a 0 Ω series resistor, a transmission line Z<sub>O</sub> = 50 Ω and a series resistor R<sub>1</sub> = 511 Ω to the HCSL CLKIN receiver; at the receiver end each line has a shunt resistor R<sub>2</sub> = 240 Ω to ground.\n\n**Note: The complementary -180 degree out of phase output clock is generated using the INV function**\n",
+    "evidence": "PDF p24 Figure 15: each of the two outputs has a 0 Ω series resistor, 50 Ω line, R1 = 511 Ω series and R2 = 240 Ω to ground at the HCSL CLKIN input. The AI text said R2 is 'connected to the line between the two Multi Synths' and omitted the 0 Ω resistors; rewritten from the drawing (printed note kept).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p25-micro-sign",
+    "file": "output/si5351/si5351.md",
+    "page": 25,
+    "old": "one 0.1 to 1.0  $\\mu$ F decoupling",
+    "new": "one 0.1 to 1.0 µF decoupling",
+    "evidence": "PDF p25 7.1 prints '1.0 µF' with U+00B5 MICRO SIGN (text layer); the conversion split it into LaTeX '$\\mu$ F'.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p25-fig16-description-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 25,
+    "old": "![Circuit: Transmission line model with optional EMI management resistor.](img/8f97292132f64747f6ce17984bba1bf5_img.jpg)\n\nThe diagram shows a transmission line circuit. On the left, a clock signal (CLK) is connected to a 0-ohm resistor ( $R = 0\\text{ ohms}$ ). This resistor is followed by a transmission line segment with a characteristic impedance of 50 ohms ( $Z_o = 50\\text{ ohms}$ ). The line ends with a circular terminal. Below the resistor, it is noted: \"(Optional resistor for EMI management)\".\n\n$Z_o = 50\\text{ ohms}$\n\n$R = 0\\text{ ohms}$\n\nCLK\n\n(Optional resistor for EMI management)\n\nCircuit: Transmission line model with optional EMI management resistor.\n",
+    "new": "![Circuit: the CLK output pin (left device edge) connects through a series resistor 'R = 0 ohms' labeled '(Optional resistor for EMI management)' to a transmission line 'ZO = 50 ohms' that runs to the receiving device on the right.](img/8f97292132f64747f6ce17984bba1bf5_img.jpg)\n\nCircuit: the CLK output pin (left device edge) connects through a series resistor 'R = 0 ohms' labeled '(Optional resistor for EMI management)' to a transmission line 'Z<sub>O</sub> = 50 ohms' that runs to the receiving device on the right.\n",
+    "evidence": "PDF p25 Figure 16: the 50 ohm line runs from the series resistor at the CLK pin to the receiving device drawn on the right; the AI text said 'the line ends with a circular terminal' and repeated OCR labels. Rewritten from the drawing.",
     "sources": [
       "pdf-image",
       "pymupdf-text"
