@@ -40592,5 +40592,135 @@
       "pymupdf-text"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "si5351-p27-fig17-pinout-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 27,
+    "old": "![Schematic: Pinout diagram of an 8-bit I2C bus IC with a central GND pad.](img/2ae3eae1bd80a90f192f568ae246a9a6_img.jpg)\n\nThe diagram shows a square IC package with a central square labeled \"GND PAD\". The pins are numbered 1 to 20. The top pins are VDD (20), CLK4 (19), VDDOC (18), CLK5 (17), and CLK6 (16). The left pins are XA (1), XB (2), A0 (3), SCL (4), and SDA (5). The right pins are CLK7 (15), VDDOD (14), CLK0 (13), CLK1 (12), and VDDOA (11). The bottom pins are SSSEN (6), OEB (7), CLK3 (8), CLK2 (9), and VDDOB (10).\n\nSchematic: Pinout diagram of an 8-bit I2C bus IC with a central GND pad.\n",
+    "new": "![Pinout, top view of the 20-pin QFN with a central exposed 'GND PAD' and a pin-1 dot at the top-left corner. Left side, top to bottom: 1 XA, 2 XB, 3 A0, 4 SCL, 5 SDA. Bottom side, left to right: 6 SSEN, 7 OEB, 8 CLK3, 9 CLK2, 10 VDDOB. Right side, bottom to top: 11 VDDOA, 12 CLK1, 13 CLK0, 14 VDDOD, 15 CLK7. Top side, right to left: 16 CLK6, 17 CLK5, 18 VDDOC, 19 CLK4, 20 VDD.](img/2ae3eae1bd80a90f192f568ae246a9a6_img.jpg)\n\nPinout, top view of the 20-pin QFN with a central exposed 'GND PAD' and a pin-1 dot at the top-left corner. Left side, top to bottom: 1 XA, 2 XB, 3 A0, 4 SCL, 5 SDA. Bottom side, left to right: 6 SSEN, 7 OEB, 8 CLK3, 9 CLK2, 10 VDDOB. Right side, bottom to top: 11 VDDOA, 12 CLK1, 13 CLK0, 14 VDDOD, 15 CLK7. Top side, right to left: 16 CLK6, 17 CLK5, 18 VDDOC, 19 CLK4, 20 VDD.\n",
+    "evidence": "PDF p27 Figure 17: pin 6 is SSEN (the AI text said 'SSSEN') and the part is a clock generator (alt said '8-bit I2C bus IC'); pinout rewritten pin by pin from the drawing, cross-checked with Table 14.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p28-fig18-pinout-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 28,
+    "old": "![Schematic: Pinout diagram of an 8-bit microcontroller chip.](img/b235edb1dbe659e2782c9a0e47775ca4_img.jpg)\n\nA top-down schematic of a microcontroller chip with 20 pins. The central area is a GND PAD. Pin numbers 1-20 are shown. Pin 20 is VDD, 19 is CLK4, 18 is VDDOC, 17 is CLK5, 16 is CLK6. Left pins: XA (1), XB (2), VC (3), SCL (4), SDA (5). Right pins: CLK7 (15), VDDOD (14), CLK0 (13), CLK1 (12), VDDOA (11). Bottom pins: SSEN (6), OEB (7), CLK3 (8), CLK2 (9), /DDOB (10).\n\nVDD 20 CLK4 19 VDDOC 18 CLK5 17 CLK6 16\n\nXA 1 XB 2 VC 3 SCL 4 SDA 5\n\nGND PAD\n\nCLK7 15 VDDOD 14 CLK0 13 CLK1 12 VDDOA 11\n\nSSEN 6 OEB 7 CLK3 8 CLK2 9 /DDOB 10\n\nSchematic: Pinout diagram of an 8-bit microcontroller chip.\n",
+    "new": "![Pinout, top view of the 20-pin QFN with a central exposed 'GND PAD' and a pin-1 dot at the top-left corner. Left side, top to bottom: 1 XA, 2 XB, 3 VC, 4 SCL, 5 SDA. Bottom side, left to right: 6 SSEN, 7 OEB, 8 CLK3, 9 CLK2, 10 VDDOB. Right side, bottom to top: 11 VDDOA, 12 CLK1, 13 CLK0, 14 VDDOD, 15 CLK7. Top side, right to left: 16 CLK6, 17 CLK5, 18 VDDOC, 19 CLK4, 20 VDD.](img/b235edb1dbe659e2782c9a0e47775ca4_img.jpg)\n\nPinout, top view of the 20-pin QFN with a central exposed 'GND PAD' and a pin-1 dot at the top-left corner. Left side, top to bottom: 1 XA, 2 XB, 3 VC, 4 SCL, 5 SDA. Bottom side, left to right: 6 SSEN, 7 OEB, 8 CLK3, 9 CLK2, 10 VDDOB. Right side, bottom to top: 11 VDDOA, 12 CLK1, 13 CLK0, 14 VDDOD, 15 CLK7. Top side, right to left: 16 CLK6, 17 CLK5, 18 VDDOC, 19 CLK4, 20 VDD.\n",
+    "evidence": "PDF p28 Figure 18: pin 10 is VDDOB (OCR '/DDOB') and the part is not a microcontroller; AI text and OCR label lines replaced by a pin-by-pin description from the drawing, cross-checked with Table 15.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p29-fig19-pinout-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 29,
+    "old": "![Schematic: Pinout diagram of an 8-bit I2C slave device with a central GND pad.](img/dcb5711d118ae6753b0e12f86eda37db_img.jpg)\n\nThe diagram shows a square chip package with 20 pins. A large central square is labeled \"GND PAD\" and is surrounded by a dashed line. The pins are numbered 1 to 20. The pins are labeled as follows:\n\n- Pin 1: XA\n- Pin 2: XB\n- Pin 3: INTR\n- Pin 4: SCL\n- Pin 5: SDA\n- Pin 6: CLKIN\n- Pin 7: OEB\n- Pin 8: CLK3\n- Pin 9: CLK2\n- Pin 10: /DDOB\n- Pin 11: VDDOA\n- Pin 12: CLK1\n- Pin 13: CLK0\n- Pin 14: VDDOD\n- Pin 15: CLK7\n- Pin 16: CLK6\n- Pin 17: CLK5\n- Pin 18: VDDOC\n- Pin 19: CLK4\n- Pin 20: VDD\n\nA solid black circle is located at the top-left corner, adjacent to pin 1.\n\nSchematic: Pinout diagram of an 8-bit I2C slave device with a central GND pad.\n",
+    "new": "![Pinout, top view of the 20-pin QFN with a central exposed 'GND PAD' and a pin-1 dot at the top-left corner. Left side, top to bottom: 1 XA, 2 XB, 3 INTR, 4 SCL, 5 SDA. Bottom side, left to right: 6 CLKIN, 7 OEB, 8 CLK3, 9 CLK2, 10 VDDOB. Right side, bottom to top: 11 VDDOA, 12 CLK1, 13 CLK0, 14 VDDOD, 15 CLK7. Top side, right to left: 16 CLK6, 17 CLK5, 18 VDDOC, 19 CLK4, 20 VDD.](img/dcb5711d118ae6753b0e12f86eda37db_img.jpg)\n\nPinout, top view of the 20-pin QFN with a central exposed 'GND PAD' and a pin-1 dot at the top-left corner. Left side, top to bottom: 1 XA, 2 XB, 3 INTR, 4 SCL, 5 SDA. Bottom side, left to right: 6 CLKIN, 7 OEB, 8 CLK3, 9 CLK2, 10 VDDOB. Right side, bottom to top: 11 VDDOA, 12 CLK1, 13 CLK0, 14 VDDOD, 15 CLK7. Top side, right to left: 16 CLK6, 17 CLK5, 18 VDDOC, 19 CLK4, 20 VDD.\n",
+    "evidence": "PDF p29 Figure 19: pin 10 is VDDOB (OCR '/DDOB') and the part is not an '8-bit I2C slave device'; pin list rewritten with the side/order of each pin from the drawing, cross-checked with Table 16.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p30-fig20-pinout-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 30,
+    "old": "![Schematic: Pinout diagram of an integrated circuit package with a central GND pad.](img/fa01531ea2c45beeb4036005da3037a4_img.jpg)\n\nThe diagram shows a square package with a central square labeled \"GND PAD\" surrounded by a dashed line. The pins are numbered 1 through 16 and labeled with their functions:\n\n- Top: VDD (16), GND (15), VDDOC (14), CLK2 (13)\n- Right: CLK3 (12), VDDOD (11), CLK0 (10), VDDOA (9)\n- Bottom: SDA (5), OEB (6), CLK1 (7), VDDOB (8)\n- Left: XA (1), XB (2), A0 (3), SCL (4)\n\nThe GND pad is a large square with a dashed border. The pins are represented by rounded rectangles with numbers 1 to 16.\n\nSchematic: Pinout diagram of an integrated circuit package with a central GND pad.\n",
+    "new": "![Pinout, top view of the 16-pin QFN with a central exposed 'GND PAD'. Left side, top to bottom: 1 XA, 2 XB, 3 A0, 4 SCL. Bottom side, left to right: 5 SDA, 6 OEB, 7 CLK1, 8 VDDOB. Right side, bottom to top: 9 VDDOA, 10 CLK0, 11 VDDOD, 12 CLK3. Top side, right to left: 13 CLK2, 14 VDDOC, 15 GND, 16 VDD.](img/fa01531ea2c45beeb4036005da3037a4_img.jpg)\n\nPinout, top view of the 16-pin QFN with a central exposed 'GND PAD'. Left side, top to bottom: 1 XA, 2 XB, 3 A0, 4 SCL. Bottom side, left to right: 5 SDA, 6 OEB, 7 CLK1, 8 VDDOB. Right side, bottom to top: 9 VDDOA, 10 CLK0, 11 VDDOD, 12 CLK3. Top side, right to left: 13 CLK2, 14 VDDOC, 15 GND, 16 VDD.\n",
+    "evidence": "PDF p30 Figure 20: AI description (pin names correct but grouped without pin order) rewritten pin by pin with the side and order from the drawing, cross-checked with Table 17.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p31-fig21-pinout-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 31,
+    "old": "![Schematic: Pinout diagram of a square microcontroller package with a central GND pad.](img/dcf37c460c66ec011dbe6ca08de44ff9_img.jpg)\n\nA top-down schematic of a square package with a central square labeled \"GND PAD\" surrounded by a dashed line. The pins are numbered 1 through 16 and labeled with their functions:\n\n- Top: VDD (16), GND (15), VDDOC (14), CLK2 (13)\n- Right: CLK3 (12), VDDOD (11), CLK0 (10), VDDOA (9)\n- Bottom: SDA (5), OEB (6), CLK1 (7), VDDOB (8)\n- Left: XA (1), XB (2), VC (3), SCL (4)\n\nThe GND pad is a large square with a dashed border. The pins are represented by rounded rectangles with dashed borders, each containing a number from 1 to 16.\n\nSchematic: Pinout diagram of a square microcontroller package with a central GND pad.\n",
+    "new": "![Pinout, top view of the 16-pin QFN with a central exposed 'GND PAD'. Left side, top to bottom: 1 XA, 2 XB, 3 VC, 4 SCL. Bottom side, left to right: 5 SDA, 6 OEB, 7 CLK1, 8 VDDOB. Right side, bottom to top: 9 VDDOA, 10 CLK0, 11 VDDOD, 12 CLK3. Top side, right to left: 13 CLK2, 14 VDDOC, 15 GND, 16 VDD.](img/dcf37c460c66ec011dbe6ca08de44ff9_img.jpg)\n\nPinout, top view of the 16-pin QFN with a central exposed 'GND PAD'. Left side, top to bottom: 1 XA, 2 XB, 3 VC, 4 SCL. Bottom side, left to right: 5 SDA, 6 OEB, 7 CLK1, 8 VDDOB. Right side, bottom to top: 9 VDDOA, 10 CLK0, 11 VDDOD, 12 CLK3. Top side, right to left: 13 CLK2, 14 VDDOC, 15 GND, 16 VDD.\n",
+    "evidence": "PDF p31 Figure 21: alt called it a 'microcontroller package'; description rewritten pin by pin with side and order from the drawing, cross-checked with Table 18.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p32-fig22-pinout-rewritten",
+    "file": "output/si5351/si5351.md",
+    "page": 32,
+    "old": "![Schematic: Pinout diagram of an integrated circuit package with a central GND PAD.](img/14252bcd35912bd656e98b16b2ee51c0_img.jpg)\n\nThe diagram shows a square package with a central square labeled \"GND PAD\" surrounded by a dashed line. The pins are numbered 1 through 16 and labeled with their functions:\n\n- Top: VDD (16), GND (15), VDDOC (14), CLK2 (13)\n- Right: CLK3 (12), VDDOD (11), CLK0 (10), VDDOA (9)\n- Bottom: SDA (5), CLKIN (6), CLK1 (7), VDDOB (8)\n- Left: XA (1), XB (2), OEB (3), SCL (4)\n\nThe GND PAD is a large square in the center, and the pins are represented by dashed-line ovals.\n\nSchematic: Pinout diagram of an integrated circuit package with a central GND PAD.\n",
+    "new": "![Pinout, top view of the 16-pin QFN with a central exposed 'GND PAD'. Left side, top to bottom: 1 XA, 2 XB, 3 OEB, 4 SCL. Bottom side, left to right: 5 SDA, 6 CLKIN, 7 CLK1, 8 VDDOB. Right side, bottom to top: 9 VDDOA, 10 CLK0, 11 VDDOD, 12 CLK3. Top side, right to left: 13 CLK2, 14 VDDOC, 15 GND, 16 VDD.](img/14252bcd35912bd656e98b16b2ee51c0_img.jpg)\n\nPinout, top view of the 16-pin QFN with a central exposed 'GND PAD'. Left side, top to bottom: 1 XA, 2 XB, 3 OEB, 4 SCL. Bottom side, left to right: 5 SDA, 6 CLKIN, 7 CLK1, 8 VDDOB. Right side, bottom to top: 9 VDDOA, 10 CLK0, 11 VDDOD, 12 CLK3. Top side, right to left: 13 CLK2, 14 VDDOC, 15 GND, 16 VDD.\n",
+    "evidence": "PDF p32 Figure 22: AI description rewritten pin by pin with side and order from the drawing (pin names were right), cross-checked with Table 19.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p33-fig23-pinout-description",
+    "file": "output/si5351/si5351.md",
+    "page": 33,
+    "old": "![Schematic: Pinout diagram of an 8-pin surface-mount IC package.](img/318886a86a1dcc59e1fc83db6f157c60_img.jpg)\n\nA schematic of an 8-pin surface-mount IC package. The pins are numbered 1 to 8. Pin 1 is labeled VDD, pin 2 is XA, pin 3 is XB, pin 4 is SCL, and pin 5 is SDA. Pin 10 is labeled CLK0, pin 9 is CLK1, pin 8 is GND, pin 7 is VDDO, and pin 6 is CLK2. A circle is drawn around pin 1.\n",
+    "new": "![Pinout, top view of the 10-pin MSOP with a pin-1 circle mark near pin 1. Left side, top to bottom: 1 VDD, 2 XA, 3 XB, 4 SCL, 5 SDA. Right side, bottom to top: 6 CLK2, 7 VDDO, 8 GND, 9 CLK1, 10 CLK0.](img/318886a86a1dcc59e1fc83db6f157c60_img.jpg)\n\nPinout, top view of the 10-pin MSOP with a pin-1 circle mark near pin 1. Left side, top to bottom: 1 VDD, 2 XA, 3 XB, 4 SCL, 5 SDA. Right side, bottom to top: 6 CLK2, 7 VDDO, 8 GND, 9 CLK1, 10 CLK0.\n",
+    "evidence": "PDF p33 Figure 23 is a 10-pin MSOP (pins 1-10); the AI alt and description called it an '8-pin' package 'numbered 1 to 8' and said a circle is drawn around pin 1 (it is a mark inside the body near pin 1). Description rewritten; the pin table below is correct and kept.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p33-fig23-repeated-alt-removed",
+    "file": "output/si5351/si5351.md",
+    "page": 33,
+    "old": "| SDA | 5 | 6  | CLK2 |\n\nSchematic: Pinout diagram of an 8-pin surface-mount IC package.\n\n",
+    "new": "| SDA | 5 | 6  | CLK2 |\n\n",
+    "evidence": "PDF p33 Figure 23: removed the repeated AI alt line ('8-pin surface-mount IC package'), which is not PDF content and contradicts the 10-pin drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "si5351-p34-fig24-part-number-structure",
+    "file": "output/si5351/si5351.md",
+    "page": 34,
+    "old": "![Diagram of the Si5351 part number structure. The structure is Si5351 - X - B - XXXXX - XXX. 'X' is for the variant (A, B, C). 'B' is for the product revision (B). 'XXXXX' is for the unique custom code. 'XXX' is for the package type (Coil Tape, Tape and Reel, 10-MSOP*, 20-QFN, 16-QFN).](img/a4b963a07cc368283154762c4b156fe7_img.jpg)\n\n**Si5351** - **X** - **B** - **XXXXX** - **XXX**",
+    "new": "![Part number structure diagram: boxes 'Si5351' – 'X' – 'B' 'XXXXX' – 'XXX' (no dash between B and XXXXX), each with a line to its legend. X: A = Crystal In, B = Crystal In + VCXO, C = Crystal In + CLKIN. B: Product Revision B. XXXXX: Blank = For blank devices (no boot-up frequency), or a unique five-character custom code. XXX: two legends, the package (GT = 10-MSOP*, GM = 20-QFN, GM1 = 16-QFN) and the packing (Blank = Coil Tape, R = Tape and Reel).](img/a4b963a07cc368283154762c4b156fe7_img.jpg)\n\nPart number structure diagram: boxes 'Si5351' – 'X' – 'B' 'XXXXX' – 'XXX' (no dash between B and XXXXX), each with a line to its legend. X: A = Crystal In, B = Crystal In + VCXO, C = Crystal In + CLKIN. B: Product Revision B. XXXXX: Blank = For blank devices (no boot-up frequency), or a unique five-character custom code. XXX: two legends, the package (GT = 10-MSOP*, GM = 20-QFN, GM1 = 16-QFN) and the packing (Blank = Coil Tape, R = Tape and Reel).\n\n**Si5351** – **X** – **B** **XXXXX** – **XXX**",
+    "evidence": "PDF p34 Figure 24: the boxes read 'Si5351 – X – B XXXXX – XXX' with no dash between B and XXXXX (cf. Si5351A-Bxxxxx-GT in Table 1) and the separators are en dashes; the XXX field carries both package and packing legends. AI alt/description ('XXX is for the package type (Coil Tape, ...)') rewritten from the drawing.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "si5351-p34-fig24-evaluation-boards-label",
+    "file": "output/si5351/si5351.md",
+    "page": 34,
+    "old": "\\*Note: The 10-MSOP is only available in the Si5351A variant.\n\nDiagram of the Si5351 part number structure. The structure is Si5351 - X - B - XXXXX - XXX. 'X' is for the variant (A, B, C). 'B' is for the product revision (B). 'XXXXX' is for the unique custom code. 'XXX' is for the package type (Coil Tape, Tape and Reel, 10-MSOP\\*, 20-QFN, 16-QFN).\n\n## Evaluation Boards\n",
+    "new": "\\*Note: The 10-MSOP is only available in the Si5351A variant.\n\n**Evaluation Boards**\n",
+    "evidence": "PDF p34: 'Evaluation Boards' is a bold label inside Figure 24 (above the Si535x-B20QFN-EVB box, before the caption), not a section heading; the repeated AI alt paragraph before it was removed.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
   }
 ]
