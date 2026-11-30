@@ -1044,4 +1044,8 @@ Independent review against `si5351.pdf`, starting from the current transcription
 | 8–13 | Tables 3–13 checked against images and word positions: MIN/TYP/MAX, both I2C speed groups, shared conditions, superscripts, units, jitter notes and thermal package rows. No confirmed correction; printed ESR unit W and the unusual spread limits preserved. |
 | 14–16 | Functional text and Figures 1–3 checked, including crosspoints, divider routing, external/internal capacitors and VCXO links. No confirmed correction. |
 
+| 17–21 | Output controls, conceptual spread-spectrum sketches (no estimated-value tables), I2C addresses/frames and all six programming boxes checked. Register values 3/0xFF, 16–23/0x80 and 177/0xAC match. No confirmed correction. |
+| 22–26 | Every application connection/frequency, HCSL resistor placement, reference-clock capacitor and design paragraph checked. Register sections correctly refer to AN619/AN1234 rather than containing a missing register map. No confirmed correction. |
+| 27–29 | All three 20-QFN pinouts checked around all four sides and against every Table 14–16 row, including supply banks, SSEN/CLKIN/INTR and footnotes. No confirmed correction. |
+
 Review in progress; remaining pages and final checks follow below.
