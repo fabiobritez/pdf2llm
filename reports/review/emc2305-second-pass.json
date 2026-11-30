@@ -202,6 +202,62 @@
       "status": "reviewed",
       "findings": "Interrupt Enable access/reset row, masks, ALERT overbars and all five channel descriptions match.",
       "fix_ids": []
+    },
+    {
+      "page": 34,
+      "status": "reviewed",
+      "findings": "Polarity bits and all five duty/polarity definitions match; PLRITY spelling retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 35,
+      "status": "reviewed",
+      "findings": "Output-type bits and all five push-pull/open-drain definitions match.",
+      "fix_ids": []
+    },
+    {
+      "page": 36,
+      "status": "reviewed",
+      "findings": "PWM base frequency fields, merged spans and all decode values match.",
+      "fix_ids": []
+    },
+    {
+      "page": 37,
+      "status": "reviewed",
+      "findings": "PWM1 base decode and Fan Drive Setting layout/prose match; FxSP]7:0] retained as printed.",
+      "fix_ids": []
+    },
+    {
+      "page": 38,
+      "status": "reviewed",
+      "findings": "PWM divide and Fan Configuration layouts/prose match; PWMxD]7:0] retained as printed.",
+      "fix_ids": []
+    },
+    {
+      "page": 39,
+      "status": "reviewed",
+      "findings": "EDG/UDT decode, explanatory note and Configuration 2 layout/definitions match.",
+      "fix_ids": []
+    },
+    {
+      "page": 40,
+      "status": "reviewed",
+      "findings": "Derivative/error-window decodes and PID gain fields/values match; base on retained as printed.",
+      "fix_ids": []
+    },
+    {
+      "page": 41,
+      "status": "reviewed",
+      "findings": "Corrected SPTx field start from bit 2 to bit 1, restoring SPLVx bits 4-2 and SPTx bits 1-0. Access/POR row, addresses and all decodes otherwise match.",
+      "fix_ids": [
+        "emc2305-p41-second-pass-spin-time-bit-columns"
+      ]
+    },
+    {
+      "page": 42,
+      "status": "reviewed",
+      "findings": "Maximum Step and Minimum Drive layouts/prose match; printed FxMS[7:0] and Min Step wording retained.",
+      "fix_ids": []
     }
   ]
 }

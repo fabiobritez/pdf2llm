@@ -39799,5 +39799,18 @@
       "pymupdf-text"
     ],
     "severity": "low"
+  },
+  {
+    "id": "emc2305-p41-second-pass-spin-time-bit-columns",
+    "file": "output/emc2305/emc2305.md",
+    "page": 41,
+    "old": "| DFCx[1:0] |      | NKCKx | SPLVx[2:0] |      | SPTx[1:0] |      |       |",
+    "new": "| DFCx[1:0] |      | NKCKx | SPLVx[2:0] |      |           | SPTx[1:0] |       |",
+    "evidence": "PDF p41 Register 6-16 drawing: SPLVx[2:0] spans bits 4-2 and SPTx[1:0] spans bits 1-0. The Markdown started SPTx in bit 2, shortening SPLVx to two columns. Confirmed from rendered PDF and word x coordinates, with bit 4-2/bit 1-0 descriptions below.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-word-coordinates"
+    ],
+    "severity": "medium"
   }
 ]
