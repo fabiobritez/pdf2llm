@@ -1,0 +1,207 @@
+{
+  "datasheet": "emc2305",
+  "reviewer": "Codex",
+  "date": "2026-11-30",
+  "base": "2a30f79",
+  "method": "Independent page-order review of full-page renders at 115 dpi, pdftotext -layout (installed wrapper ignores layout), PyMuPDF text and word coordinates, current Markdown. Temporary renders, text, word TSVs and Markdown sections in /tmp/emc2305-second-pass. Register map p25-28 additionally compared cell by cell using the PDF vector grid (93 rows, 1116 cells).",
+  "pages": [
+    {
+      "page": 1,
+      "status": "reviewed",
+      "findings": "Features, general description, all four top-view pinouts, exposed pads and device table match.",
+      "fix_ids": []
+    },
+    {
+      "page": 2,
+      "status": "reviewed",
+      "findings": "Block diagram arrows, clock connection, mux, limit registers and per-channel FSC blocks match.",
+      "fix_ids": []
+    },
+    {
+      "page": 3,
+      "status": "reviewed",
+      "findings": "Absolute ratings, units, absolute-value bars and Note 1 match.",
+      "fix_ids": []
+    },
+    {
+      "page": 4,
+      "status": "reviewed",
+      "findings": "Both electrical tables checked row by row, MIN/TYP/MAX/units/conditions match.",
+      "fix_ids": []
+    },
+    {
+      "page": 5,
+      "status": "reviewed",
+      "findings": "Continuation table and SMBus timing edges/labels match.",
+      "fix_ids": []
+    },
+    {
+      "page": 6,
+      "status": "reviewed",
+      "findings": "NOTES page matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 7,
+      "status": "reviewed",
+      "findings": "All six curve captions, axes and qualitative trends match; standard removed-table notes retained, including printed 100 tick typo.",
+      "fix_ids": []
+    },
+    {
+      "page": 8,
+      "status": "reviewed",
+      "findings": "All four curve captions, axes and trends match; no inferred value tables.",
+      "fix_ids": []
+    },
+    {
+      "page": 9,
+      "status": "reviewed",
+      "findings": "Both curves and three scope figures/captions/readouts match; no inferred value tables.",
+      "fix_ids": []
+    },
+    {
+      "page": 10,
+      "status": "reviewed",
+      "findings": "NOTES page matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 11,
+      "status": "reviewed",
+      "findings": "Table 3-1 pin numbers/types across four variants and Table 3-2 plus pin descriptions match.",
+      "fix_ids": []
+    },
+    {
+      "page": 12,
+      "status": "reviewed",
+      "findings": "Remaining pin descriptions and ALERT overbar match.",
+      "fix_ids": []
+    },
+    {
+      "page": 13,
+      "status": "reviewed",
+      "findings": "System diagram connections, operating-mode prose and Equation 4-1 match; printed in shown typo retained.",
+      "fix_ids": []
+    },
+    {
+      "page": 14,
+      "status": "reviewed",
+      "findings": "Tables 4-1/2/3 and PWM/FSC prose match, including printed register reference and 1296 (51h) inconsistency.",
+      "fix_ids": []
+    },
+    {
+      "page": 15,
+      "status": "reviewed",
+      "findings": "Tables 4-3/4/5/6, algorithm programming sequence and PID prose match.",
+      "fix_ids": []
+    },
+    {
+      "page": 16,
+      "status": "reviewed",
+      "findings": "Tach edges/poles/multipliers, warning and full Equation 4-2 numerator/denominator match.",
+      "fix_ids": []
+    },
+    {
+      "page": 17,
+      "status": "reviewed",
+      "findings": "Equation 4-3, stall/fail logic, sample-time table and clock/decode prose match.",
+      "fix_ids": []
+    },
+    {
+      "page": 18,
+      "status": "reviewed",
+      "findings": "Pull-up values, spin levels/times, trigger conditions and Figure 4-2 steps/endpoints match.",
+      "fix_ids": []
+    },
+    {
+      "page": 19,
+      "status": "reviewed",
+      "findings": "Power-up, ramp control and watchdog prose plus three ramp steps in Figure 4-3 match.",
+      "fix_ids": []
+    },
+    {
+      "page": 20,
+      "status": "reviewed",
+      "findings": "NOTES page matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 21,
+      "status": "reviewed",
+      "findings": "SMBus timing, RD/WR overbar, six addresses/resistors and shared additional-function cell match.",
+      "fix_ids": []
+    },
+    {
+      "page": 22,
+      "status": "reviewed",
+      "findings": "SMBus data/ACK/timeout/compliance and write/block-write fields and notes match.",
+      "fix_ids": []
+    },
+    {
+      "page": 23,
+      "status": "reviewed",
+      "findings": "Read/block-read/send/receive/ARA frames, ACK/NACK, data and address fields match.",
+      "fix_ids": []
+    },
+    {
+      "page": 24,
+      "status": "reviewed",
+      "findings": "NOTES page matches.",
+      "fix_ids": []
+    },
+    {
+      "page": 25,
+      "status": "reviewed",
+      "findings": "27 register-map rows checked against PDF grid; fields/addresses/POR/lock match.",
+      "fix_ids": []
+    },
+    {
+      "page": 26,
+      "status": "reviewed",
+      "findings": "26 register-map rows checked against PDF grid; F8 without h, low Byte and DPT34 retained as printed.",
+      "fix_ids": []
+    },
+    {
+      "page": 27,
+      "status": "reviewed",
+      "findings": "26 register-map rows checked against PDF grid; all fields/addresses/POR/lock match.",
+      "fix_ids": []
+    },
+    {
+      "page": 28,
+      "status": "reviewed",
+      "findings": "14 register-map rows checked against PDF grid; IDs, POR and interlock/software-lock prose match.",
+      "fix_ids": []
+    },
+    {
+      "page": 29,
+      "status": "reviewed",
+      "findings": "CONFIG bit positions, access/POR row and descriptions match, including all R-0 and DR_EXT_CLK naming.",
+      "fix_ids": []
+    },
+    {
+      "page": 30,
+      "status": "reviewed",
+      "findings": "Fan Status and Fan Stall register layouts, legends and descriptions match.",
+      "fix_ids": []
+    },
+    {
+      "page": 31,
+      "status": "reviewed",
+      "findings": "Fan Stall continuation and Fan Spin register layout/status definitions match.",
+      "fix_ids": []
+    },
+    {
+      "page": 32,
+      "status": "reviewed",
+      "findings": "Drive Fail access/reset row and all five channel descriptions match.",
+      "fix_ids": []
+    },
+    {
+      "page": 33,
+      "status": "reviewed",
+      "findings": "Interrupt Enable access/reset row, masks, ALERT overbars and all five channel descriptions match.",
+      "fix_ids": []
+    }
+  ]
+}
