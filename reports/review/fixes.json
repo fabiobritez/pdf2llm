@@ -37953,5 +37953,174 @@
       "PyMuPDF-word-coordinates"
     ],
     "severity": "medium"
+  },
+  {
+    "id": "emc2305-p1-package-types-pinouts-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 1,
+    "old": "![Schematic: Pinout diagrams for EMC2301, EMC2302, EMC2303, and EMC2305.](img/17b9d89b91e10c3efc38193baedee268_img.jpg)\n\n**EMC2301 (MSOP-8)**\n\n|                |   |   |       |\n|----------------|---|---|-------|\n| SMDATA         | 1 | 8 | ALERT |\n| SMCLK          | 2 | 7 | CLK   |\n| V<sub>DD</sub> | 3 | 6 | TACH  |\n| GND            | 4 | 5 | PWM   |\n\n**EMC2302 (MSOP-10)**\n\n|                |   |    |       |\n|----------------|---|----|-------|\n| SMDATA         | 1 | 10 | ALERT |\n| SMCLK          | 2 | 9  | CLK   |\n| V<sub>DD</sub> | 3 | 8  | TACH2 |\n| GND            | 4 | 7  | PWM2  |\n| PWM1           | 5 | 6  | TACH1 |\n\n**EMC2303 (4 x 4 mmQFN-12)**\n\n|                |    |       |    |       |    |       |\n|----------------|----|-------|----|-------|----|-------|\n|                | 12 | TACH3 | 11 | PWM3  | 10 | ALERT |\n| SMDATA         | 1  |       | 9  | CLK   |    |       |\n| SMCLK          | 2  | EP13* | 8  | TACH2 |    |       |\n| V<sub>DD</sub> | 3  |       | 7  | PWM2  |    |       |\n|                | 4  |       | 5  |       | 6  |       |\n| ADDR_SEL       |    |       |    | PWM1  |    | TACH1 |\n\n**EMC2305 (4 x 4 mm QFN-16)**\n\n|                |    |       |    |       |    |       |    |       |\n|----------------|----|-------|----|-------|----|-------|----|-------|\n|                | 16 | TACH5 | T5 | PWM5  | 14 | TACH4 | 13 | PWM4  |\n| SMDATA         | 1  |       | 12 | ALERT |    |       |    |       |\n| SMCLK          | 2  |       | 11 | CLK   |    |       |    |       |\n| V<sub>DD</sub> | 3  | EP17* | 10 | TACH3 |    |       |    |       |\n| ADDR_SEL       | 4  |       | 9  | PWM3  |    |       |    |       |\n|                | 5  |       | 6  |       | 7  |       | 8  |       |\n|                |    | PWM1  |    | TACH1 |    | PWM2  |    | TACH2 |\n\n\\* Includes Exposed Thermal Pad (see [Table 3-1](#)).\n\nSchematic: Pinout diagrams for EMC2301, EMC2302, EMC2303, and EMC2305.\n\n",
+    "new": "![Package Types pinout drawings, top view (description written from the drawing): EMC2301 (MSOP-8) and EMC2302 (MSOP-10) with pin 1 at the top left next to the dot and pins numbered down the left side and up the right side; EMC2303 (4 x 4 mmQFN-12) with the exposed pad labeled EP13* and EMC2305 (4 x 4 mm QFN-16) with the exposed pad labeled EP17*, pins numbered counterclockwise from pin 1 at the top of the left side. Pin assignment as drawn:](img/17b9d89b91e10c3efc38193baedee268_img.jpg)\n\nPackage Types pinout drawings, top view (description written from the drawing): EMC2301 (MSOP-8) and EMC2302 (MSOP-10) with pin 1 at the top left next to the dot and pins numbered down the left side and up the right side; EMC2303 (4 x 4 mmQFN-12) with the exposed pad labeled EP13* and EMC2305 (4 x 4 mm QFN-16) with the exposed pad labeled EP17*, pins numbered counterclockwise from pin 1 at the top of the left side. Pin assignment as drawn:\n\n**EMC2301** (MSOP-8)\n\n| PIN | NAME | PIN | NAME |\n|-----|------|-----|------|\n| 1 | SMDATA | 8 | $\\overline{\\text{ALERT}}$ |\n| 2 | SMCLK | 7 | CLK |\n| 3 | V<sub>DD</sub> | 6 | TACH |\n| 4 | GND | 5 | PWM |\n\n**EMC2302** (MSOP-10)\n\n| PIN | NAME | PIN | NAME |\n|-----|------|-----|------|\n| 1 | SMDATA | 10 | $\\overline{\\text{ALERT}}$ |\n| 2 | SMCLK | 9 | CLK |\n| 3 | V<sub>DD</sub> | 8 | TACH2 |\n| 4 | GND | 7 | PWM2 |\n| 5 | PWM1 | 6 | TACH1 |\n\n**EMC2303** (4 x 4 mmQFN-12)\n\n| SIDE | PIN | NAME |\n|------|-----|------|\n| Left | 1 | SMDATA |\n| Left | 2 | SMCLK |\n| Left | 3 | V<sub>DD</sub> |\n| Bottom | 4 | ADDR\\_SEL |\n| Bottom | 5 | PWM1 |\n| Bottom | 6 | TACH1 |\n| Right | 7 | PWM2 |\n| Right | 8 | TACH2 |\n| Right | 9 | CLK |\n| Top | 10 | $\\overline{\\text{ALERT}}$ |\n| Top | 11 | PWM3 |\n| Top | 12 | TACH3 |\n| Center | EP13* | (exposed pad) |\n\n**EMC2305** (4 x 4 mm QFN-16)\n\n| SIDE | PIN | NAME |\n|------|-----|------|\n| Left | 1 | SMDATA |\n| Left | 2 | SMCLK |\n| Left | 3 | V<sub>DD</sub> |\n| Left | 4 | ADDR\\_SEL |\n| Bottom | 5 | PWM1 |\n| Bottom | 6 | TACH1 |\n| Bottom | 7 | PWM2 |\n| Bottom | 8 | TACH2 |\n| Right | 9 | PWM3 |\n| Right | 10 | TACH3 |\n| Right | 11 | CLK |\n| Right | 12 | $\\overline{\\text{ALERT}}$ |\n| Top | 13 | PWM4 |\n| Top | 14 | TACH4 |\n| Top | 15 | PWM5 |\n| Top | 16 | TACH5 |\n| Center | EP17* | (exposed pad) |\n\n\\* Includes Exposed Thermal Pad (see [Table 3-1](#)).\n\n",
+    "evidence": "PDF p1 Package Types drawing (220 dpi crop): the conversion's EMC2303/EMC2305 grid tables did not map pins to names (pin 15 read as 'T5', top/bottom names detached from pin numbers) and ALERT lost its overbar in all four pinouts; rewritten pin by pin from the drawing (cross-check with Table 3-1 on p8).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "high"
+  },
+  {
+    "id": "emc2305-p2-block-diagram-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 2,
+    "old": "![Schematic: Block diagram of an EMC2303/5 fan speed control and tachometer measurement system.](img/164d1b48231be457522b31965610ea3b_img.jpg)\n\nThe diagram illustrates the internal architecture of the EMC2303/5, showing the interaction between the Tach Measurement, Tachometer Limit Registers, SMBus Client Protocol, and PWM Drivers.\n\n**Inputs and Outputs:**\n\n- CLK:** Clock input to the Tach Measurement block.\n- Tach Inputs:** (EMC2301/2/3/5) TACH1, (EMC2302/3/5) TACH2, ..., (EMC2305)TACH5.\n- Tachometer Limit Registers:** Connected to the Tach Measurement block and the multiplexer.\n- SMBus Client Protocol:** Connected to the multiplexer, Tachometer Limit Registers, and PWM Drivers.\n- SMBus Inputs:** ADDR\\_SEL (EMC2303/5), SMCLK, SMDATA.\n- SMBus Outputs:** ALERT.\n- PWM Outputs:** (EMC2301/2/3/5) PWM1, (EMC2302/3/5) PWM2, ..., (EMC2305)PWM5.\n\n**Internal Blocks:**\n\n- Tach Measurement:** Receives Tach inputs and CLK.\n- Tachometer Limit Registers:** Receives input from Tach Measurement and provides output to the multiplexer.\n- Multiplexer:** Combines Tach Measurement and Tachometer Limit Registers.\n- SMBus Client Protocol:** Receives inputs from ADDR\\_SEL, SMCLK, and SMDATA, and outputs ALERT. It also provides inputs to the PWM Drivers.\n- PWM Drivers:** Receives inputs from the SMBus Client Protocol and provides outputs to the PWM blocks.\n- Fan Speed Control Algorithm:** Multiple instances receive inputs from the SMBus Client Protocol and provide outputs to the PWM Drivers.\n\n```\ngraph LR; CLK --> Tach; Tach1 --> Tach; Tach2 --> Tach; Tach5 --> Tach; Tach --> TachLimit; TachLimit --> Mux; Mux --> SMBus; SMBus --> TachLimit; SMBus --> PWM; PWM --> PWM1; PWM --> PWM2; PWM --> PWM5;\n```\n\nThe diagram shows a block diagram of the EMC2303/5. The Tach Measurement block receives inputs from TACH1 through TACH5 and a CLK signal. It outputs to the Tachometer Limit Registers, which then feed into a multiplexer. The multiplexer and Tachometer Limit Registers are connected to the SMBus Client Protocol. The SMBus Client Protocol receives inputs from ADDR\\_SEL (EMC2303/5), SMCLK, and SMDATA, and outputs ALERT. It also provides inputs to the PWM Drivers, which in turn output PWM1 through PWM5. The PWM Drivers also receive inputs from the SMBus Client Protocol. The Fan Speed Control Algorithm blocks are connected to the PWM Drivers and the SMBus Client Protocol.\n\nSchematic: Block diagram of an EMC2303/5 fan speed control and tachometer measurement system.\n\n",
+    "new": "![Block Diagram (description written from the PDF drawing) of the EMC2301/2/3/5. Tach inputs (EMC2301/2/3/5) TACH1, (EMC2302/3/5) TACH2, ..., (EMC2305)TACH5 enter the Tach Measurement block; the CLK pin line has arrows at both ends (CLK pin and Tach Measurement clock input). The Tach Measurement output and the Tachometer Limit Registers output feed a multiplexer whose output goes to the SMBus Client Protocol block; the SMBus Client Protocol also writes the Tachometer Limit Registers. The SMBus Client Protocol drives one Fan Speed Control Algorithm block per channel, and each Fan Speed Control Algorithm drives the PWM Drivers block, which outputs (EMC2301/2/3/5) PWM1, (EMC2302/3/5) PWM2, ..., (EMC2305)PWM5. On the right: ADDR_SEL (EMC2303/5) and SMCLK are inputs to the SMBus Client Protocol, SMDATA is bidirectional and ALERT is an output.](img/164d1b48231be457522b31965610ea3b_img.jpg)\n\nBlock Diagram (description written from the PDF drawing) of the EMC2301/2/3/5. Tach inputs (EMC2301/2/3/5) TACH1, (EMC2302/3/5) TACH2, ..., (EMC2305)TACH5 enter the Tach Measurement block; the CLK pin line has arrows at both ends (CLK pin and Tach Measurement clock input). The Tach Measurement output and the Tachometer Limit Registers output feed a multiplexer whose output goes to the SMBus Client Protocol block; the SMBus Client Protocol also writes the Tachometer Limit Registers. The SMBus Client Protocol drives one Fan Speed Control Algorithm block per channel, and each Fan Speed Control Algorithm drives the PWM Drivers block, which outputs (EMC2301/2/3/5) PWM1, (EMC2302/3/5) PWM2, ..., (EMC2305)PWM5. On the right: ADDR\\_SEL (EMC2303/5) and SMCLK are inputs to the SMBus Client Protocol, SMDATA is bidirectional and ALERT is an output.\n\n\n",
+    "evidence": "PDF p2 Block Diagram (250 dpi crop): the AI description called it an EMC2303/5 diagram, CLK an input only (arrows at both ends), had the SMBus Client Protocol driving the PWM Drivers directly and the multiplexer feeding the limit registers, and broken bold markup; rewritten from the drawing (arrow directions, Fan Speed Control Algorithm blocks between SMBus Client Protocol and PWM Drivers, SMDATA bidirectional).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p3-5vt-abs-value-bars",
+    "file": "output/emc2305/emc2305.md",
+    "page": 3,
+    "old": "($ V_{5VT\\_pin} - V_{DD} $ with respect to GND)",
+    "new": "(\\|$V_{5VT\\_pin} - V_{DD}$\\| with respect to GND)",
+    "evidence": "PDF p3 Absolute Maximum Ratings: 'Voltage on 5V tolerant pins (|V5VT_pin - VDD| with respect to GND)' is printed with absolute-value bars; the conversion left blanks in their place.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p4-idd-merged-unit-rows",
+    "file": "output/emc2305/emc2305.md",
+    "page": 4,
+    "old": "|                                                                                                                              |                 | —              | 400       | 550     |         | EMC2302, all channels active                                                                     |\n|                                                                                                                              |                 | —              | 475       | 600     |         | EMC2303, all channels active                                                                     |\n|                                                                                                                              |                 | —              | 625       | 800     |         | EMC2305, all channels active                                                                     |",
+    "new": "|                                                                                                                              |                 | —              | 400       | 550     | $\\mu A$ | EMC2302, all channels active                                                                     |\n|                                                                                                                              |                 | —              | 475       | 600     | $\\mu A$ | EMC2303, all channels active                                                                     |\n|                                                                                                                              |                 | —              | 625       | 800     | $\\mu A$ | EMC2305, all channels active                                                                     |",
+    "evidence": "PDF p4 DC Characteristics: the Units cell 'µA' of Supply Current is merged over the four device rows (EMC2301-EMC2305); repeated on the EMC2302/2303/2305 rows that had an empty unit.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p4-tach-accuracy-merged-unit-row",
+    "file": "output/emc2305/emc2305.md",
+    "page": 4,
+    "old": "|                                                                                                                              |                 | —              | $\\pm 1$   | $\\pm 2$ |         | Internal oscillator                                                                              |",
+    "new": "|                                                                                                                              |                 | —              | $\\pm 1$   | $\\pm 2$ | %       | Internal oscillator                                                                              |",
+    "evidence": "PDF p4: Tachometer Setting Accuracy Units '%' merged over both oscillator rows; repeated on the Internal oscillator row.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p4-leakage-alert-overbar",
+    "file": "output/emc2305/emc2305.md",
+    "page": 4,
+    "old": "| ALERT pin powered and unpowered<br>",
+    "new": "| $\\overline{\\text{ALERT}}$ pin powered and unpowered<br>",
+    "evidence": "PDF p4 Leakage Current condition prints ALERT with an overbar (active-low pin), as in the rest of the datasheet.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p5-fig1-1-description-rewritten",
+    "file": "output/emc2305/emc2305.md",
+    "page": 5,
+    "old": "![Timing diagram for SMCLK and SMDATA signals. The diagram shows the timing for S-Start Condition and P-Stop Condition. SMCLK has transitions for T_LOW, T_HIGH, T_RISE, T_FALL, T_HDSTA, T_HDAT, T_SUDAT, and T_SUSSTA. SMDATA has a buffer time T_BUF. The conditions are labeled P, S, S - Start Condition, S, P - Stop Condition, and P.](img/aa81b9b80bd1e3d723922b3a033564a2_img.jpg)\n\nThe diagram illustrates the timing for SMCLK and SMDATA signals during S-Start and P-Stop conditions. The SMCLK signal shows transitions for  $T_{LOW}$ ,  $T_{HIGH}$ ,  $T_{RISE}$ ,  $T_{FALL}$ ,  $T_{HDSTA}$ ,  $T_{HDAT}$ ,  $T_{SUDAT}$ , and  $T_{SUSTA}$ . The SMDATA signal shows a buffer time  $T_{BUF}$ . The conditions are labeled P, S, S - Start Condition, S, P - Stop Condition, and P.\n\nTiming diagram for SMCLK and SMDATA signals. The diagram shows the timing for S-Start Condition and P-Stop Condition. SMCLK has transitions for T\\_LOW, T\\_HIGH, T\\_RISE, T\\_FALL, T\\_HDSTA, T\\_HDAT, T\\_SUDAT, and T\\_SUSSTA. SMDATA has a buffer time T\\_BUF. The conditions are labeled P, S, S - Start Condition, S, P - Stop Condition, and P.\n\n",
+    "new": "![SMBus timing diagram (description written from the PDF drawing): SMCLK (top) and SMDATA (bottom) waveforms with dashed boxes marking, from left to right, P, S, S and P (legend 'S - Start Condition', 'P - Stop Condition'). T_BUF is marked on SMDATA between the P and the following S. After the start, T_HD:STA is measured from the SMDATA falling edge to the SMCLK falling edge. On SMCLK: T_LOW (low period), T_HIGH (high period), T_RISE and T_FALL (edge times). T_HD:DAT and T_SU:DAT mark SMDATA transitions relative to the SMCLK falling and rising edges. At the repeated start S, T_SU:STA is from the SMCLK rising edge to the SMDATA falling edge and T_HD:STA follows it; at the final P, T_SU:STO is from the SMCLK rising edge to the SMDATA rising edge. Dashed segments indicate continuing bus traffic.](img/aa81b9b80bd1e3d723922b3a033564a2_img.jpg)\n\nSMBus timing diagram (description written from the PDF drawing): SMCLK (top) and SMDATA (bottom) waveforms with dashed boxes marking, from left to right, P, S, S and P (legend 'S - Start Condition', 'P - Stop Condition'). T\\_BUF is marked on SMDATA between the P and the following S. After the start, T\\_HD:STA is measured from the SMDATA falling edge to the SMCLK falling edge. On SMCLK: T\\_LOW (low period), T\\_HIGH (high period), T\\_RISE and T\\_FALL (edge times). T\\_HD:DAT and T\\_SU:DAT mark SMDATA transitions relative to the SMCLK falling and rising edges. At the repeated start S, T\\_SU:STA is from the SMCLK rising edge to the SMDATA falling edge and T\\_HD:STA follows it; at the final P, T\\_SU:STO is from the SMCLK rising edge to the SMDATA rising edge. Dashed segments indicate continuing bus traffic.\n\n",
+    "evidence": "PDF p5 Figure 1-1 (300 dpi crop): the AI alt text listed 'T_SUSSTA', omitted T_SU:STO, put T_HD:STA/T_HD:DAT/T_SU:DAT on SMCLK only and had a third differing paragraph; rewritten with all printed labels (T_LOW, T_HIGH, T_RISE, T_FALL, T_HD:STA, T_HD:DAT, T_SU:DAT, T_SU:STA, T_SU:STO, T_BUF) and P/S markers.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p7-fig2-1-description-no-estimates",
+    "file": "output/emc2305/emc2305.md",
+    "page": 7,
+    "old": "![Line chart: Supply current versus ambient temperature.](img/c0843c6d138705289960d9f53a6e72a1_img.jpg)\n\nA line chart showing Supply Current (uA) on the y-axis (ranging from 200 to 400) versus Ambient Temperature (°C) on the x-axis (ranging from -50 to 150). The curve starts at approximately 270 uA at -50°C, dips slightly to about 270 uA at 0°C, and then rises steadily to about 365 uA at 125°C.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nLine chart: Supply current versus ambient temperature.\n\n",
+    "new": "![EMC2301 supply current vs ambient temperature (description written from the graph)](img/c0843c6d138705289960d9f53a6e72a1_img.jpg)\n\nLine graph: x-axis 'Ambient Temperature (°C)' (-50 to 150), y-axis 'Supply Current (uA)' (200 to 400). One curve from -40°C to 125°C, nearly flat up to about 0°C and then rising steadily with temperature. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p7 Figure 2-1: AI description gave current values estimated from the curve (270/365 uA) and a -50°C start; rewritten with printed axes and curve shape only.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p7-fig2-4-description-no-estimates",
+    "file": "output/emc2305/emc2305.md",
+    "page": 7,
+    "old": "![Line chart: Supply current versus supply voltage.](img/c64e9e9f3b0b828a5f6ac70441877764_img.jpg)\n\nA line chart showing Supply Current (uA) on the y-axis (ranging from 200 to 400) and Supply Voltage (V) on the x-axis (ranging from 2.95 to 3.65). A single blue line is plotted, showing a very slight positive slope, indicating that supply current remains relatively constant as supply voltage increases.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nLine chart: Supply current versus supply voltage.\n\n",
+    "new": "![EMC2301 supply current vs supply voltage (description written from the graph)](img/c64e9e9f3b0b828a5f6ac70441877764_img.jpg)\n\nLine graph: x-axis 'Supply Voltage (V)' (2.95 to 3.65), y-axis 'Supply Current (uA)' (200 to 400). One nearly flat line rising very slightly with supply voltage. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p7 Figure 2-4: description normalized to printed axes and curve shape (no estimated values).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "low"
+  },
+  {
+    "id": "emc2305-p7-fig2-2-description-no-estimates",
+    "file": "output/emc2305/emc2305.md",
+    "page": 7,
+    "old": "![Line chart: Supply current versus ambient temperature.](img/01da0d212fb571933f10f96556157745_img.jpg)\n\nA line chart showing the relationship between Supply Current (uA) on the y-axis and Ambient Temperature (°C) on the x-axis. The y-axis ranges from 250 to 500 uA, and the x-axis ranges from -50 to 150 °C. A single magenta line starts at approximately 345 uA at -30 °C, remains relatively flat until about 0 °C, and then increases steadily to approximately 445 uA at 125 °C.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nLine chart: Supply current versus ambient temperature.\n\n",
+    "new": "![EMC2302 supply current vs ambient temperature (description written from the graph)](img/01da0d212fb571933f10f96556157745_img.jpg)\n\nLine graph: x-axis 'Ambient Temperature (°C)' (-50 to 150), y-axis 'Supply Current (uA)' with tick labels 250, 300, 350, 100, 450, 500 (the tick between 350 and 450 is printed '100'). One curve from -40°C to 125°C, rising slowly up to about 0°C and then more steeply with temperature. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p7 Figure 2-2 (250 dpi crop): AI description gave estimated values (345/445 uA, start at -30°C); rewritten with printed axes. The y tick at the 400 position is printed '100' (manufacturer typo, kept as printed).",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p7-fig2-5-description-no-estimates",
+    "file": "output/emc2305/emc2305.md",
+    "page": 7,
+    "old": "![Line chart: Supply current versus supply voltage.](img/023b142f90e1253702ac88b18380d3ec_img.jpg)\n\nA line chart showing Supply Current (uA) on the y-axis (ranging from 250 to 500) versus Supply Voltage (V) on the x-axis (ranging from 2.95 to 3.65). The chart displays a single, nearly flat magenta line that remains constant at approximately 360 uA across the entire voltage range.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nLine chart: Supply current versus supply voltage.\n\n",
+    "new": "![EMC2302 supply current vs supply voltage (description written from the graph)](img/023b142f90e1253702ac88b18380d3ec_img.jpg)\n\nLine graph: x-axis 'Supply Voltage (V)' (2.95 to 3.65), y-axis 'Supply Current (uA)' (250 to 500). One nearly flat line rising very slightly with supply voltage. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p7 Figure 2-5: AI description gave an estimated constant 360 uA; rewritten with printed axes and curve shape only.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p7-fig2-3-description-no-estimates",
+    "file": "output/emc2305/emc2305.md",
+    "page": 7,
+    "old": "![Line chart: Supply current versus ambient temperature.](img/112f3fc5dde002caf1c91da443844204_img.jpg)\n\nA line chart showing the relationship between Supply Current (uA) on the y-axis and Ambient Temperature (°C) on the x-axis. The y-axis ranges from 300 to 600 uA, and the x-axis ranges from -50 to 150 °C. A green line starts at approximately 430 uA at -50 °C, remains relatively flat until about 20 °C, and then increases steadily to approximately 545 uA at 125 °C.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nLine chart: Supply current versus ambient temperature.\n\n",
+    "new": "![EMC2303 supply current vs ambient temperature (description written from the graph)](img/112f3fc5dde002caf1c91da443844204_img.jpg)\n\nLine graph: x-axis 'Ambient Temperature (°C)' (-50 to 150), y-axis 'Supply Current (uA)' (300 to 600). One curve from -40°C to 125°C, rising slowly up to about 20°C and then more steeply with temperature. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p7 Figure 2-3: AI description gave estimated values (430/545 uA, start at -50°C); rewritten with printed axes and curve shape only.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "emc2305-p7-fig2-6-description-no-estimates",
+    "file": "output/emc2305/emc2305.md",
+    "page": 7,
+    "old": "![Line chart: Supply current versus supply voltage.](img/f6c63daa87b1f2bde4b871f3d540e85b_img.jpg)\n\nA line chart showing Supply Current (uA) on the y-axis (ranging from 300 to 600) and Supply Voltage (V) on the x-axis (ranging from 2.95 to 3.65). A single green line is plotted, showing a very slight increase in current as voltage increases, starting at approximately 450 uA at 3.0 V and ending at approximately 455 uA at 3.6 V.\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\nLine chart: Supply current versus supply voltage.\n\n",
+    "new": "![EMC2303 supply current vs supply voltage (description written from the graph)](img/f6c63daa87b1f2bde4b871f3d540e85b_img.jpg)\n\nLine graph: x-axis 'Supply Voltage (V)' (2.95 to 3.65), y-axis 'Supply Current (uA)' (300 to 600). One nearly flat line rising very slightly with supply voltage. (Description written from the graph; read values from the image/PDF.)\n\n*[AI figure description: curve-data table removed (values were estimated from the plot, not printed in the PDF). Read values from the image/PDF.]*\n\n",
+    "evidence": "PDF p7 Figure 2-6: AI description gave estimated values (450/455 uA); rewritten with printed axes and curve shape only.",
+    "sources": [
+      "pdf-image",
+      "pymupdf-text"
+    ],
+    "severity": "medium"
   }
 ]
