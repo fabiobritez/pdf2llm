@@ -1,6 +1,6 @@
 # LLM fidelity audit
 
-PASS: 20 datasheets checked; spec-table failures: 0; whole-document numeric source subset after permitted figure deduplication: True for 20/20.
+FAIL: 21 datasheets checked; spec-table failures: 0; whole-document numeric source subset after permitted figure deduplication: True for 21/21.
 
 PASS requires zero spec-table failures and whole-document numeric source subset True after permitted figure-description deduplication.
 
@@ -31,6 +31,14 @@ Whole document after permitted figure deduplication: source numeric tokens 8042,
 - Extra numeric tokens: {'271': 2}.
 
 Before figure deduplication (diagnostic only): source numeric tokens 8776, compact 8044; equal: False; source subset: False.
+
+## emc2305
+
+Spec tables: 15; rows: 243; nonempty cells checked: 1762; failures: 0.
+
+Whole document after permitted figure deduplication: source numeric tokens 4842, compact 4842; equal: True; source subset: True.
+
+Before figure deduplication (diagnostic only): source numeric tokens 4999, compact 4842; equal: False; source subset: False.
 
 ## ina190
 
@@ -107,6 +115,10 @@ Whole document after permitted figure deduplication: source numeric tokens 2966,
 - Extra numeric tokens: {'31730': 1}.
 
 Before figure deduplication (diagnostic only): source numeric tokens 3003, compact 2967; equal: False; source subset: False.
+
+## si5351
+
+FAIL: compact file missing.
 
 ## sn74avc4t774
 

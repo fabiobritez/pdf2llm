@@ -1,0 +1,4188 @@
+{
+  "markdown": "output/si5351/si5351.md",
+  "markdown_pages": 48,
+  "name": "si5351",
+  "pages": [
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 4,
+      "extra_numbers": [
+        "-10",
+        "-16",
+        "-20",
+        "34"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.0,
+      "figure_missing_numbers": [
+        "10",
+        "16",
+        "20",
+        "3.3",
+        "34"
+      ],
+      "figure_missing_words": [
+        "external",
+        "information",
+        "msop",
+        "ordering",
+        "page",
+        "qfn",
+        "see",
+        "swing",
+        "types"
+      ],
+      "figure_number_tokens": 5,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          99.19500732421875,
+          4.580028533935547,
+          237.18299865722656,
+          91.99602890014648
+        ],
+        [
+          373.260009765625,
+          126.98004150390625,
+          598.7999877929688,
+          527.2000122070312
+        ],
+        [
+          453.0,
+          185.4000244140625,
+          519.9630126953125,
+          260.52001953125
+        ],
+        [
+          455.0400085449219,
+          281.0400085449219,
+          510.0,
+          332.82000732421875
+        ],
+        [
+          437.2799987792969,
+          370.08001708984375,
+          530.4000244140625,
+          455.82000732421875
+        ]
+      ],
+      "figure_word_tokens": 9,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 7,
+      "missing_words": [
+        "cmosclockgenerators",
+        "com",
+        "https",
+        "products",
+        "skyworksinc",
+        "timi",
+        "www"
+      ],
+      "number_coverage": 1.0,
+      "page": 1,
+      "pdf_number_tokens": 17,
+      "pdf_word_tokens": 171,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 5,
+          "words": 10
+        },
+        "margin": {
+          "numbers": 10,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.9590643274853801
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 12,
+      "extra_numbers": [
+        "0",
+        "1",
+        "10",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "5351",
+        "6",
+        "7",
+        "8"
+      ],
+      "figure_alt_number_coverage": 0.2,
+      "figure_alt_word_coverage": 0.0625,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "figure_missing_words": [
+        "clk",
+        "control",
+        "logic",
+        "multisynth",
+        "oeb",
+        "osc",
+        "pll",
+        "scl",
+        "sda",
+        "ssen",
+        "vcxo",
+        "vddoa",
+        "vddob",
+        "vddoc",
+        "vddod"
+      ],
+      "figure_number_tokens": 10,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          120.0,
+          224.0,
+          501.7799987792969,
+          486.8800048828125
+        ],
+        [
+          117.0,
+          438.32000732421875,
+          500.6400146484375,
+          702.5800170898438
+        ],
+        [
+          159.4199981689453,
+          95.45997619628906,
+          455.8800048828125,
+          243.65997314453125
+        ]
+      ],
+      "figure_word_tokens": 16,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 2,
+      "pdf_number_tokens": 0,
+      "pdf_word_tokens": 3,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 39,
+          "words": 60
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 16,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "figure",
+      "extra_number_count": 11,
+      "extra_numbers": [
+        "0",
+        "1",
+        "16",
+        "2",
+        "20",
+        "3",
+        "4",
+        "5",
+        "5351",
+        "6",
+        "7"
+      ],
+      "figure_alt_number_coverage": 0.09090909090909091,
+      "figure_alt_word_coverage": 0.058823529411764705,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "16",
+        "20",
+        "3",
+        "4",
+        "5",
+        "5351",
+        "6",
+        "7"
+      ],
+      "figure_missing_words": [
+        "clk",
+        "clkin",
+        "control",
+        "intr",
+        "logic",
+        "multisynth",
+        "oeb",
+        "osc",
+        "qfn",
+        "scl",
+        "sda",
+        "vcxo",
+        "vddoa",
+        "vddob",
+        "vddoc",
+        "vddod"
+      ],
+      "figure_number_tokens": 11,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          99.05999755859375,
+          49.97003173828125,
+          497.1600036621094,
+          309.70001220703125
+        ],
+        [
+          133.32000732421875,
+          261.8000183105469,
+          454.1399841308594,
+          437.9200134277344
+        ],
+        [
+          127.3800048828125,
+          409.7600402832031,
+          461.1600036621094,
+          592.6600341796875
+        ],
+        [
+          131.94000244140625,
+          563.5399780273438,
+          463.32000732421875,
+          739.47998046875
+        ]
+      ],
+      "figure_word_tokens": 17,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 3,
+      "pdf_number_tokens": 0,
+      "pdf_word_tokens": 0,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 53,
+          "words": 95
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 20,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 4,
+      "extra_numbers": [
+        "3",
+        "4",
+        "5351",
+        "8"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.0,
+      "figure_missing_numbers": [
+        "1",
+        "2",
+        "5350",
+        "5351"
+      ],
+      "figure_missing_words": [
+        "abgm",
+        "abgt",
+        "abxxxxxgm",
+        "abxxxxxgt",
+        "and",
+        "bbgm",
+        "bbxxxxxgm",
+        "bbxxxxxgt",
+        "blank",
+        "cbgm",
+        "cbxxxxxgm",
+        "cbxxxxxgt",
+        "clkin",
+        "datasheet",
+        "factory",
+        "frequency",
+        "notes",
+        "number",
+        "only",
+        "outputs",
+        "part",
+        "pin",
+        "preprogrammed",
+        "programmed",
+        "reference",
+        "voltage",
+        "xtal"
+      ],
+      "figure_number_tokens": 4,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          -5.159999847412109,
+          94.699951171875,
+          617.1600341796875,
+          699.8800048828125
+        ]
+      ],
+      "figure_word_tokens": 27,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 4,
+      "pdf_number_tokens": 9,
+      "pdf_word_tokens": 19,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 56,
+          "words": 140
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 37,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 4,
+      "extra_numbers": [
+        "20",
+        "51",
+        "535",
+        "5350"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.0,
+      "figure_missing_numbers": [
+        "20",
+        "51",
+        "535",
+        "5350"
+      ],
+      "figure_missing_words": [
+        "asked",
+        "cbpro",
+        "clockbuilder",
+        "com",
+        "development",
+        "frequently",
+        "https",
+        "kits",
+        "pro",
+        "products",
+        "prosoftware",
+        "qfnevbevaluationkit",
+        "questions",
+        "resource",
+        "skyworksinc",
+        "software",
+        "timing",
+        "url",
+        "www"
+      ],
+      "figure_number_tokens": 4,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          11.520000457763672,
+          91.760009765625,
+          600.4800415039062,
+          256.239990234375
+        ]
+      ],
+      "figure_word_tokens": 19,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 2,
+      "missing_words": [
+        "clockbuilderhttps",
+        "evaluation"
+      ],
+      "number_coverage": 1.0,
+      "page": 5,
+      "pdf_number_tokens": 1,
+      "pdf_word_tokens": 13,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 5,
+          "words": 20
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.8461538461538461
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text loss",
+      "extra_number_count": 21,
+      "extra_numbers": [
+        "14",
+        "15",
+        "17",
+        "18",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "39"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 26,
+      "missing_numbers": [
+        "0.14",
+        "0.15",
+        "0.16",
+        "0.17",
+        "0.18",
+        "0.2",
+        "0.22",
+        "0.23",
+        "0.24",
+        "0.25",
+        "0.26",
+        "0.27",
+        "0.28",
+        "0.29",
+        "0.3",
+        "0.31",
+        "0.32",
+        "0.33",
+        "0.34",
+        "0.35",
+        "0.36",
+        "0.37",
+        "0.39",
+        "0.4",
+        "0.5",
+        "0.8"
+      ],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 0.6338028169014085,
+      "page": 6,
+      "pdf_number_tokens": 71,
+      "pdf_word_tokens": 75,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text loss",
+      "extra_number_count": 7,
+      "extra_numbers": [
+        "41",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 7,
+      "missing_numbers": [
+        "0.41",
+        "0.43",
+        "0.44",
+        "0.45",
+        "0.46",
+        "0.47",
+        "0.48"
+      ],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 0.631578947368421,
+      "page": 7,
+      "pdf_number_tokens": 19,
+      "pdf_word_tokens": 14,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 8,
+      "extra_numbers": [
+        "22",
+        "24",
+        "27",
+        "30",
+        "35",
+        "38",
+        "45",
+        "50"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 8,
+      "pdf_number_tokens": 20,
+      "pdf_word_tokens": 79,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 11,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 6,
+      "extra_numbers": [
+        "-90",
+        "0",
+        "18",
+        "25",
+        "27",
+        "33"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 1,
+      "missing_numbers": [
+        "90"
+      ],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 0.9666666666666667,
+      "page": 9,
+      "pdf_number_tokens": 30,
+      "pdf_word_tokens": 77,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 14,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 8,
+      "extra_numbers": [
+        "15",
+        "40",
+        "45",
+        "55",
+        "60",
+        "70",
+        "90",
+        "95"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 10,
+      "pdf_number_tokens": 33,
+      "pdf_word_tokens": 85,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 21,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 4,
+      "extra_numbers": [
+        "0",
+        "25",
+        "27",
+        "35"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 11,
+      "pdf_number_tokens": 28,
+      "pdf_word_tokens": 97,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 16,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 8,
+      "extra_numbers": [
+        "31",
+        "37",
+        "41",
+        "48",
+        "65",
+        "82",
+        "83",
+        "84"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 12,
+      "pdf_number_tokens": 24,
+      "pdf_word_tokens": 31,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 9,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 2,
+      "extra_numbers": [
+        "36",
+        "82"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 13,
+      "pdf_number_tokens": 17,
+      "pdf_word_tokens": 81,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 3,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 5,
+      "extra_numbers": [
+        "0",
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.05555555555555555,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "figure_missing_words": [
+        "clk",
+        "clkin",
+        "div",
+        "input",
+        "multi",
+        "osc",
+        "output",
+        "pll",
+        "ssc",
+        "stage",
+        "synth",
+        "vcxo",
+        "vddoa",
+        "vddob",
+        "vddoc",
+        "vddod",
+        "xtal"
+      ],
+      "figure_number_tokens": 8,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          75.23979187011719,
+          222.1400146484375,
+          495.6590881347656,
+          472.4800109863281
+        ]
+      ],
+      "figure_word_tokens": 18,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 14,
+      "pdf_number_tokens": 5,
+      "pdf_word_tokens": 90,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 18,
+          "words": 45
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 8,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.8333333333333334,
+      "figure_missing_numbers": [
+        "0",
+        "10",
+        "2",
+        "6",
+        "8"
+      ],
+      "figure_missing_words": [
+        "additional"
+      ],
+      "figure_number_tokens": 5,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          181.92059326171875,
+          201.98001098632812,
+          454.7760009765625,
+          374.9364318847656
+        ]
+      ],
+      "figure_word_tokens": 6,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 15,
+      "pdf_number_tokens": 18,
+      "pdf_word_tokens": 124,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 5,
+          "words": 9
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 1,
+      "extra_numbers": [
+        "2"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.09090909090909091,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "2"
+      ],
+      "figure_missing_words": [
+        "clk",
+        "control",
+        "crystal",
+        "fixed",
+        "frequency",
+        "multi",
+        "nonpullable",
+        "osc",
+        "synth",
+        "voltage"
+      ],
+      "figure_number_tokens": 3,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          163.44000244140625,
+          307.94000244140625,
+          401.3399963378906,
+          481.1199951171875
+        ]
+      ],
+      "figure_word_tokens": 11,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 16,
+      "pdf_number_tokens": 12,
+      "pdf_word_tokens": 111,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 6,
+          "words": 17
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 3,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 0.5,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [
+        "amplitude",
+        "compliance",
+        "emi",
+        "performance",
+        "reduced",
+        "system"
+      ],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          78.05999755859375,
+          247.15997314453125,
+          242.75999450683594,
+          379.3000183105469
+        ],
+        [
+          222.1199951171875,
+          247.219970703125,
+          386.8800048828125,
+          379.3600158691406
+        ],
+        [
+          379.0199890136719,
+          247.219970703125,
+          543.7799987792969,
+          379.3600158691406
+        ]
+      ],
+      "figure_word_tokens": 12,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 1,
+      "missing_words": [
+        "ssen"
+      ],
+      "number_coverage": 1.0,
+      "page": 17,
+      "pdf_number_tokens": 17,
+      "pdf_word_tokens": 180,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 22
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.9944444444444445
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 2,
+      "extra_numbers": [
+        "4.7",
+        "8"
+      ],
+      "figure_alt_number_coverage": 0.4,
+      "figure_alt_word_coverage": 0.2,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "4.7"
+      ],
+      "figure_missing_words": [
+        "gnd",
+        "intr",
+        "pulldown",
+        "pullup",
+        "scl",
+        "sda",
+        "select",
+        "vdd"
+      ],
+      "figure_number_tokens": 5,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          169.55999755859375,
+          379.0400085449219,
+          428.0060119628906,
+          540.9400024414062
+        ]
+      ],
+      "figure_word_tokens": 10,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 18,
+      "pdf_number_tokens": 16,
+      "pdf_word_tokens": 144,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 11,
+          "words": 11
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 13,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 19,
+      "pdf_number_tokens": 7,
+      "pdf_word_tokens": 75,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 6,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 0.3333333333333333,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [
+        "config",
+        "default",
+        "otp",
+        "powerup"
+      ],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          221.75894165039062,
+          136.55300903320312,
+          393.84002685546875,
+          279.15997314453125
+        ]
+      ],
+      "figure_word_tokens": 6,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 6,
+      "missing_words": [
+        "applicationpages",
+        "clockbuilderprosoftware",
+        "com",
+        "https",
+        "skyworksinc",
+        "www"
+      ],
+      "number_coverage": 1.0,
+      "page": 20,
+      "pdf_number_tokens": 6,
+      "pdf_word_tokens": 107,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 6
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.9439252336448598
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 16,
+      "extra_numbers": [
+        "0",
+        "149",
+        "15",
+        "16",
+        "17",
+        "170",
+        "177",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "3",
+        "80",
+        "92"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.08333333333333333,
+      "figure_missing_numbers": [
+        "0",
+        "149",
+        "15",
+        "16",
+        "17",
+        "170",
+        "177",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "3",
+        "80",
+        "92"
+      ],
+      "figure_missing_words": [
+        "all",
+        "also",
+        "applicationpages",
+        "apply",
+        "clkxdis",
+        "clockbuilder",
+        "com",
+        "contents",
+        "description",
+        "desired",
+        "device",
+        "disable",
+        "download",
+        "drivers",
+        "generated",
+        "high",
+        "https",
+        "interrupt",
+        "map",
+        "masks",
+        "new",
+        "outputs",
+        "plla",
+        "pllb",
+        "powerdown",
+        "powers",
+        "pro",
+        "prosoftware",
+        "reg",
+        "register"
+      ],
+      "figure_number_tokens": 17,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          76.30000305175781,
+          78.11700439453125,
+          533.6680297851562,
+          632.3380126953125
+        ]
+      ],
+      "figure_word_tokens": 48,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 21,
+      "pdf_number_tokens": 2,
+      "pdf_word_tokens": 3,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 20,
+          "words": 65
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 15,
+      "extra_numbers": [
+        "0",
+        "1",
+        "1.001",
+        "125",
+        "2",
+        "22.5792",
+        "24.576",
+        "27",
+        "28.322",
+        "33.3333",
+        "48",
+        "5",
+        "6",
+        "7",
+        "74.25"
+      ],
+      "figure_alt_number_coverage": 0.05,
+      "figure_alt_word_coverage": 0.09375,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "1.001",
+        "10",
+        "11",
+        "125",
+        "2",
+        "22.5792",
+        "24.576",
+        "27",
+        "28.322",
+        "3",
+        "33.3333",
+        "4",
+        "48",
+        "5",
+        "6",
+        "7",
+        "74.25"
+      ],
+      "figure_missing_words": [
+        "audio",
+        "clk",
+        "clocks",
+        "controller",
+        "cpu",
+        "crystals",
+        "ethernet",
+        "example",
+        "fbw",
+        "figure",
+        "freerunning",
+        "hdmi",
+        "khz",
+        "mhz",
+        "multi",
+        "note",
+        "osc",
+        "phy",
+        "pll",
+        "plls",
+        "port",
+        "processor",
+        "replaces",
+        "shown",
+        "synth",
+        "usb",
+        "vcxo",
+        "video",
+        "xos"
+      ],
+      "figure_number_tokens": 20,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          97.25973510742188,
+          174.49244689941406,
+          483.12042236328125,
+          376.0
+        ],
+        [
+          105.65997314453125,
+          427.70001220703125,
+          513.0,
+          627.4600219726562
+        ]
+      ],
+      "figure_word_tokens": 32,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 22,
+      "pdf_number_tokens": 11,
+      "pdf_word_tokens": 62,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 37,
+          "words": 99
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 14,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 16,
+      "extra_numbers": [
+        "0",
+        "0.1",
+        "1",
+        "1.001",
+        "125",
+        "2",
+        "24.576",
+        "25",
+        "27",
+        "28.322",
+        "3",
+        "4",
+        "48",
+        "5",
+        "54",
+        "74.25"
+      ],
+      "figure_alt_number_coverage": 0.058823529411764705,
+      "figure_alt_word_coverage": 0.11538461538461539,
+      "figure_missing_numbers": [
+        "0",
+        "0.1",
+        "1",
+        "1.001",
+        "125",
+        "2",
+        "24.576",
+        "25",
+        "27",
+        "28.322",
+        "3",
+        "4",
+        "48",
+        "5",
+        "54",
+        "74.25"
+      ],
+      "figure_missing_words": [
+        "audio",
+        "clk",
+        "clkin",
+        "clocks",
+        "controller",
+        "driving",
+        "ethernet",
+        "freerunning",
+        "hdmi",
+        "mhz",
+        "multi",
+        "osc",
+        "phy",
+        "plla",
+        "pllb",
+        "port",
+        "processor",
+        "synchronous",
+        "synth",
+        "usb",
+        "video",
+        "vpp",
+        "while"
+      ],
+      "figure_number_tokens": 17,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          123.36000061035156,
+          128.66001892089844,
+          513.0599975585938,
+          321.5799865722656
+        ],
+        [
+          244.1405029296875,
+          379.6832275390625,
+          531.3599853515625,
+          594.7000122070312
+        ]
+      ],
+      "figure_word_tokens": 26,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 23,
+      "pdf_number_tokens": 5,
+      "pdf_word_tokens": 58,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 20,
+          "words": 58
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 8,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 4,
+      "extra_numbers": [
+        "-180",
+        "240",
+        "50",
+        "511"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.15789473684210525,
+      "figure_missing_numbers": [
+        "-180",
+        "0",
+        "1",
+        "2",
+        "240",
+        "50",
+        "511"
+      ],
+      "figure_missing_words": [
+        "complementary",
+        "degree",
+        "function",
+        "generated",
+        "inv",
+        "multi",
+        "note",
+        "osc",
+        "out",
+        "output",
+        "phase",
+        "plla",
+        "pllb",
+        "synth",
+        "the",
+        "using"
+      ],
+      "figure_number_tokens": 7,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          70.27100372314453,
+          135.3800048828125,
+          548.7899780273438,
+          349.6600036621094
+        ]
+      ],
+      "figure_word_tokens": 19,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 24,
+      "pdf_number_tokens": 10,
+      "pdf_word_tokens": 45,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 13,
+          "words": 24
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 2,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 1,
+      "extra_numbers": [
+        "50"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.5714285714285714,
+      "figure_missing_numbers": [
+        "0",
+        "50"
+      ],
+      "figure_missing_words": [
+        "clk",
+        "for",
+        "ohms"
+      ],
+      "figure_number_tokens": 2,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          164.09999084472656,
+          537.8585815429688,
+          458.8200988769531,
+          710.9793701171875
+        ]
+      ],
+      "figure_word_tokens": 7,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 25,
+      "pdf_number_tokens": 20,
+      "pdf_word_tokens": 133,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 2,
+          "words": 8
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 26,
+      "pdf_number_tokens": 8,
+      "pdf_word_tokens": 40,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 9,
+      "extra_numbers": [
+        "11",
+        "12",
+        "13",
+        "15",
+        "16",
+        "18",
+        "19",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 0.1111111111111111,
+      "figure_alt_word_coverage": 0.06818181818181818,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "7.2"
+      ],
+      "figure_missing_words": [
+        "address",
+        "are",
+        "center",
+        "clk",
+        "clock",
+        "core",
+        "crystal",
+        "disabled",
+        "driver",
+        "enable",
+        "enabled",
+        "external",
+        "for",
+        "function",
+        "high",
+        "input",
+        "internally",
+        "low",
+        "name",
+        "not",
+        "number",
+        "oeb",
+        "output",
+        "pin",
+        "pins",
+        "power",
+        "pulled",
+        "scl",
+        "sda",
+        "see"
+      ],
+      "figure_number_tokens": 9,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          197.4600067138672,
+          111.44000244140625,
+          404.82000732421875,
+          307.239990234375
+        ],
+        [
+          11.759998321533203,
+          315.0199890136719,
+          600.239990234375,
+          729.1600341796875
+        ]
+      ],
+      "figure_word_tokens": 44,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 27,
+      "pdf_number_tokens": 15,
+      "pdf_word_tokens": 31,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 31,
+          "words": 102
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 40,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 10,
+      "extra_numbers": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "16",
+        "17",
+        "19",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.0,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "figure_missing_words": [
+        "are",
+        "center",
+        "clk",
+        "clock",
+        "control",
+        "core",
+        "crystal",
+        "disabled",
+        "driver",
+        "enable",
+        "enabled",
+        "external",
+        "for",
+        "function",
+        "gnd",
+        "ground",
+        "high",
+        "input",
+        "internally",
+        "low",
+        "name",
+        "not",
+        "number",
+        "oeb",
+        "output",
+        "pad",
+        "pin",
+        "pins",
+        "power",
+        "pulled"
+      ],
+      "figure_number_tokens": 8,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          185.82000732421875,
+          90.739990234375,
+          415.9800109863281,
+          279.03997802734375
+        ],
+        [
+          11.759998321533203,
+          290.3599853515625,
+          600.239990234375,
+          704.5599975585938
+        ]
+      ],
+      "figure_word_tokens": 44,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 28,
+      "pdf_number_tokens": 14,
+      "pdf_word_tokens": 23,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 27,
+          "words": 104
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 40,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 11,
+      "extra_numbers": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "17",
+        "18",
+        "4.7",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 0.1,
+      "figure_alt_word_coverage": 0.043478260869565216,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "20",
+        "3",
+        "4",
+        "4.7",
+        "5",
+        "6",
+        "7"
+      ],
+      "figure_missing_words": [
+        "are",
+        "center",
+        "clk",
+        "clkin",
+        "clock",
+        "core",
+        "crystal",
+        "disabled",
+        "driver",
+        "enable",
+        "enabled",
+        "external",
+        "for",
+        "function",
+        "greater",
+        "ground",
+        "high",
+        "input",
+        "internally",
+        "intr",
+        "low",
+        "name",
+        "not",
+        "notes",
+        "number",
+        "oeb",
+        "output",
+        "pin",
+        "pins",
+        "pll"
+      ],
+      "figure_number_tokens": 10,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          189.72000122070312,
+          86.719970703125,
+          413.1600036621094,
+          272.8599853515625
+        ],
+        [
+          11.759998321533203,
+          279.1400146484375,
+          600.239990234375,
+          743.02001953125
+        ]
+      ],
+      "figure_word_tokens": 46,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 29,
+      "pdf_number_tokens": 14,
+      "pdf_word_tokens": 30,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 29,
+          "words": 102
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 40,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 12,
+      "extra_numbers": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.06060606060606061,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "figure_missing_words": [
+        "address",
+        "bit",
+        "center",
+        "clk",
+        "clock",
+        "crystal",
+        "disabled",
+        "driver",
+        "enable",
+        "enabled",
+        "external",
+        "for",
+        "function",
+        "ground",
+        "high",
+        "input",
+        "low",
+        "name",
+        "notes",
+        "number",
+        "oeb",
+        "output",
+        "pin",
+        "scl",
+        "sda",
+        "type",
+        "vdd",
+        "vddoa",
+        "vddob",
+        "vddoc"
+      ],
+      "figure_number_tokens": 4,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          195.05999755859375,
+          97.1600112915039,
+          405.05999755859375,
+          277.4200134277344
+        ],
+        [
+          7.799999237060547,
+          297.739990234375,
+          604.2000122070312,
+          721.0
+        ]
+      ],
+      "figure_word_tokens": 33,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 1,
+      "missing_words": [
+        "kohm"
+      ],
+      "number_coverage": 1.0,
+      "page": 30,
+      "pdf_number_tokens": 10,
+      "pdf_word_tokens": 39,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 16,
+          "words": 70
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 32,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.9743589743589743
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 12,
+      "extra_numbers": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.058823529411764705,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "figure_missing_words": [
+        "center",
+        "clk",
+        "clock",
+        "control",
+        "crystal",
+        "disabled",
+        "driver",
+        "enable",
+        "enabled",
+        "external",
+        "for",
+        "function",
+        "ground",
+        "high",
+        "input",
+        "low",
+        "name",
+        "notes",
+        "number",
+        "oeb",
+        "output",
+        "pin",
+        "scl",
+        "sda",
+        "type",
+        "vcxo",
+        "vdd",
+        "vddoa",
+        "vddob",
+        "vddoc"
+      ],
+      "figure_number_tokens": 4,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          192.72000122070312,
+          104.42001342773438,
+          406.97998046875,
+          288.9400329589844
+        ],
+        [
+          7.799999237060547,
+          314.3599853515625,
+          604.2000122070312,
+          737.6199951171875
+        ]
+      ],
+      "figure_word_tokens": 34,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 1,
+      "missing_words": [
+        "kohm"
+      ],
+      "number_coverage": 1.0,
+      "page": 31,
+      "pdf_number_tokens": 10,
+      "pdf_word_tokens": 39,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 13,
+          "words": 72
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 32,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.9743589743589743
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 12,
+      "extra_numbers": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.06060606060606061,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "figure_missing_words": [
+        "center",
+        "clk",
+        "clkin",
+        "clock",
+        "crystal",
+        "disabled",
+        "driver",
+        "enable",
+        "enabled",
+        "external",
+        "for",
+        "function",
+        "ground",
+        "high",
+        "input",
+        "low",
+        "name",
+        "notes",
+        "number",
+        "oeb",
+        "output",
+        "pin",
+        "pll",
+        "scl",
+        "sda",
+        "type",
+        "vdd",
+        "vddoa",
+        "vddob",
+        "vddoc"
+      ],
+      "figure_number_tokens": 4,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          186.36000061035156,
+          102.55996704101562,
+          414.41998291015625,
+          300.70001220703125
+        ],
+        [
+          7.799999237060547,
+          324.8599853515625,
+          604.2000122070312,
+          748.1199951171875
+        ]
+      ],
+      "figure_word_tokens": 33,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 1,
+      "missing_words": [
+        "kohm"
+      ],
+      "number_coverage": 1.0,
+      "page": 32,
+      "pdf_number_tokens": 10,
+      "pdf_word_tokens": 39,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 13,
+          "words": 73
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 32,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.9743589743589743
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 8,
+      "extra_numbers": [
+        "25",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.03571428571428571,
+      "figure_missing_numbers": [
+        "0",
+        "1",
+        "10",
+        "2",
+        "25"
+      ],
+      "figure_missing_words": [
+        "clk",
+        "clock",
+        "core",
+        "crystal",
+        "external",
+        "for",
+        "function",
+        "gnd",
+        "ground",
+        "input",
+        "least",
+        "msop",
+        "name",
+        "note",
+        "number",
+        "output",
+        "page",
+        "power",
+        "resistor",
+        "scl",
+        "sda",
+        "sequencing",
+        "supply",
+        "type",
+        "vdd",
+        "vddo",
+        "voltage"
+      ],
+      "figure_number_tokens": 5,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          191.8800048828125,
+          74.17845153808594,
+          412.3968200683594,
+          234.75909423828125
+        ],
+        [
+          11.759998321533203,
+          229.760009765625,
+          600.239990234375,
+          603.8200073242188
+        ]
+      ],
+      "figure_word_tokens": 28,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 1,
+      "missing_words": [
+        "pullserial"
+      ],
+      "number_coverage": 1.0,
+      "page": 33,
+      "pdf_number_tokens": 9,
+      "pdf_word_tokens": 27,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 13,
+          "words": 57
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 20,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.9629629629629629
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 1,
+      "extra_numbers": [
+        "1"
+      ],
+      "figure_alt_number_coverage": 0.75,
+      "figure_alt_word_coverage": 0.6666666666666666,
+      "figure_missing_numbers": [
+        "1"
+      ],
+      "figure_missing_words": [
+        "blank",
+        "clkin",
+        "configuration",
+        "crystal",
+        "fivecharacter",
+        "only",
+        "vcxo"
+      ],
+      "figure_number_tokens": 4,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          157.6199951171875,
+          170.2999725341797,
+          594.239990234375,
+          458.9800109863281
+        ]
+      ],
+      "figure_word_tokens": 21,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 6,
+      "missing_words": [
+        "applicationpages",
+        "clockbuilderprosoftware",
+        "com",
+        "https",
+        "skyworksinc",
+        "www"
+      ],
+      "number_coverage": 1.0,
+      "page": 34,
+      "pdf_number_tokens": 7,
+      "pdf_word_tokens": 66,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 4,
+          "words": 26
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 0.9090909090909091
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.0,
+      "figure_missing_numbers": [
+        "1",
+        "2"
+      ],
+      "figure_missing_words": [
+        "plane",
+        "seating"
+      ],
+      "figure_number_tokens": 2,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          48.480003356933594,
+          159.97998046875,
+          330.0,
+          400.4200134277344
+        ],
+        [
+          299.3999938964844,
+          160.52001953125,
+          561.8400268554688,
+          422.5599670410156
+        ],
+        [
+          252.77999877929688,
+          152.8400421142578,
+          373.6800231933594,
+          425.24005126953125
+        ]
+      ],
+      "figure_word_tokens": 2,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 35,
+      "pdf_number_tokens": 32,
+      "pdf_word_tokens": 53,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 7,
+          "words": 2
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 11,
+      "extra_numbers": [
+        "-3",
+        "0.125",
+        "0.3",
+        "0.5",
+        "0.8",
+        "11",
+        "15",
+        "16",
+        "2.7",
+        "5",
+        "8"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.0,
+      "figure_missing_numbers": [
+        "-3",
+        "0.125",
+        "0.3",
+        "0.5",
+        "0.8",
+        "1",
+        "2",
+        "2.7",
+        "4",
+        "5",
+        "8"
+      ],
+      "figure_missing_words": [
+        "assembly",
+        "body",
+        "bsc",
+        "card",
+        "center",
+        "components",
+        "design",
+        "for",
+        "general",
+        "ground",
+        "mask",
+        "millimeters",
+        "mils",
+        "noclean",
+        "notes",
+        "pad",
+        "paste",
+        "recommended",
+        "should",
+        "small",
+        "solder",
+        "specification",
+        "stencil",
+        "symbol",
+        "the",
+        "thickness",
+        "type"
+      ],
+      "figure_number_tokens": 11,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          86.94000244140625,
+          345.0199890136719,
+          525.0600280761719,
+          740.5
+        ],
+        [
+          208.0800018310547,
+          129.77999877929688,
+          403.91998291015625,
+          320.1000061035156
+        ]
+      ],
+      "figure_word_tokens": 27,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 36,
+      "pdf_number_tokens": 17,
+      "pdf_word_tokens": 70,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 18,
+          "words": 32
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 4,
+      "extra_numbers": [
+        "0.2",
+        "1",
+        "2",
+        "3"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          67.85399627685547,
+          120.86395263671875,
+          549.2459716796875,
+          647.3759765625
+        ]
+      ],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 37,
+      "pdf_number_tokens": 5,
+      "pdf_word_tokens": 16,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 38,
+      "pdf_number_tokens": 28,
+      "pdf_word_tokens": 41,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 19,
+      "extra_numbers": [
+        "-1",
+        "-13",
+        "-5",
+        "-9",
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          118.13999938964844,
+          109.76004028320312,
+          499.5599670410156,
+          443.02001953125
+        ]
+      ],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 39,
+      "pdf_number_tokens": 5,
+      "pdf_word_tokens": 17,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 8,
+      "extra_numbers": [
+        "-3",
+        "0.125",
+        "0.3",
+        "0.5",
+        "0.75",
+        "1.8",
+        "6",
+        "9"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.0,
+      "figure_missing_numbers": [
+        "-3",
+        "0.125",
+        "0.3",
+        "0.5",
+        "0.75",
+        "1",
+        "1.8",
+        "2",
+        "3",
+        "5",
+        "6",
+        "9"
+      ],
+      "figure_missing_words": [
+        "all",
+        "are",
+        "assembly",
+        "body",
+        "card",
+        "center",
+        "components",
+        "design",
+        "dimensions",
+        "for",
+        "general",
+        "ground",
+        "mask",
+        "millimeters",
+        "mils",
+        "noclean",
+        "notes",
+        "pad",
+        "paste",
+        "recommended",
+        "should",
+        "shown",
+        "small",
+        "solder",
+        "specification",
+        "stencil",
+        "symbol",
+        "the",
+        "thickness",
+        "type"
+      ],
+      "figure_number_tokens": 12,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          60.660003662109375,
+          72.73992919921875,
+          551.3399963378906,
+          554.260009765625
+        ]
+      ],
+      "figure_word_tokens": 30,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 40,
+      "pdf_number_tokens": 16,
+      "pdf_word_tokens": 87,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 19,
+          "words": 34
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 9,
+      "extra_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          350.5199890136719,
+          206.9599609375,
+          585.7800903320312,
+          336.6999816894531
+        ],
+        [
+          24.060043334960938,
+          114.74002075195312,
+          394.92010498046875,
+          393.6400146484375
+        ],
+        [
+          91.260009765625,
+          364.2200012207031,
+          368.8800354003906,
+          493.41998291015625
+        ],
+        [
+          323.9399719238281,
+          377.7799987792969,
+          567.8999633789062,
+          496.7200012207031
+        ]
+      ],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 41,
+      "pdf_number_tokens": 5,
+      "pdf_word_tokens": 16,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 1,
+      "extra_numbers": [
+        "8"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 42,
+      "pdf_number_tokens": 28,
+      "pdf_word_tokens": 46,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 2,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          177.72003173828125,
+          112.22000122070312,
+          422.3999938964844,
+          244.00009155273438
+        ],
+        [
+          167.94000244140625,
+          192.68006896972656,
+          319.55999755859375,
+          279.1000671386719
+        ],
+        [
+          305.6999816894531,
+          213.739990234375,
+          443.3399963378906,
+          310.6600341796875
+        ]
+      ],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 43,
+      "pdf_number_tokens": 27,
+      "pdf_word_tokens": 94,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 9,
+      "extra_numbers": [
+        "0.5",
+        "0.6",
+        "1",
+        "13.2",
+        "2",
+        "24",
+        "3",
+        "5",
+        "5351"
+      ],
+      "figure_alt_number_coverage": 0.2222222222222222,
+      "figure_alt_word_coverage": 0.023255813953488372,
+      "figure_missing_numbers": [
+        "0.5",
+        "0.6",
+        "13.2",
+        "2",
+        "20",
+        "24",
+        "5351"
+      ],
+      "figure_missing_words": [
+        "assembly",
+        "assigned",
+        "bottomleft",
+        "code",
+        "corner",
+        "corresponds",
+        "device",
+        "diameter",
+        "explanation",
+        "filled",
+        "font",
+        "for",
+        "form",
+        "format",
+        "from",
+        "house",
+        "laser",
+        "line",
+        "manufacturing",
+        "mark",
+        "marking",
+        "method",
+        "mfg",
+        "mils",
+        "number",
+        "only",
+        "order",
+        "package",
+        "part",
+        "pin"
+      ],
+      "figure_number_tokens": 9,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          84.81099700927734,
+          89.031005859375,
+          527.1910095214844,
+          378.75701904296875
+        ],
+        [
+          11.759998321533203,
+          366.260009765625,
+          600.239990234375,
+          595.719970703125
+        ]
+      ],
+      "figure_word_tokens": 43,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 44,
+      "pdf_number_tokens": 4,
+      "pdf_word_tokens": 26,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 10,
+          "words": 58
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 8,
+      "extra_numbers": [
+        "0.6",
+        "1",
+        "13.4",
+        "2",
+        "24",
+        "3",
+        "4",
+        "5351"
+      ],
+      "figure_alt_number_coverage": 0.0,
+      "figure_alt_word_coverage": 0.023255813953488372,
+      "figure_missing_numbers": [
+        "0.6",
+        "1",
+        "13.4",
+        "2",
+        "24",
+        "3",
+        "5351"
+      ],
+      "figure_missing_words": [
+        "assembly",
+        "assigned",
+        "bottomleft",
+        "code",
+        "corner",
+        "current",
+        "date",
+        "device",
+        "digit",
+        "explanation",
+        "font",
+        "form",
+        "format",
+        "from",
+        "house",
+        "laser",
+        "last",
+        "line",
+        "manufacturing",
+        "mark",
+        "marking",
+        "method",
+        "mfg",
+        "mils",
+        "number",
+        "only",
+        "order",
+        "package",
+        "part",
+        "pin"
+      ],
+      "figure_number_tokens": 7,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          11.759998321533203,
+          292.760009765625,
+          600.239990234375,
+          526.239990234375
+        ],
+        [
+          219.83999633789062,
+          99.00003051757812,
+          392.1600036621094,
+          269.34002685546875
+        ]
+      ],
+      "figure_word_tokens": 43,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 45,
+      "pdf_number_tokens": 3,
+      "pdf_word_tokens": 21,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 8,
+          "words": 60
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 8,
+      "extra_numbers": [
+        "0.6",
+        "1",
+        "13.6",
+        "2013",
+        "24",
+        "3",
+        "5",
+        "5351"
+      ],
+      "figure_alt_number_coverage": 0.1111111111111111,
+      "figure_alt_word_coverage": 0.06976744186046512,
+      "figure_missing_numbers": [
+        "0.6",
+        "1",
+        "10",
+        "13.6",
+        "2",
+        "2013",
+        "24",
+        "3"
+      ],
+      "figure_missing_words": [
+        "assembly",
+        "assigned",
+        "bottomleft",
+        "code",
+        "corner",
+        "current",
+        "date",
+        "device",
+        "digit",
+        "dimple",
+        "explanation",
+        "font",
+        "form",
+        "format",
+        "house",
+        "laser",
+        "last",
+        "line",
+        "mark",
+        "marking",
+        "method",
+        "mfg",
+        "mils",
+        "mold",
+        "msop",
+        "only",
+        "order",
+        "package",
+        "part",
+        "pin"
+      ],
+      "figure_number_tokens": 9,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          103.60299682617188,
+          66.16497802734375,
+          509.8819885253906,
+          332.34698486328125
+        ],
+        [
+          11.759998321533203,
+          321.260009765625,
+          600.239990234375,
+          554.739990234375
+        ]
+      ],
+      "figure_word_tokens": 43,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 46,
+      "pdf_number_tokens": 4,
+      "pdf_word_tokens": 25,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 11,
+          "words": 58
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 47,
+      "pdf_number_tokens": 41,
+      "pdf_word_tokens": 103,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 25
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 0.07692307692307693,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [
+        "access",
+        "attenuators",
+        "boards",
+        "can",
+        "cbpro",
+        "clock",
+        "clockbuilder",
+        "com",
+        "control",
+        "custom",
+        "customize",
+        "documentation",
+        "evaluation",
+        "export",
+        "for",
+        "generators",
+        "insystem",
+        "jitter",
+        "more",
+        "network",
+        "number",
+        "part",
+        "portfolio",
+        "pro",
+        "programming",
+        "quality",
+        "request",
+        "resources",
+        "single",
+        "skyworksinc"
+      ],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          -29.8699951171875,
+          -25.86895751953125,
+          641.0869750976562,
+          352.0140075683594
+        ],
+        [
+          434.68341064453125,
+          304.49267578125,
+          566.6268310546875,
+          399.4120788574219
+        ],
+        [
+          48.94879913330078,
+          304.00421142578125,
+          173.9199981689453,
+          400.9761047363281
+        ],
+        [
+          308.8385009765625,
+          304.1045837402344,
+          435.2572937011719,
+          402.1466064453125
+        ],
+        [
+          181.5220947265625,
+          299.94000244140625,
+          301.010009765625,
+          403.972412109375
+        ],
+        [
+          146.63438415527344,
+          17.7825927734375,
+          593.7825927734375,
+          316.16278076171875
+        ]
+      ],
+      "figure_word_tokens": 39,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 48,
+      "pdf_number_tokens": 2,
+      "pdf_word_tokens": 193,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 57
+        },
+        "margin": {
+          "numbers": 11,
+          "words": 14
+        },
+        "repeated": {
+          "numbers": 0,
+          "words": 0
+        }
+      },
+      "word_coverage": 1.0
+    }
+  ],
+  "pdf_pages": 48,
+  "summary": {
+    "geometry_rows": {
+      "mismatched": 15,
+      "order_matched": 28,
+      "out_of_scope": 263,
+      "out_of_scope_design_table": 31,
+      "unverifiable": 12,
+      "unverifiable_no_match": 5,
+      "unverifiable_value_ambiguous": 7,
+      "value_matched": 39,
+      "verified_ok": 77
+    },
+    "high_confidence_table_rows": 23,
+    "low_coverage_text_pages": 2,
+    "mean_number_coverage": 0.9836606049135425,
+    "mean_word_coverage": 0.9903899718095692,
+    "pages": 48,
+    "status": "BAD",
+    "table_issue_counts": {
+      "column shift": 12,
+      "geometry column mismatch": 12,
+      "geometry missing value": 5,
+      "missing unit": 0,
+      "ordering": 0,
+      "ragged row": 0,
+      "unit in wrong column": 0
+    }
+  },
+  "table_issues": [
+    {
+      "confidence": "high",
+      "detail": "2.25: Markdown MISSING, PDF MIN",
+      "line": 423,
+      "md_column": "MISSING",
+      "md_line": 423,
+      "page": 8,
+      "parameter": "Output Buffer Voltage / VDDOx",
+      "pdf_column": "MIN",
+      "row": "Output Buffer Voltage | VDDOx |  | 1.71 | 1.8 | 1.89 | V",
+      "type": "geometry missing value",
+      "value": "2.25"
+    },
+    {
+      "confidence": "high",
+      "detail": "2.5: Markdown MISSING, PDF TYP",
+      "line": 423,
+      "md_column": "MISSING",
+      "md_line": 423,
+      "page": 8,
+      "parameter": "Output Buffer Voltage / VDDOx",
+      "pdf_column": "TYP",
+      "row": "Output Buffer Voltage | VDDOx |  | 1.71 | 1.8 | 1.89 | V",
+      "type": "geometry missing value",
+      "value": "2.5"
+    },
+    {
+      "confidence": "high",
+      "detail": "2.75: Markdown MISSING, PDF MAX",
+      "line": 423,
+      "md_column": "MISSING",
+      "md_line": 423,
+      "page": 8,
+      "parameter": "Output Buffer Voltage / VDDOx",
+      "pdf_column": "MAX",
+      "row": "Output Buffer Voltage | VDDOx |  | 1.71 | 1.8 | 1.89 | V",
+      "type": "geometry missing value",
+      "value": "2.75"
+    },
+    {
+      "confidence": "high",
+      "detail": "ohm: Markdown UNIT, PDF UNIT ()",
+      "line": 440,
+      "md_column": "UNIT",
+      "md_line": 440,
+      "page": 8,
+      "parameter": "Output Impedance / ZO / 3.3 V VDDO, default high drive",
+      "pdf_column": "UNIT ()",
+      "row": "Output Impedance | ZO | 3.3 V VDDO, default high drive | — | 50 | — | ohm",
+      "type": "geometry column mismatch",
+      "value": "ohm"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.3 x 2 V: Markdown MISSING, PDF MAX#2",
+      "line": 521,
+      "md_column": "MISSING",
+      "md_line": 521,
+      "page": 11,
+      "parameter": "LOW Level Input Voltage / VILI2C",
+      "pdf_column": "MAX#2",
+      "row": "LOW Level Input Voltage | VILI2C |  | -0.5 | 0.3 x VDDI2C | -0.5 | 0.3 x VDDI2C2 | V",
+      "type": "geometry missing value",
+      "value": "0.3 x 2 V"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.7 x 2: Markdown MISSING, PDF MIN#2",
+      "line": 522,
+      "md_column": "MISSING",
+      "md_line": 522,
+      "page": 11,
+      "parameter": "HIGH Level Input Voltage / VIHI2C",
+      "pdf_column": "MIN#2",
+      "row": "HIGH Level Input Voltage | VIHI2C |  | 0.7 x VDDI2C | 3.6 | 0.7 x VDDI2C2 | 3.6 | V",
+      "type": "geometry missing value",
+      "value": "0.7 x 2"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1678,
+      "page": 35,
+      "row": "D | 4.00 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "4: Markdown MIN, PDF NOM",
+      "line": 1678,
+      "md_column": "MIN",
+      "md_line": 1678,
+      "page": 35,
+      "parameter": "D",
+      "pdf_column": "NOM",
+      "row": "D | 4.00 BSC |  | ",
+      "type": "geometry column mismatch",
+      "value": "4"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1680,
+      "page": 35,
+      "row": "e | 0.50 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1681,
+      "page": 35,
+      "row": "E | 4.00 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.2: Markdown MIN, PDF NOM",
+      "line": 1747,
+      "md_column": "MIN",
+      "md_line": 1747,
+      "page": 38,
+      "parameter": "A3",
+      "pdf_column": "NOM",
+      "row": "A3 | 0.20 REF. |  | ",
+      "type": "geometry column mismatch",
+      "value": "0.2"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1749,
+      "page": 38,
+      "row": "D | 3.0 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "3: Markdown MIN, PDF NOM",
+      "line": 1749,
+      "md_column": "MIN",
+      "md_line": 1749,
+      "page": 38,
+      "parameter": "D",
+      "pdf_column": "NOM",
+      "row": "D | 3.0 BSC |  | ",
+      "type": "geometry column mismatch",
+      "value": "3"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1751,
+      "page": 38,
+      "row": "e | 0.50 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1752,
+      "page": 38,
+      "row": "E | 3.0 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.15: Markdown MIN, PDF NOM",
+      "line": 1757,
+      "md_column": "MIN",
+      "md_line": 1757,
+      "page": 38,
+      "parameter": "aaa",
+      "pdf_column": "NOM",
+      "row": "aaa | 0.15 |  | ",
+      "type": "geometry column mismatch",
+      "value": "0.15"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.1: Markdown MIN, PDF NOM",
+      "line": 1758,
+      "md_column": "MIN",
+      "md_line": 1758,
+      "page": 38,
+      "parameter": "bbb",
+      "pdf_column": "NOM",
+      "row": "bbb | 0.10 |  | ",
+      "type": "geometry column mismatch",
+      "value": "0.1"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.1: Markdown MIN, PDF NOM",
+      "line": 1759,
+      "md_column": "MIN",
+      "md_line": 1759,
+      "page": 38,
+      "parameter": "ccc",
+      "pdf_column": "NOM",
+      "row": "ccc | 0.10 |  | ",
+      "type": "geometry column mismatch",
+      "value": "0.1"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.05: Markdown MIN, PDF NOM",
+      "line": 1760,
+      "md_column": "MIN",
+      "md_line": 1760,
+      "page": 38,
+      "parameter": "ddd",
+      "pdf_column": "NOM",
+      "row": "ddd | 0.05 |  | ",
+      "type": "geometry column mismatch",
+      "value": "0.05"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.08: Markdown MIN, PDF NOM",
+      "line": 1761,
+      "md_column": "MIN",
+      "md_line": 1761,
+      "page": 38,
+      "parameter": "eee",
+      "pdf_column": "NOM",
+      "row": "eee | 0.08 |  | ",
+      "type": "geometry column mismatch",
+      "value": "0.08"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.1: Markdown MIN, PDF NOM",
+      "line": 1762,
+      "md_column": "MIN",
+      "md_line": 1762,
+      "page": 38,
+      "parameter": "fff",
+      "pdf_column": "NOM",
+      "row": "fff | 0.10 |  | ",
+      "type": "geometry column mismatch",
+      "value": "0.1"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1865,
+      "page": 42,
+      "row": "D | 3.00 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "3: Markdown MIN, PDF NOM",
+      "line": 1865,
+      "md_column": "MIN",
+      "md_line": 1865,
+      "page": 42,
+      "parameter": "D",
+      "pdf_column": "NOM",
+      "row": "D | 3.00 BSC |  | ",
+      "type": "geometry column mismatch",
+      "value": "3"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1866,
+      "page": 42,
+      "row": "E | 4.90 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1867,
+      "page": 42,
+      "row": "E1 | 3.00 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1868,
+      "page": 42,
+      "row": "e | 0.50 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1870,
+      "page": 42,
+      "row": "L2 | 0.25 BSC |  | ",
+      "type": "column shift"
+    },
+    {
+      "confidence": "high",
+      "detail": "0.25: Markdown MIN, PDF NOM",
+      "line": 1870,
+      "md_column": "MIN",
+      "md_line": 1870,
+      "page": 42,
+      "parameter": "L2",
+      "pdf_column": "NOM",
+      "row": "L2 | 0.25 BSC |  | ",
+      "type": "geometry column mismatch",
+      "value": "0.25"
+    },
+    {
+      "confidence": "high",
+      "detail": "Text/expression in MIN",
+      "line": 1898,
+      "page": 43,
+      "row": "E | 0.50 BSC | ",
+      "type": "column shift"
+    }
+  ],
+  "warnings": []
+}
