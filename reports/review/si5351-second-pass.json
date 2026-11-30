@@ -1,0 +1,581 @@
+{
+  "datasheet": "si5351",
+  "date": "2026-11-30",
+  "reviewer": "Codex, independent second pass",
+  "base": "1ecb649",
+  "pdf_sha256": "f3bc5285fccafa3fcd06e9a7fa6abb67fb43e8c23f6147b14caecc9a4851101f",
+  "md_sha256": "826e1f004f2df601fb85e81bfdf4825351af8d399d60332e94830af7ffe119c2",
+  "method": "Each page rendered at 110 dpi and viewed; pdftotext -layout text and PyMuPDF words extracted for every page. Images and word coordinates determine columns because the installed pdftotext does not preserve layout. Enlarged crops used for ambiguous mechanical details and punctuation. No Datalab calls.",
+  "pages": [
+    {
+      "page": 1,
+      "checked": "Features, applications, description, package photos and ordering reference",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 378,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 2,
+      "checked": "Si5351A 10-MSOP/20-QFN and Si5351B 20-QFN block diagrams",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 145,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 3,
+      "checked": "Si5351C 20-QFN and Si5351A/B/C 16-QFN block diagrams",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 198,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 4,
+      "checked": "Table 1 ordering variants and notes",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 278,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 5,
+      "checked": "Table 2 resources and URLs",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 65,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 6,
+      "checked": "Table of contents, first page",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 2172,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 7,
+      "checked": "Table of contents, continuation",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 601,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 8,
+      "checked": "Tables 3–4 supply voltages, current conditions, columns and notes",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 262,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 9,
+      "checked": "Tables 5–6 AC, VCXO and input clock limits",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 331,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 10,
+      "checked": "Table 7 output limits and jitter conditions/footnotes",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 364,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 11,
+      "checked": "Tables 8–9 crystal and dual-speed I2C columns",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 305,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 12,
+      "checked": "Tables 10–11 thermal data by package/board",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 213,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 13,
+      "checked": "Tables 12–13 case thermal data and absolute maximum ratings",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 201,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 14,
+      "checked": "Functional architecture and Figure 1 routing",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 303,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 15,
+      "checked": "Input stages and Figure 2 capacitor connections",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 407,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 16,
+      "checked": "Synthesis limits and Figure 3 VCXO routing",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 408,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 17,
+      "checked": "Output controls and Figure 4 conceptual spectra",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 563,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 18,
+      "checked": "I2C features, pull-ups, address diagram and bit positions",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 415,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 19,
+      "checked": "Write/read frames, direction shading and legends",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 368,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 20,
+      "checked": "NVM/RAM operation and Figure 9",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 277,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 21,
+      "checked": "Figure 10 programming sequence and register values",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 130,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 22,
+      "checked": "Figures 11–12 application frequencies, loads and feedback circuit",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 328,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 23,
+      "checked": "Figures 13–14 dual references and AC coupling",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 253,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 24,
+      "checked": "Figure 15 HCSL resistor placement, values and INV note",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 195,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 25,
+      "checked": "Supply sequencing, unused pins and Figure 16 trace circuit",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 422,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 26,
+      "checked": "Register-map and description references to application notes",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 108,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 27,
+      "checked": "Figure 17 and Table 14, Si5351A 20-QFN",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 324,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 28,
+      "checked": "Figure 18 and Table 15, Si5351B 20-QFN",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 309,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 29,
+      "checked": "Figure 19 and Table 16, Si5351C 20-QFN",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 316,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 30,
+      "checked": "Figure 20 and Table 17, Si5351A 16-QFN",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 295,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 31,
+      "checked": "Figure 21 and Table 18, Si5351B 16-QFN; enlarged ground-pad row",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 296,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 32,
+      "checked": "Figure 22 and Table 19, Si5351C 16-QFN",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 291,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 33,
+      "checked": "Figure 23 and Table 20, Si5351A 10-MSOP",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 206,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 34,
+      "checked": "Figure 24 device-number fields and evaluation board legend",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 220,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 35,
+      "checked": "Figure 25 enlarged drawing and Table 21 package dimensions",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 193,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 36,
+      "checked": "Figure 26 land pattern and Table 22 dimensions/stencil notes",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 255,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 37,
+      "checked": "Figure 27 enlarged drawing, datum frames and clearance K",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 74,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 38,
+      "checked": "Table 23 min/nom/max, BSC/REF and shared tolerances",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 136,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 39,
+      "checked": "Figure 28 pad numbering and dimensions",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 77,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 40,
+      "checked": "Table 24 land pattern and all 11 notes",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 272,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 41,
+      "checked": "Figure 29 enlarged drawing, gauge/seating planes and dimensions",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 75,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 42,
+      "checked": "Table 25 min/nom/max and printed q without degrees",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 153,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 43,
+      "checked": "Figure 30 and Table 26 merged REF/BSC cells and notes",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 266,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 44,
+      "checked": "Figure 31 and 20-QFN marking explanation",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 156,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 45,
+      "checked": "Figure 32 and 16-QFN marking explanation",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 150,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 46,
+      "checked": "Figure 33 and MSOP marking explanation; enlarged heading",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 157,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 47,
+      "checked": "Revision history, dates and original table references",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 353,
+      "result": "No confirmed correction."
+    },
+    {
+      "page": 48,
+      "checked": "Back-cover imagery, prose, legal/trademark text and contact block",
+      "image_viewed": true,
+      "pdftotext_extracted": true,
+      "word_positions_extracted": true,
+      "pdf_word_count": 567,
+      "result": "No confirmed correction."
+    }
+  ],
+  "confirmed_fixes": [],
+  "open_discrepancies": [],
+  "summary_review": [
+    {
+      "claim": "Range, exact synthesis",
+      "pages": [
+        1,
+        10
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Versions and input sources",
+      "pages": [
+        1,
+        4,
+        9
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Packages and output counts",
+      "pages": [
+        1,
+        34
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Supplies and sequencing",
+      "pages": [
+        1,
+        8,
+        25
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Core and output current with conditions",
+      "pages": [
+        8
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Period jitter with package/output conditions",
+      "pages": [
+        10
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Spread spectrum ranges, steps and PLLA restriction",
+      "pages": [
+        9,
+        17
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "VCXO voltage/gain/linearity/pull/bandwidth",
+      "pages": [
+        9
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Phase offset, controls and HCSL/package restriction",
+      "pages": [
+        1,
+        9,
+        17,
+        24
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "PLL/MultiSynth/R-divider stages and crosspoints",
+      "pages": [
+        14,
+        16,
+        17
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Two high frequencies and PLLB VCXO restriction",
+      "pages": [
+        10,
+        16
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "Crystal load selection, external loading and XA clock",
+      "pages": [
+        11,
+        15,
+        23
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "I2C rates, bursts, address and A0 variants",
+      "pages": [
+        18,
+        19
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "NVM/RAM, custom parts and six programming steps",
+      "pages": [
+        20,
+        21,
+        34
+      ],
+      "result": "Verified; no change."
+    },
+    {
+      "claim": "OEB/SSEN polarity, disabled states and INTR restriction",
+      "pages": [
+        17,
+        27,
+        29
+      ],
+      "result": "Verified; no change."
+    }
+  ],
+  "compact_regeneration": "Byte-identical to committed compact file.",
+  "checks": {
+    "replay_fixes": "22 files, 3149 fixes, 0 differences",
+    "fidelity": "15 spec tables, 172 rows, 752 cells, 0 failures, numeric subset true",
+    "images": "50 images / 50 md references, OK",
+    "structural_tables": "7 tables / 124 rows, all OK",
+    "tests": "76 unittest tests passed",
+    "validate": "BAD: 18 existing heuristic findings, manually checked as printed; same as committed report. Three missing-value findings caused by the shared Output Buffer Voltage label; one Omega glyph mismatch; two I2C superscript findings; twelve merged BSC-cell column warnings."
+  }
+}

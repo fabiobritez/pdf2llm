@@ -1043,14 +1043,23 @@ Independent review against `si5351.pdf`, starting from the current transcription
 | 1–7 | Features, applications, package photos, all seven block diagrams, ordering table and both TOC pages compared with the rendered pages. No confirmed correction. |
 | 8–13 | Tables 3–13 checked against images and word positions: MIN/TYP/MAX, both I2C speed groups, shared conditions, superscripts, units, jitter notes and thermal package rows. No confirmed correction; printed ESR unit W and the unusual spread limits preserved. |
 | 14–16 | Functional text and Figures 1–3 checked, including crosspoints, divider routing, external/internal capacitors and VCXO links. No confirmed correction. |
-
 | 17–21 | Output controls, conceptual spread-spectrum sketches (no estimated-value tables), I2C addresses/frames and all six programming boxes checked. Register values 3/0xFF, 16–23/0x80 and 177/0xAC match. No confirmed correction. |
 | 22–26 | Every application connection/frequency, HCSL resistor placement, reference-clock capacitor and design paragraph checked. Register sections correctly refer to AN619/AN1234 rather than containing a missing register map. No confirmed correction. |
 | 27–29 | All three 20-QFN pinouts checked around all four sides and against every Table 14–16 row, including supply banks, SSEN/CLKIN/INTR and footnotes. No confirmed correction. |
-
 | 30–33 | All three 16-QFN pinouts and the 10-MSOP drawing checked against Tables 17–20, including GND pin/pad, VC versus A0, OEB versus CLKIN and literal punctuation. Enlarged p31 confirms no final period after the ground-pad description. No correction. |
 | 34–40 | Part-number legends, package and land-pattern drawings and every cell/note in Tables 21–24 checked. Enlarged p35/p37 drawings confirm terminal geometry and clearance K. Centered merged dimensions agree with existing Nom placement. No correction. |
 | 41–46 | MSOP drawing, Tables 25–26, three marking drawings and explanation tables checked. Enlarged p41 confirms gauge/seating planes, frames and dimensions; enlarged p46 confirms the heading really is “10-Pin MSOP”, as transcribed. No correction. |
 | 47–48 | Revision dates, quoted section/table references, back-cover prose, trademarks and contact block checked. Manufacturer wording and historical table references preserved. No correction. |
 
 All 48 pages reviewed; **0 confirmed transcription corrections**, so `fixes.json` remains unchanged (3149 existing fixes). No invented curve-data table remains; Figure 4 is a conceptual spectrum sketch with no estimated numeric table. All other technical figures are diagrams, circuits, pinouts, mechanical drawings or markings. No new unresolved discrepancy.
+
+
+Second-pass verification:
+
+- Evidence by page and all 15 summary claims: `reports/review/si5351-second-pass.json`. Summary independently cross-checked with no corrections; entry added to `reports/llm/summaries/CROSSCHECK.md`.
+- `llm_compact.py si5351`: regenerated output is byte-identical; full md and summary also unchanged.
+- `replay_fixes.py`: all 22 full md files reproduced exactly, 3149 fixes, 0 differences.
+- `check_llm_fidelity.py`: all 22 compact files pass; si5351 has 15 spec tables / 172 rows / 752 cells, 0 failures, numeric subset True.
+- `check_struct_tables.py si5351`: 7 tables / 124 rows, all OK; `relocate_images.py --check si5351`: 50 images / 50 references, OK.
+- `validate.py si5351`: report identical to committed report, BAD with 18 heuristic findings. Rechecked all: three shared-label matches on p8; the Ω font glyph on p8; two superscript-2 I2C matches on p11; twelve merged BSC dimension-cell warnings on p35/38/42/43. The TOC dot leaders still cause the two low-coverage pages. These do not justify changing the transcription.
+- `unittest discover -s tools -p "test_*.py"`: 76 tests, OK.
