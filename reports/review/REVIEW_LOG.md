@@ -1063,3 +1063,4 @@ Second-pass verification:
 - `check_struct_tables.py si5351`: 7 tables / 124 rows, all OK; `relocate_images.py --check si5351`: 50 images / 50 references, OK.
 - `validate.py si5351`: report identical to committed report, BAD with 18 heuristic findings. Rechecked all: three shared-label matches on p8; the Ω font glyph on p8; two superscript-2 I2C matches on p11; twelve merged BSC dimension-cell warnings on p35/38/42/43. The TOC dot leaders still cause the two low-coverage pages. These do not justify changing the transcription.
 - `unittest discover -s tools -p "test_*.py"`: 76 tests, OK.
+- Additional `validate.py --all --out /tmp/si5351-review/validation-all`: completed for all 22 datasheets (exit 0); si5351 report remains identical. Existing REVIEW/BAD findings on other datasheets were left outside this task.

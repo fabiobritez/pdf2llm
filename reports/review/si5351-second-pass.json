@@ -576,6 +576,7 @@
     "images": "50 images / 50 md references, OK",
     "structural_tables": "7 tables / 124 rows, all OK",
     "tests": "76 unittest tests passed",
-    "validate": "BAD: 18 existing heuristic findings, manually checked as printed; same as committed report. Three missing-value findings caused by the shared Output Buffer Voltage label; one Omega glyph mismatch; two I2C superscript findings; twelve merged BSC-cell column warnings."
+    "validate": "BAD: 18 existing heuristic findings, manually checked as printed; same as committed report. Three missing-value findings caused by the shared Output Buffer Voltage label; one Omega glyph mismatch; two I2C superscript findings; twelve merged BSC-cell column warnings.",
+    "validate_all": "Completed all 22 datasheets with exit 0; si5351 report identical to committed report. Reports saved outside the repository."
   }
 }
