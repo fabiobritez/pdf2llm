@@ -1048,4 +1048,9 @@ Independent review against `si5351.pdf`, starting from the current transcription
 | 22–26 | Every application connection/frequency, HCSL resistor placement, reference-clock capacitor and design paragraph checked. Register sections correctly refer to AN619/AN1234 rather than containing a missing register map. No confirmed correction. |
 | 27–29 | All three 20-QFN pinouts checked around all four sides and against every Table 14–16 row, including supply banks, SSEN/CLKIN/INTR and footnotes. No confirmed correction. |
 
-Review in progress; remaining pages and final checks follow below.
+| 30–33 | All three 16-QFN pinouts and the 10-MSOP drawing checked against Tables 17–20, including GND pin/pad, VC versus A0, OEB versus CLKIN and literal punctuation. Enlarged p31 confirms no final period after the ground-pad description. No correction. |
+| 34–40 | Part-number legends, package and land-pattern drawings and every cell/note in Tables 21–24 checked. Enlarged p35/p37 drawings confirm terminal geometry and clearance K. Centered merged dimensions agree with existing Nom placement. No correction. |
+| 41–46 | MSOP drawing, Tables 25–26, three marking drawings and explanation tables checked. Enlarged p41 confirms gauge/seating planes, frames and dimensions; enlarged p46 confirms the heading really is “10-Pin MSOP”, as transcribed. No correction. |
+| 47–48 | Revision dates, quoted section/table references, back-cover prose, trademarks and contact block checked. Manufacturer wording and historical table references preserved. No correction. |
+
+All 48 pages reviewed; **0 confirmed transcription corrections**, so `fixes.json` remains unchanged (3149 existing fixes). No invented curve-data table remains; Figure 4 is a conceptual spectrum sketch with no estimated numeric table. All other technical figures are diagrams, circuits, pinouts, mechanical drawings or markings. No new unresolved discrepancy.
