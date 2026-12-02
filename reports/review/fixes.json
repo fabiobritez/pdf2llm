@@ -41051,21 +41051,6 @@
     "severity": "low"
   },
   {
-    "id": "tlv767-p10-hidden-plot-header",
-    "file": "output/tlv767/tlv767.md",
-    "page": 10,
-    "old": "{9}------------------------------------------------\n\n## 7 Typical Characteristics (continued)\n\nat operating temperature T<sub>J</sub> = 25°C, V<sub>IN</sub> = V<sub>OUT(NOM)</sub> + 1.5 V or 2.5 V (whichever is greater), I<sub>OUT</sub> = 10 mA, V<sub>EN</sub> = 2.0 V, C<sub>IN</sub> = 1.0 µF, and C<sub>OUT</sub> = 1.0 µF (unless otherwise noted)\n\n",
-    "new": "{9}------------------------------------------------\n\n",
-    "evidence": "PDF p10 render: the chart panel starts directly below the running header. The repeated Typical Characteristics heading and global condition paragraph exist in the text layer but are covered by the opaque chart panel and are not visible. Remove this invisible text, consistently with the existing exclusion of hidden text on pp31/34/44. Conditions printed on pp8/9/13 are retained.",
-    "sources": [
-      "codex-independent-review",
-      "pdf-render-visual",
-      "pdftotext-layout",
-      "pdf-word-geometry"
-    ],
-    "severity": "low"
-  },
-  {
     "id": "tlv767-p11-hidden-plot-header",
     "file": "output/tlv767/tlv767.md",
     "page": 11,

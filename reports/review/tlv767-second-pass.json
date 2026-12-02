@@ -70,7 +70,7 @@
     },
     {
       "page": 10,
-      "checks": "Figures 7-13 through 7-18, transient polarity/timing and dropout ordering; hidden global chart header removed.",
+      "checks": "Figures 7-13 through 7-18, transient polarity/timing and dropout ordering. Global heading/conditions are visible and retained; a provisional removal was reversed after 300 dpi enlargement.",
       "render_sha256": "2a87dd53ef357c57fd647d8df51cdf8f285836a59a2c99d4ef8d5c55ea98fee0",
       "layout_sha256": "5dfd30f975a5c79345f5b12e8680ffa0880d984aa853129f200049b2d6570374",
       "words_sha256": "c80b4b4c272647ee7434d366b2866aac5cb5bbb0752f1cd6ad775aaf4cfc2ba3"
@@ -277,6 +277,231 @@
       "render_sha256": "c2edcd3989f1c33f1fbc0e3d59bd91db3c82097d405fe05802e3a8f59ae47557",
       "layout_sha256": "b26e67bb1d99aabd4a856e4ff5e9819909250654a97ee0354850d532d6121314",
       "words_sha256": "48b0c2bbd0fea9d7a7b54279853c0c2cd7c0a5095b41c587db9ae9117d9c48f1"
+    },
+    {
+      "page": 40,
+      "checks": "DRV generic top/bottom views, terminal count and exposed-pad chamfer, family disclaimer and ID.",
+      "render_sha256": "ac4698cc3a6d025bebdd79c0e1c25c6e97b007d2101e895f9c41adba89bbee7b",
+      "layout_sha256": "2c725ace741b30ff64d3ab9b2b9d7e666b61992ad224bfc83e0bb3c1962d6d63",
+      "words_sha256": "8b89c217671faafb041a4a4a15a6268e5ec02b86e7467371ef050899020f623d"
+    },
+    {
+      "page": 41,
+      "checks": "DRV outline: every dimension/tolerance/datum, bottom-view terminals and thermal pad 7, alternative shape/wettable flank, all four notes.",
+      "render_sha256": "22f28b63b1f4173f247e0ff004d49a1016df015096df1dc4ac0aaeb2a8e34a93",
+      "layout_sha256": "86894c657bd13602753440d5173362fbe0dd77bbb65cb35fc1a59a8ec8d720c1",
+      "words_sha256": "fc0f6fd177348f4c99a2461a2d6922462f1e7482b69c3318717e7390cf8dc98c"
+    },
+    {
+      "page": 42,
+      "checks": "DRV land pattern: all pad/via dimensions and spacings, both solder-mask details, notes 5/6 and ID/date.",
+      "render_sha256": "b3af45ac128410ad353c7d02f39a9b5ad363aa0c048c602ea69cdcc406e5f202",
+      "layout_sha256": "ecd5027c201bbd12f5b89e813a67d22ecf506f08bd8126e74571ec10456c29bd",
+      "words_sha256": "b06f7dd000c0c3a7cbe1f5fed67e8a7961ae08089f5513afecd6961d96a4193d"
+    },
+    {
+      "page": 43,
+      "checks": "DRV stencil: both thermal apertures, 0.7 height/0.45 center offset, signal apertures, 88% coverage, thickness and note 7.",
+      "render_sha256": "3f89fbe1b1a658b844ed31962da24aaf44fe2bc0982588b0fd1d9bff66ceea61",
+      "layout_sha256": "36b6871053097a44eea576334fee358263e25fa817d4f8968994e61186ec466e",
+      "words_sha256": "48c6c115d670590fecb49f699d2808965425708270ae3a8fb8b57babc3941e9d"
+    },
+    {
+      "page": 44,
+      "checks": "Complete visible notice/disclaimer, all legal paragraphs, copyright 2026 and update 10/2025; hidden duplicate IMPORTANT NOTICE line excluded.",
+      "render_sha256": "472586deffe939b1581cf818b7379d324b83141364b1f24202bd624466737e4c",
+      "layout_sha256": "21c97c58468e7d09a79361cfff1b005e180b335b17e86d7f39a89575233e816e",
+      "words_sha256": "6365e5b0f87d6f0df31fef5c85a7c026570352ca2ce550f2578aed7aaaa27107"
     }
-  ]
+  ],
+  "packaging_word_band_crosscheck": [
+    {
+      "page": 26,
+      "rows": 29,
+      "status": "every row matches PDF word band in left-to-right order"
+    },
+    {
+      "page": 27,
+      "rows": 17,
+      "status": "every row matches PDF word band in left-to-right order"
+    },
+    {
+      "page": 29,
+      "rows": 16,
+      "status": "every row matches PDF word band in left-to-right order"
+    },
+    {
+      "page": 30,
+      "rows": 9,
+      "status": "every row matches PDF word band in left-to-right order"
+    },
+    {
+      "page": 31,
+      "rows": 18,
+      "status": "every row matches PDF word band in left-to-right order"
+    },
+    {
+      "page": 32,
+      "rows": 7,
+      "status": "every row matches PDF word band in left-to-right order"
+    }
+  ],
+  "detail_renders": {
+    "detail-p10.png": "abb2d0adc99acc89d024e8edeb0e2687232adabaa299557cffec2c03027d03b7",
+    "detail-p11.png": "843e62ab5f091b420255a2f9f9f872047f47eb0572c761066f85d65bcd6681e8",
+    "detail-p12.png": "abb2d0adc99acc89d024e8edeb0e2687232adabaa299557cffec2c03027d03b7",
+    "detail-p35.png": "ecc0e2f15d6086855a3e9be298009184248d3e3b2670c71671a399b0c97f2c30",
+    "detail-p14.png": "f43a633bd03e80bef101299956c9b992273802724261266d962d1e746ebdcfb4",
+    "detail-p15.png": "8ec9a9754ecf82ce2d1d94fbe32953f7bc8e7b52ec147ac79bd8fd9d8cca658c"
+  },
+  "render_note": "Pages 11/12 also checked with fresh full-page 200 dpi renders: headings/conditions are hidden. Page 10 heading/conditions visibly printed, retained.",
+  "summary_review": {
+    "status": "All 17 bullets independently verified against full Markdown and PDF; no correction required",
+    "claims": [
+      {
+        "text": "1-A, 16-V linear voltage regulator: input range 2.5 V to 16 V; output 0.8 V to 14.6 V (adjustable) or 0.8 V to 6.6 V (fixed, 50-mV steps) [p1, p5].",
+        "pages": [
+          1,
+          5
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Output current up to 1 A for V_IN ≥ 3 V; 0.8 A maximum for 2.5 V ≤ V_IN < 3 V [p5].",
+        "pages": [
+          5
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Output accuracy: nominal –0.5% min, 0.5% max at T_J = 25°C; –1% min, 1% max over load and temperature (V_IN ≥ 3.0 V, 1 mA ≤ I_OUT ≤ 1 A) [p1, p6].",
+        "pages": [
+          1,
+          6
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Low quiescent current: I_Q 50 µA typ, 80 µA max (adjustable, I_OUT = 0 mA); 60 µA typ, 95 µA max for fixed-output devices; shutdown current 1.5 µA typ, 3 µA max at V_IN = 16 V [p1, p6].",
+        "pages": [
+          1,
+          6
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Dropout voltage at I_OUT = 1 A, V_IN ≥ 3.0V: 0.9 V typ, 1.5 V max (DGN) and 1.4 V max (DRV) [p6].",
+        "pages": [
+          6
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Foldback current limit: I_CL 1.1 A min, 1.6 A max (V_IN ≥ 3.0V); short-circuit current 250 mA typ; V_FOLDBACK = 50% × V_OUT(nom) [p6, p16].",
+        "pages": [
+          6,
+          16
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "PSRR 70 dB at 1 kHz and 46 dB at 1 MHz; output noise 60 µV_RMS typ (10 Hz to 100 kHz, V_OUT = 0.8 V); internal soft-start time 500 µs typ [p1, p6].",
+        "pages": [
+          1,
+          6
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Stable with 1-µF ceramic capacitors (C_OUT 1 µF to 220 µF, ESR 2 mΩ to 500 mΩ; effective output capacitance of 0.5 µF minimum required) [p1, p5].",
+        "pages": [
+          1,
+          5
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Thermal shutdown at 180ºC typ with reset at 160ºC; UVLO rising threshold 2.2 V typ, 2.4 V max, 130 mV hysteresis [p6, p7].",
+        "pages": [
+          6,
+          7
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Packages: 6-pin 2-mm × 2-mm WSON (DRV), 8-pin 3-mm x 3-mm HVSSOP (DGN), 5-pin SOT-23 (DBV, fixed only); junction temperature -40°C to +125°C [p1, p3, p5].",
+        "pages": [
+          1,
+          3,
+          5
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "EN is active high with an internal pullup (400 nA typ) and can be left floating to enable the device; V_EN(HIGH) 1.2 V min, V_EN(LOW) 0.4 V max [p4, p6, p15].",
+        "pages": [
+          4,
+          6,
+          15
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "An internal output pulldown (1.2 mA typ) discharges the output when the device is disabled or 1.0 V < V_IN < V_UVLO; it must not be relied on to discharge large output capacitance after the input collapses, because reverse current can flow [p16, p17].",
+        "pages": [
+          16,
+          17
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Adjustable version: V_OUT = V_FB × (1 + R1 / R2) with V_FB = 0.8 V; keep the divider current at least 5 µA or add C_FF ≥ 10 pF, and limit C_FF × R1 < 50 µs to avoid longer start-up [p5, p6, p19, p20].",
+        "pages": [
+          5,
+          6,
+          19,
+          20
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Fixed version senses the output through SNS (connect to OUT or to the load) using internal resistors; DNC on the SOT-23 must not be connected to a biased voltage [p4, p15].",
+        "pages": [
+          4,
+          15
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Reverse current flows through the pass-transistor body diode and is not limited; use external protection (for example a Schottky diode from OUT to IN) if V_OUT can exceed V_IN + 0.3 V [p19, p20].",
+        "pages": [
+          19,
+          20
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Power dissipation P_D = (V_IN – V_OUT) × I_OUT and T_J = T_A + (R_θJA × P_D); solder the thermal pad to a copper area with thermal vias [p20, p21].",
+        "pages": [
+          20,
+          21
+        ],
+        "status": "verified"
+      },
+      {
+        "text": "Design example: V_IN = 5 V, V_OUT = 3.3 V, 100 mA, with R1 = 499 kΩ and R2 = 160 kΩ [p22].",
+        "pages": [
+          22
+        ],
+        "status": "verified"
+      }
+    ]
+  },
+  "fix_ids": [
+    "tlv767-p11-hidden-plot-header",
+    "tlv767-p12-hidden-plot-header",
+    "tlv767-p35-land-pattern-dimension-alt",
+    "tlv767-p35-land-pattern-dimension-prose"
+  ],
+  "unresolved_transcription_doubts": []
 }
