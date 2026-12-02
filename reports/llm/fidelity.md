@@ -1,6 +1,6 @@
 # LLM fidelity audit
 
-PASS: 23 datasheets checked; spec-table failures: 0; whole-document numeric source subset after permitted figure deduplication: True for 23/23.
+PASS: 24 datasheets checked; spec-table failures: 0; whole-document numeric source subset after permitted figure deduplication: True for 24/24.
 
 PASS requires zero spec-table failures and whole-document numeric source subset True after permitted figure-description deduplication.
 
@@ -113,6 +113,14 @@ Spec tables: 20; rows: 227; nonempty cells checked: 1387; failures: 0.
 Whole document after permitted figure deduplication: source numeric tokens 2033, compact 2033; equal: True; source subset: True.
 
 Before figure deduplication (diagnostic only): source numeric tokens 2035, compact 2033; equal: False; source subset: False.
+
+## max16054
+
+Spec tables: 1; rows: 25; nonempty cells checked: 110; failures: 0.
+
+Whole document after permitted figure deduplication: source numeric tokens 399, compact 399; equal: True; source subset: True.
+
+Before figure deduplication (diagnostic only): source numeric tokens 547, compact 399; equal: False; source subset: False.
 
 ## max31730
 

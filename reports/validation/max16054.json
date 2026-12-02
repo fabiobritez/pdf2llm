@@ -1,0 +1,721 @@
+{
+  "markdown": "output/max16054/max16054.md",
+  "markdown_pages": 9,
+  "name": "max16054",
+  "pages": [
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 11,
+      "extra_numbers": [
+        "0",
+        "1",
+        "19",
+        "2",
+        "4",
+        "4128",
+        "4642",
+        "5",
+        "629",
+        "8",
+        "888"
+      ],
+      "figure_alt_number_coverage": 0.6666666666666666,
+      "figure_alt_word_coverage": 0.5,
+      "figure_missing_numbers": [
+        "-40",
+        "125"
+      ],
+      "figure_missing_words": [
+        "aadu",
+        "auto",
+        "azt",
+        "circuits",
+        "degc",
+        "denotes",
+        "increments",
+        "information",
+        "leadfree",
+        "ordering",
+        "part",
+        "range",
+        "single",
+        "temp"
+      ],
+      "figure_number_tokens": 6,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          273.7669677734375,
+          294.7409973144531,
+          599.9749755859375,
+          393.2649841308594
+        ],
+        [
+          275.23199462890625,
+          399.8340148925781,
+          598.1279907226562,
+          708.77001953125
+        ],
+        [
+          14.231998443603516,
+          517.5809936523438,
+          337.12799072265625,
+          709.948974609375
+        ]
+      ],
+      "figure_word_tokens": 28,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 3,
+      "missing_words": [
+        "integrated",
+        "motive",
+        "products"
+      ],
+      "number_coverage": 1.0,
+      "page": 1,
+      "pdf_number_tokens": 14,
+      "pdf_word_tokens": 124,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 7,
+          "words": 35
+        },
+        "margin": {
+          "numbers": 9,
+          "words": 17
+        },
+        "repeated": {
+          "numbers": 11,
+          "words": 20
+        }
+      },
+      "word_coverage": 0.9758064516129032
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 1,
+      "extra_numbers": [
+        "7"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 2,
+      "pdf_number_tokens": 50,
+      "pdf_word_tokens": 129,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 0,
+          "words": 0
+        },
+        "repeated": {
+          "numbers": 5,
+          "words": 9
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 25,
+      "extra_numbers": [
+        "-10",
+        "-40",
+        "0",
+        "0.4",
+        "0.5",
+        "1",
+        "1.6",
+        "10",
+        "110",
+        "125",
+        "16054",
+        "2",
+        "20",
+        "3",
+        "3.5",
+        "35",
+        "4",
+        "40",
+        "5",
+        "50",
+        "6",
+        "60",
+        "65",
+        "80",
+        "95"
+      ],
+      "figure_alt_number_coverage": 0.6216216216216216,
+      "figure_alt_word_coverage": 0.6470588235294118,
+      "figure_missing_numbers": [
+        "1",
+        "1.5",
+        "16054",
+        "2.5",
+        "4",
+        "4.5",
+        "42",
+        "44",
+        "46",
+        "48",
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "figure_missing_words": [
+        "activehigh",
+        "activelow",
+        "capacitor",
+        "ceramic",
+        "cmos",
+        "description",
+        "function",
+        "ground",
+        "max",
+        "name",
+        "pin",
+        "toc"
+      ],
+      "figure_number_tokens": 37,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          196.11199951171875,
+          171.91497802734375,
+          403.23199462890625,
+          351.03497314453125
+        ],
+        [
+          45.19599151611328,
+          172.8270263671875,
+          252.3159942626953,
+          351.947998046875
+        ],
+        [
+          382.39801025390625,
+          172.22998046875,
+          589.6010131835938,
+          352.00299072265625
+        ],
+        [
+          346.156005859375,
+          355.1780090332031,
+          553.2760009765625,
+          534.2980041503906
+        ],
+        [
+          83.19599151611328,
+          355.8349914550781,
+          290.3159942626953,
+          534.9549865722656
+        ],
+        [
+          12.888996124267578,
+          537.0289916992188,
+          599.448974609375,
+          739.9089965820312
+        ],
+        [
+          237.93661499023438,
+          199.7130126953125,
+          361.22259521484375,
+          322.8330078125
+        ]
+      ],
+      "figure_word_tokens": 34,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 3,
+      "pdf_number_tokens": 6,
+      "pdf_word_tokens": 37,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 85,
+          "words": 77
+        },
+        "margin": {
+          "numbers": 0,
+          "words": 0
+        },
+        "repeated": {
+          "numbers": 30,
+          "words": 15
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 0.9230769230769231,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [
+        "detailed"
+      ],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          13.872001647949219,
+          130.636962890625,
+          598.1279907226562,
+          443.9300231933594
+        ]
+      ],
+      "figure_word_tokens": 13,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 4,
+      "pdf_number_tokens": 3,
+      "pdf_word_tokens": 106,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 14
+        },
+        "margin": {
+          "numbers": 0,
+          "words": 0
+        },
+        "repeated": {
+          "numbers": 4,
+          "words": 14
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 0,
+      "extra_numbers": [],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          15.020000457763672,
+          109.4339599609375,
+          599.2760009765625,
+          401.0760192871094
+        ]
+      ],
+      "figure_word_tokens": 8,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 5,
+      "pdf_number_tokens": 16,
+      "pdf_word_tokens": 144,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 12
+        },
+        "margin": {
+          "numbers": 0,
+          "words": 0
+        },
+        "repeated": {
+          "numbers": 4,
+          "words": 13
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 4,
+      "alt_only_numbers": [
+        "10%",
+        "100%",
+        "36.8%",
+        "90%"
+      ],
+      "classification": "text",
+      "extra_number_count": 12,
+      "extra_numbers": [
+        "0",
+        "0.7",
+        "1",
+        "10",
+        "150",
+        "1500",
+        "30",
+        "330",
+        "36.8",
+        "50",
+        "60",
+        "90"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 0.8666666666666667,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [
+        "because",
+        "high",
+        "series",
+        "voltage"
+      ],
+      "figure_number_tokens": 15,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          276.1570129394531,
+          303.8340148925781,
+          599.052978515625,
+          504.18402099609375
+        ],
+        [
+          13.872001647949219,
+          304.6910095214844,
+          336.76800537109375,
+          505.041015625
+        ],
+        [
+          13.700000762939453,
+          471.8340148925781,
+          336.59600830078125,
+          672.1840209960938
+        ],
+        [
+          275.98699951171875,
+          472.1759948730469,
+          598.8829956054688,
+          726.511962890625
+        ]
+      ],
+      "figure_word_tokens": 30,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 6,
+      "pdf_number_tokens": 8,
+      "pdf_word_tokens": 96,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 21,
+          "words": 48
+        },
+        "margin": {
+          "numbers": 0,
+          "words": 0
+        },
+        "repeated": {
+          "numbers": 5,
+          "words": 8
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "figure",
+      "extra_number_count": 3,
+      "extra_numbers": [
+        "16054",
+        "3",
+        "3.3"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 0.8823529411764706,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [
+        "circuits",
+        "continued"
+      ],
+      "figure_number_tokens": 2,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          14.797000885009766,
+          129.75201416015625,
+          337.4530029296875,
+          377.4840087890625
+        ],
+        [
+          275.89898681640625,
+          129.833984375,
+          598.5549926757812,
+          377.5669860839844
+        ],
+        [
+          14.797000885009766,
+          348.9519958496094,
+          337.4530029296875,
+          596.6840209960938
+        ],
+        [
+          275.89898681640625,
+          349.03302001953125,
+          598.5549926757812,
+          596.7680053710938
+        ]
+      ],
+      "figure_word_tokens": 17,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 7,
+      "pdf_number_tokens": 0,
+      "pdf_word_tokens": 0,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 4,
+          "words": 20
+        },
+        "margin": {
+          "numbers": 0,
+          "words": 0
+        },
+        "repeated": {
+          "numbers": 7,
+          "words": 32
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "figure",
+      "extra_number_count": 7,
+      "extra_numbers": [
+        "0",
+        "1",
+        "16054",
+        "2",
+        "3",
+        "3.3",
+        "4"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 0.8823529411764706,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [
+        "circuits",
+        "continued"
+      ],
+      "figure_number_tokens": 2,
+      "figure_reasons": [],
+      "figure_regions": [
+        [
+          15.516998291015625,
+          129.35400390625,
+          338.1730041503906,
+          377.0870056152344
+        ],
+        [
+          276.6189880371094,
+          129.43701171875,
+          599.2750244140625,
+          377.1700134277344
+        ],
+        [
+          14.317001342773438,
+          348.55401611328125,
+          598.572998046875,
+          716.6909790039062
+        ]
+      ],
+      "figure_word_tokens": 17,
+      "flags": [],
+      "missing_number_count": 0,
+      "missing_numbers": [],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 1.0,
+      "page": 8,
+      "pdf_number_tokens": 0,
+      "pdf_word_tokens": 0,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 5,
+          "words": 24
+        },
+        "margin": {
+          "numbers": 0,
+          "words": 0
+        },
+        "repeated": {
+          "numbers": 11,
+          "words": 32
+        }
+      },
+      "word_coverage": 1.0
+    },
+    {
+      "alt_only_number_count": 0,
+      "alt_only_numbers": [],
+      "classification": "text",
+      "extra_number_count": 1,
+      "extra_numbers": [
+        "2008"
+      ],
+      "figure_alt_number_coverage": 1.0,
+      "figure_alt_word_coverage": 1.0,
+      "figure_missing_numbers": [],
+      "figure_missing_words": [],
+      "figure_number_tokens": 0,
+      "figure_reasons": [],
+      "figure_regions": [],
+      "figure_word_tokens": 0,
+      "flags": [],
+      "missing_number_count": 1,
+      "missing_numbers": [
+        "9"
+      ],
+      "missing_word_count": 0,
+      "missing_words": [],
+      "number_coverage": 0.9090909090909091,
+      "page": 9,
+      "pdf_number_tokens": 11,
+      "pdf_word_tokens": 49,
+      "removed_tokens": {
+        "boilerplate": {
+          "numbers": 0,
+          "words": 0
+        },
+        "figure": {
+          "numbers": 0,
+          "words": 0
+        },
+        "margin": {
+          "numbers": 1,
+          "words": 9
+        },
+        "repeated": {
+          "numbers": 2,
+          "words": 8
+        }
+      },
+      "word_coverage": 1.0
+    }
+  ],
+  "pdf_pages": 9,
+  "summary": {
+    "geometry_rows": {
+      "mismatched": 1,
+      "order_matched": 3,
+      "out_of_scope": 8,
+      "unverifiable": 13,
+      "unverifiable_band_shared": 2,
+      "unverifiable_mapping": 9,
+      "unverifiable_prose_ambiguous": 2,
+      "value_matched": 5,
+      "verified_ok": 18
+    },
+    "high_confidence_table_rows": 1,
+    "low_coverage_text_pages": 0,
+    "mean_number_coverage": 0.987012987012987,
+    "mean_word_coverage": 0.9973118279569894,
+    "pages": 9,
+    "status": "REVIEW",
+    "table_issue_counts": {
+      "column shift": 0,
+      "geometry column mismatch": 0,
+      "geometry missing value": 1,
+      "missing unit": 0,
+      "ordering": 0,
+      "ragged row": 0,
+      "unit in wrong column": 0
+    }
+  },
+  "table_issues": [
+    {
+      "confidence": "high",
+      "detail": "2.4: Markdown MISSING, PDF MIN",
+      "line": 116,
+      "md_column": "MISSING",
+      "md_line": 116,
+      "page": 2,
+      "parameter": "CLEAR Threshold / VCLEARIL",
+      "pdf_column": "MIN",
+      "row": "CLEAR Threshold | VCLEARIL |  |  |  | 0.7 | V",
+      "type": "geometry missing value",
+      "value": "2.4"
+    }
+  ],
+  "warnings": []
+}
