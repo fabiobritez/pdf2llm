@@ -1,0 +1,100 @@
+{
+  "datasheet": "tlv767",
+  "base": "1cda8dd",
+  "reviewer": "Codex",
+  "date": "2026-12-02",
+  "method": "First independent review of Opus transcription, not a prior Claude review. Page-order visual review of 150 dpi PDF renders, pdftotext -layout, and PyMuPDF word coordinates. No Datalab.",
+  "pages": [
+    {
+      "page": 1,
+      "checks": "Features, applications, description, device table/note, startup axes/traces and adjustable circuit connections.",
+      "render_sha256": "c6c6819d3a67ac17112d2c4c55975fbbf1ddedc0cabb3af2f11d144e8bbbe908",
+      "layout_sha256": "72c69c1d819d955862d1e0eef94d4b45efabea6508425a2c6546685c457cc936",
+      "words_sha256": "8c40d62c43727f0c89698d5348c62507b870ca6f613dfe37d6ef50d8f597f578"
+    },
+    {
+      "page": 2,
+      "checks": "All TOC and both revision tables. No mechanical section is printed in TOC.",
+      "render_sha256": "4b7bda3a58672d889c2d20b2eac1941942a221416e64dcd0940e4229288618ce",
+      "layout_sha256": "5bdd7068bebda820138733cd66b0dce177155cc444ff14ee9201f56380d5fa15",
+      "words_sha256": "0cca74ec3548a43dde44404c7d0348ae4084df892defc4ac05002ff45f3bd5d3"
+    },
+    {
+      "page": 3,
+      "checks": "All five top-view pinouts, numbering, pad, NC/DNC/SNS/FB.",
+      "render_sha256": "a6db726e298b185e3225abb6581deb4d49757e90b5ece3c488c945d749cae449",
+      "layout_sha256": "80326b49bcf3c0b61ff8410f8e95d1e8ec99606bd79ed22fccb9576ef8c34e85",
+      "words_sha256": "f788fc460c7109a32bb5fb3ff58755602de0b14d343370802733e3d3cd33079e"
+    },
+    {
+      "page": 4,
+      "checks": "Every pin-functions cell and description across all five package columns.",
+      "render_sha256": "9794540abd0fb10864c3913da1ac612942902f98219867c9ad8ad727125e1f28",
+      "layout_sha256": "59ad0191ca9a86b2c287b91be03dba70bba11c5fc9ca1f105ab54319b28a103f",
+      "words_sha256": "e50c48f7abbb18c90411ca13f9e542ffd5ded6ad03e520aeb1e20c82baffda9f"
+    },
+    {
+      "page": 5,
+      "checks": "All absolute maximum/ESD/recommended rows, signs, units, three plus two plus two footnotes; merged Internally Limited retained.",
+      "render_sha256": "0289c8c5bef0a2d9bb0e4690c913d66c0b54fb6eccd3bb442d440f930160da87",
+      "layout_sha256": "4e5bbb78fe624eccefdad321383cad9d8c04ba685089f1a704b2196043150c5b",
+      "words_sha256": "555331202d3d7313d118ba0f5cf6ef0cc6112ed9873a2bd7f24c240537fb2912"
+    },
+    {
+      "page": 6,
+      "checks": "Every thermal value/package and electrical row/subcondition against MIN/TYP/MAX/UNIT word positions.",
+      "render_sha256": "e8f36c760c2407adca0290f7baabe58044aa535516cac11ebb52c6489cab7191",
+      "layout_sha256": "d7f3be7619edf2d472eeed7af591eb95423a400fac47c7f5e01740abb841c161",
+      "words_sha256": "9b89d23c1ff1dd7b0271c2921e1166f3de0ccffa3e126786fb3d2383bee9c2c6"
+    },
+    {
+      "page": 7,
+      "checks": "UVLO falling MIN 1.9, shutdown/reset TYP 180/160, both footnotes and dropout equation conditions.",
+      "render_sha256": "6c5d787520ce8cc304ec2f988b1e3972566197d6c42d726c811a7679f3cdff95",
+      "layout_sha256": "fd9bdd782d3807448b845160930df165a039af5a02c6a4eaad4d33b9ef6df9cc",
+      "words_sha256": "52eb0c144ff96e85e51c895bd58c4e32fc0eeca78907a5a5817144f85064117a"
+    },
+    {
+      "page": 8,
+      "checks": "Figures 7-1 through 7-6: all axes, legends, ordering/shape, captions and conditions.",
+      "render_sha256": "c1e90ef270176a18d7cbd33626efe5143be44ee21b9d16f92fd15d99b6395807",
+      "layout_sha256": "94a18de065013e19a681d1b47448c4faa76e2d007bd1f41a7ea76b96e6cd881f",
+      "words_sha256": "64895fe9ff9ffc66a32d63dedade4801eedef0b48ac6917ea6a4555321c6fdcf"
+    },
+    {
+      "page": 9,
+      "checks": "Figures 7-7 through 7-12: ground-current, UVLO-current and three load transients; printed -0°C retained.",
+      "render_sha256": "b48336aba6f5f5b016067bf30911de3bd220d5b8f3a3a5c198236352ee14a9cb",
+      "layout_sha256": "4c51eff268833ffe25b9045f8ae9acaef8b305459094f9491a2fe873bf647fd6",
+      "words_sha256": "445786c14ece151df932a4a547cd7a12ae3fcf6bf077d5be8fc38c687391c361"
+    },
+    {
+      "page": 10,
+      "checks": "Figures 7-13 through 7-18, transient polarity/timing and dropout ordering; hidden global chart header removed.",
+      "render_sha256": "2a87dd53ef357c57fd647d8df51cdf8f285836a59a2c99d4ef8d5c55ea98fee0",
+      "layout_sha256": "5dfd30f975a5c79345f5b12e8680ffa0880d984aa853129f200049b2d6570374",
+      "words_sha256": "c80b4b4c272647ee7434d366b2866aac5cb5bbb0752f1cd6ad775aaf4cfc2ba3"
+    },
+    {
+      "page": 11,
+      "checks": "Figures 7-19 through 7-24: foldback, two startups, enable thresholds; hidden chart header removed.",
+      "render_sha256": "69095f488e1af0cc17ce1337ca0fb3d7379a52c73d142e62c4b5261790170eca",
+      "layout_sha256": "061d1067a71f1081405ea57740b1c0beb430c6c57dd142ead8c0482cde5a7571",
+      "words_sha256": "b524dce1604f16090ce1f87abf2d187a2001e95e53437b9ff26b772c444d6d4e"
+    },
+    {
+      "page": 12,
+      "checks": "Figures 7-25 through 7-30: UVLO/PSRR/noise/pullup, every printed condition, including VIN 4.8 V under Figure 7-28; hidden chart header removed.",
+      "render_sha256": "2f7f97a1f43480a4796372fe9459083b0cc6045abec63f3c766d60e216572fd7",
+      "layout_sha256": "d6092d92c31a2baf888b0fafda3231e412deb50194a9310da3d8c8e48ef92ff6",
+      "words_sha256": "8e212823ab627275ab2d0a3a4659132bcad5ea2886afec37302e0dac6b635125"
+    },
+    {
+      "page": 13,
+      "checks": "Figures 7-31 through 7-34: inverse temperature ordering for pulldown, feedback rise and both inrush traces.",
+      "render_sha256": "53086eccc587487dcda0c99f0ae8a8b3d33972db4ff74486e5c46e9b7c6d9e29",
+      "layout_sha256": "1dfd3110c99146669ff47fda7c050fe799b44616bd2d7cb3277e783195e0f78d",
+      "words_sha256": "9bc6b12bc6512f4839fa10a4d7f84cce2f9a61d9162c3d7ee91b9d4697090cb0"
+    }
+  ]
+}
