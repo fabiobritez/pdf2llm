@@ -1,0 +1,68 @@
+{
+  "datasheet": "max16054",
+  "date": "2026-12-02",
+  "reviewer": "Codex",
+  "review_kind": "First independent exhaustive review after Claude Opus initial transcription; second pass refers to transcription/review sequence, not a prior Claude review.",
+  "base_commit": "2011db0",
+  "input_commit": "c3b388b",
+  "method": {
+    "page_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "render_dpi": 150,
+    "extraction": [
+      "~/.local/bin/pdftotext -f N -l N -layout",
+      "PyMuPDF sorted text",
+      "PyMuPDF complete word coordinates"
+    ],
+    "evidence_directory": "/tmp/max16054-review (temporary, not committed)",
+    "note": "Installed pdftotext wrapper does not preserve visual columns; renders and word coordinates determine placement."
+  },
+  "pages": [
+    {
+      "page": 1,
+      "status": "reviewed",
+      "checks": "All cover prose/features/applications, ordering row and notes, 6-pin top-view mapping and LDO circuit connections checked. No confirmed correction.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "d61db663db08ad87625e6e9509e517cdeaef68f050c37ae985f34da377983e73",
+        "layout": "cbea02436a667e851fe35d11f79a7951586be8e10a282259c4f789690d8a8ae2",
+        "words": "e0310e35377aa560d034a74ed9138925b5076e1c47420fe277a7b7886df5f46c",
+        "markdown": "7bd48c3a7be5f0668bf3151bc0a151273d7b6a2dfcd7b6e72984350b9bd5c85d"
+      }
+    },
+    {
+      "page": 2,
+      "status": "reviewed",
+      "checks": "Every absolute maximum, EC row/sub-row, symbol, polarity/overbar, condition, MIN/TYP/MAX/unit and notes 1–3 checked. ESD values occupy a merged MIN–MAX cell; centered placement in TYP retained. CLEAR 0.7 MAX and 2.4/2.0 MIN confirmed by image and coordinates.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "eab073c8d4c45bfd5403635f2bd42b9e84b878751d26cc02d9f84adeaf617c26",
+        "layout": "30b651c0dcc52d85950e1a6e5432c3a8968ac9a824165e1732ec8d48db910d12",
+        "words": "e369fec3776f16c158ad2f784bde7ef180f79725e631350f678f6688de4e7d4f",
+        "markdown": "55e98d53c4a54893a8a2fc6dfe3b33047904b91b93d7c561aa16a9254442f514"
+      }
+    },
+    {
+      "page": 3,
+      "status": "reviewed",
+      "checks": "All five plots/scope axes, labels, shapes/order and six pin-function rows checked. Both scope output labels are printed OUT without overbar; complementary behavior described correctly. No sampled curve table.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "d789f1ad572f318930db708d45c166558518ea3048fd97776f8f0c9d83e3284b",
+        "layout": "1ab124fede4e7ea03d7902d4cf0a2f0fc4e849602ae191deba9f7edac2f7561b",
+        "words": "de281db3677c1245b8798db66f183386875ac3533e4e71a91daf795108e1f2c0",
+        "markdown": "a31f9a98901f94c12a53f41136c563cfd118c54f1f5c13581d8e7f89719607f3"
+      }
+    }
+  ],
+  "confirmed_fixes": []
+}
