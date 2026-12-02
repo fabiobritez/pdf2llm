@@ -73,7 +73,7 @@ LTC4234 fue transcripto inicialmente por Claude Opus, sin Datalab, y revisado de
 
 MAX16054 también fue transcripto inicialmente por Claude Opus, sin Datalab (base 2011db0 en `reports/review/bases.json`), y revisado de forma independiente por Codex en sus 9 páginas: 0 correcciones confirmadas. Evidencia por página y verificación del resumen en `reports/review/max16054-second-pass.json`; registro en `reports/review/REVIEW_LOG.md`.
 
-TLV767 fue transcripto inicialmente por Claude Opus, sin Datalab (base 1cda8dd en `reports/review/bases.json`), 44 páginas y 72 figuras recortadas; `tlv767.llm.md` y el resumen se generaron en la misma sesión. Todavía no tiene revisión independiente; dudas abiertas en `reports/review/REVIEW_LOG.md`.
+TLV767 fue transcripto inicialmente por Claude Opus, sin Datalab (base 1cda8dd en `reports/review/bases.json`), y revisado de forma independiente por Codex en sus 44 páginas y 72 figuras: 2 correcciones reproducibles sobre un detalle de la descripción del plano DGN. Resumen verificado y compacto regenerado; evidencia por página en `reports/review/tlv767-second-pass.json` y registro en `reports/review/REVIEW_LOG.md`.
 
 Para agregar otra, ver `tools/ADD_DATASHEET.md` (script `tools/review/add_datasheet.sh`: primer paso Datalab, revisión página por página con Claude Opus y segunda pasada con Codex).
 

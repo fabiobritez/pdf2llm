@@ -164,9 +164,9 @@ Before figure deduplication (diagnostic only): source numeric tokens 4414, compa
 
 Spec tables: 8; rows: 76; nonempty cells checked: 352; failures: 0.
 
-Whole document after permitted figure deduplication: source numeric tokens 2961, compact 2961; equal: True; source subset: True.
+Whole document after permitted figure deduplication: source numeric tokens 2963, compact 2963; equal: True; source subset: True.
 
-Before figure deduplication (diagnostic only): source numeric tokens 4115, compact 2961; equal: False; source subset: False.
+Before figure deduplication (diagnostic only): source numeric tokens 4119, compact 2963; equal: False; source subset: False.
 
 ## tps22990
 

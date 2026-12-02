@@ -506,5 +506,44 @@
     "10": "c022cc519b80e523954a53e724bd47475ff698e77bb7df135c34a3ecc3967fb2",
     "11": "c022cc519b80e523954a53e724bd47475ff698e77bb7df135c34a3ecc3967fb2",
     "12": "c022cc519b80e523954a53e724bd47475ff698e77bb7df135c34a3ecc3967fb2"
-  }
+  },
+  "checks": {
+    "validation": {
+      "geometry_rows": {
+        "mismatched": 0,
+        "order_matched": 5,
+        "out_of_scope": 146,
+        "unverifiable": 3,
+        "unverifiable_value_ambiguous": 3,
+        "value_matched": 7,
+        "verified_ok": 49
+      },
+      "high_confidence_table_rows": 1,
+      "low_coverage_text_pages": 0,
+      "mean_number_coverage": 0.9568027210884353,
+      "mean_word_coverage": 0.9750828332426594,
+      "pages": 44,
+      "status": "REVIEW",
+      "table_issue_counts": {
+        "column shift": 1,
+        "geometry column mismatch": 0,
+        "geometry missing value": 0,
+        "missing unit": 0,
+        "ordering": 0,
+        "ragged row": 0,
+        "unit in wrong column": 0
+      }
+    },
+    "validation_interpretation": "Single merged-cell Internally Limited false positive; no confirmed spec-table errors. Dates on repeated package headers, p16 bullet normalization, p34 hidden tiny 20 and PowerPAD trademark token normalization explain coverage flags.",
+    "tests": "76 unittest tests passed",
+    "replay": "25 full md files, 3153 fixes, 0 differences",
+    "fidelity": "25/25 compact files pass; TLV767 8 tables, 76 rows, 352 cells, 0 failures; numeric subset True",
+    "images": "72 images, 72 references; OK",
+    "structural": "9 rows: 7 OK, 2 loose, 0 missing/unpaired",
+    "chart_tables": "0 chart-data tables (dry run)",
+    "transcription_count": 25
+  },
+  "source_pdf_sha256": "ccee8312745bafebca8ea9180ee9642ce4d8e5bf524b54a75c4b600bc309b872",
+  "full_md_sha256": "9800fdbb6e0984d35684f54a707d2c04299440c5a7d5a57d014d2b965726cc71",
+  "compact_sha256": "2d1345f391b86bbdf5c2841663b567b648f45ee3f54e5c651fc3eb25ca8b4c94"
 }

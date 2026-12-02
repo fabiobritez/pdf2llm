@@ -1176,3 +1176,39 @@ Open / kept as printed:
 - Block diagrams (Figures 8-1/8-2): the error-amplifier input that connects to the 0.8-V Reference is drawn with a vertical-bar mark (PDF text '±'); described as a minus-type mark. Verify against the image before relying on input polarity.
 - Not transcribed (invisible in the render): p31 'Width (mm)' text inside the box drawing, p34 tiny '20', p44 hidden 'IMPORTANT NOTICE' line.
 - Figure descriptions are written by the transcribing model ("description written from the PDF drawing" for circuits); verify connection details and curve order against the image.
+
+#### second pass — first independent exhaustive review (2026-12-02, Codex)
+
+This is the **first independent review of Claude Opus's initial transcription**, not a review following an earlier Claude review. Base `1cda8dd` confirmed in `bases.json`; no Datalab call was made.
+
+**All 44 pages reviewed in page order**, with each rendered page compared against its `{N-1}` Markdown section, per-page `pdftotext -layout` and complete PyMuPDF word coordinates. Temporary evidence: `/tmp/tlv767-review/`; durable page-by-page checks and evidence hashes: [tlv767-second-pass.json](tlv767-second-pass.json). The installed pdftotext wrapper does not preserve visual columns; images and word positions determine placement. Enlargements checked both block-diagram input marks and the DGN dimension endpoints. All 72 figure descriptions were compared with the corresponding drawings/plots, including axes, legends, curve shape/order, pin numbers, circuit connections and package dimensions.
+
+| Pages | Independent checks |
+|---|---|
+| 1–4 | All cover text, device information/note, startup plot and application circuit; complete TOC and both revision histories; all five pinouts and every pin-functions cell/description across the five package columns. |
+| 5–7 | Every absolute maximum, ESD, recommended operating, thermal and electrical row/sub-row, condition, MIN/TYP/MAX/UNIT placement, sign, subscript and footnote. UVLO falling is MIN 1.9 V; DGN short-circuit current has TYP only, DRV has MIN/TYP/MAX. No confirmed specification error. |
+| 8–13 | All 34 typical-characteristic figures, every condition/caption, scope polarity/timing and all plotted curve orders. No sampled-value tables added. Printed –0°C legends retained. |
+| 14–18 | Both block diagrams and all connections/arrows/input marks, fixed divider/capacitor/resistor ranges; Equation 1; complete feature/mode prose, foldback diagram, mode table and all inequalities. |
+| 19–23 | Complete application prose and Equations 2–13; reverse-current diode polarities; feedback/capacitor limits; thermal definitions; application circuit, design table/calculations, two application plots and supply recommendations. |
+| 24–28 | All five PCB layouts, support/nomenclature text, 46 packaging rows and six footnotes, disclaimer and qualified-version notes. All 46 rows additionally match their PDF word bands left to right. |
+| 29–32 | Reel/tape/quadrant/box drawings and definitions, all 25 tape/reel and 25 box-dimension rows. Every row additionally matches its PDF word band in column order, including the duplicate 18DRVR/50DRVR rows with different values. |
+| 33–39 | DGN generic view, outline, land pattern, both mask details, stencil and four-row thickness table; DBV outline, land pattern, mask details and stencil; every dimension/tolerance/datum, note, drawing ID/date. One DGN description detail corrected. |
+| 40–44 | DRV generic view, outline, alternative terminal/wettable flank, land pattern/mask details, stencil apertures/coverage; every dimension/note and complete final notice/disclaimer. |
+
+**2 corrections, one underlying description detail:** `tlv767-p35-land-pattern-dimension-alt` and `tlv767-p35-land-pattern-dimension-prose`. The original wording associated the vertical (1.22) dimension with an offset of thermal pad 9. The drawing instead places that separate dimension from horizontal SYMM to the lower extension line beneath signal pads 4/5; thermal pad height is separately (1.89). Confirmed at 400 dpi and against vector endpoints. Specification values and manufacturer prose needed no change. No new unresolved transcription doubt.
+
+A provisional removal of repeated headers on pp10–12 was **fully reversed**, and those erroneous fix entries were removed. The image presentation appeared to omit repeated regions. PDFium rendering and pixel comparison confirm that all three header crops contain the same printed text (byte-identical pixels, 13,414 dark pixels each). All headings/conditions remain as in the base. This is recorded to distinguish the final evidence-backed corrections from intermediate edits in the small commits.
+
+Manufacturer errata retained as printed, including p15 “disabled with”, p17 “thermal overall”, p9 –0°C, p37 “Refernce” and p38 “ARROUND”. Both block-diagram reference inputs have a vertical minus-type mark; their descriptions agree. Existing exclusion of tiny/invisible text and repeated page furniture retained. No register map exists in this regulator datasheet.
+
+All **17 summary bullets (10 features, 7 operation)** independently checked against the full Markdown and PDF, including package/temperature/test-condition distinctions, feedforward stability/startup limits and design-example values. No summary edit required. Cross-check added to `reports/llm/summaries/CROSSCHECK.md`; compact regenerated with `tools/llm_compact.py tlv767`.
+
+Checks:
+
+- `strip_chart_tables.py --dry-run tlv767`: **0 chart-data tables**. Existing image/word-description/read-values-from-image/PDF format retained.
+- `replay_fixes.py`: **25 full Markdown files, 3153 fixes, 0 differences**; TLV767 has the two confirmed description fixes above.
+- `validate.py tlv767`: exit 0, **REVIEW**, 44/44 pages, **97.5% word / 95.7% number coverage**, **0 low-coverage pages**; geometry **49 OK / 0 mismatched / 3 unverifiable / 146 out of scope**. One known false positive: p5 “Internally Limited” is printed in a merged MIN–MAX cell and represented in MIN. Other coverage artifacts: repeated addendum/materials dates written once, p16 bullet normalization, p34 tiny invisible 20, and PowerPAD trademark token joining. TLV767 reports refreshed; no claim of a new global `validate --all` run.
+- `check_llm_fidelity.py`: **25/25 compact files pass**; TLV767 **8 spec tables / 76 rows / 352 cells**, 0 failures, numeric source subset True.
+- `check_struct_tables.py tlv767`: **9 rows, 7 OK / 2 loose / 0 missing / 0 unpaired**. `relocate_images.py --check tlv767`: **72 images / 72 references, OK**.
+- `unittest discover -s tools -p 'test_*.py'`: **76 tests, OK**. Deterministic compact reproduction and `git diff --check` verified.
+- README count verified: **25 transcriptions = previous 22 + LTC4234 + MAX16054 + TLV767**; independent-review status updated. No Datalab call, port opening or credential output; heavy jobs used `nice`.

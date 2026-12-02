@@ -146,3 +146,7 @@ Drafted by Claude Opus during the initial transcription (2026-12-02), without Da
 ## max16054
 
 Drafted by Claude Opus during the initial transcription (2026-12-02), without Datalab. Independently checked by Codex during the first exhaustive review: all 14 bullets (8 features, 6 operation) verified claim by claim against the full Markdown and PDF; no summary correction required. Debounce limits at both temperature conditions, IN operating/absolute ranges, ESD models, output test currents, CLEAR timing, supply-current conditions, falling UVLO specification versus printed prose, internal logic and all application circuits checked. Evidence in `reports/review/max16054-second-pass.json`. Regeneration with `tools/llm_compact.py max16054` is byte-identical; fidelity passes.
+
+## tlv767
+
+Drafted by Claude Opus during the initial transcription (2026-12-02), without Datalab. Independently checked by Codex during the first exhaustive review: all 17 bullets (10 features, 7 operation) verified against the full Markdown and PDF; no summary correction required. Checked input/output/current ranges, temperature-dependent accuracy, package-specific dropout, current/ESR/capacitance conditions, enable/pulldown behavior, foldback/thermal/UVLO limits, feedforward requirements, reverse-current protection and all design-example values. Claim references in `reports/review/tlv767-second-pass.json`. Compact regenerated with `tools/llm_compact.py tlv767`; fidelity passes.
