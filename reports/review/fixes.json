@@ -41049,5 +41049,19 @@
       "pdf-word-geometry"
     ],
     "severity": "low"
+  },
+  {
+    "id": "ltc4234-p6-unprinted-condition",
+    "file": "output/ltc4234/ltc4234.md",
+    "page": 6,
+    "old": "{5}------------------------------------------------\n\n## TYPICAL PERFORMANCE CHARACTERISTICS\n\nT<sub>A</sub> = 25°C, V<sub>DD</sub> = 12V unless otherwise noted.\n",
+    "new": "{5}------------------------------------------------\n\n## TYPICAL PERFORMANCE CHARACTERISTICS\n",
+    "evidence": "PDF p6 heading has no default-condition sentence; this sentence is printed on p5 only. Removed duplicate added by transcription.",
+    "sources": [
+      "pdf-render-visual",
+      "pdf-text",
+      "pdf-word-geometry"
+    ],
+    "severity": "low"
   }
 ]
