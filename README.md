@@ -65,13 +65,15 @@ uv run --no-project --with tiktoken python tools/token_counts.py
 
 ## Datasheets
 
-Hay 24 transcripciones en `output/<n>/` (las 22 anteriores más LTC4234 y MAX16054):
+Hay 25 transcripciones en `output/<n>/` (las 22 anteriores más LTC4234, MAX16054 y TLV767):
 
-ad5593r, ad5711r-ad5710r, ads7953, emc2305, ina190, lt1965fb, ltc2972, ltc2975, ltc3309a, ltc3313, ltc3315a, ltc4234, m24c64, max16054, max31730, si5351, sn74avc4t774, sx1509b, tps22990, tps6287b20, tps63070, tps63802, ts3a5018, txb0604.
+ad5593r, ad5711r-ad5710r, ads7953, emc2305, ina190, lt1965fb, ltc2972, ltc2975, ltc3309a, ltc3313, ltc3315a, ltc4234, m24c64, max16054, max31730, si5351, sn74avc4t774, sx1509b, tlv767, tps22990, tps6287b20, tps63070, tps63802, ts3a5018, txb0604.
 
 LTC4234 fue transcripto inicialmente por Claude Opus, sin Datalab, y revisado de forma independiente por Codex en sus 20 páginas. La revisión y sus correcciones reproducibles están en `reports/review/ltc4234-second-pass.json` y `reports/review/fixes.json`.
 
 MAX16054 también fue transcripto inicialmente por Claude Opus, sin Datalab (base 2011db0 en `reports/review/bases.json`), y revisado de forma independiente por Codex en sus 9 páginas: 0 correcciones confirmadas. Evidencia por página y verificación del resumen en `reports/review/max16054-second-pass.json`; registro en `reports/review/REVIEW_LOG.md`.
+
+TLV767 fue transcripto inicialmente por Claude Opus, sin Datalab (base 1cda8dd en `reports/review/bases.json`), 44 páginas y 72 figuras recortadas; `tlv767.llm.md` y el resumen se generaron en la misma sesión. Todavía no tiene revisión independiente; dudas abiertas en `reports/review/REVIEW_LOG.md`.
 
 Para agregar otra, ver `tools/ADD_DATASHEET.md` (script `tools/review/add_datasheet.sh`: primer paso Datalab, revisión página por página con Claude Opus y segunda pasada con Codex).
 
