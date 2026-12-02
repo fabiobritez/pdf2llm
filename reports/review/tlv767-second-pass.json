@@ -70,21 +70,21 @@
     },
     {
       "page": 10,
-      "checks": "Figures 7-13 through 7-18, transient polarity/timing and dropout ordering. Global heading/conditions are visible and retained; a provisional removal was reversed after 300 dpi enlargement.",
+      "checks": "Figures 7-13 through 7-18: all axes/conditions/captions, transient polarity/timing and dropout ordering. Global heading/conditions retained.",
       "render_sha256": "2a87dd53ef357c57fd647d8df51cdf8f285836a59a2c99d4ef8d5c55ea98fee0",
       "layout_sha256": "5dfd30f975a5c79345f5b12e8680ffa0880d984aa853129f200049b2d6570374",
       "words_sha256": "c80b4b4c272647ee7434d366b2866aac5cb5bbb0752f1cd6ad775aaf4cfc2ba3"
     },
     {
       "page": 11,
-      "checks": "Figures 7-19 through 7-24: foldback, two startups, enable thresholds; hidden chart header removed.",
+      "checks": "Figures 7-19 through 7-24: foldback, two startups, enable thresholds, all conditions/captions; repeated global header retained.",
       "render_sha256": "69095f488e1af0cc17ce1337ca0fb3d7379a52c73d142e62c4b5261790170eca",
       "layout_sha256": "061d1067a71f1081405ea57740b1c0beb430c6c57dd142ead8c0482cde5a7571",
       "words_sha256": "b524dce1604f16090ce1f87abf2d187a2001e95e53437b9ff26b772c444d6d4e"
     },
     {
       "page": 12,
-      "checks": "Figures 7-25 through 7-30: UVLO/PSRR/noise/pullup, every printed condition, including VIN 4.8 V under Figure 7-28; hidden chart header removed.",
+      "checks": "Figures 7-25 through 7-30: UVLO/PSRR/noise/pullup, every printed condition including VIN 4.8 V under Figure 7-28; global header retained.",
       "render_sha256": "2f7f97a1f43480a4796372fe9459083b0cc6045abec63f3c766d60e216572fd7",
       "layout_sha256": "d6092d92c31a2baf888b0fafda3231e412deb50194a9310da3d8c8e48ef92ff6",
       "words_sha256": "8e212823ab627275ab2d0a3a4659132bcad5ea2886afec37302e0dac6b635125"
@@ -245,7 +245,7 @@
     },
     {
       "page": 35,
-      "checks": "DGN land pattern, mask details, all dimensions and notes 6–9. The 1.22 dimension refers to bottom signal-pad centerline, not a thermal-pad offset; description clarified.",
+      "checks": "DGN land pattern, both mask details, all dimensions and notes 6–9. Clarified that the separate 1.22 vertical dimension ends at the lower extension line beneath signal pads 4/5, rather than describing an offset of thermal pad 9. Verified at 400 dpi with vector endpoints.",
       "render_sha256": "c5ed3ebe8342958ff44067aa43530522fd4130d21e37f1e7ec7d081527971257",
       "layout_sha256": "665f9e46a3269831960ad7d39275647c684afc00ed1af578938ba582aa6612ec",
       "words_sha256": "496427c356afb1191c380f65abada77da902c1e5c0f5f0991be23c82e2cef935"
@@ -354,7 +354,7 @@
     "detail-p14.png": "f43a633bd03e80bef101299956c9b992273802724261266d962d1e746ebdcfb4",
     "detail-p15.png": "8ec9a9754ecf82ce2d1d94fbe32953f7bc8e7b52ec147ac79bd8fd9d8cca658c"
   },
-  "render_note": "Pages 11/12 also checked with fresh full-page 200 dpi renders: headings/conditions are hidden. Page 10 heading/conditions visibly printed, retained.",
+  "render_note": "Repeated headers on pp10–12 initially appeared absent in the image presentation. A second renderer (PDFium) and pixel comparison confirm the three header crops are byte-identical with 13414 dark pixels each. All three provisional removals were reversed and their fixes removed. No hidden-header correction remains.",
   "summary_review": {
     "status": "All 17 bullets independently verified against full Markdown and PDF; no correction required",
     "claims": [
@@ -498,10 +498,13 @@
     ]
   },
   "fix_ids": [
-    "tlv767-p11-hidden-plot-header",
-    "tlv767-p12-hidden-plot-header",
     "tlv767-p35-land-pattern-dimension-alt",
     "tlv767-p35-land-pattern-dimension-prose"
   ],
-  "unresolved_transcription_doubts": []
+  "unresolved_transcription_doubts": [],
+  "pdfium_header_sha256": {
+    "10": "c022cc519b80e523954a53e724bd47475ff698e77bb7df135c34a3ecc3967fb2",
+    "11": "c022cc519b80e523954a53e724bd47475ff698e77bb7df135c34a3ecc3967fb2",
+    "12": "c022cc519b80e523954a53e724bd47475ff698e77bb7df135c34a3ecc3967fb2"
+  }
 }
