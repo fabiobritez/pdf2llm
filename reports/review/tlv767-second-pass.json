@@ -179,6 +179,104 @@
       "render_sha256": "7ab4133886908fd95f332de53bde0d1531f850f2173df1ce100a0424099677b9",
       "layout_sha256": "23ef23e5f1b0ea5dbd577414c32085008e169d3a65b3c97763cded00880b0c24",
       "words_sha256": "7fec4d0e426b1b684b55437ed068bc62a448b57fe9ddcad43bbe4d952b3880a8"
+    },
+    {
+      "page": 26,
+      "checks": "All 29 orderable rows, every package/pins/quantity/carrier/RoHS/finish/MSL/temperature/marking cell.",
+      "render_sha256": "95b766dbe103ec3a45715e51bb02c2c173457f296b45f0f58a885555eb93e22c",
+      "layout_sha256": "b36c3610155bb5edf1d79d45d4715d6dbd79afd3b3d41d1dc2610803f5d732d8",
+      "words_sha256": "55af2ef6d8e97f62640fd84c6435bdbf052b03eb023a7d114f4a0c41b3eb0eec"
+    },
+    {
+      "page": 27,
+      "checks": "All 17 remaining orderable rows, DBV Level-1 distinction, footnotes 1–5; no missing row at page boundary.",
+      "render_sha256": "db1d933d225c738493b487516d14969c7e4ba7f82dd57c5e4955a7acc11f4332",
+      "layout_sha256": "08ed88b7143852cccca9094b661d31459a98ca25d795e7a98bc211166e7d8354",
+      "words_sha256": "240f3ba3308bec8729061c5f642a79b231f795da1dd7231a9a734f88f991e734"
+    },
+    {
+      "page": 28,
+      "checks": "Part-marking footnote, complete disclaimer and Q1 automotive qualification text.",
+      "render_sha256": "3a2ea69662788138572d0cb3685c7c7968c7509a163bf757e931459a81ac4350",
+      "layout_sha256": "aba18cca76039d7b431960208341a885f0fc237c4363d51e97038c0c2f06dce9",
+      "words_sha256": "aa0aac9f4f45daf5d52cad1388c7a8447e8325db9562df3aa72447eb18cf3410"
+    },
+    {
+      "page": 29,
+      "checks": "Reel, tape, cavity and quadrant drawings; five legend definitions; all 16 tape/reel rows with each dimension and Q1/Q2.",
+      "render_sha256": "3a0c5aba27204958572582bcfd70df1f179c28a2f79ea0bd9adc7ac95e257010",
+      "layout_sha256": "65e674b408736e6f7fb54c01e45675f2077e2ec3da7cfdba77d01dacfa679d8d",
+      "words_sha256": "ed32f61df40a446580546aff60c7e1efc847b95af1a208326e30f3f0048e6100"
+    },
+    {
+      "page": 30,
+      "checks": "All nine continuation tape/reel rows, including duplicate 50DRVR dimensions and DBV Q3.",
+      "render_sha256": "bae3c4c26f35088930c0860a11805959741ddfb3fe504e84a0634e13788fbe0f",
+      "layout_sha256": "2009889d790e604d601f19f9c0c7b1124a555c3f3c506ac8349723405af56242",
+      "words_sha256": "655141df00ea1d5e424f044709a3167e0deb5271a8e125be671c9c773e395f97"
+    },
+    {
+      "page": 31,
+      "checks": "Box drawing W/L/H and all 18 box-dimension rows including duplicate 18DRVR; hidden Width label excluded.",
+      "render_sha256": "bc0138e97354655f32ef04a5e2ff6b9f0399de5354d2add6cf856700e7d583e7",
+      "layout_sha256": "6e0705f4d6300009db506c9cff521d8a3375675bc28e4032bce49bdac3e8c16e",
+      "words_sha256": "3d347a3673eb3c4569d0b0e10b9cda6798e283bf842eee07b6cbe5025c9030a8"
+    },
+    {
+      "page": 32,
+      "checks": "All seven remaining box rows including duplicate 50DRVR.",
+      "render_sha256": "1dbc1ce383a873a1f004873d672014f3e3544cb99f6e6e486fa485b9b285bebf",
+      "layout_sha256": "ae6d9d74ea8d732e88d942d1472dd5a9f3c669b25f0cc1f522dcf07bfa8207de",
+      "words_sha256": "4928facd79d0f65c0c147e37ad385418a689a01b21737a70dd8d289009167a8e"
+    },
+    {
+      "page": 33,
+      "checks": "DGN generic package view, four leads per side, exposed pad, disclaimer and drawing ID.",
+      "render_sha256": "38a7d98ac3cd32f9c1a867dd90f94e8fa1ad5af0e01631706dbcf0c0d8b00e2f",
+      "layout_sha256": "e1c4152ac130a4e03ed895d9f2e0982852696b7ea8f989fdd82cb5e45287080d",
+      "words_sha256": "b7e19dee110f2facdfb91e996805283bf09662de2041e6709ea08be447645745"
+    },
+    {
+      "page": 34,
+      "checks": "DGN outline: every dimension/tolerance/datum, top/bottom pin numbering, five notes and ID/date; hidden tiny 20 excluded.",
+      "render_sha256": "3ddeefa14b5bf62b3193dd65e6735090d82284caf23acffe7ff4c3ccf35727e6",
+      "layout_sha256": "d105da1b715172bab1ec3e61355849b176140381e3a0fbe5dae9bc5eeab877ab",
+      "words_sha256": "719346c98d4f422ef26d918a15e16f31fb2a6b77ccdbed11d024fc040af8e451"
+    },
+    {
+      "page": 35,
+      "checks": "DGN land pattern, mask details, all dimensions and notes 6–9. The 1.22 dimension refers to bottom signal-pad centerline, not a thermal-pad offset; description clarified.",
+      "render_sha256": "c5ed3ebe8342958ff44067aa43530522fd4130d21e37f1e7ec7d081527971257",
+      "layout_sha256": "665f9e46a3269831960ad7d39275647c684afc00ed1af578938ba582aa6612ec",
+      "words_sha256": "496427c356afb1191c380f65abada77da902c1e5c0f5f0991be23c82e2cef935"
+    },
+    {
+      "page": 36,
+      "checks": "DGN stencil, aperture dimensions, four-row thickness table, coverage and notes 10/11.",
+      "render_sha256": "2e7a1b13983bc646cf0fb5c1e29d03132c2e0f62a82afb985341fb956d8fb48e",
+      "layout_sha256": "ae52df635918e88a409cb27c8e1fd3338728ee799809431be620f6d40859491b",
+      "words_sha256": "53518211c6c608d1b9dd0ea46ad56cf6907a94e12f44087c9ae67e24be51d52d"
+    },
+    {
+      "page": 37,
+      "checks": "DBV outline: all dimensions, support pin, draft/lead angles, tolerances/datums and notes 1–5; Refernce retained.",
+      "render_sha256": "d1b6f697c1cf498c07c0a51d6a61b3fbc3cc402d1b093e3673211e136b6e91ff",
+      "layout_sha256": "7ac4a011f90f13f32613da62d5a042594fda953364c06ecaa31d789988492708",
+      "words_sha256": "6b50fc58ad10171a08abf97fc0ce023f9cb70bcbe4ccd7e5494cf48db07f0ae9"
+    },
+    {
+      "page": 38,
+      "checks": "DBV land pattern and both mask detail drawings, all dimensions and notes 6/7; ARROUND retained.",
+      "render_sha256": "2c606eae08f3530af2e858ca0256d7f21d21e1b870d8cf74759fe8690382eab3",
+      "layout_sha256": "eb80253f84ceb54b6754bbe9243bec8012a1b8d007ddc49ddf8a42897bc97971",
+      "words_sha256": "f0ad22ce3e8aec4c425e3ef00294062de54f5e88275a362cea4103487fa46f43"
+    },
+    {
+      "page": 39,
+      "checks": "DBV stencil: all five apertures, pitch/spacing, thickness/scale and notes 8/9.",
+      "render_sha256": "c2edcd3989f1c33f1fbc0e3d59bd91db3c82097d405fe05802e3a8f59ae47557",
+      "layout_sha256": "b26e67bb1d99aabd4a856e4ff5e9819909250654a97ee0354850d532d6121314",
+      "words_sha256": "48b0c2bbd0fea9d7a7b54279853c0c2cd7c0a5095b41c587db9ae9117d9c48f1"
     }
   ]
 }

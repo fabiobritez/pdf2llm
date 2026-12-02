@@ -41094,5 +41094,33 @@
       "pdf-word-geometry"
     ],
     "severity": "low"
+  },
+  {
+    "id": "tlv767-p35-land-pattern-dimension-alt",
+    "file": "output/tlv767/tlv767.md",
+    "page": 35,
+    "old": "![LAND PATTERN EXAMPLE for DGN0008G (EXPOSED METAL SHOWN, SCALE: 15X; dimensions in mm, for reference). Signal pads 1–4 on the left (pad 1 at the top) and 8–5 on the right (pad 8 at the top): 8X (1.4) long and 8X (0.45) wide, pitch 6X (0.65), (R0.05) TYP corners; pad row center-to-center (4.4). Center thermal pad 9 is a SOLDER MASK DEFINED PAD (1.57) wide, inside a METAL area (2) NOTE 9 wide by (3) NOTE 9 tall whose edge is METAL COVERED BY SOLDER MASK; pad 9 height (1.89), offset (1.22) from the SYMM centerline, via spacing (0.55); vias (Ø0.2) TYP VIA drawn in and around the pad. SYMM centerlines in both directions; SEE DETAILS points to a signal pad.](img/53bf0d360e1ceba1f137dbb6ef468645_img.png)",
+    "new": "![LAND PATTERN EXAMPLE for DGN0008G (EXPOSED METAL SHOWN, SCALE: 15X; dimensions in mm, for reference). Signal pads 1–4 on the left (pad 1 at the top) and 8–5 on the right (pad 8 at the top): 8X (1.4) long and 8X (0.45) wide, pitch 6X (0.65), (R0.05) TYP corners; pad row center-to-center (4.4). Center thermal pad 9 is a SOLDER MASK DEFINED PAD (1.57) wide, inside a METAL area (2) NOTE 9 wide by (3) NOTE 9 tall whose edge is METAL COVERED BY SOLDER MASK; pad 9 height (1.89); (1.22) is the distance from the horizontal SYMM centerline to the bottom signal-pad centerline, via spacing (0.55); vias (Ø0.2) TYP VIA drawn in and around the pad. SYMM centerlines in both directions; SEE DETAILS points to a signal pad.](img/53bf0d360e1ceba1f137dbb6ef468645_img.png)",
+    "evidence": "PDF p35 DGN0008G land pattern: the (1.22) vertical dimension has extension lines at the horizontal SYMM centerline and the centers of signal pads 4/5. It does not dimension an offset of thermal pad 9, which is centered. Clarify description against dimension endpoints.",
+    "sources": [
+      "codex-independent-review",
+      "pdf-render-visual",
+      "pdf-word-geometry"
+    ],
+    "severity": "medium"
+  },
+  {
+    "id": "tlv767-p35-land-pattern-dimension-prose",
+    "file": "output/tlv767/tlv767.md",
+    "page": 35,
+    "old": "LAND PATTERN EXAMPLE for DGN0008G (EXPOSED METAL SHOWN, SCALE: 15X; dimensions in mm, for reference). Signal pads 1–4 on the left (pad 1 at the top) and 8–5 on the right (pad 8 at the top): 8X (1.4) long and 8X (0.45) wide, pitch 6X (0.65), (R0.05) TYP corners; pad row center-to-center (4.4). Center thermal pad 9 is a SOLDER MASK DEFINED PAD (1.57) wide, inside a METAL area (2) NOTE 9 wide by (3) NOTE 9 tall whose edge is METAL COVERED BY SOLDER MASK; pad 9 height (1.89), offset (1.22) from the SYMM centerline, via spacing (0.55); vias (Ø0.2) TYP VIA drawn in and around the pad. SYMM centerlines in both directions; SEE DETAILS points to a signal pad.",
+    "new": "LAND PATTERN EXAMPLE for DGN0008G (EXPOSED METAL SHOWN, SCALE: 15X; dimensions in mm, for reference). Signal pads 1–4 on the left (pad 1 at the top) and 8–5 on the right (pad 8 at the top): 8X (1.4) long and 8X (0.45) wide, pitch 6X (0.65), (R0.05) TYP corners; pad row center-to-center (4.4). Center thermal pad 9 is a SOLDER MASK DEFINED PAD (1.57) wide, inside a METAL area (2) NOTE 9 wide by (3) NOTE 9 tall whose edge is METAL COVERED BY SOLDER MASK; pad 9 height (1.89); (1.22) is the distance from the horizontal SYMM centerline to the bottom signal-pad centerline, via spacing (0.55); vias (Ø0.2) TYP VIA drawn in and around the pad. SYMM centerlines in both directions; SEE DETAILS points to a signal pad.",
+    "evidence": "PDF p35 DGN0008G land pattern: the (1.22) vertical dimension has extension lines at the horizontal SYMM centerline and the centers of signal pads 4/5. It does not dimension an offset of thermal pad 9, which is centered. Clarify description against dimension endpoints.",
+    "sources": [
+      "codex-independent-review",
+      "pdf-render-visual",
+      "pdf-word-geometry"
+    ],
+    "severity": "medium"
   }
 ]
