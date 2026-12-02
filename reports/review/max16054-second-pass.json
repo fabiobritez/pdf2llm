@@ -62,6 +62,42 @@
         "words": "de281db3677c1245b8798db66f183386875ac3533e4e71a91daf795108e1f2c0",
         "markdown": "a31f9a98901f94c12a53f41136c563cfd118c54f1f5c13581d8e7f89719607f3"
       }
+    },
+    {
+      "page": 4,
+      "status": "reviewed",
+      "checks": "Full theory-of-operation prose and every functional-diagram connection checked: input pullup/clamp, XNOR, oscillator/counter reset, two inverters, D/T flip-flops, UVLO/CLEAR OR and complementary outputs. Enlarged at 260 dpi. No correction.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "4b54da58a8dc32072c3d96e77688f1ee421d58045b42110506a397788949a512",
+        "layout": "df880d30301d5d581784a08df51530c96c39b37e4190103dd4ca7834e775cada",
+        "words": "031bd7d9e5844cd17408e9bf7705c5cc3123a6d61f2113cd197f0f26d5ea0075",
+        "markdown": "8e7baa1fbb6121f63e05b6488d57d26e88afe3aab35755c06ef84237c2f7080c"
+      }
+    },
+    {
+      "page": 5,
+      "status": "reviewed",
+      "checks": "All UVLO, robust-input and ESD prose and three test limits checked. Figure 1 six waveforms, startup, all five t_DP intervals, CLEAR/t_CO and output toggles checked at 260 dpi. Printed 2.1V typ UVLO prose retained alongside 1.8V falling typ in EC.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "5a4e2d20bef8eb8e5b530d52837b400fedd7ed52834191d389c9f7dcdd0c4ec7",
+        "layout": "5f74eec60849e2d5763274920ed7ea3d3dce697717bee66d98f850b6d3204bd8",
+        "words": "552ab748cfbb9a802209c54583553ef124afad3a5cb7b45acf6a9074bf3b8a49",
+        "markdown": "fa319b0177f4c8b7c13ac2ee21276acd3af9033ba5955ae8ea6c1c97e26eb627"
+      }
+    },
+    {
+      "page": 6,
+      "status": "reviewed",
+      "checks": "Human Body, IEC and Machine Model prose; both ESD model circuits, all RC/RD/CS values, switch topology and return paths; both current waveforms, percent/time labels and captions checked. No estimated values or curve tables.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "4a5be1c3336c5f1f5416f6249be398f25789a407ec5eb02d65d6870349fcf482",
+        "layout": "194d69026f9003c73b7af74411b8f553148188a7d350d8837aeab076e2d62c9d",
+        "words": "36f1cbe42d8c1f70bacbfe1ecf4ea128c7b312ad4bf5b9c66578b201b16a98ac",
+        "markdown": "e10fafd4c82a023719b5d26023cbf48b415efa4b4530932a2ea2d9b72056e95f"
+      }
     }
   ],
   "confirmed_fixes": []
