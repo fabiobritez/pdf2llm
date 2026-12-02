@@ -138,3 +138,7 @@ Drafted during the first page-by-page review (2026-11-30). Independently checked
 ## si5351
 
 Drafted during the first page-by-page review (2026-11-30). Independently checked by Codex during the second pass: all 15 feature/operation bullets (9 features, 6 operation) checked claim by claim against the full md and PDF; 0 corrections required. Checked package/version restrictions, voltage sequencing, current test conditions, jitter conditions, spread/VCXO limits, maximum simultaneous high frequencies, crystal loading, address selection and programming register values. Evidence and page references are in `reports/review/si5351-second-pass.json`. Regenerating with `tools/llm_compact.py si5351` reproduces the committed compact file byte for byte.
+
+## ltc4234
+
+Drafted by Claude Opus during the initial transcription (2026-12-02), without Datalab. Independently checked by Codex during the first exhaustive review: all 15 bullets (8 features, 7 operation) verified claim by claim against the full Markdown and PDF; no summary correction required. Grade-specific resistance, SOA design/test qualification, current-limit conditions, timer/retry behavior, pinout, temperature protection and application references checked. Evidence is in `reports/review/ltc4234-second-pass.json`. Compact regenerated with `tools/llm_compact.py ltc4234`; fidelity passes.

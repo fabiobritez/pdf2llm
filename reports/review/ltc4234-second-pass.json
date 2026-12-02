@@ -419,6 +419,9 @@
     "replay": "23 full Markdown files, 3151 fixes, 0 differences",
     "llm_fidelity": "23/23 compact files pass; ltc4234 2 spec tables, 47 rows, 301 cells, 0 failures, numeric source subset true",
     "images": "35 images, 35 references; OK",
-    "structural_checker": "0 recognized tables and 0 recognized pin-prose entries. Pinout and every p7 pin entry checked manually; no register map in this datasheet."
+    "structural_checker": "0 recognized tables and 0 recognized pin-prose entries. Pinout and every p7 pin entry checked manually; no register map in this datasheet.",
+    "validate_all": "Completed all 23 datasheets, exit 0. LTC4234 OK: 20 pages, 99.9% words / 99.5% numbers, 0 table issues; geometry 41 OK / 0 mismatched / 0 unverifiable / 24 out of scope. All validation reports byte-identical to committed reports; pre-existing findings on other datasheets unchanged.",
+    "deterministic_compact": "Exact byte-for-byte match with tools.llm_compact.compact(source, source_path, summary).",
+    "diff_check": "git diff --check: clean"
   }
 }
