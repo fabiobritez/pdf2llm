@@ -1,0 +1,424 @@
+{
+  "datasheet": "ltc4234",
+  "date": "2026-12-02",
+  "reviewer": "Codex",
+  "review_kind": "First independent exhaustive review after Claude Opus initial transcription; second pass names the transcription/review sequence, not a prior Claude review.",
+  "base_commit": "7fbcc5b",
+  "input_commit": "29b8eff",
+  "method": {
+    "page_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "render_dpi": 135,
+    "text": "pdftotext -layout per page plus PyMuPDF sorted text and complete word coordinates; installed pdftotext wrapper does not preserve layout, so images and word coordinates establish columns.",
+    "enlargements": {
+      "p1_scope": 300,
+      "p6_header": 250,
+      "p12_scope": 260,
+      "p18_bottom_view": 300,
+      "p20_transistors": 300
+    },
+    "spec_column_headers_p3": {
+      "MIN": [
+        440.93,
+        455.19
+      ],
+      "TYP": [
+        475.93,
+        489.24
+      ],
+      "MAX": [
+        509.03,
+        525.19
+      ],
+      "UNITS": [
+        545.15,
+        567.0
+      ]
+    },
+    "evidence_directory": "/tmp/ltc4234-review",
+    "note": "No Datalab/network conversion, no ports; heavy commands run under nice."
+  },
+  "pages": [
+    {
+      "page": 1,
+      "status": "reviewed",
+      "decision": "All feature/application bullets and both description paragraphs; cover circuit connections, divider values, TVS, ADC and four scope traces. TA01b rounded VOUT onset precedes the sharp IIN edge: removed simultaneous-start assertion in alt and repeated prose (two fixes). Enlarged 300 dpi scope checked.",
+      "evidence_sha256": {
+        "png": "bf1206d463e5946c40bef75f879137827c8f2115841ace45d96eb0a7a8d51694",
+        "txt": "3ddcfd97123c3fae011a0444351e92239f467c2ff11c128f7312bb801c2406bd",
+        "layout.txt": "405321ee015431afe68e05ec8b07c51dfbec296df55cc358a43a9a661346ea79",
+        "words.json": "8b5487d21a83d3c74f9f4b005cca873c5e73828daafc62ea493340ccfba0239a"
+      }
+    },
+    {
+      "page": 2,
+      "status": "reviewed",
+      "decision": "Every absolute maximum value and sign; all 38 perimeter pins and exposed pads 39 VDD / 40 SENSE; DNC pins 6/8/33; thermal lines and three ordering rows including part suffixes and temperature ranges. Stray bar above MON retained as a known PDF artifact, not a signal overbar.",
+      "evidence_sha256": {
+        "png": "62da9f240f0286166321db3d5c8d455355f2e9382d1fd3cfa6d349aea73b8c07",
+        "txt": "38ff5fc54d5aecaf7aca657f6caf4575d26ff5e13997eb415275cb374ce32859",
+        "layout.txt": "5d9e9367d1ddbabb63240ffaacd274770698243749ca03f1dc921b6f6e4dbf73",
+        "words.json": "2067d9d9050a0e371970dfd3c00ca01f9c8ba012d3e8a137e1ab9a85ce105a92"
+      }
+    },
+    {
+      "page": 3,
+      "status": "reviewed",
+      "decision": "Every DC row and continuation checked at MIN/TYP/MAX/UNITS x positions, including temperature bullets, IOUT 0/±700 typ/max vs 1/2/4 min/typ/max, grade-specific RON, three current limits, SOA 30/7 ms MIN, all input/output thresholds and signed currents. Printed PG , FLT Input Leakage Current retained.",
+      "evidence_sha256": {
+        "png": "d40670bf83b36fb747c332461c73e9aadee1b1d4324099a6f8e8b2f6484434db",
+        "txt": "17312dd9d3066aae983ffbf2edf9303c3eaefd908f4a64332153aaac8bedf9fc",
+        "layout.txt": "d646f665b2477b0579f87df888af5dd332edfa5a929ca7842495464febf53d1b",
+        "words.json": "96ac40ac604adc99873d440158bb5df85f2504828a8493284954c2edbddb47e3"
+      }
+    },
+    {
+      "page": 4,
+      "status": "reviewed",
+      "decision": "Every AC value/blank cell and bullet; tD(FAULT) 1 µs TYP without bullet, SOA notes 1–7, equation fraction/exponent and thermal formula. No correction.",
+      "evidence_sha256": {
+        "png": "d3c674b214b8d647afde4c88305c90a3234b061f1f211184819ff18fd6bad857",
+        "txt": "d6e8ad33811906455b868b766a30bcfe2111758835dbc4c85f9cea3612893988",
+        "layout.txt": "275c0bb3712ac1ac6875f7381f570ef25c833b9a6b5e3031b9c0d2264b6f1b7f",
+        "words.json": "6a2f1aeb3e9e95ab956625b839e221bb38380b7cd5f04300079d293bab713f78"
+      }
+    },
+    {
+      "page": 5,
+      "status": "reviewed",
+      "decision": "All G01–G09 graph axes, printed conditions, legend order, slope direction and curve shape; no sampled data tables. Description note to read values from image/PDF retained.",
+      "evidence_sha256": {
+        "png": "6c7f4731e3ee56aa82baa32f618b65009820e77948d01388daf88bac9776843d",
+        "txt": "a4d21dbfa7e6c0bb24ada3fe804a323b8e27b50c80fba3ca89a1eae1d0f2c514",
+        "layout.txt": "2e8001d5912d65437fc85a8d59f061ceabb990fa8bf8e50308321e0e0a1ccf1f",
+        "words.json": "94f0cd0323e87d01916de6931b88109f06de74186512b3c9e5bf926e076e6cbc"
+      }
+    },
+    {
+      "page": 6,
+      "status": "reviewed",
+      "decision": "All G10/G17/G11/G12–G16/G18 graphs and axis/legend/curve descriptions. SOA labels 3ms, 30ms, DC confirmed. Enlarged 250 dpi header confirms TA/VDD condition exists: provisional removal was withdrawn, original restored and erroneous fix removed from ledger.",
+      "evidence_sha256": {
+        "png": "0350b3005b6f77c24797b8d2f94e7fc1d5ba41523148af6609234ad9987b4bb7",
+        "txt": "50e4702e1cbf22130f6846c3b70f55a08d915bfc47fae4a34a7cb009520a3b92",
+        "layout.txt": "39f6e876e2318a2d8d3601a0dcf59dde8a65822c3f4bdae51469cc2b5b2267dc",
+        "words.json": "df8214f441b37eeb3f7fc6dc8c6cdcffb140f962a637c99d782560fdf1d39026"
+      }
+    },
+    {
+      "page": 7,
+      "status": "reviewed",
+      "decision": "Every pin-function entry compared in reading order, including overbarred FLT, SENSE-minus, currents, durations, thresholds and cross-reference wording. Manufacturer UH package, missing FB final period and Application Information singular retained.",
+      "evidence_sha256": {
+        "png": "1bccc86ba7a8f636759700c5787289b71a82f5acf0d09a03bac15d66c85c0b9f",
+        "txt": "7fb0bec8003f3fc8b4f5ca1bb849672232eef73a5af54fa2b1fed07c7fa3be09",
+        "layout.txt": "9a912b112b6ffb667bf2da3dec7a29f38c58fd30acd42bf74a8377aeacaed471",
+        "words.json": "2211ef9ce89905b2ba971935d18fa56544b9970b7a65a4b134bd1cf829f3c90f"
+      }
+    },
+    {
+      "page": 8,
+      "status": "reviewed",
+      "decision": "Every functional block, polarity, reference value and connection traced: 0.7mΩ/3.3mΩ power path, CS summing node, CM, inrush/charge pump, CLAMP/RISET/foldback, UV/RST/OV/UVLO comparators, PG, TM1/TM2, timer sources, output transistors and INTVCC. No correction.",
+      "evidence_sha256": {
+        "png": "1a7109a9684856ac412270fdd4c8e24ee9d73dd7f943adde27f62bc0f59b6e78",
+        "txt": "4e1999a5fc5e65e99d74f1ef622845077c866bd40cf4b71bd55dda9aaebd5a1c",
+        "layout.txt": "b2c085d1f365d94b6b8ae2ce1aaf34bff9887e76f95e2a4b6d7276f3eb11959c",
+        "words.json": "fcba3b5d9b7bb2024bc69974b0a663c746717cc96fa7eeb588365922099efea1"
+      }
+    },
+    {
+      "page": 9,
+      "status": "reviewed",
+      "decision": "All operation paragraphs and column continuation checked: current limit/foldback, eight cycles, 48ms debounce, 2ms/900ms option, latchoff/reset and current/temperature monitoring. No correction.",
+      "evidence_sha256": {
+        "png": "349cc8a6c59a8ab7ee2f7f57720a0ac08b56e4500e60045feaad741ec2276b15",
+        "txt": "bd693dd37fe0c806668dd5c150395e631f66408f5407b320d46e8ee9a8ca07fa",
+        "layout.txt": "1c715c9bfe44ae0216b704f9508af5753bfca5d8f038042a3a005dd6b97510a8",
+        "words.json": "535fc5d028902ce127948147177fdd9793f4ce5bad201b3654814456877ae740"
+      }
+    },
+    {
+      "page": 10,
+      "status": "reviewed",
+      "decision": "Turn-on prose and equation checked; Figure 1 traced pin by pin including separate connector contacts, all components and UV/OV/PG labels. Figure 2 ramp endpoints, dashed t1/t2 and 6.15V label match. Printed 10A caption/output retained.",
+      "evidence_sha256": {
+        "png": "4cb18294d8f00034edf287244f5073534938d84de36060ae984fc01ad146898d",
+        "txt": "f4740a859ee07010723786e91232b99c2af0c54851c8131b411dae2cddcd2607",
+        "layout.txt": "5dcf3e423f63f233154325252a5b63a620b85bb4492a19d687c4227b84fac048",
+        "words.json": "2fd6071b91791e82e916d0c8d9dc30f7c382f8dc1cf1c59b5728a2fd930a2e46"
+      }
+    },
+    {
+      "page": 11,
+      "status": "reviewed",
+      "decision": "Continuation from p10, inrush fraction, oscillation conditions and Figure 3 parallel CP/optional RC; turn-off thresholds/currents and overcurrent paragraphs including continuation to p12. No correction.",
+      "evidence_sha256": {
+        "png": "4627d958e97bed144a5b6882e58daf7d692a37c3ff39fdd2f3d22e71b856d706",
+        "txt": "0700c17b97a2104756829275033f6824c8919d597345991f564edae1b97ae8d6",
+        "layout.txt": "aef2002b59ec7466499995e18510f470a80bc372fcea32f91e9005d4475aab56",
+        "words.json": "911c10d20443ac6e82f88677efeb222cd55705471a6f217154377b3b4862d737"
+      }
+    },
+    {
+      "page": 12,
+      "status": "reviewed",
+      "decision": "Overcurrent continuation, CT equation, latch-clear/eight cycles/debounce/internal timer option; Figure 4 traces and scales checked in 260 dpi crop; current-setting paragraphs and temperature introduction. Printed 0.6V retained despite EC 0.62V.",
+      "evidence_sha256": {
+        "png": "bfba645e53435a5f7092224e8842973e4089c41201ea2061ad7e7adb64bd4e23",
+        "txt": "6c1ca602980ffc2d820b3a6f8649ec538ed8eef3622296650a853e737a126e02",
+        "layout.txt": "35c17b8c83987f70685a71e0d609de9219f90464bd2560cc2b74fb941915be8b",
+        "words.json": "18d92dc554759f983392d07b202749a0f1fae0d62aceb5aba55b57db5b9064a7"
+      }
+    },
+    {
+      "page": 13,
+      "status": "reviewed",
+      "decision": "All three temperature equations, 155/135°C protection, current-monitor compliance and ADC prose, OV/UV hysteresis values, PG logic and design requirements. Printed threshold are retained.",
+      "evidence_sha256": {
+        "png": "60fe84c5f5152b552349b391ef808c1319454b7f0865147045d77888c1c2cc91",
+        "txt": "2e5ac75a2e9bbd2a277597dbab85d7ce91722a4927a55522f8d7dd72d8d1bd0f",
+        "layout.txt": "9dcb5f959c91094e4097859aee7f35bcf6645fc5f8a508fb1ff8538efb7b2a42",
+        "words.json": "0debd0701a83e81384e27608b74a9f490e62d245248455753ea48c9af09b0d7d"
+      }
+    },
+    {
+      "page": 14,
+      "status": "reviewed",
+      "decision": "Figure 5 component values/connections checked; all inrush, SOA, derating, power, thermal and timeout equations compared symbol by symbol. Manufacturer 8ms text, 103˚C and W²S capitalization retained; 140k has no designator and pull-up is RT.",
+      "evidence_sha256": {
+        "png": "c8f9affa696c95a650d3e61cc45948748b29170e0a36dc506740dc02d972c353",
+        "txt": "b1767f8d34026181627aad08c756715cc87c30b6483c1583f5ce7376aed19d88",
+        "layout.txt": "546ca99b5903196840c5c836d0849253b98387fc174492adfadf811bc9bf1b9b",
+        "words.json": "6f325a29c704069e7863ad625bf09c72a88e1a012313cc75d5c3946b66d61423"
+      }
+    },
+    {
+      "page": 15,
+      "status": "reviewed",
+      "decision": "CT computation, retry and divider text, monitor equation, PCB trace widths and DNC pin references; Figure 6 copper regions/vias/bypass placement; thermal text and continuation to p16. Manufacturer R7 reference, pin restart and board area is increases retained.",
+      "evidence_sha256": {
+        "png": "c49a4ccc4a7a1a270707eaca5238ddf4b8bba81a250413f9905827493c192b58",
+        "txt": "38432b6e8b456d4fad320845667e05ad652333ac814394dda10f410eb9d310eb",
+        "layout.txt": "67a429d7e525290812333e779183303990f941959efab532628190f8714fc80b",
+        "words.json": "bbffbd51cbc39c7e46845f3f3db6bebfe29452da69c8614bebefc3ec0a4451d8"
+      }
+    },
+    {
+      "page": 16,
+      "status": "reviewed",
+      "decision": "Figures 7/8 axes and current ordering plus small/large second-layer copper drawings compared; layer-stack and additional-application paragraphs checked. Duplicate F07 labels and absent plot F08 label treated as printed; no sampled table. Missing final period after M1 and M2 retained.",
+      "evidence_sha256": {
+        "png": "c2cc9d8dbf4eb91d0ff1c61f700384d2d141801a3e4f834382740cc756bb0ad9",
+        "txt": "b94eb8f58f206c2d687eae137bc1d95870c6b855501f57cee150e6351e4034d2",
+        "layout.txt": "db847835d82ef91c437029b3cf5ffeb3107deeb1f214b71a9a1e4cfd972fffd0",
+        "words.json": "8bc02b098b51c794bed08c3f6f4f5bb3152be409c5d25a9ce10ddd1dbe064067"
+      }
+    },
+    {
+      "page": 17,
+      "status": "reviewed",
+      "decision": "Figures 9/10 traced individually: backplane insertion jumper, PG pull-up to input, divider values, FB networks, TVS and bypass/current monitor wiring. Figure 10 caption 20A vs output 5A retained as manufacturer inconsistency.",
+      "evidence_sha256": {
+        "png": "f22a7de2047e0bac37e3e482f772ea7df6bef6a4ddc291f2a41f590615b286c5",
+        "txt": "cb5a761b3ca9bf27fa23905833c4aeca5e0bda24ba43bf1acdc4b75af27b6639",
+        "layout.txt": "d9054a40784556b202d578449639f9ca2f7f4eff298469912f6091dd2789eb53",
+        "words.json": "ecde9ca26b6c6d39d9a08b65472028eb344a94ab6304732f7c37520c6fcc5e69"
+      }
+    },
+    {
+      "page": 18,
+      "status": "reviewed",
+      "decision": "Both package drawings checked against 300 dpi bottom-view crop and word coordinates: every printed dimension/tolerance/REF/BSC, six bottom terminals and sixteen per side, pad notch, shading, pin numbering, seating plane and six notes. WHH38MA title versus WHH36MA drawing reference retained.",
+      "evidence_sha256": {
+        "png": "df92627a1e7ab4f62df3f2c0f499156e74f60e3bc2bdca9a03b28f0b8804e4fa",
+        "txt": "e9ff5f130d2b3fdc913cdf2758967b0897c77e3d683d3ba25d5bffc1e74e00f6",
+        "layout.txt": "8d1049c83b3ba30923ccd56397d5901ddfab863b9b114d49e84d1050a5f190f2",
+        "words.json": "5138389079622892c1a76fa2cf97ab7aa6aec9d451aba812a75a1858c269c44d"
+      }
+    },
+    {
+      "page": 19,
+      "status": "reviewed",
+      "decision": "Every revision-history row/date/page reference and full legal paragraph checked. No correction.",
+      "evidence_sha256": {
+        "png": "d65d0cae7ed43e1a1adb12d0f7721373207136dc8e5fe53b87d11d4573a8b18c",
+        "txt": "d96dc68afcebd0d6dd78845ea9a87e960ce218e0721473919a42bcea3ef1483f",
+        "layout.txt": "d4cd9c9db9f435017a383945fa0cebdc82bf49ef512ac43e9b29d50b45bafc9d",
+        "words.json": "ab7dd6b77063f98dfaf52af65e7316aaf1314bbac13c87cdce385ef3e0b64770"
+      }
+    },
+    {
+      "page": 20,
+      "status": "reviewed",
+      "decision": "40A circuit traced including both complete controllers, dividers, timer capacitors, shared PG, M1/M2 drains/sources, cross-coupled Q1/Q2 bases and grounded collectors (300 dpi crop). Every related-parts table cell and company/address/footer checked. No correction.",
+      "evidence_sha256": {
+        "png": "c03434d2e47857000749d4347061eeb30e0a68f63f470d2eacfa710ba666771b",
+        "txt": "2770db6ea1cab0a7c9ab1c7b7d303afe7e52a1ff435538470bb7e53abd0dfa4b",
+        "layout.txt": "229b3fe94fb015af479b3ee66d1baf8e4dce23db48d7df717f37ee7090f88727",
+        "words.json": "e14a27ad446a2c456189a5170070db32b43180ef43c45af2824897af1f6d34dd"
+      }
+    }
+  ],
+  "summary_review": [
+    {
+      "category": "Key features",
+      "claim": "Integrated Hot Swap solution: Hot Swap controller, power MOSFET and current sense resistor in one package; R_ON (MOSFET + sense resistor) 4.0mΩ typ, 7.2mΩ max (C-, I-grade) or 8.2mΩ max (H-grade); internally a 3.3mΩ MOSFET and a 0.7mΩ sense resistor [p1, p3, p9].",
+      "pages": [
+        "[p1, p3, p9]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "Key features",
+      "claim": "Input supply range 2.9V to 15V; V_DD undervoltage lockout 2.73V typ (V_DD rising); supply current 1.6mA typ, 3mA max with the MOSFET on and no load [p1, p3].",
+      "pages": [
+        "[p1, p3]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "Key features",
+      "claim": "MOSFET Safe Operating Area production tested: 30ms min at 13.5V, 6A folded back, and 7ms min at 7.5V, 22A onset of foldback (200W²s; the 7.5V row is guaranteed by design and extrapolated from the P²t limit, Note 7); the front page states SOA guaranteed at 81W, 30ms. SOA (P²t) is derated with junction temperature by [(150°C – T_J)/(150°C – 25°C)]² [p1, p3, p4].",
+      "pages": [
+        "[p1, p3, p4]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "Key features",
+      "claim": "Current limit threshold 22.5A typ (20A min, 25A max) at V_FB = 1.35V with I_SET open; folds back to 5.7A typ at V_FB = 0V; 11.1A typ with R_SET = 20k. \"11% accurate\" current limit on the front page [p1, p3].",
+      "pages": [
+        "[p1, p3]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "Key features",
+      "claim": "Current monitor I_MON: 5µA/A gain (4.5µA/A min, 5.25µA/A max), 250kHz bandwidth; a 20k resistor gives 0V to 2V for 0A to 20A. MOSFET temperature monitor on the I_SET pin [p3, p7, p12].",
+      "pages": [
+        "[p3, p7, p12]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "Key features",
+      "claim": "OV, UV, FB thresholds 1.235V typ (1.205V min, 1.265V max) rising; front page quotes 2.5% accurate undervoltage and overvoltage protection [p1, p3].",
+      "pages": [
+        "[p1, p3]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "Key features",
+      "claim": "Power good (PG) and fault (FLT-bar) open-drain outputs, rated to 35V absolute maximum [p2, p7].",
+      "pages": [
+        "[p2, p7]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "Key features",
+      "claim": "38-lead (5mm × 9mm) plastic QFN (WHH) with two exposed pads (pin 39 V_DD, pin 40 SENSE); θ_JA = 15°C/W soldered, otherwise 50°C/W. Grades C (0°C to 70°C), I (–40°C to 85°C) and H (–40°C to 125°C). Pin compatible with the 10A LTC4233 [p1, p2].",
+      "pages": [
+        "[p1, p2]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "General operation",
+      "claim": "After V_DD and INTV_CC pass undervoltage lockout, UV and OV must stay valid for 48ms (t_D(ON) 24ms to 72ms) before the MOSFET turns on [p4, p9, p10].",
+      "pages": [
+        "[p4, p9, p10]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "General operation",
+      "claim": "Inrush control: the INRUSH circuit ramps GATE at 0.35V/ms, so I_INRUSH = C_L • 0.35[V/ms] (1000µF charges to 12V in 34ms at 350mA); an external R_GATE (100k) and C_GATE network lowers the inrush current, then I_INRUSH = (C_L/C_GATE) • 24µA, with a 3.3nF C_COMP to compensate the current limit loop [p10, p11].",
+      "pages": [
+        "[p10, p11]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "General operation",
+      "claim": "Active current limit regulates the GATE; the foldback amplifier reduces the limit from 22.5A to 5.7A as FB drops below 0.6V. A timer capacitor sets the overcurrent timeout (C_T = t_CB • 0.083[µF/ms], 100µA pull-up to 1.235V); tying TIMER to INTV_CC gives a fixed 2ms delay and 900ms cool down [p7, p9, p11, p12].",
+      "pages": [
+        "[p7, p9, p11, p12]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "General operation",
+      "claim": "After an overcurrent fault the part latches off and pulls FLT-bar low; it retries after UV is pulled low for at least 1µs, and after eight TIMER cycles plus the 48ms debounce. Tying FLT-bar to UV gives auto-retry [p9, p12].",
+      "pages": [
+        "[p9, p12]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "General operation",
+      "claim": "I_SET: open for 22.5A; an external R_SET to ground forms a divider with the internal 20k R_ISET to lower the limit (R_SET not less than 2k). The I_SET voltage is proportional to MOSFET temperature (2.093mV/°C formula); overtemperature turns the MOSFET off above 155°C until it cools to 135°C [p7, p12, p13].",
+      "pages": [
+        "[p7, p12, p13]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "General operation",
+      "claim": "PG goes high when FB rises above 1.235V and GATE – OUT exceeds 4.2V [p7, p13].",
+      "pages": [
+        "[p7, p13]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    },
+    {
+      "category": "General operation",
+      "claim": "Applications shown: 12V, 20A card resident with auto-retry; 12V, 20A backplane resident with insertion activated turn-on; 3.3V card resident; 12V, 40A parallel application with two LTC4234 [p1, p14, p17, p20].",
+      "pages": [
+        "[p1, p14, p17, p20]"
+      ],
+      "decision": "Verified independently against full Markdown and PDF; no correction."
+    }
+  ],
+  "confirmed_fix_ids": [
+    "ltc4234-p1-power-up-sequence-alt",
+    "ltc4234-p1-power-up-sequence-prose"
+  ],
+  "unresolved": [],
+  "artifact_sha256": {
+    "ltc4234.pdf": "83745e1ba889ee969c17d02af404d53312a94702aaa286835c114885c7e78b1b",
+    "output/ltc4234/ltc4234.md": "bb0ab3ce9a2d127091d8dcf7a6373f26b37b5a42f70e7c0435d60dfacc4dad5c",
+    "output/ltc4234/ltc4234.llm.md": "a63f35a9c0c592d4ba195f9423d09d34b0e8e8ad27c41f05a0334f8ca3cb6424",
+    "reports/llm/summaries/ltc4234.md": "fa74a3aedb9aa21c4e1898e736e4909ed92daf3f6394ac791702779d9bf8f9e5"
+  },
+  "checks": {
+    "strip_chart_tables": "0 chart-data tables",
+    "tests": "76 tests OK",
+    "replay": "23 full Markdown files, 3151 fixes, 0 differences",
+    "llm_fidelity": "23/23 compact files pass; ltc4234 2 spec tables, 47 rows, 301 cells, 0 failures, numeric source subset true",
+    "images": "35 images, 35 references; OK",
+    "structural_checker": "0 recognized tables and 0 recognized pin-prose entries. Pinout and every p7 pin entry checked manually; no register map in this datasheet."
+  }
+}
