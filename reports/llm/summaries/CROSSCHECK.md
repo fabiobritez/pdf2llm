@@ -142,3 +142,7 @@ Drafted during the first page-by-page review (2026-11-30). Independently checked
 ## ltc4234
 
 Drafted by Claude Opus during the initial transcription (2026-12-02), without Datalab. Independently checked by Codex during the first exhaustive review: all 15 bullets (8 features, 7 operation) verified claim by claim against the full Markdown and PDF; no summary correction required. Grade-specific resistance, SOA design/test qualification, current-limit conditions, timer/retry behavior, pinout, temperature protection and application references checked. Evidence is in `reports/review/ltc4234-second-pass.json`. Compact regenerated with `tools/llm_compact.py ltc4234`; fidelity passes.
+
+## max16054
+
+Drafted by Claude Opus during the initial transcription (2026-12-02), without Datalab. Independently checked by Codex during the first exhaustive review: all 14 bullets (8 features, 6 operation) verified claim by claim against the full Markdown and PDF; no summary correction required. Debounce limits at both temperature conditions, IN operating/absolute ranges, ESD models, output test currents, CLEAR timing, supply-current conditions, falling UVLO specification versus printed prose, internal logic and all application circuits checked. Evidence in `reports/review/max16054-second-pass.json`. Regeneration with `tools/llm_compact.py max16054` is byte-identical; fidelity passes.

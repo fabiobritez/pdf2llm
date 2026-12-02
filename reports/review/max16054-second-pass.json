@@ -98,7 +98,185 @@
         "words": "36f1cbe42d8c1f70bacbfe1ecf4ea128c7b312ad4bf5b9c66578b201b16a98ac",
         "markdown": "e10fafd4c82a023719b5d26023cbf48b415efa4b4530932a2ea2d9b72056e95f"
       }
+    },
+    {
+      "page": 7,
+      "status": "reviewed",
+      "checks": "All four circuits checked against drawings: p-channel MOSFET gate pullup/source/drain, microprocessor CLEAR pulldown, parallel versus series switches, LED polarity and active-low LED drive/default-off. All supply/ground/output connections and labels match.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "ad53f7ea483a66e34d4aa4741678fa02e29a16c5702eda1d87b89dcbc26b33bc",
+        "layout": "b1106cc2bba2ec67bc01b31e55d50d8a4829e5e684b97a20090142e64efcbb80",
+        "words": "baa6997897919b7ad86456dbdb138f057778656ecedb0e6f214244f1a180b36e",
+        "markdown": "69e0dba2bbc1b0762fcedbae7a31a5a9748f4e78bc911c2897a0fcb7bd664dd5"
+      }
+    },
+    {
+      "page": 8,
+      "status": "reviewed",
+      "checks": "All three circuits checked: default-on LED on OUT with complementary output arrow; one-shot R/C and diode anode at CLEAR, cathode at OUT (260 dpi enlargement); cascaded selector OUT-to-IN connection, LEDs A/B and four-state inset sequence 00/10/01/11. No correction.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "6c63a2d39ec6925404f9c7448527bec8d340d96480e2a19e061475257136ffed",
+        "layout": "126d977b935caea6d8432ede600eaf082a7f1111a59f4b0f62501d91dc6a6f84",
+        "words": "487a2005d39bf0a2e73f6eec9a03eb831c3436e55ed1f13a834d5f0e7755aa66",
+        "markdown": "1079ce5053cebf2ef376f7e00f2e67337ed5cf89349107444a70327ed9a1885a"
+      }
+    },
+    {
+      "page": 9,
+      "status": "reviewed",
+      "checks": "BiCMOS process, package type 6 Thin SOT23/code Z6-1/document 21-0114, package URL, full legal/address/copyright/trademark text checked. Page number/running headers omitted by existing convention.",
+      "confirmed_corrections": 0,
+      "evidence_sha256": {
+        "render": "db576ad629cdecd2dd523d1d7eabe609653d2e8e0fa5ec6a57545e5860b8a536",
+        "layout": "f71c7c82576dfcfd392b2cf374158eb8a1e9691b8d270b7b267b7bf49b400fa1",
+        "words": "095847588ad12af38e017066f9400b9fec661f1a052f9b1d5ebcfaf4cc232e9d",
+        "markdown": "e83316ada898f8bd76b5b73735c223eae7d4da4588f016b650b0c96785f5593f"
+      }
     }
   ],
-  "confirmed_fixes": []
+  "confirmed_fixes": [],
+  "summary_review": {
+    "status": "All 14 bullets independently verified; 0 corrections",
+    "claims": [
+      {
+        "bullet": 1,
+        "status": "verified",
+        "evidence": "Pushbutton debouncer and built-in latch, fixed qualification delay: p1 description."
+      },
+      {
+        "bullet": 2,
+        "status": "verified",
+        "evidence": "t_DP: all six MIN/TYP/MAX values and two temperature conditions: p2 EC."
+      },
+      {
+        "bullet": 3,
+        "status": "verified",
+        "evidence": "IN operating versus absolute range, three ESD limits, pullup MIN/TYP/MAX: p1–3."
+      },
+      {
+        "bullet": 4,
+        "status": "verified",
+        "evidence": "Complementary outputs, VOL/VOH test currents and voltage limits: p2 EC and p3 pins."
+      },
+      {
+        "bullet": 5,
+        "status": "verified",
+        "evidence": "CLEAR asynchronous reset and 200ns MAX with RL/CL conditions: p1–2."
+      },
+      {
+        "bullet": 6,
+        "status": "verified",
+        "evidence": "Supply range and 7/20µA current at 5V, IN not connected: p1–2."
+      },
+      {
+        "bullet": 7,
+        "status": "verified",
+        "evidence": "UVLO 1.8 TYP/2.4 MAX falling, guaranteed output low interval: p2 EC and Note 3; distinct p5 2.1V prose retained."
+      },
+      {
+        "bullet": 8,
+        "status": "verified",
+        "evidence": "Package/order/top mark, temperature and no external components: p1."
+      },
+      {
+        "bullet": 9,
+        "status": "verified",
+        "evidence": "Push-on/push-off, normally open SPST and latched release behavior: p4."
+      },
+      {
+        "bullet": 10,
+        "status": "verified",
+        "evidence": "Only debounced falling edge toggles; 50ms TYP stable qualification: p1/p4."
+      },
+      {
+        "bullet": 11,
+        "status": "verified",
+        "evidence": "Oscillator/counter/XNOR/D/T narrative matches printed p4 prose and diagram."
+      },
+      {
+        "bullet": 12,
+        "status": "verified",
+        "evidence": "CLEAR reset and unused grounding: p3/p4."
+      },
+      {
+        "bullet": 13,
+        "status": "verified",
+        "evidence": "-25V/+25V currents 0.5/0.32mA and possible supply zener: p5."
+      },
+      {
+        "bullet": 14,
+        "status": "verified",
+        "evidence": "All eight application circuit types: p1/p7/p8."
+      }
+    ]
+  },
+  "asset_review": {
+    "status": "All 20 referenced image crops visually checked against the corresponding PDF figures via contact sheet; correct content and order.",
+    "image_count": 20,
+    "chart_data_tables": 0
+  },
+  "result": {
+    "pages_reviewed": 9,
+    "confirmed_corrections": 0,
+    "fixes_json": "Unchanged: no evidence-backed correction to register. Existing 3151 fixes remain replayable.",
+    "unresolved_transcription_doubts": [],
+    "retained_manufacturer_details": [
+      "p5 UVLO threshold 2.1V typ versus p2 falling threshold 1.8V typ; p3 graph specifies VCC RISING.",
+      "p3 both scope output trace labels read OUT without overbar."
+    ],
+    "validator_false_positive": "p2 CLEAR Threshold merged label is centered beside VCLEAR_IH/5V row; validator attaches MIN 2.4 to VCLEAR_IL. Actual VCLEAR_IL has only MAX 0.7; following rows correctly contain MIN 2.4 at 5V and MIN 2.0 at 2.7V."
+  },
+  "sha256": {
+    "max16054.pdf": "7dfb9962d107623f1d618a3e66a93484f12c724e3b5160cfa85c5d5297f248b0",
+    "output/max16054/max16054.md": "7e2adf9f055fd241388e34e47dd7730fae6ad3e7f2062e76c0753ed7c74e2c67",
+    "output/max16054/max16054.llm.md": "a3dd784a416277855c6ad7d88dad59da6354c0c4acf6b7e73882abf0dc764c82",
+    "reports/llm/summaries/max16054.md": "126ee5f19e6ee26ad587a2797e8fa8f9ed0c86f3afc747f2994ec751d2a58247"
+  },
+  "verification": {
+    "replay": {
+      "files": 24,
+      "fixes": 3151,
+      "differences": 0
+    },
+    "unit_tests": {
+      "tests": 76,
+      "status": "OK"
+    },
+    "validate_max16054": {
+      "exit_code": 0,
+      "status": "REVIEW",
+      "report_byte_identical": true,
+      "confirmed_false_positives": 1,
+      "geometry_ok": 18,
+      "geometry_mismatched": 1,
+      "geometry_unverifiable": 13,
+      "geometry_out_of_scope": 8
+    },
+    "validate_all": {
+      "status": "incomplete",
+      "exit_code": 143,
+      "note": "SIGTERM after seven sheets; not counted as completed global validation"
+    },
+    "llm_fidelity": {
+      "files_passed": 24,
+      "max16054_tables": 1,
+      "max16054_rows": 25,
+      "max16054_cells": 110,
+      "failures": 0,
+      "numeric_subset": true
+    },
+    "struct": {
+      "rows_ok": 6,
+      "missing": 0,
+      "unpaired": 0
+    },
+    "images": {
+      "files": 20,
+      "references": 20,
+      "status": "OK"
+    },
+    "compact_regeneration": "byte-identical"
+  }
 }

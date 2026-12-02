@@ -1125,3 +1125,36 @@ Open / kept as printed:
 - p2 Abs Max 'OUT, <span style="text-decoration: overline;">OUT</span> to GND' and EC 'OUT/<span style="text-decoration: overline;">OUT</span> Output Voltage', 'I<sub>OUT</sub> = I<sub><span style="text-decoration: overline;">OUT</span></sub>': overbars taken from the image (pdftotext drops them).
 - p6 Figure 2b/3b waveform drawings and the Figure 1 timing diagram are described in words only; they carry no numeric scales beyond the printed percent levels and 30ns/60ns/t<sub>R</sub> labels.
 - Figure descriptions are written by the transcribing model from the drawings ("description written from the PDF drawing"); verify against the image before relying on connection details (e.g. LED polarity on p7/p8, diode orientation in the one-shot).
+
+
+#### second pass — first independent exhaustive review (2026-12-02, Codex)
+
+This is the **first independent review**, after Claude Opus's initial transcription, not a second review after a Claude review. The subsection name records the initial-transcription / independent-review sequence. Base `2011db0` confirmed in `bases.json`; no Datalab conversion was used.
+
+**All 9 pages reviewed in page order**, against the PDF and their `{N-1}` Markdown sections. Each page was rendered at 150 dpi and visually inspected, with per-page `pdftotext -layout`, sorted PyMuPDF text and complete word coordinates saved in `/tmp/max16054-review/`. The installed pdftotext wrapper does not preserve visual columns; images and word coordinates determine placement. Enlargements at 260 dpi checked the p4 functional diagram, p5 timing diagram and p8 one-shot diode. All 20 referenced image crops were also visually checked against the corresponding PDF figures. Page evidence hashes and every summary claim are recorded in [max16054-second-pass.json](max16054-second-pass.json).
+
+| Page | Independent checks and findings |
+|---|---|
+| 1 | All description/features/applications, ordering row and both notes, six-pin top view and LDO circuit connections. No correction. |
+| 2 | Every absolute maximum and DC/timing/ESD row, sub-row, condition, MIN/TYP/MAX/UNITS, sign, overbar and notes 1–3. ESD's merged MIN–MAX cell retained centered in TYP by the existing convention. No correction. |
+| 3 | All five plots/scope axes, printed labels, curve shape/order and all six pin-function entries. Both scope output labels are printed OUT without overbar. No correction. |
+| 4 | Complete theory prose and all functional-diagram connections: input protection, pullup, XNOR, oscillator/counter resets, D/T flip-flops, both inverters, UVLO/CLEAR OR and complementary output buffers. No correction. |
+| 5 | Six timing waveforms, startup, five t_DP intervals, CLEAR/t_CO and output edges; UVLO, robust-input and ESD prose and all three test limits. No correction. |
+| 6 | Human Body/IEC/Machine Model prose; both model circuits and every RC/RD/CS value; both waveform shapes, printed percent/time labels and four captions. No correction. |
+| 7 | All four circuits: p-channel MOSFET connections, microprocessor reset pulldown, parallel/series buttons, default-off LED polarity and output selection. No correction. |
+| 8 | Default-on LED/output, one-shot R/C and diode polarity, selector cascade and four-state LED inset. No correction. |
+| 9 | Process, package table/URL, disclaimer, company address, copyright and trademark. No correction. |
+
+**0 confirmed transcription corrections**; full Markdown and `fixes.json` unchanged (3151 existing fixes). No invented curve-data table remains: `strip_chart_tables.py --dry-run max16054` reports **0**. Plot descriptions retain the read-values-from-image/PDF instruction; no sampled values were added. No new unresolved transcription doubt. Printed details retained: p5 UVLO 2.1V typ versus p2 1.8V typ for V_CC falling (p3 graph specifies V_CC RISING); p3 both scope output labels lack an overbar.
+
+All **14 summary bullets** (8 features, 6 operation) independently verified against full Markdown and PDF, including temperature-dependent debounce limits, ESD test types, IN operating versus absolute range, output loading, CLEAR timing, supply-current conditions and application circuits. No summary correction. Cross-check added to `reports/llm/summaries/CROSSCHECK.md`; `llm_compact.py max16054` regeneration is byte-identical.
+
+Checks:
+
+- `replay_fixes.py`: **24 full Markdown files, 3151 fixes, 0 differences**.
+- `validate.py max16054 --out /tmp/max16054-review/validation-final`: exit 0; **REVIEW**, 9/9 pages, **99.7% word / 98.7% number coverage**, 0 low-coverage pages; report byte-identical to committed report. Geometry **18 OK / 1 mismatched / 13 unverifiable / 8 out of scope**. The single finding is a confirmed false positive: the merged CLEAR Threshold label is centered beside V_CLEAR_IH at 5V, so the heuristic attributes MIN 2.4 to V_CLEAR_IL. Image/coordinates confirm MAX 0.7 at y=526.60 and MIN 2.4/2.0 at y=539.84/553.38. Markdown is correct. Missing p1 “motive” is a hyphenated line join; missing p9 “9” is the page number.
+- Additional `validate.py --all` was attempted with temporary output; process terminated with SIGTERM (exit 143) after seven datasheets, so it is **not counted as a completed global validation**. The required MAX16054-specific run completed separately as above. Other datasheets' findings were not modified.
+- `check_llm_fidelity.py`: **24/24 pass**; MAX16054 **1 spec table / 25 rows / 110 cells**, 0 failures, numeric subset True.
+- `check_struct_tables.py max16054`: **1 pin table / 6 rows, all OK**, 0 missing/unpaired; no register map exists. `relocate_images.py --check max16054`: **20 images / 20 references, OK**.
+- `unittest discover -s tools -p 'test_*.py'`: **76 tests, OK**. `git diff --check` passes. Validation reports, generated compact and full Markdown unchanged.
+- README count confirmed and wording clarified: **24 transcriptions = previous 22 + LTC4234 + MAX16054**; independent-review status updated. No Datalab call or port opening; unrelated untracked PDF untouched.
